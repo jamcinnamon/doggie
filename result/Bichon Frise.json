@@ -1,0 +1,830 @@
+{
+    "settings": {
+        "current_breed": "bichon-frise",
+        "current_breed_group": {
+            "name": "Non-Sporting Group",
+            "url": "https://www.akc.org/dog-breeds/non-sporting/",
+            "tooltip": "<p>The AKC has grouped all of the breeds that it registers into seven categories, or groups, roughly based on function and heritage. Breeds are grouped together because they share traits of form and function or a common heritage.</p>\n"
+        },
+        "api_url": "https://sbdapi.akc.org/admin-api/",
+        "breed_data": {
+            "colors": {
+                "bichon-frise": {
+                    "colors": [
+                        {
+                            "color_index": 546,
+                            "breed_name_url": "bichon-frise",
+                            "breed_name": "Bichon Frise",
+                            "akc_code": "310",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "199",
+                            "color_long": "White",
+                            "color_short": "WH"
+                        },
+                        {
+                            "color_index": 547,
+                            "breed_name_url": "bichon-frise",
+                            "breed_name": "Bichon Frise",
+                            "akc_code": "310",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "200",
+                            "color_long": "White & Apricot",
+                            "color_short": "WH & APCT"
+                        },
+                        {
+                            "color_index": 548,
+                            "breed_name_url": "bichon-frise",
+                            "breed_name": "Bichon Frise",
+                            "akc_code": "310",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "205",
+                            "color_long": "White & Buff",
+                            "color_short": "WH & BF"
+                        },
+                        {
+                            "color_index": 549,
+                            "breed_name_url": "bichon-frise",
+                            "breed_name": "Bichon Frise",
+                            "akc_code": "310",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "206",
+                            "color_long": "White & Cream",
+                            "color_short": "WH & CR"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "bichon-frise": {
+                    "breed_name_url": "bichon-frise",
+                    "breed_name": "Bichon Frise",
+                    "breed_club_name": "Bichon Frise Club of America, Inc.",
+                    "breed_club_url": "www.bichon.org",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2022/06/22084622/Bichon-Frise-Club-Flyer-20220520.pdf",
+                    "breed_rescue_url": "https://bichonrescue.org",
+                    "national_breed_club": "Bichon Frise Club of America, Inc.",
+                    "national_breed_club_url": "www.bichon.org",
+                    "breed_referral_contact_name": "Nancy Noonan",
+                    "breed_referral_contact_phone_number": "(860) 598-9938",
+                    "breed_referral_contact_email": "galwaybichons@comcast.net",
+                    "breed_referral_contact_address": "15 RYE FIELD RD APT C\nOLD LYME, CT 06371-4307",
+                    "breed_referral_directory_title": "website",
+                    "breed_referral_directory_url": "http://bichon.org/breeders/",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "https://bichonrescue.org",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1451,
+                            "breed_id": "37",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 37,
+                            "breed_id": "37",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1964, the Bichon Frise Club of America, Inc. is the official AKC Parent Club for the Bichon."
+                        },
+                        {
+                            "id": 428,
+                            "breed_id": "37",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 430,
+                            "breed_id": "37",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 427,
+                            "breed_id": "37",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 429,
+                            "breed_id": "37",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "bichon-frise": {
+                    "breed_name_url": "bichon-frise",
+                    "breed_name": "Bichon Frise",
+                    "akc_org_history": "Bichons are a member of the clan of little white dogs formally known as Barbichon types. (These also include the Bolognese, Havanese, and Maltese.) It is thought that these ancient breeds began their modern development on Tenerife, the largest of the Canary Islands. One of these breeds became so popular with the island's sailors that it was known as the Bichon Tenerife, the primary ancestor of today's Bichon Frise.\n \n \n \n The breed's close association with European nobles began sometime in the 13th century. Most notably, they endeared themselves to the royal courts of Spain, Italy, and France, and came into their own during the Renaissance.\n \n \n \n With the advent of the French Revolution in 1789, the Bichon's days as the pampered and perfumed lapdog of aristocrats came to a rude end. One by one the breed's benefactors were trotted off to prison and the guillotine, and their Bichons lost their positions of privilege. Many were turned out into the street to fend for themselves. Street entertainers took in the bright, agile dogs and trained them coax a coin or two from passersby with their antics. Soon, the Bichon was earning his keep as a circus performer. Trainable, impossibly cute, and always at their best when in the spotlight, Bichons were excellent candidates for showbiz success.\n \n \n \n In the 20th century Bichons again faced hard times because of the shortages and austerities brought on by the two world wars. And again, many Bichons found themselves out in the cold. Thanks to a few fanciers who gathered Bichons off the streets of France and Belgium, the breed survived and was recognized in France under the auspices of the Societ\u00c3\u00a9 Centrale Canine in1933 as the Bichon a Poil Fris\u00c3\u00a9'\u00bfthe 'Bichon of the curly hair.'\u009d\n \n \n \n The Bichon Frise Club of America was founded at San Diego in 1964. The AKC accepted the Bichon into the Miscellaneous class in 1971, and full breed recognition in the Non-Sporting Group came two years later.",
+                    "mp_history_job": "From sailors to royals to entertainers, Bichons have quite the diverse r\u00e9sum\u00e9. The breed\u00bfs merry disposition was first put to work on the high seas, working with Spanish sailors. They went from rags to riches as a companion to Italian nobility in the 1300s and a favorite to French royalty in the 1500s. Several hundred years later they were further popularized as a dog of the people, tagging along with organ grinders and circus acts (utilizing their ability to quickly learn tricks). They made their way to the United States in the 1950s and became a breed to be reckoned with in 2001, when a Bichon named JR took Best in Show at Westminster.",
+                    "did_you_know": "The Bichon descended from the Barbet or Water-Spaniel, from which came the name \"Barbichon\", later contracted to Bichon. | Appreciated for their dispositions, Bichons traveled much through antiquity, finding early success in Spain and frequently used as items of barter internationally. | The \"Teneriffe\" (\"Teneriffe\" being the Canary Island) or \"Bichon\" made its appearance in France under Francis I, the patron of the Renaissance, but its greatest success was in the court of Henry III. | The Bichon was developed in the Mediterranean area. | Bichons were rediscovered by the Italians in the 14th century and became great favorites of Italian nobility. | The Bichon was also a favorite in Spain, becoming a favorite of the Infantas and painters of the Spanish school (the breed is featured in a number of Goya's paintings)."
+                }
+            }
+        },
+        "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
+        "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
+        "updated_at": "2024-03-20T14:35:41+00:00",
+        "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
+        "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23597%5D",
+        "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
+        "bounce_sponsor_text": "AKC and Bounce Pet bring you the fur and hair scale!",
+        "is_bounce_sponsored": false,
+        "show_modal_for_breeds": [
+            {
+                "ID": 25249,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:36:00",
+                "post_date_gmt": "2017-11-07 02:36:00",
+                "post_content": "Among the most agreeable of all small housedogs, the Pembroke Welsh Corgi is a strong, athletic, and lively little herder who is affectionate and companionable without being needy. They are one of the world's most popular herding breeds.",
+                "post_title": "Pembroke Welsh Corgi",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "pembroke-welsh-corgi",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 18:07:16",
+                "post_modified_gmt": "2021-10-07 22:07:16",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/pembroke-welsh-corgi/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23378,
+                "post_author": "127",
+                "post_date": "2017-11-06 21:23:22",
+                "post_date_gmt": "2017-11-06 21:23:22",
+                "post_content": "The Australian Shepherd, a lean, tough ranch dog, is one of those \u201conly in America\u201d stories: a European breed perfected in California by way of Australia. Fixtures on the rodeo circuit, they are closely associated with the cowboy life.",
+                "post_title": "Australian Shepherd",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "australian-shepherd",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 16:20:46",
+                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 26092,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:41:40",
+                "post_date_gmt": "2017-11-07 02:41:40",
+                "post_content": "Beneath the dainty, glossy, floor-length coat of a Yorkshire Terrier beats the heart of a feisty, old-time terrier. Yorkies earned their living as ratters in mines and mills long before they became the beribboned lapdogs of Victorian ladies.",
+                "post_title": "Yorkshire Terrier",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "yorkshire-terrier",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-06-29 10:30:41",
+                "post_modified_gmt": "2021-06-29 14:30:41",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/yorkshire-terrier/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23951,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:27:13",
+                "post_date_gmt": "2017-11-06 21:27:13",
+                "post_content": "The Cavalier King Charles Spaniel wears his connection to British history in his breed\u2019s name. Cavaliers are the best of two worlds, combining the gentle attentiveness of a toy breed with the verve and athleticism of a sporting spaniel.",
+                "post_title": "Cavalier King Charles Spaniel",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "cavalier-king-charles-spaniel",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 17:42:08",
+                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 24216,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:28:55",
+                "post_date_gmt": "2017-11-06 21:28:55",
+                "post_content": "Sleek and powerful, possessing both a magnificent physique and keen intelligence, the Doberman Pinscher is one of dogkind's noblemen. This incomparably fearless and vigilant breed stands proudly among the world's finest protection dogs.",
+                "post_title": "Doberman Pinscher",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "doberman-pinscher",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-09-14 01:11:38",
+                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23914,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:26:58",
+                "post_date_gmt": "2017-11-06 21:26:58",
+                "post_content": "Smart, trainable, and of noble bearing, the assertive and confident Cane Corso is a peerless protector. The Corso\u2019s lineage goes back to ancient Roman times, and the breed\u2019s name roughly translates from the Latin as \u201cbodyguard dog.\u201d",
+                "post_title": "Cane Corso",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "cane-corso",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-02-23 14:39:48",
+                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 25043,
+                "post_author": "120",
+                "post_date": "2017-11-06 21:34:33",
+                "post_date_gmt": "2017-11-06 21:34:33",
+                "post_content": "The Miniature Schnauzer, the smallest of the three Schnauzer breeds, is a generally healthy, long-lived, and low-shedding companion. Add an outgoing personality, a portable size, and sporty good looks, and you\u2019ve got an ideal family dog.",
+                "post_title": "Miniature Schnauzer",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "miniature-schnauzer",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2020-07-19 11:36:42",
+                "post_modified_gmt": "2020-07-19 15:36:42",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/miniature-schnauzer/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23758,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:25:53",
+                "post_date_gmt": "2017-11-06 21:25:53",
+                "post_content": "Loyalty, affection, intelligence, work ethic, and good looks: Boxers are the whole doggy package. Bright and alert, sometimes silly, but always courageous, the Boxer has been among America\u2019s most popular dog breeds for a very long time.",
+                "post_title": "Boxer",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "boxer",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2022-04-10 17:16:32",
+                "post_modified_gmt": "2022-04-10 21:16:32",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/boxer/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 24572,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:31:19",
+                "post_date_gmt": "2017-11-06 21:31:19",
+                "post_content": "The easygoing Great Dane, the mighty \u201cApollo of Dogs,\u201d is a total joy to live with\u2014but owning a dog of such imposing size, weight, and strength is a commitment not to be entered into lightly. This breed is indeed great, but not a Dane.",
+                "post_title": "Great Dane",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "great-dane",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2024-02-07 14:22:25",
+                "post_modified_gmt": "2024-02-07 19:22:25",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/great-dane/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 25664,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:38:51",
+                "post_date_gmt": "2017-11-07 02:38:51",
+                "post_content": "That face! Those big dark eyes looking up at you with that sweet expression! It\u2019s no surprise that Shih Tzu owners have been so delighted with this little \u201cLion Dog\u201d for a thousand years. Where Shih Tzu go, giggles and mischief follow.",
+                "post_title": "Shih Tzu",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "shih-tzu",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2020-09-29 17:50:39",
+                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            }
+        ]
+    },
+    "ads": {
+        "mid1": {
+            "has_label": true,
+            "size": [
+                728,
+                90
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        468,
+                        60
+                    ]
+                ],
+                "0,0": [
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid1"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid2": {
+            "has_label": true,
+            "size": [
+                728,
+                90
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        468,
+                        60
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid2"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid3": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        300,
+                        250
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid3"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid4": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        336,
+                        280
+                    ]
+                ],
+                "641,0": [
+                    [
+                        300,
+                        250
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid4"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid5_desktop": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ],
+                "641,0": [],
+                "0,0": []
+            },
+            "targeting": {
+                "pos": "mid5_desktop"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        }
+    },
+    "breed": {
+        "media": {
+            "video": {
+                "type": "",
+                "src": "",
+                "description": "",
+                "poster": "",
+                "akctv_embed_id": ""
+            },
+            "about_video": {
+                "type": "",
+                "src": "",
+                "description": "",
+                "poster": "",
+                "akctv_embed_id": ""
+            },
+            "gallery": [
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-On-White-03.jpg",
+                    "alt": "Bichon Frise laying down in three-quarter view facing forward.",
+                    "caption": "",
+                    "credit": "\u00a9American Kennel Club"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-standing-on-a-stone-step-in-the-fall.jpg",
+                    "alt": "Bichon Frise standing on a stone step in the fall.",
+                    "caption": "",
+                    "credit": "\u00a9Eudyptula - stock.adobe.com"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-head-portrait-outdoors.jpg",
+                    "alt": "Bichon Frise head portrait outdoors.",
+                    "caption": "",
+                    "credit": "photoiva/Shutterstock"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-at-the-National-Obedience-Championship.jpg",
+                    "alt": "Bichon Frise at the National Obedience Championship.",
+                    "caption": "",
+                    "credit": "David Woo \u00a9American Kennel Club"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-standing-in-the-grass.jpg",
+                    "alt": "Bichon Frise standing in the grass looking up at the viewer.",
+                    "caption": "",
+                    "credit": "MilanEXPO/Getty Images Plus via Getty Images"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-leaping-through-an-agility-tire.jpg",
+                    "alt": "Bichon Frise leaping through an agility tire.",
+                    "caption": "",
+                    "credit": "David Woo \u00a9American Kennel Club"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-running-back-with-a-tennis-ball-in-its-mouth-playing-fetch-in-the-grass.20200125183310767.jpg",
+                    "alt": "Bichon Frise running back with a tennis ball in its mouth, playing fetch in the grass.",
+                    "caption": "",
+                    "credit": "MilanEXPO/Getty Images Plus via Getty Images"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/ANC2016-Conformation-BIS-David-0E9A3717.20200414171149637.jpg",
+                    "alt": "Bichon Frise at the AKC National Championship.",
+                    "caption": "Reserve Best in Show, Non-Sporting Group First, and Best of Breed: GCHP CH Belle Creek's All I Care About Is Love, Bichon Frise; 2016 AKC National Championship presented by Royal Canin Best in Show lineup, Orlando, FL.",
+                    "credit": "David Woo \u00a9American Kennel Club"
+                }
+            ],
+            "standard": {
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-Illo-2.jpg",
+                "alt": "Bichon Frise illustration."
+            }
+        },
+        "standard": {
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-Illo-2.jpg"
+        },
+        "puppies": {
+            "image": {
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-puppies.jpg",
+                "alt": "Bichon Frise puppies."
+            },
+            "title": "Find Puppies",
+            "text": "AKC Marketplace is the only site to exclusively list 100% AKC puppies from AKC-Registered litters and the breeders who have cared for and raised these puppies are required to follow rules and regulations established by the AKC.",
+            "button": {
+                "text": "Look for your Puppy",
+                "url": "https://marketplace.akc.org/puppies/bichon-frise",
+                "is_external": false
+            }
+        },
+        "clubs": {
+            "image": {
+                "src": false,
+                "alt": null
+            },
+            "title": "National Breed Club & Rescue",
+            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1964, the Bichon Frise Club of America, Inc. is the official AKC Parent Club for the Bichon."
+        },
+        "popularity": {
+            "title": "AKC Breed Popularity Ranking",
+            "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
+        },
+        "history": {
+            "anchor_nav": {
+                "id": "timeline",
+                "url": "#timeline",
+                "value": "#timeline",
+                "text": "History",
+                "is_active": null,
+                "menu_order": 5
+            },
+            "has_dots": true,
+            "section_title": {
+                "text": "History"
+            },
+            "content": "<p>Bichons are a member of the clan of little white dogs formally known as Barbichon types. (These also include the <a href=\"https://www.akc.org/dog-breeds/bolognese/\">Bolognese</a>, <a href=\"/dog-breeds/havanese/\">Havanese</a>, and <a href=\"/dog-breeds/maltese/\">Maltese</a>.) It is thought that these ancient breeds began their modern development on Tenerife, the largest of the Canary Islands. One of these breeds became so popular with the island\u2019s sailors that it was known as the Bichon Tenerife, the primary ancestor of today\u2019s Bichon Frise.</p>\n<p>The breed\u2019s close association with European nobles began sometime in the 13th century. Most notably, they endeared themselves to the royal courts of Spain, Italy, and France, and came into their own during the Renaissance.</p>\n<p>With the advent of the French Revolution in 1789, the Bichon\u2019s days as the pampered and perfumed lapdog of aristocrats came to a rude end. One by one the breed\u2019s benefactors were trotted off to prison and the guillotine, and their Bichons lost their positions of privilege. Many were turned out into the street to fend for themselves. Street entertainers took in the bright, agile dogs and trained them to coax a coin or two from passersby with their antics. Soon, the Bichon was earning his keep as a circus performer. Trainable, impossibly cute, and always at their best when in the spotlight, Bichons were excellent candidates for showbiz success.</p>\n<p>In the 20th century Bichons again faced hard times because of the shortages and austerities brought on by the two world wars. And again, many Bichons found themselves out in the cold. Thanks to a few fanciers who gathered Bichons off the streets of France and Belgium, the breed survived and was recognized in France under the auspices of the Societ\u00e9 Centrale Canine in1933 as the Bichon a Poil Fris\u00e9\u2014the \u201cBichon of the curly hair.\u201d</p>\n<p>The Bichon Frise Club of America was founded in San Diego in 1964. The AKC accepted the Bichon into the Miscellaneous class in 1971, and full breed recognition in the Non-Sporting Group came a year later.</p>\n",
+            "excerpt": "Bichons are a member of the clan of little white dogs formally known as Barbichon types. (These also include the Bolognese, Havanese, and Maltese.) It is thought that these ancient breeds began their modern development on Tenerife, the largest of&hellip;",
+            "origins": "",
+            "slides": [
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Bichon Frise standing in three-quarter view.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Bichon Frise\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a group of Bichon Frises with a woman holding one of them.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-09.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Bichon-Frise-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                }
+            ],
+            "tall_credits": false
+        },
+        "health": {
+            "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
+            "yumove_ad_text": "",
+            "yumove_ad_logo": false
+        },
+        "color": {
+            "footer_text": "."
+        },
+        "breed_name_formatted": "Bichon Frise"
+    }
+}

@@ -1,0 +1,1145 @@
+{
+    "settings": {
+        "current_breed": "scottish-deerhound",
+        "current_breed_group": {
+            "name": "Hound Group",
+            "url": "https://www.akc.org/dog-breeds/hound/",
+            "tooltip": "<p>The AKC has grouped all of the breeds that it registers into seven categories, or groups, roughly based on function and heritage. Breeds are grouped together because they share traits of form and function or a common heritage.</p>\n"
+        },
+        "api_url": "https://sbdapi.akc.org/admin-api/",
+        "breed_data": {
+            "health": {
+                "scottish-deerhound": {
+                    "breed_name_url": "scottish-deerhound",
+                    "breed_name": "Scottish Deerhound",
+                    "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/09/29153043/Scottish-Deerhound-Health-Statement-Final-September-2023.pdf",
+                    "mp_health": "<p>Although a giant breed, a significant percentage of Scottish Deerhounds live to old age. While the breed does have some genetic health issues, the good news is many of the problems can be avoided, prevented, or treated successfully if the owner is proactive. Puppy buyers should buy a puppy from a responsible breeder who does the breeds recommended health tests and will be a resource for the dogs entire life. Another key to Deerhound's health (in addition to good genes) is for the dog to be happy and well-exercised. Deerhounds need a lot of exercises daily throughout their lives. For dogs under 18 months, the exercise needs to be age-appropriate; owners should consult with their dogs breeder and veterinarian for exercise recommendations for youngsters. &nbsp;Also, they are devoted family dogs that are happiest when their owners include them in their lives as much as possible. Finally, owners can educate themselves about the breed's problems such as osteosarcoma, dilated cardiomyopathy, cystinuria, surgery-related issues (Factor VII deficiency, slow drug metabolism, delayed bleeding, and hyperthermia), liver shunt, and GDV/gastric or splenic torsion/bloat so problems can be avoided or identified and treated as early as possible, which greatly improves outcomes, in many cases. Detailed information on the breed's health and research can be found on the Scottish Deerhound Club of America's&nbsp;</p>\n<p><br>\n&nbsp;</p>\n<p>Deerhound Health website at https://deerhoundhealth.org/.</p>",
+                    "akc_org_health": "<p>Although a giant breed, a significant percentage of Scottish Deerhounds live to old age. While the breed does have some genetic health issues, the good news is many of the problems can be avoided, prevented, or treated successfully if the owner is proactive. Puppy buyers should buy a puppy from a responsible breeder who does the breed's recommended health tests and will be a resource for the dogs entire life. Another key to Deerhound health (in addition to good genes) is for the dog to be happy and well exercised. Deerhounds need a lot of exercise daily throughout their lives. For dogs under 18 months, the exercise needs to be age-appropriate; owners should consult with their dog's breeder and veterinarian for exercise recommendations for youngsters. &nbsp;Also, they are devoted family dogs that are happiest when their owners include them into their lives as much as possible. Finally, owners can educate themselves about the breed's problems such as osteosarcoma, dilated cardiomyopathy, cystinuria, surgery-related issues (Factor VII deficiency, slow drug metabolism, delayed bleeding, and hyperthermia), liver shunt, and GDV/gastric or splenic torsion/bloat so problems can be avoided or identified and treated as early as possible, which greatly improves outcomes, in many cases. Detailed information on the breeds health and research can be found on the Scottish Deerhound Club of America's Deerhound Health website at https://deerhoundhealth.org/.</p>",
+                    "akc_org_nutrition": "<p>The Scottish Deerhound should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. Because of the risk of bloat, several smaller meals per day are preferable to one large meal, and strenuous exercise is not recommended before or after feeding time.</p>",
+                    "akc_org_grooming": "<p>The Scottish Deerhound's harsh, somewhat wiry coat is very easy to care for, requiring only an all-over brushing and combing every week or so. He will also need a trim of his nails every few weeks if they aren't worn down naturally. Grooming tools to have on hand include a slicker brush, a fine-toothed metal dog comb, and an electric nail grinder or a pair of heavy-duty dog nail clippers. A occasional bath will help to reduce any doggy odor. Grooming sessions are a good time to inspect the dog all over for any new lumps or skin problems, and to check that the eyes and ears are healthy and trouble free.</p>",
+                    "akc_org_exercise": "<p>Deerhound puppies are difficult to raise to their potential without a companion playmate and a large, securely fenced play area. This breed cannot be left crated in the house while the owner is at work all day if it is to develop properly to adulthood, both physically and mentally. Both puppies and adults need to be able to exercise freely on a daily basis and do what Deerhounds were bred to do'run for the sheer joy of running. Destructive puppies are generally not getting enough exercise. Forced exercise, such as running with a bike, should be avoided with immature hounds. Older Deerhounds are hard to pry off your couch, but they do require regular daily exercise regardless. While nutrition and exercise are key to raising a puppy into a fit, well-muscled adult, the secret to a healthy, long-lived Deerhound (in addition to good genes) is being happy and well exercised. This is not a breed that handles stress well, nor is it a breed that will thrive with just a daily leash-walk around the city block. Fitness should be maintained throughout old age.</p>",
+                    "akc_org_training": "<p>The most beautiful Deerhound puppy in the world will turn into a wonderful adult only if given lots of gentle human companionship, exercise, and proper nutrition. Deerhounds are sensitive and respond best to positive training methods. They won't do well in a kennel or left in a crate while their people go to work. While he possesses a quiet and dignified personality in the home, the Scottish Deerhound may try to chase any furry animals that run past him. For that reason, the breed should be exercised on leash or in a fenced area. Although he enjoys his family, his size may be intimidating to smaller children.</p>",
+                    "text_yumove_link": "",
+                    "test_1": "Cardiac Exam",
+                    "test_2": "Coagulation Factor VII Deficiency - DNA Test",
+                    "test_3": "Bile Acid Test",
+                    "test_4": "Delayed Post-Operative Hemorrhage (DEPOH) - DNA Test",
+                    "test_5": "",
+                    "test_6": "",
+                    "test_7": "",
+                    "test_8": "",
+                    "test_9": "",
+                    "tests_pipe_delimited_list": "Cardiac Exam | Coagulation Factor VII Deficiency - DNA Test | Bile Acid Test | Delayed Post-Operative Hemorrhage (DEPOH) - DNA Test"
+                }
+            },
+            "basics": {
+                "scottish-deerhound": {
+                    "breed_name_url": "scottish-deerhound",
+                    "breed_name": "Scottish Deerhound",
+                    "breed_name_oracle": "Scottish Deerhound",
+                    "matches_oracle": "Scottish Deerhound",
+                    "akc_code": "418",
+                    "breed_name_plural": "Scottish Deerhounds",
+                    "breed_nicknames": "Deerhound, Royal Dog of Scotland",
+                    "origin": "Scotland",
+                    "breed_group": "Hound Group",
+                    "year_recognized": "1886",
+                    "life_expectancy": "8-11 years",
+                    "related_breeds": "Greyhound, Irish Wolfhound, Otterhound, Afghan Hound, Borzoi",
+                    "links": [],
+                    "popularity_2024": 165,
+                    "popularity_2023": 171,
+                    "popularity_2022": 155,
+                    "popularity_2021": 158,
+                    "popularity_2020": 166,
+                    "popularity_2019": 151,
+                    "popularity_2018": 158,
+                    "popularity_2017": 168,
+                    "popularity_2016": 154,
+                    "popularity_2015": 152,
+                    "related_groups_characteristics": "Largest Dog Breeds",
+                    "related_breeds_items_url": [
+                        "greyhound",
+                        "irish-wolfhound",
+                        "otterhound",
+                        "afghan-hound",
+                        "borzoi"
+                    ],
+                    "related_breeds_items": {
+                        "greyhound": {
+                            "breed_name_url": "greyhound",
+                            "breed_name": "Greyhound",
+                            "breed_name_oracle": "Greyhound",
+                            "matches_oracle": "Greyhound",
+                            "akc_code": "411",
+                            "breed_name_plural": "Greyhounds",
+                            "breed_nicknames": "greyhound",
+                            "origin": "Egypt",
+                            "breed_group": "Hound Group",
+                            "year_recognized": "1885",
+                            "life_expectancy": "10-13 years",
+                            "related_breeds": "Italian Greyhound, Whippet, Saluki, Azawakh, Sloughi",
+                            "links": [],
+                            "popularity_2024": 118,
+                            "popularity_2023": 127,
+                            "popularity_2022": 129,
+                            "popularity_2021": 132,
+                            "popularity_2020": 142,
+                            "popularity_2019": 164,
+                            "popularity_2018": 145,
+                            "popularity_2017": 156,
+                            "popularity_2016": 151,
+                            "popularity_2015": 147,
+                            "related_groups_characteristics": "Best Dogs for Apartment Dwellers, Largest Dog Breeds",
+                            "temperament": "independent / gentle / noble"
+                        },
+                        "irish-wolfhound": {
+                            "breed_name_url": "irish-wolfhound",
+                            "breed_name": "Irish Wolfhound",
+                            "breed_name_oracle": "Irish Wolfhound",
+                            "matches_oracle": "Irish Wolfhound",
+                            "akc_code": "413",
+                            "breed_name_plural": "Irish Wolfhounds",
+                            "breed_nicknames": "Wolfhound, IW",
+                            "origin": "Ireland",
+                            "breed_group": "Hound Group",
+                            "year_recognized": "1897",
+                            "life_expectancy": "6-8 years",
+                            "related_breeds": "Scottish Deerhound, Greyhound, Afghan Hound, Great Dane, Borzoi",
+                            "links": [],
+                            "popularity_2024": 76,
+                            "popularity_2023": 73,
+                            "popularity_2022": 89,
+                            "popularity_2021": 85,
+                            "popularity_2020": 74,
+                            "popularity_2019": 77,
+                            "popularity_2018": 76,
+                            "popularity_2017": 73,
+                            "popularity_2016": 73,
+                            "popularity_2015": 69,
+                            "related_groups_characteristics": "Largest Dog Breeds",
+                            "temperament": "dignified / courageous / calm"
+                        },
+                        "otterhound": {
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "breed_name_oracle": "Otterhound",
+                            "matches_oracle": "Otterhound",
+                            "akc_code": "415",
+                            "breed_name_plural": "Otterhounds",
+                            "breed_nicknames": "OH",
+                            "origin": "England",
+                            "breed_group": "Hound Group",
+                            "year_recognized": "1909",
+                            "life_expectancy": "10-13 years",
+                            "related_breeds": "Grand Basset Griffon Vend\u00e9en, Wirehaired Pointing Griffon, German Wirehaired Pointer, Wirehaired Vizsla, Slovakian Wirehaired Pointer",
+                            "links": [],
+                            "popularity_2024": 196,
+                            "popularity_2023": 189,
+                            "popularity_2022": 176,
+                            "popularity_2021": 178,
+                            "popularity_2020": 176,
+                            "popularity_2019": 174,
+                            "popularity_2018": 182,
+                            "popularity_2017": 186,
+                            "popularity_2016": 166,
+                            "popularity_2015": 180,
+                            "related_groups_characteristics": "Largest Dog Breeds",
+                            "temperament": "even-tempered / amiable / boisterous"
+                        },
+                        "afghan-hound": {
+                            "breed_name_url": "afghan-hound",
+                            "breed_name": "Afghan Hound",
+                            "breed_name_oracle": "Afghan Hound",
+                            "matches_oracle": "Afghan Hound",
+                            "akc_code": "401",
+                            "breed_name_plural": "Afghan Hounds",
+                            "breed_nicknames": "Afghan",
+                            "origin": "Afghanistan",
+                            "breed_group": "Hound Group",
+                            "year_recognized": "1926",
+                            "life_expectancy": "12-18 years",
+                            "related_breeds": "Borzoi, Saluki, Scottish Deerhound, Greyhound, Azawakh",
+                            "links": [],
+                            "popularity_2024": 110,
+                            "popularity_2023": 111,
+                            "popularity_2022": 117,
+                            "popularity_2021": 114,
+                            "popularity_2020": 122,
+                            "popularity_2019": 113,
+                            "popularity_2018": 113,
+                            "popularity_2017": 93,
+                            "popularity_2016": 113,
+                            "popularity_2015": 100,
+                            "related_groups_characteristics": "Hypoallergenic Dogs, Largest Dog Breeds",
+                            "temperament": "independent / sweet"
+                        },
+                        "borzoi": {
+                            "breed_name_url": "borzoi",
+                            "breed_name": "Borzoi",
+                            "breed_name_oracle": "Borzoi",
+                            "matches_oracle": "Borzoi",
+                            "akc_code": "407",
+                            "breed_name_plural": "Borzoi",
+                            "breed_nicknames": "",
+                            "origin": "Russia",
+                            "breed_group": "Hound Group",
+                            "year_recognized": "1891",
+                            "life_expectancy": "9-14 years",
+                            "related_breeds": "Irish Wolfhound, Saluki, Scottish Deerhound, Azawakh, Greyhound",
+                            "links": [],
+                            "popularity_2024": 102,
+                            "popularity_2023": 101,
+                            "popularity_2022": 101,
+                            "popularity_2021": 104,
+                            "popularity_2020": 103,
+                            "popularity_2019": 107,
+                            "popularity_2018": 103,
+                            "popularity_2017": 102,
+                            "popularity_2016": 98,
+                            "popularity_2015": 89,
+                            "related_groups_characteristics": "Best Family Dogs, Largest Dog Breeds, ",
+                            "temperament": "loyal / affectionate / regally dignified"
+                        }
+                    },
+                    "total_breed_count": 293,
+                    "breed_count_display": 202
+                }
+            },
+            "traits": {
+                "scottish-deerhound": {
+                    "breed_name_url": "scottish-deerhound",
+                    "breed_name": "Scottish Deerhound",
+                    "temperament": "dignified / gentle / polite",
+                    "traits": {
+                        "adaptability_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "adaptability_level",
+                            "traits": "Adaptability Level",
+                            "description": "How easily a breed handles change. This can include changes in living conditions, noise, weather, daily schedule, and other variations in day-to-day life.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Lives For Routine",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Highly Adaptable"
+                        },
+                        "affectionate_with_family": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 5,
+                            "traits_url": "affectionate_with_family",
+                            "traits": "Affectionate With Family",
+                            "description": "How affectionate a breed is likely to be with family members, or other people he knows well. Some breeds can be aloof with everyone but their owner, while other breeds treat everyone they know like their best friend.",
+                            "breed_group": "Family Life",
+                            "type": "radio",
+                            "low_value_1": "Independent",
+                            "middle_value_3": "Friendly",
+                            "high_value_5": "Lovey-Dovey"
+                        },
+                        "barking_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 1,
+                            "traits_url": "barking_level",
+                            "traits": "Barking Level",
+                            "description": "How often this breed vocalizes, whether it's with barks or howls. While some breeds will bark at every passer-by or bird in the window, others will only bark in particular situations. Some barkless breeds can still be vocal, using other sounds to express themselves.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Only To Alert",
+                            "middle_value_3": "Occasional",
+                            "high_value_5": "Very Vocal"
+                        },
+                        "coat_grooming_frequency": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 1,
+                            "traits_url": "coat_grooming_frequency",
+                            "traits": "Coat Grooming Frequency",
+                            "description": "How frequently a breed requires bathing, brushing, trimming, or other kinds of coat maintenance. Consider how much time, patience, and budget you have for this type of care when looking at the grooming effort needed. All breeds require regular nail trimming.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "Monthly",
+                            "middle_value_3": "Weekly",
+                            "high_value_5": "Daily"
+                        },
+                        "good_with_young_children": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "good_with_young_children",
+                            "traits": "Good With Young Children",
+                            "description": "A breed's level of tolerance and patience with childrens' behavior, and overall family-friendly nature. Dogs should always be supervised around young children, or children of any age who have little exposure to dogs.",
+                            "breed_group": "Family Life",
+                            "type": "radio",
+                            "low_value_1": "Not Recommended",
+                            "middle_value_3": "With Supervision",
+                            "high_value_5": "Good With Children"
+                        },
+                        "coat_length": {
+                            "selected": [
+                                "Medium"
+                            ],
+                            "choices": [
+                                "Short",
+                                "Medium",
+                                "Long"
+                            ],
+                            "score": 0,
+                            "traits_url": "coat_length",
+                            "traits": "Coat Length",
+                            "description": "How long the breed's coat is expected to be. Some long-haired breeds can be trimmed short, but this will require additional upkeep to maintain.",
+                            "breed_group": "Physical",
+                            "type": "checkbox",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": ""
+                        },
+                        "coat_type": {
+                            "selected": [
+                                "Double",
+                                "Wiry"
+                            ],
+                            "choices": [
+                                "Wiry",
+                                "Hairless",
+                                "Smooth",
+                                "Rough",
+                                "Corded",
+                                "Double",
+                                "Curly",
+                                "Wavy",
+                                "Silky"
+                            ],
+                            "score": 0,
+                            "traits_url": "coat_type",
+                            "traits": "Coat Type",
+                            "description": "Canine coats come in many different types, depending on the breed's purpose. Each coat type comes with different grooming needs, allergen potential, and shedding level. You may also just prefer the look or feel of certain coat types over others when choosing a family pet.",
+                            "breed_group": "Physical",
+                            "type": "checkbox",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": ""
+                        },
+                        "drooling_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 1,
+                            "traits_url": "drooling_level",
+                            "traits": "Drooling Level",
+                            "description": "How drool-prone a breed tends to be. If you're a neat freak, dogs that can leave ropes of slobber on your arm or big wet spots on your clothes may not be the right choice for you.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "Less Likely to Drool",
+                            "middle_value_3": "Average",
+                            "high_value_5": "Always Have a Towel"
+                        },
+                        "energy_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "energy_level",
+                            "traits": "Energy Level",
+                            "description": "The amount of exercise and mental stimulation a breed needs. High energy breeds are ready to go and eager for their next adventure. They'll spend their time running, jumping, and playing throughout the day. Low energy breeds are like couch potatoes - they're happy to simply lay around and snooze.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Couch Potato",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "High Energy"
+                        },
+                        "good_with_other_dogs": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 5,
+                            "traits_url": "good_with_other_dogs",
+                            "traits": "Good With Other Dogs",
+                            "description": "How generally friendly a breed is towards other dogs. Dogs should always be supervised for interactions and introductions with other dogs, but some breeds are innately more likely to get along with other dogs, both at home and in public.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Not Recommended",
+                            "middle_value_3": "With Supervision",
+                            "high_value_5": "Good With Other Dogs"
+                        },
+                        "mental_stimulation_needs": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "mental_stimulation_needs",
+                            "traits": "Mental Stimulation Needs",
+                            "description": "How much mental stimulation a breed needs to stay happy and healthy. Purpose-bred dogs can have jobs that require decision-making, problem-solving, concentration, or other qualities, and without the brain exercise they need, they'll create their own projects to keep their minds busy -- and they probably won't be the kind of projects you'd like.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Happy to Lounge",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Needs a Job or Activity"
+                        },
+                        "openness_to_strangers": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "openness_to_strangers",
+                            "traits": "Openness To Strangers",
+                            "description": "How welcoming a breed is likely to be towards strangers. Some breeds will be reserved or cautious around all strangers, regardless of the location, while other breeds will be happy to meet a new human whenever one is around!",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Reserved",
+                            "middle_value_3": "Ambivalent",
+                            "high_value_5": "Everyone Is My Best Friend"
+                        },
+                        "playfulness_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "playfulness_level",
+                            "traits": "Playfulness Level",
+                            "description": "How enthusiastic about play a breed is likely to be, even past the age of puppyhood. Some breeds will continue wanting to play tug-of-war or fetch well into their adult years, while others will be happy to just relax on the couch with you most of the time.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Only When You Want To Play",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Non-Stop"
+                        },
+                        "shedding_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "shedding_level",
+                            "traits": "Shedding Level",
+                            "description": "How much fur and hair you can expect the breed to leave behind. Breeds with high shedding will need to be brushed more frequently, are more likely to trigger certain types of allergies, and are more likely to require more consistent vacuuming and lint-rolling.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "No Shedding",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Hair Everywhere"
+                        },
+                        "trainability_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "trainability_level",
+                            "traits": "Trainability Level",
+                            "description": "How easy it will be to train your dog, and how willing your dog will be to learn new things. Some breeds just want to make their owner proud, while others prefer to do what they want, when they want to, wherever they want!",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Self-Willed",
+                            "middle_value_3": "Agreeable",
+                            "high_value_5": "Eager to Please"
+                        },
+                        "watchdogprotective_nature": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "watchdogprotective_nature",
+                            "traits": "Watchdog/Protective Nature",
+                            "description": "A breed's tendency to alert you that strangers are around. These breeds are more likely to react to any potential threat, whether it's the mailman or a squirrel outside the window. These breeds are likely to warm to strangers who enter the house and are accepted by their family.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "What's Mine Is Yours",
+                            "middle_value_3": "Occasional",
+                            "high_value_5": "Vigilant"
+                        },
+                        "other_petsanimals_this_breed_may_not_interact_well_with": {
+                            "traits_url": "other_petsanimals_this_breed_may_not_interact_well_with",
+                            "traits": "Other Pets/Animals This Breed May Not Interact Well With",
+                            "description": "Some breeds are better suited than others to interact with animals other than dogs, whether it's around the house or around the yard. Always supervise interactions between species to help keep your dog and other animals safe.",
+                            "breed_group": "Social",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": "",
+                            "choices": false,
+                            "selected": []
+                        }
+                    }
+                }
+            }
+        },
+        "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
+        "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
+        "updated_at": "2024-03-20T14:35:41+00:00",
+        "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
+        "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25590%5D",
+        "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
+        "bounce_sponsor_text": "AKC and Bounce Pet bring you the fur and hair scale!",
+        "is_bounce_sponsored": false,
+        "show_modal_for_breeds": [
+            {
+                "ID": 25249,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:36:00",
+                "post_date_gmt": "2017-11-07 02:36:00",
+                "post_content": "Among the most agreeable of all small housedogs, the Pembroke Welsh Corgi is a strong, athletic, and lively little herder who is affectionate and companionable without being needy. They are one of the world's most popular herding breeds.",
+                "post_title": "Pembroke Welsh Corgi",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "pembroke-welsh-corgi",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 18:07:16",
+                "post_modified_gmt": "2021-10-07 22:07:16",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/pembroke-welsh-corgi/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23378,
+                "post_author": "127",
+                "post_date": "2017-11-06 21:23:22",
+                "post_date_gmt": "2017-11-06 21:23:22",
+                "post_content": "The Australian Shepherd, a lean, tough ranch dog, is one of those \u201conly in America\u201d stories: a European breed perfected in California by way of Australia. Fixtures on the rodeo circuit, they are closely associated with the cowboy life.",
+                "post_title": "Australian Shepherd",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "australian-shepherd",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 16:20:46",
+                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 26092,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:41:40",
+                "post_date_gmt": "2017-11-07 02:41:40",
+                "post_content": "Beneath the dainty, glossy, floor-length coat of a Yorkshire Terrier beats the heart of a feisty, old-time terrier. Yorkies earned their living as ratters in mines and mills long before they became the beribboned lapdogs of Victorian ladies.",
+                "post_title": "Yorkshire Terrier",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "yorkshire-terrier",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-06-29 10:30:41",
+                "post_modified_gmt": "2021-06-29 14:30:41",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/yorkshire-terrier/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23951,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:27:13",
+                "post_date_gmt": "2017-11-06 21:27:13",
+                "post_content": "The Cavalier King Charles Spaniel wears his connection to British history in his breed\u2019s name. Cavaliers are the best of two worlds, combining the gentle attentiveness of a toy breed with the verve and athleticism of a sporting spaniel.",
+                "post_title": "Cavalier King Charles Spaniel",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "cavalier-king-charles-spaniel",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 17:42:08",
+                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 24216,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:28:55",
+                "post_date_gmt": "2017-11-06 21:28:55",
+                "post_content": "Sleek and powerful, possessing both a magnificent physique and keen intelligence, the Doberman Pinscher is one of dogkind's noblemen. This incomparably fearless and vigilant breed stands proudly among the world's finest protection dogs.",
+                "post_title": "Doberman Pinscher",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "doberman-pinscher",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-09-14 01:11:38",
+                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23914,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:26:58",
+                "post_date_gmt": "2017-11-06 21:26:58",
+                "post_content": "Smart, trainable, and of noble bearing, the assertive and confident Cane Corso is a peerless protector. The Corso\u2019s lineage goes back to ancient Roman times, and the breed\u2019s name roughly translates from the Latin as \u201cbodyguard dog.\u201d",
+                "post_title": "Cane Corso",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "cane-corso",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-02-23 14:39:48",
+                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 25043,
+                "post_author": "120",
+                "post_date": "2017-11-06 21:34:33",
+                "post_date_gmt": "2017-11-06 21:34:33",
+                "post_content": "The Miniature Schnauzer, the smallest of the three Schnauzer breeds, is a generally healthy, long-lived, and low-shedding companion. Add an outgoing personality, a portable size, and sporty good looks, and you\u2019ve got an ideal family dog.",
+                "post_title": "Miniature Schnauzer",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "miniature-schnauzer",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2020-07-19 11:36:42",
+                "post_modified_gmt": "2020-07-19 15:36:42",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/miniature-schnauzer/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23758,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:25:53",
+                "post_date_gmt": "2017-11-06 21:25:53",
+                "post_content": "Loyalty, affection, intelligence, work ethic, and good looks: Boxers are the whole doggy package. Bright and alert, sometimes silly, but always courageous, the Boxer has been among America\u2019s most popular dog breeds for a very long time.",
+                "post_title": "Boxer",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "boxer",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2022-04-10 17:16:32",
+                "post_modified_gmt": "2022-04-10 21:16:32",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/boxer/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 24572,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:31:19",
+                "post_date_gmt": "2017-11-06 21:31:19",
+                "post_content": "The easygoing Great Dane, the mighty \u201cApollo of Dogs,\u201d is a total joy to live with\u2014but owning a dog of such imposing size, weight, and strength is a commitment not to be entered into lightly. This breed is indeed great, but not a Dane.",
+                "post_title": "Great Dane",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "great-dane",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2024-02-07 14:22:25",
+                "post_modified_gmt": "2024-02-07 19:22:25",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/great-dane/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 25664,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:38:51",
+                "post_date_gmt": "2017-11-07 02:38:51",
+                "post_content": "That face! Those big dark eyes looking up at you with that sweet expression! It\u2019s no surprise that Shih Tzu owners have been so delighted with this little \u201cLion Dog\u201d for a thousand years. Where Shih Tzu go, giggles and mischief follow.",
+                "post_title": "Shih Tzu",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "shih-tzu",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2020-09-29 17:50:39",
+                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            }
+        ]
+    },
+    "ads": {
+        "mid1": {
+            "has_label": true,
+            "size": [
+                728,
+                90
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        468,
+                        60
+                    ]
+                ],
+                "0,0": [
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid1"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid2": {
+            "has_label": true,
+            "size": [
+                728,
+                90
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        468,
+                        60
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid2"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid3": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        300,
+                        250
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid3"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid4": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        336,
+                        280
+                    ]
+                ],
+                "641,0": [
+                    [
+                        300,
+                        250
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid4"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid5_desktop": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ],
+                "641,0": [],
+                "0,0": []
+            },
+            "targeting": {
+                "pos": "mid5_desktop"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        }
+    },
+    "breed": {
+        "media": {
+            "video": {
+                "type": "",
+                "src": "",
+                "description": "",
+                "poster": "",
+                "akctv_embed_id": ""
+            },
+            "about_video": {
+                "type": "",
+                "src": "",
+                "description": "",
+                "poster": "",
+                "akctv_embed_id": ""
+            },
+            "gallery": [
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-standing-in-the-woods.jpg",
+                    "alt": "Scottish Deerhound standing in the woods.",
+                    "caption": "",
+                    "credit": "Kim Christensen/ShutterstockS"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/ANC2016-Conformation-NOHS-David-0E9A6615.jpg",
+                    "alt": "Owner-Handled Group First and Owner-Handled Best of Breed: GCH CH Kininvie D'Lux JC CGC (Vinnie), Scottish Deerhound; National Owner-Handled Series Finals lineup at the 2016 AKC National Championship presented by Royal Canin in Orlando, FL.",
+                    "caption": "",
+                    "credit": "David Woo \u00a9American Kennel Club"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-head-in-profile.jpg",
+                    "alt": "Scottish Deerhound head in profile.",
+                    "caption": "",
+                    "credit": "Karen Van Brunt/Getty Images Plus via Getty Images"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-On-White-03.jpg",
+                    "alt": "Scottish Deerhound leaping through tall green grasses",
+                    "caption": "",
+                    "credit": "\u00a9dazb75 - stock.adobe.com"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Two-Scottish-Deerhounds.jpg",
+                    "alt": "Two Scottish Deerhounds standing facing forward.",
+                    "caption": "",
+                    "credit": "\u00a9American Kennel Club"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-laying-in-tall-grasses.jpg",
+                    "alt": "Scottish Deerhound laying in tall grasses.",
+                    "caption": "",
+                    "credit": "rogerpilkington/Getty Images Plus via Getty Images"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-head-profile.jpg",
+                    "alt": "Scottish Deerhound head in profile outdoors.",
+                    "caption": "",
+                    "credit": "\u00a9dazb75 - stock.adobe.com"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-outdoors.jpg",
+                    "alt": "Scottish Deerhound outdoors.",
+                    "caption": "",
+                    "credit": "\u00a9Thumber - stock.adobe.com"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-standing-in-tall-grasses.jpg",
+                    "alt": "Scottish Deerhound standing in tall grasses.",
+                    "caption": "",
+                    "credit": "Mint Images/Getty Images Plus via Getty Images"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-head-portrait-outdoors1.jpg",
+                    "alt": "Scottish Deerhound head portrait outdoors.",
+                    "caption": "",
+                    "credit": "Kim Christensen/Shutterstock"
+                }
+            ],
+            "standard": {
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-Illo-2.jpg",
+                "alt": "Scottish Deerhound illustration."
+            }
+        },
+        "standard": {
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-Illo-2.jpg"
+        },
+        "puppies": {
+            "image": {
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Scottish-Deerhound-puppy-walking-down-a-dirt-road.jpg",
+                "alt": "Scottish Deerhound puppy walking down a dirt road."
+            },
+            "title": "Find Puppies",
+            "text": "AKC Marketplace is the only site to exclusively list 100% AKC puppies from AKC-Registered litters and the breeders who have cared for and raised these puppies are required to follow rules and regulations established by the AKC.",
+            "button": {
+                "text": "Look for your Puppy",
+                "url": "https://marketplace.akc.org/puppies/scottish-deerhound",
+                "is_external": false
+            }
+        },
+        "clubs": {
+            "image": {
+                "src": false,
+                "alt": null
+            },
+            "title": "National Breed Club & Rescue",
+            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+        },
+        "popularity": {
+            "title": "AKC Breed Popularity Ranking",
+            "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
+        },
+        "history": {
+            "anchor_nav": {
+                "id": "timeline",
+                "url": "#timeline",
+                "value": "#timeline",
+                "text": "History",
+                "is_active": null,
+                "menu_order": 5
+            },
+            "has_dots": true,
+            "section_title": {
+                "text": "History"
+            },
+            "content": "<p>The breed is so old, we can\u2019t separate the Deerhound\u2019s true origin from myth and legend. Evidence suggests that large deerstalking hounds were in Scotland before the Scots themselves got there in the ninth century. As far back as anyone knows, clan chieftans used packs of huge, shaggy hounds to pursue and bring down the wild red deer: swift 400-pounders with punishing antlers. The breed\u2019s home turf\u2014the rocky, rain-swept Highlands\u2014was remote, but Deerhound courage became proverbial in all of Britain.</p>\n",
+            "excerpt": "The breed is so old, we can\u2019t separate the Deerhound\u2019s true origin from myth and legend. Evidence suggests that large deerstalking hounds were in Scotland before the Scots themselves got there in the ninth century. As far back as anyone&hellip;",
+            "origins": "",
+            "slides": [
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Scottish Deerhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_001.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_001.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_001-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_001-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_001-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_001-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Scottish Deerhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_002.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_002.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_002-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_002-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_002-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_002-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Scottish Deerhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_003.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_003.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_003-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_003-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_003-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/akf100_2scottishdeerhound_portraits_003-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Scottish Deerhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_004.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_004.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_004-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_004-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_004-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/ScottishDeerhound_BreedStandards_004-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                }
+            ],
+            "tall_credits": false
+        },
+        "health": {
+            "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
+            "yumove_ad_text": "",
+            "yumove_ad_logo": false
+        },
+        "color": {
+            "footer_text": "."
+        },
+        "breed_name_formatted": "Scottish Deerhound"
+    }
+}

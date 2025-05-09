@@ -1,0 +1,799 @@
+{
+    "settings": {
+        "current_breed": "appenzeller-sennenhund",
+        "current_breed_group": {
+            "name": "Foundation Stock Service",
+            "url": "https://www.akc.org/dog-breeds/foundation-stock-service/",
+            "tooltip": "<p>The AKC has grouped all of the breeds that it registers into seven categories, or groups, roughly based on function and heritage. Breeds are grouped together because they share traits of form and function or a common heritage.</p>\n"
+        },
+        "api_url": "https://sbdapi.akc.org/admin-api/",
+        "breed_data": {
+            "colors": {
+                "appenzeller-sennenhund": {
+                    "colors": [
+                        {
+                            "color_index": 1960,
+                            "breed_name_url": "appenzeller-sennenhund",
+                            "breed_name": "Appenzeller Sennenhund",
+                            "akc_code": "858",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "022",
+                            "color_long": "Black Brown & White",
+                            "color_short": "BLK BR & WH"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "appenzeller-sennenhund": {
+                    "breed_name_url": "appenzeller-sennenhund",
+                    "breed_name": "Appenzeller Sennenhund",
+                    "breed_club_name": "Appenzell Mountain Dog Club of America",
+                    "breed_club_url": "https://www.appenzellers.org/",
+                    "breed_club_pdf_url": "",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Appenzell Mountain Dog Club of America",
+                    "national_breed_club_url": "https://www.appenzellers.org/",
+                    "breed_referral_contact_name": "",
+                    "breed_referral_contact_phone_number": "",
+                    "breed_referral_contact_email": "",
+                    "breed_referral_contact_address": "",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1428,
+                            "breed_id": "14",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 14,
+                            "breed_id": "14",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. For more information about the Appenzeller Sennenhund, visit the website of the Appenzell Mountain Dog Club of America, the official national registry for Appenzellers in the United States and Canada."
+                        },
+                        {
+                            "id": 336,
+                            "breed_id": "14",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 338,
+                            "breed_id": "14",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 335,
+                            "breed_id": "14",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 337,
+                            "breed_id": "14",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "appenzeller-sennenhund": {
+                    "breed_name_url": "appenzeller-sennenhund",
+                    "breed_name": "Appenzeller Sennenhund",
+                    "akc_org_history": "<p>As early as 1853, the Appenzell Cattle Dog was first described as a high-pitch barking, short-haired, multi-colored cattle dog of a Sptiz type, and used to guard the homestead and to herd cattle in his native region of Appenzell, Switzerland. Pushed by breed promoter, Max Siber, the Appenzeller was designated a breed of its own by the Swiss Cynological Society in 1898.</p>\n<p><br></p>\n<p>Initiated by Professor Dr. Albert Heim, a committed fancier of Swiss Cattle Dogs, the Appenzeller Sennenhund Club was established in 1906 to promote and preserve the breed. Dr. Heim set up the first valid breed standard in 1914 and with that the compulsory registration of puppies in the Appenzeller Dog Stud Book.</p>\n<p><br></p>\n<p>Today, the breed can be seen all over Switzerland and in other parts of Europe. Though considered rare, numbers of Appenzellers are slowly increasing in North America as well. The breeding stock is still very small, and it is only by careful and responsible breeding that it will be possible to establish and consolidate its natural and outstanding hereditary qualities.</p>",
+                    "mp_history_job": "<p>As early as 1853, the Appenzell Cattle Dog was first described as a high-pitch barking, short-haired, multi-colored cattle dog of a Sptiz type, and used to guard the homestead and to herd cattle in his native region of Appenzell, Switzerland. Pushed by breed promoter, Max Siber, the Appenzeller was designated a breed of its own by the Swiss Cynological Society in 1898. &nbsp;Initiated by Professor Dr. Albert Heim, a committed fancier of Swiss Cattle Dogs, the Appenzeller Sennenhund Club was established in 1906 to promote and preserve the breed. Dr. Heim set up the first valid breed standard in 1914 and with that the compulsory registration of puppies in the Appenzeller Dog Stud Book. &nbsp;Today, the breed can be seen all over Switzerland and in other parts of Europe. Though considered rare, numbers of Appenzellers are slowly increasing in North America as well. The breeding stock is still very small, and it is only by careful and responsible breeding that it will be possible to establish and consolidate its natural and outstanding hereditary qualities.</p>",
+                    "did_you_know": "The intentional breeding of pure-bred Appenzellers began in Switzerland in 1898. | Sennenhund loosely translates to \"dairy farmer's dog.\" | The Appenzeller Sennenhund is part of the family of Swiss Mountain Dogs that include the Greater Swiss Mountain Dog, the Bernese Mountain Dog and the Entlebucher Mountain Dog. | The Appenzeller will control a wayward cow by dashing in to nip at its heel. | Although the tri-color in most Appenzell Cattle Dogs is black, tan and white, a base color of havana brown rather than black is sometimes seen. The havana brown base color is like the shade of a chocolate lab. | In Switzerland, the nickname of the Appenzeller Sennenhund is Bl\u00c3\u00a4ss, in reference to the white blaze on its forehead. | The Appenzeller Sennenhund's high tail set curled tightly over his back when in motion is unique to the breed."
+                }
+            }
+        },
+        "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
+        "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
+        "updated_at": "2024-03-20T14:35:41+00:00",
+        "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
+        "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23363%5D",
+        "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
+        "bounce_sponsor_text": "AKC and Bounce Pet bring you the fur and hair scale!",
+        "is_bounce_sponsored": false,
+        "show_modal_for_breeds": [
+            {
+                "ID": 25249,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:36:00",
+                "post_date_gmt": "2017-11-07 02:36:00",
+                "post_content": "Among the most agreeable of all small housedogs, the Pembroke Welsh Corgi is a strong, athletic, and lively little herder who is affectionate and companionable without being needy. They are one of the world's most popular herding breeds.",
+                "post_title": "Pembroke Welsh Corgi",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "pembroke-welsh-corgi",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 18:07:16",
+                "post_modified_gmt": "2021-10-07 22:07:16",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/pembroke-welsh-corgi/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23378,
+                "post_author": "127",
+                "post_date": "2017-11-06 21:23:22",
+                "post_date_gmt": "2017-11-06 21:23:22",
+                "post_content": "The Australian Shepherd, a lean, tough ranch dog, is one of those \u201conly in America\u201d stories: a European breed perfected in California by way of Australia. Fixtures on the rodeo circuit, they are closely associated with the cowboy life.",
+                "post_title": "Australian Shepherd",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "australian-shepherd",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 16:20:46",
+                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 26092,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:41:40",
+                "post_date_gmt": "2017-11-07 02:41:40",
+                "post_content": "Beneath the dainty, glossy, floor-length coat of a Yorkshire Terrier beats the heart of a feisty, old-time terrier. Yorkies earned their living as ratters in mines and mills long before they became the beribboned lapdogs of Victorian ladies.",
+                "post_title": "Yorkshire Terrier",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "yorkshire-terrier",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-06-29 10:30:41",
+                "post_modified_gmt": "2021-06-29 14:30:41",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/yorkshire-terrier/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23951,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:27:13",
+                "post_date_gmt": "2017-11-06 21:27:13",
+                "post_content": "The Cavalier King Charles Spaniel wears his connection to British history in his breed\u2019s name. Cavaliers are the best of two worlds, combining the gentle attentiveness of a toy breed with the verve and athleticism of a sporting spaniel.",
+                "post_title": "Cavalier King Charles Spaniel",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "cavalier-king-charles-spaniel",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 17:42:08",
+                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 24216,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:28:55",
+                "post_date_gmt": "2017-11-06 21:28:55",
+                "post_content": "Sleek and powerful, possessing both a magnificent physique and keen intelligence, the Doberman Pinscher is one of dogkind's noblemen. This incomparably fearless and vigilant breed stands proudly among the world's finest protection dogs.",
+                "post_title": "Doberman Pinscher",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "doberman-pinscher",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-09-14 01:11:38",
+                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23914,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:26:58",
+                "post_date_gmt": "2017-11-06 21:26:58",
+                "post_content": "Smart, trainable, and of noble bearing, the assertive and confident Cane Corso is a peerless protector. The Corso\u2019s lineage goes back to ancient Roman times, and the breed\u2019s name roughly translates from the Latin as \u201cbodyguard dog.\u201d",
+                "post_title": "Cane Corso",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "cane-corso",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-02-23 14:39:48",
+                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 25043,
+                "post_author": "120",
+                "post_date": "2017-11-06 21:34:33",
+                "post_date_gmt": "2017-11-06 21:34:33",
+                "post_content": "The Miniature Schnauzer, the smallest of the three Schnauzer breeds, is a generally healthy, long-lived, and low-shedding companion. Add an outgoing personality, a portable size, and sporty good looks, and you\u2019ve got an ideal family dog.",
+                "post_title": "Miniature Schnauzer",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "miniature-schnauzer",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2020-07-19 11:36:42",
+                "post_modified_gmt": "2020-07-19 15:36:42",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/miniature-schnauzer/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23758,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:25:53",
+                "post_date_gmt": "2017-11-06 21:25:53",
+                "post_content": "Loyalty, affection, intelligence, work ethic, and good looks: Boxers are the whole doggy package. Bright and alert, sometimes silly, but always courageous, the Boxer has been among America\u2019s most popular dog breeds for a very long time.",
+                "post_title": "Boxer",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "boxer",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2022-04-10 17:16:32",
+                "post_modified_gmt": "2022-04-10 21:16:32",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/boxer/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 24572,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:31:19",
+                "post_date_gmt": "2017-11-06 21:31:19",
+                "post_content": "The easygoing Great Dane, the mighty \u201cApollo of Dogs,\u201d is a total joy to live with\u2014but owning a dog of such imposing size, weight, and strength is a commitment not to be entered into lightly. This breed is indeed great, but not a Dane.",
+                "post_title": "Great Dane",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "great-dane",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2024-02-07 14:22:25",
+                "post_modified_gmt": "2024-02-07 19:22:25",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/great-dane/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 25664,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:38:51",
+                "post_date_gmt": "2017-11-07 02:38:51",
+                "post_content": "That face! Those big dark eyes looking up at you with that sweet expression! It\u2019s no surprise that Shih Tzu owners have been so delighted with this little \u201cLion Dog\u201d for a thousand years. Where Shih Tzu go, giggles and mischief follow.",
+                "post_title": "Shih Tzu",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "shih-tzu",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2020-09-29 17:50:39",
+                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            }
+        ]
+    },
+    "ads": {
+        "mid1": {
+            "has_label": true,
+            "size": [
+                728,
+                90
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        468,
+                        60
+                    ]
+                ],
+                "0,0": [
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid1"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid2": {
+            "has_label": true,
+            "size": [
+                728,
+                90
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        468,
+                        60
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid2"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid3": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        300,
+                        250
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid3"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid4": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        336,
+                        280
+                    ]
+                ],
+                "641,0": [
+                    [
+                        300,
+                        250
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid4"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid5_desktop": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ],
+                "641,0": [],
+                "0,0": []
+            },
+            "targeting": {
+                "pos": "mid5_desktop"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        }
+    },
+    "breed": {
+        "media": {
+            "video": {
+                "type": "",
+                "src": "",
+                "description": "",
+                "poster": "",
+                "akctv_embed_id": ""
+            },
+            "about_video": {
+                "type": "",
+                "src": "",
+                "description": "",
+                "poster": "",
+                "akctv_embed_id": ""
+            },
+            "gallery": [
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176134.jpg",
+                    "alt": "Three Appenzeller Sennenhunde dogs sitting outdoors.",
+                    "caption": "",
+                    "credit": ""
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_64186349.jpg",
+                    "alt": "Appenzeller Sennenhunde lying down on a white background.",
+                    "caption": "",
+                    "credit": ""
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-running.jpg",
+                    "alt": "Appenzeller Sennenhunde running in a field.",
+                    "caption": "",
+                    "credit": ""
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_144485686.jpg",
+                    "alt": "Appenzeller Sennenhunde head in profile.",
+                    "caption": "",
+                    "credit": ""
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_64432822.jpg",
+                    "alt": "Appenzeller Sennenhunde sitting facing left.",
+                    "caption": "",
+                    "credit": ""
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Two-Appenzellers.jpg",
+                    "alt": "Two Appenzeller Sennenhunds running together in a field.",
+                    "caption": "",
+                    "credit": ""
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-leaping-over-a-jump.jpg",
+                    "alt": "Appenzeller Sennenhunde leaping over a jump in an agility course outdoors.",
+                    "caption": "",
+                    "credit": ""
+                }
+            ],
+            "standard": {
+                "src": "",
+                "alt": ""
+            }
+        },
+        "standard": {
+            "image": null
+        },
+        "puppies": {
+            "image": {
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-puppy.jpg",
+                "alt": "Appenzeller Sennenhund puppy with a toy ball laying down on a white background."
+            },
+            "title": "Find Puppies",
+            "text": "AKC Marketplace is the only site to exclusively list 100% AKC puppies from AKC-Registered litters and the breeders who have cared for and raised these puppies are required to follow rules and regulations established by the AKC.",
+            "button": {
+                "text": "Look for your Puppy",
+                "url": "https://marketplace.akc.org/puppies/appenzeller-sennenhunde?breed=16&page=1",
+                "is_external": true
+            }
+        },
+        "clubs": {
+            "image": {
+                "src": false,
+                "alt": null
+            },
+            "title": "National Breed Club & Rescue",
+            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. For more information about the Appenzeller Sennenhund, visit the website of the Appenzell Mountain Dog Club of America, the official national registry for Appenzellers in the United States and Canada."
+        },
+        "popularity": {
+            "title": "AKC Breed Popularity Ranking",
+            "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
+        },
+        "history": {
+            "anchor_nav": {
+                "id": "timeline",
+                "url": "#timeline",
+                "value": "#timeline",
+                "text": "History",
+                "is_active": null,
+                "menu_order": 5
+            },
+            "has_dots": true,
+            "section_title": {
+                "text": "History"
+            },
+            "content": "<p>As early as 1853, the Appenzell Cattle Dog was first described as a high-pitch barking, short-haired, multi-colored cattle dog of a Sptiz type, and used to guard the homestead and to herd cattle in his native region of Appenzell, Switzerland. Pushed by breed promoter, Max Siber, the Appenzeller was designated a breed of its own by the Swiss Cynological Society\u00a0in 1898.</p>\n<p>Initiated by Professor Dr. Albert Heim, a committed fancier of Swiss Cattle Dogs, the Appenzeller Sennenhund Club was established in 1906 to promote and preserve the breed. Dr. Heim set up the first valid breed standard in 1914 and with that the compulsory registration of puppies in the Appenzeller Dog Stud Book.</p>\n<p>Today, the breed can be seen all over Switzerland and in other parts of Europe. Though considered rare, numbers of Appenzellers are slowly increasing in North America as well. The breeding stock is still very small, and it is only by careful and responsible breeding that it will be possible to establish and consolidate its natural and outstanding hereditary qualities.</p>\n",
+            "excerpt": "As early as 1853, the Appenzell Cattle Dog was first described as a high-pitch barking, short-haired, multi-colored cattle dog of a Sptiz type, and used to guard the homestead and to herd cattle in his native region of Appenzell, Switzerland.&hellip;",
+            "origins": "",
+            "slides": [
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Appenzeller Sennenhund standing on the bank of a small waterway.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Appenzeller Sennenhunde laying down outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Appenzeller Sennenhunds laying side by side outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Close-up of an Appenzeller Sennenhunde face outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                },
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Appenzeller Sennenhunde standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                }
+            ],
+            "tall_credits": false
+        },
+        "health": {
+            "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
+            "yumove_ad_text": "",
+            "yumove_ad_logo": false
+        },
+        "color": {
+            "footer_text": "."
+        },
+        "breed_name_formatted": "Appenzeller Sennenhund"
+    }
+}

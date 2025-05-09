@@ -1,0 +1,1072 @@
+{
+    "settings": {
+        "current_breed": "tibetan-terrier",
+        "current_breed_group": {
+            "name": "Non-Sporting Group",
+            "url": "https://www.akc.org/dog-breeds/non-sporting/",
+            "tooltip": "<p>The AKC has grouped all of the breeds that it registers into seven categories, or groups, roughly based on function and heritage. Breeds are grouped together because they share traits of form and function or a common heritage.</p>\n"
+        },
+        "api_url": "https://sbdapi.akc.org/admin-api/",
+        "breed_data": {
+            "colors": {
+                "tibetan-terrier": {
+                    "colors": [
+                        {
+                            "color_index": 550,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "007",
+                            "color_long": "Black",
+                            "color_short": "BLK"
+                        },
+                        {
+                            "color_index": 551,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "019",
+                            "color_long": "Black & White",
+                            "color_short": "BLK & WH"
+                        },
+                        {
+                            "color_index": 552,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "032",
+                            "color_long": "Black White & Gold",
+                            "color_short": "BLK WH & GLD"
+                        },
+                        {
+                            "color_index": 553,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "208",
+                            "color_long": "White & Gold",
+                            "color_short": "WH & GLD"
+                        },
+                        {
+                            "color_index": 554,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "092",
+                            "color_long": "Gold & White",
+                            "color_short": "GLD & WH"
+                        },
+                        {
+                            "color_index": 555,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "096",
+                            "color_long": "Golden Brindle",
+                            "color_short": "GLDN BRDL"
+                        },
+                        {
+                            "color_index": 556,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "199",
+                            "color_long": "White",
+                            "color_short": "WH"
+                        },
+                        {
+                            "color_index": 557,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "202",
+                            "color_long": "White & Black",
+                            "color_short": "WH & BLK"
+                        },
+                        {
+                            "color_index": 558,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "164",
+                            "color_long": "Sable",
+                            "color_short": "SBL"
+                        },
+                        {
+                            "color_index": 559,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "057",
+                            "color_long": "Brindle",
+                            "color_short": "BRDL"
+                        },
+                        {
+                            "color_index": 560,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "091",
+                            "color_long": "Gold",
+                            "color_short": "GLD"
+                        },
+                        {
+                            "color_index": 561,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "234",
+                            "color_long": "Black & Gold",
+                            "color_short": "BLK & GLD"
+                        },
+                        {
+                            "color_index": 562,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "063",
+                            "color_long": "Brown & White",
+                            "color_short": "BR & WH"
+                        },
+                        {
+                            "color_index": 563,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "176",
+                            "color_long": "Silver",
+                            "color_short": "SLVR"
+                        },
+                        {
+                            "color_index": 564,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "177",
+                            "color_long": "Silver & Black",
+                            "color_short": "SLVR & BLK"
+                        },
+                        {
+                            "color_index": 565,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "182",
+                            "color_long": "Silver & White",
+                            "color_short": "SLVR & WH"
+                        },
+                        {
+                            "color_index": 566,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "059",
+                            "color_long": "Brindle & White",
+                            "color_short": "BRDL & WH"
+                        },
+                        {
+                            "color_index": 567,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "061",
+                            "color_long": "Brown",
+                            "color_short": "BR"
+                        },
+                        {
+                            "color_index": 568,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "082",
+                            "color_long": "Fawn",
+                            "color_short": "FN"
+                        },
+                        {
+                            "color_index": 569,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "086",
+                            "color_long": "Fawn & White",
+                            "color_short": "FN & WH"
+                        },
+                        {
+                            "color_index": 570,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "100",
+                            "color_long": "Gray",
+                            "color_short": "GR"
+                        },
+                        {
+                            "color_index": 571,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "140",
+                            "color_long": "Red",
+                            "color_short": "RD"
+                        },
+                        {
+                            "color_index": 572,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "009",
+                            "color_long": "Black & Brown",
+                            "color_short": "BLK & BR"
+                        },
+                        {
+                            "color_index": 573,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "020",
+                            "color_long": "Black & White Brindle",
+                            "color_short": "BLK & WH BRDL"
+                        },
+                        {
+                            "color_index": 574,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "022",
+                            "color_long": "Black Brown & White",
+                            "color_short": "BLK BR & WH"
+                        },
+                        {
+                            "color_index": 575,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "165",
+                            "color_long": "Sable & White",
+                            "color_short": "SBL & WH"
+                        },
+                        {
+                            "color_index": 576,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "105",
+                            "color_long": "Gray & White",
+                            "color_short": "GR & WH"
+                        },
+                        {
+                            "color_index": 577,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "146",
+                            "color_long": "Red & White",
+                            "color_short": "RD & WH"
+                        },
+                        {
+                            "color_index": 578,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "148",
+                            "color_long": "Red Brindle",
+                            "color_short": "RD BRDL"
+                        },
+                        {
+                            "color_index": 579,
+                            "breed_name_url": "tibetan-terrier",
+                            "breed_name": "Tibetan Terrier",
+                            "akc_code": "311",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "008",
+                            "color_long": "Black & Brindle",
+                            "color_short": "BLK & BRDL"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "tibetan-terrier": {
+                    "breed_name_url": "tibetan-terrier",
+                    "breed_name": "Tibetan Terrier",
+                    "breed_club_name": "Tibetan Terrier Club of America, Inc.",
+                    "breed_club_url": "https://www.ttclubofamerica.org/",
+                    "breed_club_pdf_url": "http://cdn.akc.org/TibetanTerrier-club-flier.pdf",
+                    "breed_rescue_url": "http://www.ttca-online.org/html/rescue.html",
+                    "national_breed_club": "Tibetan Terrier Club of America, Inc.",
+                    "national_breed_club_url": "https://www.ttclubofamerica.org/",
+                    "breed_referral_contact_name": "Stacey La Forge",
+                    "breed_referral_contact_phone_number": "(908) 723-1696",
+                    "breed_referral_contact_email": "laforge-gross@comcast.net",
+                    "breed_referral_contact_address": "87 PLEASANTVIEW AVE\nNEW PROVIDENCE, NJ 07974-2538",
+                    "breed_referral_directory_title": "website",
+                    "breed_referral_directory_url": "http://www.atftc.com/breeders/breeders.htm",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "website",
+                    "breed_referral_breed_mentor_url": "http://www.atftc.com/board/board.htm",
+                    "breed_rescue_link": "http://www.ttca-online.org/html/rescue.html",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1660,
+                            "breed_id": "251",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:24",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 246,
+                            "breed_id": "251",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:12",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1957, the Tibetan Terrier Club of America is the official AKC Parent Club for the Tibetan Terrier."
+                        },
+                        {
+                            "id": 1264,
+                            "breed_id": "251",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1266,
+                            "breed_id": "251",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1263,
+                            "breed_id": "251",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1265,
+                            "breed_id": "251",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "tibetan-terrier": {
+                    "breed_name_url": "tibetan-terrier",
+                    "breed_name": "Tibetan Terrier",
+                    "akc_org_history": "<p>The breed name gets it only half right: Tibetan Terriers are Tibetan, but they're not true terriers' not by blood, temperament, or job description. Westerners carelessly hung the name 'terrier' on this typically Asian dog, and it stuck. An ancient breed developed in the splendid isolation of the Lost Valley, TTs are among several Tibetan dogs associated with Buddhist monasteries and the Dalai Lama. TTs are best known as companions and watchdogs, but during their long history they've worked as herders and flock guardians.</p>",
+                    "mp_history_job": "<p>The breed name gets it only half right: Tibetan Terriers are Tibetan, but they're not true terriers' not by blood, temperament, or job description. Westerners carelessly hung the name 'terrier' on this typically Asian dog, and it stuck. An ancient breed developed in the splendid isolation of the Lost Valley, TTs are among several Tibetan dogs associated with Buddhist monasteries and the Dalai Lama. TTs are best known as companions and watchdogs, but during their long history they've worked as herders and flock guardians.</p>",
+                    "did_you_know": "The Tibetan Terrier originated in Tibet. | The Tibetan Terrier, along with the Lhasa Apso and the Tibetan Spaniel, is one of three native Tibetan breeds in the Non-Sporting group. | The Tibetan Terrier was bred and raised in monasteries by lamas almost 2000 years ago. | Tibetan Terriers are native to the Lost Valley of Tibet, where they were prized companions and \"luck bringers\" for those fortunate enough to own them. | The first \"official\" Tibetan Terrier was brought to the US in 1956. | The Tibetan Terrier is not actually a \"Terrier,\" but was dubbed that because of his Terrier size."
+                }
+            }
+        },
+        "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
+        "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
+        "updated_at": "2024-03-20T14:35:41+00:00",
+        "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
+        "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25894%5D",
+        "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
+        "bounce_sponsor_text": "AKC and Bounce Pet bring you the fur and hair scale!",
+        "is_bounce_sponsored": false,
+        "show_modal_for_breeds": [
+            {
+                "ID": 25249,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:36:00",
+                "post_date_gmt": "2017-11-07 02:36:00",
+                "post_content": "Among the most agreeable of all small housedogs, the Pembroke Welsh Corgi is a strong, athletic, and lively little herder who is affectionate and companionable without being needy. They are one of the world's most popular herding breeds.",
+                "post_title": "Pembroke Welsh Corgi",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "pembroke-welsh-corgi",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 18:07:16",
+                "post_modified_gmt": "2021-10-07 22:07:16",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/pembroke-welsh-corgi/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23378,
+                "post_author": "127",
+                "post_date": "2017-11-06 21:23:22",
+                "post_date_gmt": "2017-11-06 21:23:22",
+                "post_content": "The Australian Shepherd, a lean, tough ranch dog, is one of those \u201conly in America\u201d stories: a European breed perfected in California by way of Australia. Fixtures on the rodeo circuit, they are closely associated with the cowboy life.",
+                "post_title": "Australian Shepherd",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "australian-shepherd",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 16:20:46",
+                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 26092,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:41:40",
+                "post_date_gmt": "2017-11-07 02:41:40",
+                "post_content": "Beneath the dainty, glossy, floor-length coat of a Yorkshire Terrier beats the heart of a feisty, old-time terrier. Yorkies earned their living as ratters in mines and mills long before they became the beribboned lapdogs of Victorian ladies.",
+                "post_title": "Yorkshire Terrier",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "yorkshire-terrier",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-06-29 10:30:41",
+                "post_modified_gmt": "2021-06-29 14:30:41",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/yorkshire-terrier/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23951,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:27:13",
+                "post_date_gmt": "2017-11-06 21:27:13",
+                "post_content": "The Cavalier King Charles Spaniel wears his connection to British history in his breed\u2019s name. Cavaliers are the best of two worlds, combining the gentle attentiveness of a toy breed with the verve and athleticism of a sporting spaniel.",
+                "post_title": "Cavalier King Charles Spaniel",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "cavalier-king-charles-spaniel",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-10-07 17:42:08",
+                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 24216,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:28:55",
+                "post_date_gmt": "2017-11-06 21:28:55",
+                "post_content": "Sleek and powerful, possessing both a magnificent physique and keen intelligence, the Doberman Pinscher is one of dogkind's noblemen. This incomparably fearless and vigilant breed stands proudly among the world's finest protection dogs.",
+                "post_title": "Doberman Pinscher",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "doberman-pinscher",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-09-14 01:11:38",
+                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23914,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:26:58",
+                "post_date_gmt": "2017-11-06 21:26:58",
+                "post_content": "Smart, trainable, and of noble bearing, the assertive and confident Cane Corso is a peerless protector. The Corso\u2019s lineage goes back to ancient Roman times, and the breed\u2019s name roughly translates from the Latin as \u201cbodyguard dog.\u201d",
+                "post_title": "Cane Corso",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "cane-corso",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2021-02-23 14:39:48",
+                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 25043,
+                "post_author": "120",
+                "post_date": "2017-11-06 21:34:33",
+                "post_date_gmt": "2017-11-06 21:34:33",
+                "post_content": "The Miniature Schnauzer, the smallest of the three Schnauzer breeds, is a generally healthy, long-lived, and low-shedding companion. Add an outgoing personality, a portable size, and sporty good looks, and you\u2019ve got an ideal family dog.",
+                "post_title": "Miniature Schnauzer",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "miniature-schnauzer",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2020-07-19 11:36:42",
+                "post_modified_gmt": "2020-07-19 15:36:42",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/miniature-schnauzer/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 23758,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:25:53",
+                "post_date_gmt": "2017-11-06 21:25:53",
+                "post_content": "Loyalty, affection, intelligence, work ethic, and good looks: Boxers are the whole doggy package. Bright and alert, sometimes silly, but always courageous, the Boxer has been among America\u2019s most popular dog breeds for a very long time.",
+                "post_title": "Boxer",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "boxer",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2022-04-10 17:16:32",
+                "post_modified_gmt": "2022-04-10 21:16:32",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/boxer/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 24572,
+                "post_author": "1",
+                "post_date": "2017-11-06 21:31:19",
+                "post_date_gmt": "2017-11-06 21:31:19",
+                "post_content": "The easygoing Great Dane, the mighty \u201cApollo of Dogs,\u201d is a total joy to live with\u2014but owning a dog of such imposing size, weight, and strength is a commitment not to be entered into lightly. This breed is indeed great, but not a Dane.",
+                "post_title": "Great Dane",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "great-dane",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2024-02-07 14:22:25",
+                "post_modified_gmt": "2024-02-07 19:22:25",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/great-dane/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            },
+            {
+                "ID": 25664,
+                "post_author": "10",
+                "post_date": "2017-11-06 21:38:51",
+                "post_date_gmt": "2017-11-07 02:38:51",
+                "post_content": "That face! Those big dark eyes looking up at you with that sweet expression! It\u2019s no surprise that Shih Tzu owners have been so delighted with this little \u201cLion Dog\u201d for a thousand years. Where Shih Tzu go, giggles and mischief follow.",
+                "post_title": "Shih Tzu",
+                "post_excerpt": "",
+                "post_status": "publish",
+                "comment_status": "closed",
+                "ping_status": "closed",
+                "post_password": "",
+                "post_name": "shih-tzu",
+                "to_ping": "",
+                "pinged": "",
+                "post_modified": "2020-09-29 17:50:39",
+                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_content_filtered": "",
+                "post_parent": 0,
+                "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
+                "menu_order": 0,
+                "post_type": "breed",
+                "post_mime_type": "",
+                "comment_count": "0",
+                "filter": "raw"
+            }
+        ]
+    },
+    "ads": {
+        "mid1": {
+            "has_label": true,
+            "size": [
+                728,
+                90
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        468,
+                        60
+                    ]
+                ],
+                "0,0": [
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid1"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid2": {
+            "has_label": true,
+            "size": [
+                728,
+                90
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        468,
+                        60
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid2"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid3": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        728,
+                        90
+                    ],
+                    [
+                        970,
+                        90
+                    ],
+                    [
+                        970,
+                        250
+                    ]
+                ],
+                "641,0": [
+                    [
+                        300,
+                        250
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid3"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid4": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        336,
+                        280
+                    ]
+                ],
+                "641,0": [
+                    [
+                        300,
+                        250
+                    ]
+                ],
+                "0,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ]
+            },
+            "targeting": {
+                "pos": "mid4"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        },
+        "mid5_desktop": {
+            "has_label": true,
+            "size": [
+                300,
+                250
+            ],
+            "size_mapping": {
+                "976,0": [
+                    [
+                        300,
+                        250
+                    ],
+                    [
+                        320,
+                        50
+                    ],
+                    [
+                        320,
+                        100
+                    ],
+                    [
+                        300,
+                        100
+                    ],
+                    [
+                        300,
+                        50
+                    ]
+                ],
+                "641,0": [],
+                "0,0": []
+            },
+            "targeting": {
+                "pos": "mid5_desktop"
+            },
+            "slot_name": "/120519536/AKC.Breeds/name"
+        }
+    },
+    "breed": {
+        "media": {
+            "video": {
+                "type": "",
+                "src": "",
+                "description": "",
+                "poster": "",
+                "akctv_embed_id": ""
+            },
+            "about_video": {
+                "type": "",
+                "src": "",
+                "description": "",
+                "poster": "",
+                "akctv_embed_id": ""
+            },
+            "gallery": [
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-On-White-01.jpg",
+                    "alt": "Tibetan Terrier standing in three-quarter view facing forward.",
+                    "caption": "",
+                    "credit": "\u00a9American Kennel Club"
+                },
+                {
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/ANC2016-Conformation-Non_Sporting-Group-David-0E9A7276.jpg",
+                    "alt": "Best of Breed: GCH CH Kimik's Some People Are Worth Melting For, Tibetan Terrier; Non-Sporting Group judging at the 2016 AKC National Championship presented by Royal Canin in Orlando, FL.",
+                    "caption": "",
+                    "credit": "David Woo \u00a9American Kennel Club"
+                }
+            ],
+            "standard": {
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-Illo-2.jpg",
+                "alt": "Tibetan Terrier illustration."
+            }
+        },
+        "standard": {
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-Illo-2.jpg"
+        },
+        "puppies": {
+            "image": {
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-MP.jpg",
+                "alt": "Tibetan Terrier puppy laying down next to its bowl outdoors."
+            },
+            "title": "Find Puppies",
+            "text": "AKC Marketplace is the only site to exclusively list 100% AKC puppies from AKC-Registered litters and the breeders who have cared for and raised these puppies are required to follow rules and regulations established by the AKC.",
+            "button": {
+                "text": "Look for your Puppy",
+                "url": "https://marketplace.akc.org/puppies/tibetan-terrier",
+                "is_external": false
+            }
+        },
+        "clubs": {
+            "image": {
+                "src": false,
+                "alt": null
+            },
+            "title": "National Breed Club & Rescue",
+            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1957, the Tibetan Terrier Club of America is the official AKC Parent Club for the Tibetan Terrier."
+        },
+        "popularity": {
+            "title": "AKC Breed Popularity Ranking",
+            "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
+        },
+        "history": {
+            "anchor_nav": {
+                "id": "timeline",
+                "url": "#timeline",
+                "value": "#timeline",
+                "text": "History",
+                "is_active": null,
+                "menu_order": 5
+            },
+            "has_dots": true,
+            "section_title": {
+                "text": "History"
+            },
+            "content": "<p>The breed name gets it only half right: Tibetan Terriers are Tibetan, but they\u2019re not true terriers\u2014not by blood, temperament, or job description. Westerners carelessly hung the name \u201cterrier\u201d on this typically Asian dog, and it stuck. An ancient breed developed in the splendid isolation of the Lost Valley, TTs are among several Tibetan dogs associated with Buddhist monasteries and the Dalai Lama. TTs are best known as companions and watchdogs, but during their long history they\u2019ve worked as herders and flock guardians.</p>\n",
+            "excerpt": "The breed name gets it only half right: Tibetan Terriers are Tibetan, but they\u2019re not true terriers\u2014not by blood, temperament, or job description. Westerners carelessly hung the name \u201cterrier\u201d on this typically Asian dog, and it stuck. An ancient breed&hellip;",
+            "origins": "",
+            "slides": [
+                {
+                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Tibetan Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Tibetan-Terrier-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
+                    "credit": ""
+                }
+            ],
+            "tall_credits": false
+        },
+        "health": {
+            "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
+            "yumove_ad_text": "",
+            "yumove_ad_logo": false
+        },
+        "color": {
+            "footer_text": "."
+        },
+        "breed_name_formatted": "Tibetan Terrier"
+    }
+}
