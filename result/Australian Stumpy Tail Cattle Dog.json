@@ -8,11 +8,497 @@
         },
         "api_url": "https://sbdapi.akc.org/admin-api/",
         "breed_data": {
+            "health": {
+                "australian-stumpy-tail-cattle-dog": {
+                    "breed_name_url": "australian-stumpy-tail-cattle-dog",
+                    "breed_name": "Australian Stumpy Tail Cattle Dog",
+                    "parent_club_health_statement_link": "",
+                    "mp_health": "<p></p>",
+                    "akc_org_health": "<p>Although a healthy breed - it is recommemded that all Stumpy's be screens for hip dysplasia, elbow dysplasia, Progress Retinal Aprophy, Rod Cone Atrophy, and all pups should be BAER tested as this breed carries deafness, and Primary Lens Luxation. A simply cheek swab for genetic testing for eye diseases sent to an approve lab will help assure this breed stays healthy in the future.</p>",
+                    "akc_org_nutrition": "<p>Good quality foods that are formulated to all life stages is recommended. Feeding amounts will vary depending upon the activity levels the dog gets daily. Two Meals equally spaced during the day will suffice. Free feeding can be done as long as the dog does not get overweight. A high energy feed that has non-GMO grains seems to work well with these dogs. Transitioning from puppy food to adult foods is really not necessary.</p>",
+                    "akc_org_grooming": "<p>Requirements for grooming are minimal. Weekly brushing with a slicker brush and a small tooth comb will keep the coat in good condition. Bathing should be done when the dog gets dirty. Facial whiskers need not be removed. Toe nails should be kept short and dull. The toe nails can grow quickly and become very sharp.</p>",
+                    "akc_org_exercise": "<p>The \"Stumpy\" has a very high energy level and therefore needs daily exercise, a secure place to run, and mind stimulating work. With a high level of stamina, this breed can work stock all day in adverse condition for which it was developed. Hiking, backpacking, and obedience training is essential for healthy body and mind for the lifetime of the dog.</p>",
+                    "akc_org_training": "<p>Easily trained using reward based methods. Problem solving and comical in nature. Temperament ranges from people friendly to a bit wary of strangers. Great with known persons. Can be a bit of a watch dog and alert owners to strangers nearing their property. Amenable to judges exams in the show rings</p>",
+                    "text_yumove_link": "",
+                    "test_1": "",
+                    "test_2": "",
+                    "test_3": "",
+                    "test_4": "",
+                    "test_5": "",
+                    "test_6": "",
+                    "test_7": "",
+                    "test_8": "",
+                    "test_9": "",
+                    "tests_pipe_delimited_list": ""
+                }
+            },
+            "basics": {
+                "australian-stumpy-tail-cattle-dog": {
+                    "breed_name_url": "australian-stumpy-tail-cattle-dog",
+                    "breed_name": "Australian Stumpy Tail Cattle Dog",
+                    "breed_name_oracle": "Australian Stumpy Tail Cattle Dog",
+                    "matches_oracle": "Australian Stumpy Tail Cattle Dog",
+                    "akc_code": "869",
+                    "breed_name_plural": null,
+                    "breed_nicknames": "Stumpy",
+                    "origin": "Australia",
+                    "breed_group": "Foundation Stock Service",
+                    "year_recognized": 0,
+                    "life_expectancy": "12-15 years",
+                    "related_breeds": "Australian Cattle Dog, Working Kelpie, Australian Shepherd, Australian Terrier, Australian Kelpie",
+                    "links": [],
+                    "related_groups_characteristics": "Medium Dog Breeds",
+                    "related_breeds_items_url": [
+                        "australian-cattle-dog",
+                        "working-kelpie",
+                        "australian-shepherd",
+                        "australian-terrier",
+                        "australian-kelpie"
+                    ],
+                    "related_breeds_items": {
+                        "australian-cattle-dog": {
+                            "breed_name_url": "australian-cattle-dog",
+                            "breed_name": "Australian Cattle Dog",
+                            "breed_name_oracle": "Australian Cattle Dog",
+                            "matches_oracle": "Australian Cattle Dog",
+                            "akc_code": "832",
+                            "breed_name_plural": "Australian Cattle Dogs",
+                            "breed_nicknames": "ACD",
+                            "origin": "Australia",
+                            "breed_group": "Herding Group",
+                            "year_recognized": "1980",
+                            "life_expectancy": "12-16 years",
+                            "related_breeds": "Australian Shepherd, Australian Kelpie, Australian Terrier, Australian Stumpy Tail Cattle Dog, Working Kelpie",
+                            "links": [],
+                            "popularity_2023": 52,
+                            "popularity_2022": 48,
+                            "popularity_2021": 51,
+                            "popularity_2020": 54,
+                            "popularity_2019": 55,
+                            "popularity_2018": 55,
+                            "popularity_2017": 56,
+                            "popularity_2016": 54,
+                            "popularity_2015": 56,
+                            "related_groups_characteristics": "Smartest Breeds of Dogs, Medium Dog Breeds",
+                            "temperament": "Loyal / Intelligent / Tenacious"
+                        },
+                        "working-kelpie": {
+                            "breed_name_url": "working-kelpie",
+                            "breed_name": "Working Kelpie",
+                            "breed_name_oracle": "Working Kelpie",
+                            "matches_oracle": "Working Kelpie",
+                            "akc_code": "865",
+                            "breed_name_plural": "Working Kelplies",
+                            "breed_nicknames": "",
+                            "origin": "Australia",
+                            "breed_group": "Foundation Stock Service",
+                            "year_recognized": 0,
+                            "life_expectancy": "12-15 years",
+                            "related_breeds": "Australian Kelpie, Border Collie, Australian Cattle Dog, Collie, Beauceron",
+                            "links": [],
+                            "related_groups_characteristics": "Medium Dog Breeds",
+                            "temperament": "alert / intelligent / eager"
+                        },
+                        "australian-shepherd": {
+                            "breed_name_url": "australian-shepherd",
+                            "breed_name": "Australian Shepherd",
+                            "breed_name_oracle": "Australian Shepherd",
+                            "matches_oracle": "Australian Shepherd",
+                            "akc_code": "834",
+                            "breed_name_plural": "Australian Shepherds",
+                            "breed_nicknames": "",
+                            "origin": "Australia",
+                            "breed_group": "Herding Group",
+                            "year_recognized": "1991",
+                            "life_expectancy": "12-15 years",
+                            "related_breeds": "Border Collie, Pyrenean Shepherd, Croatian Sheepdog, Miniature American Shepherd",
+                            "links": [],
+                            "popularity_2024": 12,
+                            "popularity_2023": 12,
+                            "popularity_2022": 12,
+                            "popularity_2021": 12,
+                            "popularity_2020": 12,
+                            "popularity_2019": 13,
+                            "popularity_2018": 15,
+                            "popularity_2017": 17,
+                            "popularity_2016": 16,
+                            "popularity_2015": 17,
+                            "related_groups_characteristics": "Smartest Breeds of Dogs, Medium Dog Breeds, Best Guard Dogs",
+                            "temperament": "smart / work-oriented / exuberant"
+                        },
+                        "australian-terrier": {
+                            "breed_name_url": "australian-terrier",
+                            "breed_name": "Australian Terrier",
+                            "breed_name_oracle": "Australian Terrier",
+                            "matches_oracle": "Australian Terrier",
+                            "akc_code": "203",
+                            "breed_name_plural": "Australian Terriers",
+                            "breed_nicknames": "Australian Terrier",
+                            "origin": "Australia",
+                            "breed_group": "Terrier Group",
+                            "year_recognized": "1960",
+                            "life_expectancy": "11-15 years",
+                            "related_breeds": "Norwich Terrier, Dandie Dinmont Terrier, Yorkshire Terrier, Cairn Terrier, Silky Terrier",
+                            "links": [],
+                            "popularity_2024": 158,
+                            "popularity_2023": 156,
+                            "popularity_2022": 136,
+                            "popularity_2021": 152,
+                            "popularity_2020": 134,
+                            "popularity_2019": 144,
+                            "popularity_2018": 139,
+                            "popularity_2017": 137,
+                            "popularity_2016": 136,
+                            "popularity_2015": 125,
+                            "related_groups_characteristics": "Smallest Dog Breeds, Best Dog Breeds for Kids, Best Dogs for Apartment Dwellers",
+                            "temperament": "courageous / affectionate / spirited"
+                        },
+                        "australian-kelpie": {
+                            "breed_name_url": "australian-kelpie",
+                            "breed_name": "Australian Kelpie",
+                            "breed_name_oracle": "Australian Kelpie",
+                            "matches_oracle": "Australian Kelpie",
+                            "akc_code": "867",
+                            "breed_name_plural": null,
+                            "breed_nicknames": "Aussie",
+                            "origin": "United States",
+                            "breed_group": "Foundation Stock Service",
+                            "year_recognized": 0,
+                            "life_expectancy": "10-13 years",
+                            "related_breeds": "Australian Cattle Dog, Working Kelpie, Australian Stumpy Tail Cattle Dog, Australian Terrier, Australian Shepherd",
+                            "links": [],
+                            "related_groups_characteristics": "Smartest Breeds of Dogs, Medium Dog Breeds",
+                            "temperament": "alert / loyal / intelligent"
+                        }
+                    },
+                    "total_breed_count": 293,
+                    "breed_count_display": 202
+                }
+            },
+            "traits": {
+                "australian-stumpy-tail-cattle-dog": {
+                    "breed_name_url": "australian-stumpy-tail-cattle-dog",
+                    "breed_name": "Australian Stumpy Tail Cattle Dog",
+                    "temperament": "alert / active / bidable",
+                    "traits": {
+                        "adaptability_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "adaptability_level",
+                            "traits": "Adaptability Level",
+                            "description": "How easily a breed handles change. This can include changes in living conditions, noise, weather, daily schedule, and other variations in day-to-day life.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Lives For Routine",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Highly Adaptable"
+                        },
+                        "affectionate_with_family": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 1,
+                            "traits_url": "affectionate_with_family",
+                            "traits": "Affectionate With Family",
+                            "description": "How affectionate a breed is likely to be with family members, or other people he knows well. Some breeds can be aloof with everyone but their owner, while other breeds treat everyone they know like their best friend.",
+                            "breed_group": "Family Life",
+                            "type": "radio",
+                            "low_value_1": "Independent",
+                            "middle_value_3": "Friendly",
+                            "high_value_5": "Lovey-Dovey"
+                        },
+                        "barking_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 1,
+                            "traits_url": "barking_level",
+                            "traits": "Barking Level",
+                            "description": "How often this breed vocalizes, whether it's with barks or howls. While some breeds will bark at every passer-by or bird in the window, others will only bark in particular situations. Some barkless breeds can still be vocal, using other sounds to express themselves.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Only To Alert",
+                            "middle_value_3": "Occasional",
+                            "high_value_5": "Very Vocal"
+                        },
+                        "coat_grooming_frequency": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "coat_grooming_frequency",
+                            "traits": "Coat Grooming Frequency",
+                            "description": "How frequently a breed requires bathing, brushing, trimming, or other kinds of coat maintenance. Consider how much time, patience, and budget you have for this type of care when looking at the grooming effort needed. All breeds require regular nail trimming.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "Monthly",
+                            "middle_value_3": "Weekly",
+                            "high_value_5": "Daily"
+                        },
+                        "good_with_young_children": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "good_with_young_children",
+                            "traits": "Good With Young Children",
+                            "description": "A breed's level of tolerance and patience with childrens' behavior, and overall family-friendly nature. Dogs should always be supervised around young children, or children of any age who have little exposure to dogs.",
+                            "breed_group": "Family Life",
+                            "type": "radio",
+                            "low_value_1": "Not Recommended",
+                            "middle_value_3": "With Supervision",
+                            "high_value_5": "Good With Children"
+                        },
+                        "coat_length": {
+                            "selected": [
+                                "Short"
+                            ],
+                            "choices": [
+                                "Short",
+                                "Medium",
+                                "Long"
+                            ],
+                            "score": 0,
+                            "traits_url": "coat_length",
+                            "traits": "Coat Length",
+                            "description": "How long the breed's coat is expected to be. Some long-haired breeds can be trimmed short, but this will require additional upkeep to maintain.",
+                            "breed_group": "Physical",
+                            "type": "checkbox",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": ""
+                        },
+                        "coat_type": {
+                            "selected": [
+                                "Double"
+                            ],
+                            "choices": [
+                                "Wiry",
+                                "Hairless",
+                                "Smooth",
+                                "Rough",
+                                "Corded",
+                                "Double",
+                                "Curly",
+                                "Wavy",
+                                "Silky"
+                            ],
+                            "score": 0,
+                            "traits_url": "coat_type",
+                            "traits": "Coat Type",
+                            "description": "Canine coats come in many different types, depending on the breed's purpose. Each coat type comes with different grooming needs, allergen potential, and shedding level. You may also just prefer the look or feel of certain coat types over others when choosing a family pet.",
+                            "breed_group": "Physical",
+                            "type": "checkbox",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": ""
+                        },
+                        "drooling_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 1,
+                            "traits_url": "drooling_level",
+                            "traits": "Drooling Level",
+                            "description": "How drool-prone a breed tends to be. If you're a neat freak, dogs that can leave ropes of slobber on your arm or big wet spots on your clothes may not be the right choice for you.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "Less Likely to Drool",
+                            "middle_value_3": "Average",
+                            "high_value_5": "Always Have a Towel"
+                        },
+                        "energy_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 5,
+                            "traits_url": "energy_level",
+                            "traits": "Energy Level",
+                            "description": "The amount of exercise and mental stimulation a breed needs. High energy breeds are ready to go and eager for their next adventure. They'll spend their time running, jumping, and playing throughout the day. Low energy breeds are like couch potatoes - they're happy to simply lay around and snooze.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Couch Potato",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "High Energy"
+                        },
+                        "good_with_other_dogs": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 1,
+                            "traits_url": "good_with_other_dogs",
+                            "traits": "Good With Other Dogs",
+                            "description": "How generally friendly a breed is towards other dogs. Dogs should always be supervised for interactions and introductions with other dogs, but some breeds are innately more likely to get along with other dogs, both at home and in public.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Not Recommended",
+                            "middle_value_3": "With Supervision",
+                            "high_value_5": "Good With Other Dogs"
+                        },
+                        "mental_stimulation_needs": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 5,
+                            "traits_url": "mental_stimulation_needs",
+                            "traits": "Mental Stimulation Needs",
+                            "description": "How much mental stimulation a breed needs to stay happy and healthy. Purpose-bred dogs can have jobs that require decision-making, problem-solving, concentration, or other qualities, and without the brain exercise they need, they'll create their own projects to keep their minds busy -- and they probably won't be the kind of projects you'd like.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Happy to Lounge",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Needs a Job or Activity"
+                        },
+                        "openness_to_strangers": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 1,
+                            "traits_url": "openness_to_strangers",
+                            "traits": "Openness To Strangers",
+                            "description": "How welcoming a breed is likely to be towards strangers. Some breeds will be reserved or cautious around all strangers, regardless of the location, while other breeds will be happy to meet a new human whenever one is around!",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Reserved",
+                            "middle_value_3": "Ambivalent",
+                            "high_value_5": "Everyone Is My Best Friend"
+                        },
+                        "playfulness_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "playfulness_level",
+                            "traits": "Playfulness Level",
+                            "description": "How enthusiastic about play a breed is likely to be, even past the age of puppyhood. Some breeds will continue wanting to play tug-of-war or fetch well into their adult years, while others will be happy to just relax on the couch with you most of the time.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Only When You Want To Play",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Non-Stop"
+                        },
+                        "shedding_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "shedding_level",
+                            "traits": "Shedding Level",
+                            "description": "How much fur and hair you can expect the breed to leave behind. Breeds with high shedding will need to be brushed more frequently, are more likely to trigger certain types of allergies, and are more likely to require more consistent vacuuming and lint-rolling.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "No Shedding",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Hair Everywhere"
+                        },
+                        "trainability_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "trainability_level",
+                            "traits": "Trainability Level",
+                            "description": "How easy it will be to train your dog, and how willing your dog will be to learn new things. Some breeds just want to make their owner proud, while others prefer to do what they want, when they want to, wherever they want!",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Self-Willed",
+                            "middle_value_3": "Agreeable",
+                            "high_value_5": "Eager to Please"
+                        },
+                        "watchdogprotective_nature": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "watchdogprotective_nature",
+                            "traits": "Watchdog/Protective Nature",
+                            "description": "A breed's tendency to alert you that strangers are around. These breeds are more likely to react to any potential threat, whether it's the mailman or a squirrel outside the window. These breeds are likely to warm to strangers who enter the house and are accepted by their family.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "What's Mine Is Yours",
+                            "middle_value_3": "Occasional",
+                            "high_value_5": "Vigilant"
+                        },
+                        "other_petsanimals_this_breed_may_not_interact_well_with": {
+                            "traits_url": "other_petsanimals_this_breed_may_not_interact_well_with",
+                            "traits": "Other Pets/Animals This Breed May Not Interact Well With",
+                            "description": "Some breeds are better suited than others to interact with animals other than dogs, whether it's around the house or around the yard. Always supervise interactions between species to help keep your dog and other animals safe.",
+                            "breed_group": "Social",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": "",
+                            "choices": false,
+                            "selected": []
+                        }
+                    }
+                }
+            },
+            "description": {
+                "australian-stumpy-tail-cattle-dog": {
+                    "breed_name_url": "australian-stumpy-tail-cattle-dog",
+                    "breed_name": "Australian Stumpy Tail Cattle Dog",
+                    "akc_org_blurb": "<p>The Australian Stumpy Tail Cattle Dog is not an Australian Cattle Dog with a docked tail. They are naturally bob-tailed breed and stands square with plenty of leg length under the body.</p>",
+                    "akc_org_about": "<p>There are major structural differences in breed type between the two breeds of Cattle Dogs. Stumpy Tail Cattle Dogs are a natural bob-tail breed. Some Stumpy Tail pups are born with long tails and should not be discarded from a breeding program if they are of structural quality, and bred back to quality natural bob tails.&nbsp;</p>\n<p><br>\n&nbsp;</p>\n<p>Breed Contact: Australian Stumpy Tail Cattle Dog Society of the United States&nbsp;</p>\n<p><br>\n www.stumpytailcattledogs.org</p>\n<p>Denyse Adams - chredacds8@gmail.com</p>\n<p><br>\n</p>",
+                    "mp_description": "<p>Enter a Marketplace description</p>"
+                }
+            },
+            "standards": {
+                "australian-stumpy-tail-cattle-dog": {
+                    "breed_name_url": "australian-stumpy-tail-cattle-dog",
+                    "breed_name": "Australian Stumpy Tail Cattle Dog",
+                    "title_1": "",
+                    "description_1": "",
+                    "title_2": "",
+                    "description_2": "",
+                    "title_3": "",
+                    "description_3": "",
+                    "title_4": "",
+                    "description_4": "",
+                    "title_5": "",
+                    "description_5": "",
+                    "title_6": "",
+                    "description_6": "",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "17",
+                    "height_max": "20",
+                    "weight_min": "32",
+                    "weight_max": "45",
+                    "size": "<p>Medium</p>",
+                    "breed_standard_PDF": "http://www.fci.be/Nomenclature/Standards/351g01-en.pdf",
+                    "height_min_f": "17",
+                    "height_max_f": "19",
+                    "height_min_m": "18",
+                    "height_max_m": "20",
+                    "height_display": "18-20 inches (males), 17-19 inches (females)",
+                    "weight_min_f": "32",
+                    "weight_max_f": "45",
+                    "weight_min_m": "32",
+                    "weight_max_m": "45",
+                    "weight_display": "38-45 lbs (males), 32-35 lbs (females)"
+                }
+            },
+            "markings": {
+                "australian-stumpy-tail-cattle-dog": {
+                    "markings": [
+                        {
+                            "marking_index": 625,
+                            "breed_name_url": "australian-stumpy-tail-cattle-dog",
+                            "breed_name": "Australian Stumpy Tail Cattle Dog",
+                            "akc_code": "869",
+                            "standard_alternate": "S",
+                            "cde_markings": "002",
+                            "markings_long": "Black Markings",
+                            "markings_short": "BLK MKGS"
+                        },
+                        {
+                            "marking_index": 626,
+                            "breed_name_url": "australian-stumpy-tail-cattle-dog",
+                            "breed_name": "Australian Stumpy Tail Cattle Dog",
+                            "akc_code": "869",
+                            "standard_alternate": "S",
+                            "cde_markings": "023",
+                            "markings_long": "Red Markings",
+                            "markings_short": "RD MKGS"
+                        }
+                    ]
+                }
+            },
             "colors": {
                 "australian-stumpy-tail-cattle-dog": {
                     "colors": [
                         {
-                            "color_index": 2008,
+                            "color_index": 2006,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -23,7 +509,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 2009,
+                            "color_index": 2007,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -34,7 +520,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 2010,
+                            "color_index": 2008,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -45,7 +531,7 @@
                             "color_short": "BL MOT"
                         },
                         {
-                            "color_index": 2011,
+                            "color_index": 2009,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -56,7 +542,7 @@
                             "color_short": "BL SPKLD"
                         },
                         {
-                            "color_index": 2012,
+                            "color_index": 2010,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -67,7 +553,7 @@
                             "color_short": "RED SPKLD"
                         },
                         {
-                            "color_index": 2013,
+                            "color_index": 2011,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -179,7 +665,7 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010318",
         "updated_at": "2024-03-20T14:35:41+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B57316%5D",

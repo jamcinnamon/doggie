@@ -499,7 +499,7 @@
                 "afghan-hound": {
                     "markings": [
                         {
-                            "marking_index": 206,
+                            "marking_index": 207,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -509,7 +509,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 207,
+                            "marking_index": 208,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -519,7 +519,7 @@
                             "markings_short": "BRDL"
                         },
                         {
-                            "marking_index": 208,
+                            "marking_index": 209,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -529,7 +529,7 @@
                             "markings_short": "BRDL BLK MSK"
                         },
                         {
-                            "marking_index": 209,
+                            "marking_index": 210,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -539,7 +539,7 @@
                             "markings_short": "BRDL DMNO"
                         },
                         {
-                            "marking_index": 210,
+                            "marking_index": 211,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -555,7 +555,7 @@
                 "afghan-hound": {
                     "colors": [
                         {
-                            "color_index": 702,
+                            "color_index": 703,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -566,7 +566,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 703,
+                            "color_index": 704,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -577,7 +577,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 704,
+                            "color_index": 705,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -588,7 +588,7 @@
                             "color_short": "BLK & SLVR"
                         },
                         {
-                            "color_index": 705,
+                            "color_index": 706,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -599,7 +599,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 706,
+                            "color_index": 707,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -610,7 +610,7 @@
                             "color_short": "BL & CR"
                         },
                         {
-                            "color_index": 707,
+                            "color_index": 708,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -621,7 +621,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 708,
+                            "color_index": 709,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -632,7 +632,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 709,
+                            "color_index": 710,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -643,7 +643,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 710,
+                            "color_index": 711,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -755,7 +755,7 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010319",
         "updated_at": "2024-03-20T14:35:41+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23209%5D",

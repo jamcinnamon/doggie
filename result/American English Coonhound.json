@@ -503,7 +503,7 @@
                 "american-english-coonhound": {
                     "markings": [
                         {
-                            "marking_index": 281,
+                            "marking_index": 282,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -519,7 +519,7 @@
                 "american-english-coonhound": {
                     "colors": [
                         {
-                            "color_index": 970,
+                            "color_index": 971,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -530,7 +530,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 971,
+                            "color_index": 972,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -541,7 +541,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 972,
+                            "color_index": 973,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -552,7 +552,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 973,
+                            "color_index": 974,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -563,7 +563,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 974,
+                            "color_index": 975,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -574,7 +574,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 975,
+                            "color_index": 976,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -585,7 +585,7 @@
                             "color_short": "TRI"
                         },
                         {
-                            "color_index": 976,
+                            "color_index": 977,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -596,7 +596,7 @@
                             "color_short": "WH & TN"
                         },
                         {
-                            "color_index": 977,
+                            "color_index": 978,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -708,7 +708,7 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
         "updated_at": "2024-03-20T14:35:41+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23264%5D",

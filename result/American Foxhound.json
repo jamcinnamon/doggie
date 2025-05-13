@@ -505,7 +505,7 @@
                 "american-foxhound": {
                     "colors": [
                         {
-                            "color_index": 811,
+                            "color_index": 812,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -516,7 +516,7 @@
                             "color_short": "BLK WH & TN"
                         },
                         {
-                            "color_index": 812,
+                            "color_index": 813,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -527,7 +527,7 @@
                             "color_short": "WH BLK & TN"
                         },
                         {
-                            "color_index": 813,
+                            "color_index": 814,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -538,7 +538,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 814,
+                            "color_index": 815,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -549,7 +549,7 @@
                             "color_short": "WH & RD"
                         },
                         {
-                            "color_index": 815,
+                            "color_index": 816,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -560,7 +560,7 @@
                             "color_short": "WH & CR"
                         },
                         {
-                            "color_index": 816,
+                            "color_index": 817,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -571,7 +571,7 @@
                             "color_short": "BLK BR & WH"
                         },
                         {
-                            "color_index": 817,
+                            "color_index": 818,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -582,7 +582,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 818,
+                            "color_index": 819,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -593,7 +593,7 @@
                             "color_short": "TN"
                         },
                         {
-                            "color_index": 819,
+                            "color_index": 820,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -604,7 +604,7 @@
                             "color_short": "BR WH & TN"
                         },
                         {
-                            "color_index": 820,
+                            "color_index": 821,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -716,7 +716,7 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
         "updated_at": "2024-03-20T14:35:41+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23292%5D",

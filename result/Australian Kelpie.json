@@ -471,7 +471,7 @@
                 "australian-kelpie": {
                     "colors": [
                         {
-                            "color_index": 1997,
+                            "color_index": 1998,
                             "breed_name_url": "australian-kelpie",
                             "breed_name": "Australian Kelpie",
                             "akc_code": "867",
@@ -482,7 +482,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1998,
+                            "color_index": 1999,
                             "breed_name_url": "australian-kelpie",
                             "breed_name": "Australian Kelpie",
                             "akc_code": "867",
@@ -493,7 +493,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1999,
+                            "color_index": 2000,
                             "breed_name_url": "australian-kelpie",
                             "breed_name": "Australian Kelpie",
                             "akc_code": "867",
@@ -504,7 +504,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 2000,
+                            "color_index": 2001,
                             "breed_name_url": "australian-kelpie",
                             "breed_name": "Australian Kelpie",
                             "akc_code": "867",
@@ -515,7 +515,7 @@
                             "color_short": "RD & TN"
                         },
                         {
-                            "color_index": 2001,
+                            "color_index": 2002,
                             "breed_name_url": "australian-kelpie",
                             "breed_name": "Australian Kelpie",
                             "akc_code": "867",
@@ -526,7 +526,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 2002,
+                            "color_index": 2003,
                             "breed_name_url": "australian-kelpie",
                             "breed_name": "Australian Kelpie",
                             "akc_code": "867",
@@ -537,7 +537,7 @@
                             "color_short": "CHLT"
                         },
                         {
-                            "color_index": 2003,
+                            "color_index": 2004,
                             "breed_name_url": "australian-kelpie",
                             "breed_name": "Australian Kelpie",
                             "akc_code": "867",
@@ -649,7 +649,7 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010319",
         "updated_at": "2024-03-20T14:35:41+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23377%5D",

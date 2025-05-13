@@ -509,7 +509,7 @@
                 "australian-cattle-dog": {
                     "colors": [
                         {
-                            "color_index": 1785,
+                            "color_index": 1786,
                             "breed_name_url": "australian-cattle-dog",
                             "breed_name": "Australian Cattle Dog",
                             "akc_code": "832",
@@ -520,7 +520,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1786,
+                            "color_index": 1787,
                             "breed_name_url": "australian-cattle-dog",
                             "breed_name": "Australian Cattle Dog",
                             "akc_code": "832",
@@ -531,7 +531,7 @@
                             "color_short": "BL MOT"
                         },
                         {
-                            "color_index": 1787,
+                            "color_index": 1788,
                             "breed_name_url": "australian-cattle-dog",
                             "breed_name": "Australian Cattle Dog",
                             "akc_code": "832",
@@ -542,7 +542,7 @@
                             "color_short": "BL SPKLD"
                         },
                         {
-                            "color_index": 1788,
+                            "color_index": 1789,
                             "breed_name_url": "australian-cattle-dog",
                             "breed_name": "Australian Cattle Dog",
                             "akc_code": "832",
@@ -553,7 +553,7 @@
                             "color_short": "RED SPKLD"
                         },
                         {
-                            "color_index": 1789,
+                            "color_index": 1790,
                             "breed_name_url": "australian-cattle-dog",
                             "breed_name": "Australian Cattle Dog",
                             "akc_code": "832",
@@ -665,7 +665,7 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010319",
         "updated_at": "2024-03-20T14:35:41+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23364%5D",

@@ -123,3 +123,13 @@ data['settings']
 ```
 인기도 = data['settings']['breed_data']['basic'][popularity_연도]
 ```
+
+### Needs to Keep
+```
+['setting']['breed_data']['basics']["THE DOG NAME"]['related_breeds_items']['temperament']
+
+혈통 연관성 유사도 score 당 breed_group 에 특정 값으로 정도 강화 및 강도 약화 계산(정확도 높임)
+
+['setting']['breed_data']['traits']["THE DOG NAME"]['traits']['각 모든 키 값']['score']
+같은 위치 ['breed_group']
+```

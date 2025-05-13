@@ -466,7 +466,7 @@
                 "akita": {
                     "markings": [
                         {
-                            "marking_index": 440,
+                            "marking_index": 441,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -476,7 +476,7 @@
                             "markings_short": "BLK MSK WH MKGS"
                         },
                         {
-                            "marking_index": 441,
+                            "marking_index": 442,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -486,7 +486,7 @@
                             "markings_short": "BK&WH MK WH MRK"
                         },
                         {
-                            "marking_index": 442,
+                            "marking_index": 443,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -496,7 +496,7 @@
                             "markings_short": "PNT BL WH MSK"
                         },
                         {
-                            "marking_index": 443,
+                            "marking_index": 444,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -506,7 +506,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 444,
+                            "marking_index": 445,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -516,7 +516,7 @@
                             "markings_short": "WH MSK"
                         },
                         {
-                            "marking_index": 445,
+                            "marking_index": 446,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -526,7 +526,7 @@
                             "markings_short": "PNTO BLK MSK"
                         },
                         {
-                            "marking_index": 446,
+                            "marking_index": 447,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -536,7 +536,7 @@
                             "markings_short": "WHT MSK WHT MRK"
                         },
                         {
-                            "marking_index": 447,
+                            "marking_index": 448,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -546,7 +546,7 @@
                             "markings_short": "PNTO"
                         },
                         {
-                            "marking_index": 448,
+                            "marking_index": 449,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -562,7 +562,7 @@
                 "akita": {
                     "colors": [
                         {
-                            "color_index": 1454,
+                            "color_index": 1455,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -573,7 +573,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1455,
+                            "color_index": 1456,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -584,7 +584,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1456,
+                            "color_index": 1457,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -595,7 +595,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1457,
+                            "color_index": 1458,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -606,7 +606,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1458,
+                            "color_index": 1459,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -617,7 +617,7 @@
                             "color_short": "BR BRDL"
                         },
                         {
-                            "color_index": 1459,
+                            "color_index": 1460,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -628,7 +628,7 @@
                             "color_short": "RD, BL OVRLY"
                         },
                         {
-                            "color_index": 1460,
+                            "color_index": 1461,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -639,7 +639,7 @@
                             "color_short": "SLVR, BL OVRLY"
                         },
                         {
-                            "color_index": 1461,
+                            "color_index": 1462,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -650,7 +650,7 @@
                             "color_short": "BR, BL OVRLY"
                         },
                         {
-                            "color_index": 1462,
+                            "color_index": 1463,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -661,7 +661,7 @@
                             "color_short": "FWN, BL OVRLY"
                         },
                         {
-                            "color_index": 1463,
+                            "color_index": 1464,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -672,7 +672,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 1464,
+                            "color_index": 1465,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -683,7 +683,7 @@
                             "color_short": "SLVR BRDL"
                         },
                         {
-                            "color_index": 1465,
+                            "color_index": 1466,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -694,7 +694,7 @@
                             "color_short": "BL, RD UNDRCT"
                         },
                         {
-                            "color_index": 1466,
+                            "color_index": 1467,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -705,7 +705,7 @@
                             "color_short": "BL, FWN UNDRCT"
                         },
                         {
-                            "color_index": 1467,
+                            "color_index": 1468,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -716,7 +716,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 1468,
+                            "color_index": 1469,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -727,7 +727,7 @@
                             "color_short": "FN BRDL"
                         },
                         {
-                            "color_index": 1469,
+                            "color_index": 1470,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -738,7 +738,7 @@
                             "color_short": "BL, BR UNDRCT"
                         },
                         {
-                            "color_index": 1470,
+                            "color_index": 1471,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -749,7 +749,7 @@
                             "color_short": "BL, SLVR UNDRCT"
                         },
                         {
-                            "color_index": 1471,
+                            "color_index": 1472,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -760,7 +760,7 @@
                             "color_short": "WHT, RD SHD"
                         },
                         {
-                            "color_index": 1472,
+                            "color_index": 1473,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -771,7 +771,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1473,
+                            "color_index": 1474,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -883,7 +883,7 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010319",
         "updated_at": "2024-03-20T14:35:41+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23239%5D",

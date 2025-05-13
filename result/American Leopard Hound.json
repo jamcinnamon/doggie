@@ -462,7 +462,7 @@
                 "american-leopard-hound": {
                     "markings": [
                         {
-                            "marking_index": 325,
+                            "marking_index": 326,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -472,7 +472,7 @@
                             "markings_short": "TN MKGS"
                         },
                         {
-                            "marking_index": 326,
+                            "marking_index": 327,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -482,7 +482,7 @@
                             "markings_short": "BRDL MKGS"
                         },
                         {
-                            "marking_index": 327,
+                            "marking_index": 328,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -492,7 +492,7 @@
                             "markings_short": "MRL MKGS"
                         },
                         {
-                            "marking_index": 328,
+                            "marking_index": 329,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -508,7 +508,7 @@
                 "american-leopard-hound": {
                     "colors": [
                         {
-                            "color_index": 1062,
+                            "color_index": 1063,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -519,7 +519,7 @@
                             "color_short": "YLW"
                         },
                         {
-                            "color_index": 1063,
+                            "color_index": 1064,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -530,7 +530,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1064,
+                            "color_index": 1065,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -541,7 +541,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1065,
+                            "color_index": 1066,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -552,7 +552,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1066,
+                            "color_index": 1067,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -563,7 +563,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1067,
+                            "color_index": 1068,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -675,7 +675,7 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010318",
         "updated_at": "2024-03-20T14:35:41+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23322%5D",
