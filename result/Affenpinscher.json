@@ -17,9 +17,9 @@
                     "akc_org_health": "<p>Affenpinschers are generally healthy dogs, and responsible breeders will screen their stock for health conditions such as luxating patella, heart anomalies, vision problems, and hip dysplasia. Like other shorter-faced breeds, Affens can experience breathing problems during hot weather if they are permitted to overheat and then have difficulty panting in order to lower their body temperature, as dogs don't sweat to keep cool.</p>",
                     "akc_org_nutrition": "<p>The Affenpinscher should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Affenpinscher's medium-length, wiry coat should be groomed twice a week, first with a brush and then with a metal comb. Any mats should be pulled apart with the fingers. The hair on the head is usually brushed forward over the face, and then an inverted V-shape is cut to expose the eyes. Similarly, the hair on the bridge of the nose is trimmed into a fan shape to keep the eyes clear. The Affen's coat does not grow quickly, so a trimming a pet Affen every few months should suffice. The breed's national parent club, the Affenpinscher Club of America, provides a detailed grooming guide. Affens should also have their nails trimmed and their teeth brushed regularly.</p>",
-                    "akc_org_exercise": "<p>One of the attractions of the toy breeds is that their small size makes them ideal apartment dogs. While Affenpinschers can be perfectly happy living in close quarters, the breed is classified as 'moderately active,' and as such, they do need exercise. Indoor play, both with his owner and just between himself and a toy, can be enough to make up a large chunk of an Affen's exercise regimen. Even so, a brisk walk once or twice a day is required. In addition to providing exercise, these walks give the Affen a chance to socialize both with people and other dogs.</p>",
+                    "akc_org_exercise": "<p>One of the attractions of the toy breeds is that their small size makes them ideal apartment dogs. While Affenpinschers can be perfectly happy living in close quarters, the breed is classified as 'moderately active,'\u009d and as such, they do need exercise. Indoor play, both with his owner and just between himself and a toy, can be enough to make up a large chunk of an Affen's exercise regimen. Even so, a brisk walk once or twice a day is required. In addition to providing exercise, these walks give the Affen a chance to socialize both with people and other dogs.</p>",
                     "akc_org_training": "<p>Affenpinschers are courageous, bold, and often feisty. Basic obedience training is recommended. The breed has an undeserved reputation as being difficult to train because Affenpinschers are independent minded and can be stubborn. The key is that they are very intelligent and generally eager to please the humans they have bonded with. Keep in mind that they are easily bored and tend to lose interest during long training sessions. Shorter, more frequent sessions with a trainer who has experience working with toy breeds are usually quite successful.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -50,6 +50,7 @@
                         "mp_url": "https://marketplace.akc.org/puppies/affenpinscher",
                         "akc_url": "https://www.akc.org/dog-breeds/affenpinscher/"
                     },
+                    "popularity_2025": 153,
                     "popularity_2024": 162,
                     "popularity_2023": 162,
                     "popularity_2022": 148,
@@ -83,6 +84,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Affenpinscher, English Toy Spaniel, Pekingese, Chihuahua, Pug",
                             "links": [],
+                            "popularity_2025": 82,
                             "popularity_2024": 84,
                             "popularity_2023": 92,
                             "popularity_2022": 97,
@@ -110,6 +112,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Cairn Terrier, Norfolk Terrier, Norwich Terrier, Scottish Terrier, Australian Terrier",
                             "links": [],
+                            "popularity_2025": 45,
                             "popularity_2024": 41,
                             "popularity_2023": 43,
                             "popularity_2022": 45,
@@ -137,6 +140,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Border Terrier, Norfolk Terrier, Australian Terrier, West Highland White Terrier, Cairn Terrier",
                             "links": [],
+                            "popularity_2025": 109,
                             "popularity_2024": 104,
                             "popularity_2023": 105,
                             "popularity_2022": 109,
@@ -164,6 +168,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Standard Schnauzer, Kerry Blue Terrier, Giant Schnauzer, Brussels Griffon",
                             "links": [],
+                            "popularity_2025": 17,
                             "popularity_2024": 18,
                             "popularity_2023": 17,
                             "popularity_2022": 17,
@@ -191,6 +196,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Skye Terrier, West Highland White Terrier, Norwich Terrier, Border Terrier, Scottish Terrier",
                             "links": [],
+                            "popularity_2025": 68,
                             "popularity_2024": 71,
                             "popularity_2023": 68,
                             "popularity_2022": 70,
@@ -206,7 +212,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -461,7 +467,7 @@
                     "breed_name_url": "affenpinscher",
                     "breed_name": "Affenpinscher",
                     "akc_org_blurb": "<p>Loyal, curious, and famously amusing, this almost-human toy dog is fearless out of all proportion to his size. As with all great comedians, it's the Affenpinscher's apparent seriousness of purpose that makes his antics all the more amusing.</p>",
-                    "akc_org_about": "<p>The Affen's apish look has been described many ways. They've been called 'monkey dogs' and 'ape terriers.' The French say diablotin moustachu ('mustached little devil'), and Star Wars fans argue whether they look more like Wookies or Ewoks. &nbsp;&nbsp;&nbsp;&nbsp;Standing less than a foot tall, these sturdy terrier-like dogs approach life with great confidence. 'This isn't a breed you train, 'a professional dog handler tells us, 'He's like a human. You befriend him.' The dense, harsh coat is described as 'neat but shaggy' and comes in several colors; the gait is light and confident. They can be willful and domineering, but mostly Affens are loyal, affectionate, and always entertaining. Affen people say they love being owned by their little monkey dogs.</p>",
+                    "akc_org_about": "<p>The Affen's apish look has been described many ways. They've been called 'monkey dogs' and 'ape terriers.' The French say diablotin moustachu ('mustached little devil'), and Star Wars fans argue whether they look more like Wookies or Ewoks. &nbsp;&nbsp;&nbsp;&nbsp;Standing less than a foot tall, these sturdy terrier-like dogs approach life with great confidence. 'This isn't a breed you train, 'a professional dog handler tells us, 'He's like a human. You befriend him.'\u009d The dense, harsh coat is described as 'neat but shaggy' and comes in several colors; the gait is light and confident. They can be willful and domineering, but mostly Affens are loyal, affectionate, and always entertaining. Affen people say they love being owned by their little monkey dogs.</p>",
                     "mp_description": "<p>A big name for a very little dog. Called the 'mustached little devil' in France and the 'monkey-like terrier' in Germany, the breed is full of mischief and fun. They're intelligent dogs who need plenty of playtime and brisk walks. At such a small size, they're happy in any size home, including city apartments. Your Affenpinscher puppy will grow up with confidence and fearlessness that far outweighs his toy size, so diligent, patient training is important. He can be an endlessly entertaining companion and also succeeds in agility, obedience and the show ring.</p>"
                 }
             },
@@ -507,7 +513,7 @@
                 "affenpinscher": {
                     "markings": [
                         {
-                            "marking_index": 344,
+                            "marking_index": 345,
                             "breed_name_url": "affenpinscher",
                             "breed_name": "Affenpinscher",
                             "akc_code": "501",
@@ -523,7 +529,7 @@
                 "affenpinscher": {
                     "colors": [
                         {
-                            "color_index": 1108,
+                            "color_index": 1123,
                             "breed_name_url": "affenpinscher",
                             "breed_name": "Affenpinscher",
                             "akc_code": "501",
@@ -534,7 +540,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1109,
+                            "color_index": 1124,
                             "breed_name_url": "affenpinscher",
                             "breed_name": "Affenpinscher",
                             "akc_code": "501",
@@ -545,7 +551,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1110,
+                            "color_index": 1125,
                             "breed_name_url": "affenpinscher",
                             "breed_name": "Affenpinscher",
                             "akc_code": "501",
@@ -556,7 +562,7 @@
                             "color_short": "BLK & SLVR"
                         },
                         {
-                            "color_index": 1111,
+                            "color_index": 1126,
                             "breed_name_url": "affenpinscher",
                             "breed_name": "Affenpinscher",
                             "akc_code": "501",
@@ -567,7 +573,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1112,
+                            "color_index": 1127,
                             "breed_name_url": "affenpinscher",
                             "breed_name": "Affenpinscher",
                             "akc_code": "501",
@@ -679,8 +685,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23195%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -728,8 +734,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -780,8 +786,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -806,8 +812,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -832,8 +838,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -936,8 +942,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -947,7 +953,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1288,53 +1296,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1965, the Affenpinscher Club of America is the official AKC Parent Club for the Affenpinscher."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Though not classified as a terrier, the Affenpinscher was originally bred to work like one. His job was to exterminate rats and other pests in German stables of the 1600s. (The name Affenpinscher is German for \u201cmonkey dog\u201d or \u201cape terrier.\u201d) Eventually, Affens were brought indoors to rid the kitchen of mice. In time, they became dual-purpose dogs: ratters by day, and by night devoted bed-warming companions for the lady of the house.</p>\n<p>The Affen is thought to have been an influence on the development of such later European breeds as the <a href=\"/dog-breeds/brussels-griffon/\" target=\"_blank\" rel=\"noopener\">Brussels Griffon</a> and the <a href=\"/dog-breeds/miniature-schnauzer/\">Miniature Schnauzer</a>. Clubs devoted to the breed sprung up around France and Germany in the late 1800s, and in 1936 the American Kennel Club welcomed Affens into its ranks. The immense charm that propelled them from stable to kitchen to boudoir has made Affens a force in the show ring. In 2013, an Affen named Banana Joe delighted America by winning the Westminster Kennel Club\u2019s Best in Show. Affens have also succeeded in agility, obedience, and therapy.</p>\n<p>The grit that made them such effective ratters has never left the breed. Writer Desmond Morris reports that during a trip to Alaska he witnessed a tiny but fearless Affenpinscher chase off a grizzly bear!</p>\n",
-            "excerpt": "Though not classified as a terrier, the Affenpinscher was originally bred to work like one. His job was to exterminate rats and other pests in German stables of the 1600s. (The name Affenpinscher is German for \u201cmonkey dog\u201d or \u201cape&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Painting of an Affenpinscher laying on a pillow.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Painting-of-an-Affenpinscher-laying-on-a-pillow-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Painting-of-an-Affenpinscher-laying-on-a-pillow-500x500.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Painting-of-an-Affenpinscher-laying-on-a-pillow-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Painting-of-an-Affenpinscher-laying-on-a-pillow-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Painting-of-an-Affenpinscher-laying-on-a-pillow-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Museum of the Dog"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Vintage Affenpinscher head portrait.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-head-portrait-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-head-portrait-500x500.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-head-portrait-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-head-portrait-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-head-portrait-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Vintage portrait of an Affenpinscher at a conformation show.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-conformation-show-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-conformation-show-500x500.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-conformation-show-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-conformation-show-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-conformation-show-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Vintage portrait of an Affenpinscher at a conformation show.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-dog-show-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-dog-show-500x500.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-dog-show-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-dog-show-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-at-a-dog-show-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Affenpinscher sitting in a picnic basket.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-sitting-in-a-picnic-basket-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-sitting-in-a-picnic-basket-500x500.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-sitting-in-a-picnic-basket-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-sitting-in-a-picnic-basket-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Affenpinscher-sitting-in-a-picnic-basket-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Callalloo Twisty - stock.adobe.com"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1343,6 +1312,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Affenpinscher"
+        "breed_name_formatted": "Affenpinscher",
+        "shopCta": false
     }
 }

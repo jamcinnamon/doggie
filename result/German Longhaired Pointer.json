@@ -12,14 +12,14 @@
                 "german-longhaired-pointer": {
                     "breed_name_url": "german-longhaired-pointer",
                     "breed_name": "German Longhaired Pointer",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>German Longhaired Pointers are a robust breed, with no known congenital problems to date. Working with a responsible breeder, those wishing to own a German Longhaired Pointer can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_health": "<p>German Longhaired Pointers are a robust breed, with no known congenital problems to date. Working with a responsible breeder, those wishing to own a German Longhaired Pointer can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_nutrition": "<p>GLPs have the same kind of nutritional needs as all other sporting breeds: a recommended twice daily ration of high quality food. Many dog food companies have breed-specific formulas for small, medium, large and extra-large breeds. German Longhaired Pointers are a medium-large breed and may have a lifespan ranging from 12 to 14 years. &nbsp;&nbsp;&nbsp;&nbsp;What you feed your dog is an individual choice, but working with your veterinarian and/or breeder will be the best way to determine frequency of meals as a puppy and the best adult diet to increase his longevity. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The German Longhair requires regular upkeep, especially if he is hunting through various terrain and heavy cover. His long coat attracts burs afield, which may require trimming to remove, and the base of his ears are prone to develop knots. When hunted in heavy cover, his full tail can develop abrasions. Otherwise, the occasional brush and bath will keep him looking his best. His nails can be trimmed, if needed, with a nail clipper or grinder to avoid overgrowth, splitting and cracking. His ears should be checked regularly to avoid a buildup of wax and debris which can result in an infection. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>GLPs are, indeed, high energy with good breeding and have tremendous hunting drive and desire. They need a considerable amount of exercise and attention and need to be in the households of avid bird hunters. They are not suitable for occasional hunters. Besides hunting, other options for exercise could include play time in the backyard, preferably fenced, or taken for walks several times a day. Other outdoor activities like swimming and hiking can provide a good outlet for expending energy. Training for dog sports like agility, obedience and rally can also be a great way to give your dog exercise.</p>",
                     "akc_org_training": "<p>With good breeding, German Longhaired Pointers are eager to please, intelligent and very trainable. They possess a high energy and, therefore, need and deserve lots of attention and exercise.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -69,6 +69,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "German Shorthaired Pointer, Wirehaired Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Pointing Griffon",
                             "links": [],
+                            "popularity_2025": 58,
                             "popularity_2024": 61,
                             "popularity_2023": 61,
                             "popularity_2022": 59,
@@ -113,6 +114,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "German Wirehaired Pointer, Portuguese Pointer, Slovakian Wirehaired Pointer, German Longhaired Pointer, Pointer",
                             "links": [],
+                            "popularity_2025": 9,
                             "popularity_2024": 10,
                             "popularity_2023": 10,
                             "popularity_2022": 10,
@@ -145,7 +147,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -400,7 +402,7 @@
                     "breed_name": "German Longhaired Pointer",
                     "akc_org_blurb": "<p>A good way to describe the German Longhaired Pointer is that, in appearance, it's Continental Europe's version of a Setter: a pointing dog with full tail and a long coat with dense guard hairs and a moderate undercoat. One noteworthy difference is the GLP's affection for swimming and, therefore, waterfowl hunting. Coat color reflects the mixture of markings similar to a German Shorthaired Pointer.</p>",
                     "akc_org_about": "<p>German Longhaired Pointers are a gun dog and as such, they are expected to search, point, track and retrieve game. They can excel in all types of hunting situations: waterfowl hunting, searching for upland game birds, or retrieving furred game in the woods or prairies, typically rabbit and squirrel in North America. They have a unique ability in being able to switch from a calm household pet to a fiery, passionate hunter. Having been bred for hunting for over a century, they are a superior, tried and tested hunting companion.&nbsp;</p>\n<p><br></p>\n<p>German Longhaired Pointer Club of North America &nbsp;&nbsp;&nbsp;</p>\n<p>Jeff Obrecht</p>\n<p>(307) 778-7843</p>\n<p><a href=\"mailto:obietrio@bresnan.net\" title=\"mailto:obietrio@bresnan.net\">obietrio@bresnan.net</a></p>",
-                    "mp_description": "<p>A good way to describe the German Longhaired Pointer is that, in appearance, its Continental Europes version of a Setter: a pointing dog with full tail and a long coat with dense guard hairs and a moderate undercoat. One noteworthy difference is the GLPs affection for swimming and, therefore, waterfowl hunting. Coat color reflects the mixture of markings similar to a German Shorthaired Pointer. &nbsp;German Longhaired Pointers are a gun dog and as such, they are expected to search, point, track and retrieve game. They can excel in all types of hunting situations: waterfowl hunting, searching for upland game birds, or retrieving furred game in the woods or prairies, typically rabbit and squirrel in North America. They have a unique ability in being able to switch from a calm household pet to a fiery, passionate hunter. Having been bred for hunting for over a century, they are a superior, tried and tested hunting companion.</p>"
+                    "mp_description": "<p>A good way to describe the German Longhaired Pointer is that, in appearance, it\u00bfs Continental Europe\u00bfs version of a Setter: a pointing dog with full tail and a long coat with dense guard hairs and a moderate undercoat. One noteworthy difference is the GLP\u00bfs affection for swimming and, therefore, waterfowl hunting. Coat color reflects the mixture of markings similar to a German Shorthaired Pointer. &nbsp;German Longhaired Pointers are a gun dog and as such, they are expected to search, point, track and retrieve game. They can excel in all types of hunting situations: waterfowl hunting, searching for upland game birds, or retrieving furred game in the woods or prairies, typically rabbit and squirrel in North America. They have a unique ability in being able to switch from a calm household pet to a fiery, passionate hunter. Having been bred for hunting for over a century, they are a superior, tried and tested hunting companion.</p>"
                 }
             },
             "standards": {
@@ -488,12 +490,12 @@
                 "german-longhaired-pointer": {
                     "breed_name_url": "german-longhaired-pointer",
                     "breed_name": "German Longhaired Pointer",
-                    "breed_club_name": "German Longhaired Pointer Club of North America",
-                    "breed_club_url": "http://www.germanlonghairpointers.com/",
+                    "breed_club_name": "German Longhaired Pointer",
+                    "breed_club_url": null,
                     "breed_club_pdf_url": "",
                     "breed_rescue_url": null,
-                    "national_breed_club": "German Longhaired Pointer Club of North America",
-                    "national_breed_club_url": "http://www.germanlonghairpointers.com/",
+                    "national_breed_club": "German Longhaired Pointer",
+                    "national_breed_club_url": "",
                     "breed_referral_contact_name": "",
                     "breed_referral_contact_phone_number": "",
                     "breed_referral_contact_email": "",
@@ -583,8 +585,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24433%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -632,8 +634,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -684,8 +686,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -710,8 +712,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -736,8 +738,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -840,8 +842,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -851,7 +853,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1186,53 +1190,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<div class=\"page\" title=\"Page 2\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>The German Longhaired Pointer (Deutsch-Langhaar) is one of the oldest of the continental Pointers and combines the bloodlines of a bird-, hawk- and water dog as well as of Bracken (Scenthounds). He, therefore, has scope for great versatility. Many dogs of the Langhaar type can be seen in European oil paintings and copperplates featuring hunting, being used by falconers prior to the advent gun hunting. The first kennel associations were founded by breeders in the 1870s. Since 1879, pure breeding has been carried out and the main characteristics of the breed were established. In 1897, Baron von Schorlemer wrote the first standard for the German Longhaired and, thus, laid the foundation for today\u2019s pure breeding.</p>\n</div>\n</div>\n</div>\n",
-            "excerpt": "The German Longhaired Pointer (Deutsch-Langhaar) is one of the oldest of the continental Pointers and combines the bloodlines of a bird-, hawk- and water dog as well as of Bracken (Scenthounds). He, therefore, has scope for great versatility. Many dogs&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"German Longhaired Pointer\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-01-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-01-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-01-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-01-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-01-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"German Longhaired Pointer\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-03-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-03-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-03-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-03-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-03-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"498\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"German Longhaired Pointer\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-02-1-500x498.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-02-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-02-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-02-1-300x300.jpg 300w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"German Longhaired Pointer\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-04-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-04-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-04-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-04-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-History-04-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"German Longhaired Pointer laying down outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-laying-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-laying-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-laying-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-laying-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-laying-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/German-Longhaired-Pointer-laying-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1241,6 +1206,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "German Longhaired Pointer"
+        "breed_name_formatted": "German Longhaired Pointer",
+        "shopCta": false
     }
 }

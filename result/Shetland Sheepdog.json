@@ -18,8 +18,8 @@
                     "akc_org_nutrition": "The Shetland Sheepdog should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
                     "akc_org_grooming": "The Sheltie has a profuse double coat that sheds considerably. The outer coat consists of long, straight, harsh hair, while the undercoat is short, furry, and very dense. Owners must be prepared to brush the coat weekly, and more often during shedding season, to help in removing at least some of the loose hair before it drifts all over the house. Be sure to check for mats behind the ears, under the elbow on each front leg, and in the \"pants\" under the tail. Shaving the dog is not recommended, because the coat protects against sunburn and heat as well as cold. The Sheltie needs a bath only occasionally. The nails should be trimmed regularly.",
                     "akc_org_exercise": "Shelties are active and athletic, and while they need a moderate amount of exercise they are also very adaptable to their family's way of life. They do well as city dogs as long as owners provide sufficient exercise. They enjoy outings with their people that will exercise both their mind and body. Shelties enjoy and excel in many canine events, including obedience, agility, herding, and tracking, and they shine as therapy dogs.",
-                    "akc_org_training": "As with all breeds, early socialization and puppy training classes are recommended. Very intelligent, trainable, and willing to please, the Sheltie will reach his full potential as a companion when taught at least basic obedience'and they are superstars at canine sports such as agility. Shelties can be quite vocal and express their happiness with barking, so owners must be prepared to teach the dog to stop barking when desired. As is common with other herding breeds, Shelties like to chase moving things, including cars, so they should have a well-fenced yard and be walked on a leash.",
-                    "text_yumove_link": "",
+                    "akc_org_training": "As with all breeds, early socialization and puppy training classes are recommended. Very intelligent, trainable, and willing to please, the Sheltie will reach his full potential as a companion when taught at least basic obedience'\u00bfand they are superstars at canine sports such as agility. Shelties can be quite vocal and express their happiness with barking, so owners must be prepared to teach the dog to stop barking when desired. As is common with other herding breeds, Shelties like to chase moving things, including cars, so they should have a well-fenced yard and be walked on a leash.",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Collie, Border Collie, Icelandic Sheepdog, Miniature American Shepherd, Australian Shepherd",
                     "links": [],
+                    "popularity_2025": 29,
                     "popularity_2024": 29,
                     "popularity_2023": 26,
                     "popularity_2022": 27,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Shetland Sheepdog, Border Collie, Belgian Sheepdog, Dutch Shepherd, Bearded Collie",
                             "links": [],
+                            "popularity_2025": 39,
                             "popularity_2024": 39,
                             "popularity_2023": 40,
                             "popularity_2022": 39,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Australian Shepherd, Collie, Pyrenean Shepherd, Miniature American Shepherd, Icelandic Sheepdog",
                             "links": [],
+                            "popularity_2025": 26,
                             "popularity_2024": 30,
                             "popularity_2023": 31,
                             "popularity_2022": 30,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Finnish Lapphund, Norwegian Buhund, Eurasier, Keeshond, Swedish Lapphund",
                             "links": [],
+                            "popularity_2025": 138,
                             "popularity_2024": 143,
                             "popularity_2023": 146,
                             "popularity_2022": 132,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Australian Shepherd, Australian Cattle Dog, Pumi, Shetland Sheepdog, Mudi",
                             "links": [],
+                            "popularity_2025": 28,
                             "popularity_2024": 24,
                             "popularity_2023": 29,
                             "popularity_2022": 31,
@@ -202,7 +207,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -450,12 +455,315 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "shetland-sheepdog": {
+                    "breed_name_url": "shetland-sheepdog",
+                    "breed_name": "Shetland Sheepdog",
+                    "akc_org_blurb": "The Shetland Sheepdog, also known as the Sheltie, is an extremely intelligent, quick, and obedient herder from Scotland's remote and rugged Shetland Islands. Shelties bear a strong family resemblance to their bigger cousin, the Collie.",
+                    "akc_org_about": "The Shetland Sheepdog is a small, active, and agile herding dog standing between 13 and 16 inches at the shoulder. The long coat is harsh and straight, with a dense undercoat, and comes in black, blue merle, and sable, with white markings. The coat, along with a long, wedge-shaped head; small, three-quarter erect ears; and deep-chested, level-backed torso, give Shelties the look of a rough-coated Collie in miniature.\n\n\n\n Bright and eager Shelties are easy trainers and world-class competitors in obedience, agility, and herding trials. They are sensitive and affectionate family dogs, highly in tune with the mood of the household. They like to bark and tend to be reserved toward strangers'\u00bftwo qualifications of an excellent watchdog.",
+                    "mp_description": "Should you need someone to herd the sheep (or the kids) or just be a great family playmate, the Shetland Sheepdog is the dog for you. This intelligent, affectionate breed excels at dog sports like agility, obedience and herding trials. They're playful and loving with their family and can be a bit reserved with strangers. They'll let you know someone's at the door by barking, and barking some more. give your shetland sheepdog puppy obedience training and lots of exercise, both physical and mental, keeping in mind that he loves the chase. you'll be rewarded with a smart, playful and loving companion."
+                }
+            },
+            "standards": {
+                "shetland-sheepdog": {
+                    "breed_name_url": "shetland-sheepdog",
+                    "breed_name": "Shetland Sheepdog",
+                    "title_1": "General Appearance",
+                    "description_1": "The Shetland Sheepdog is a small, alert, rough-coated, longhaired working dog. He must be sound, agile and sturdy. The outline should be so symmetrical that no part appears out of proportion to the whole. Dogs should appear masculine; bitches feminine.",
+                    "title_2": "Head",
+                    "description_2": "The head should be refined and its shape, when viewed from top or side, should be a long, blunt wedge tapering slightly from ears to nose. Expression - Contours and chiseling of the head, the shape, set and use of ears, the placement, shape and color of the eyes combine to produce expression. Normally the expression should be alert, gentle, intelligent and questioning. Toward strangers the eyes should show watchfulness and reserve, but no fear.",
+                    "title_3": "Body",
+                    "description_3": "Neck should be muscular, arched, and of sufficient length to carry the head proudly. Faults - Too short and thick. Back should be level and strongly muscled. Chest should be deep, the brisket reaching to point of elbow. The ribs should be well sprung, but flattened at their lower half to allow free play of the foreleg and shoulder. Abdomen moderately tucked up. Faults - Back too long, too short, swayed or roached. Barrel ribs. Slab-side. Chest narrow and/or too shallow. There should be a slight arch at the loins, and the croup should slope gradually to the rear. The hipbone (pelvis) should be set at a 30-degree angle to the spine.",
+                    "title_4": "Forequarters",
+                    "description_4": "From the withers, the shoulder blades should slope at a 45-degree angle forward and downward to the shoulder joints. At the withers they are separated only by the vertebra, but they must slope outward sufficiently to accommodate the desired spring of rib. The upper arm should join the shoulder blade at as nearly as possible a right angle. Elbow joint should be equidistant from the ground and from the withers. Forelegs straight viewed from all angles, muscular and clean, and of strong bone. Pasterns very strong, sinewy and flexible. Dewclaws may be removed.",
+                    "title_5": "Coat",
+                    "description_5": "The coat should be double, the outer coat consisting of long, straight, harsh hair; the undercoat short, furry, and so dense as to give the entire coat its \"standoff\" quality. The hair on face, tips of ears and feet should be smooth. Mane and frill should be abundant, and particularly impressive in males. The forelegs well feathered, the hind legs heavily so, but smooth below the hock joint. Hair on tail profuse.",
+                    "title_6": "Hindquarters",
+                    "description_6": "The thigh should be broad and muscular. The thighbone should be set into the pelvis at a right angle corresponding to the angle of the shoulder blade and upper arm. Stifle bones join the thighbone and should be distinctly angled at the stifle joint. The overall length of the stifle should at least equal the length of the thighbone, and preferably should slightly exceed it. Hock joint should be clean-cut, angular, sinewy, with good bone and strong ligamentation. The hock (metatarsus) should be short and straight viewed from all angles.",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "13",
+                    "height_max": "16",
+                    "weight_min": "15",
+                    "weight_max": "25",
+                    "size": "Small",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/ShetlandSheepdog.pdf",
+                    "height_min_f": "13",
+                    "height_max_f": "16",
+                    "height_min_m": "13",
+                    "height_max_m": "16",
+                    "height_display": "13-16 inches",
+                    "weight_min_f": "15",
+                    "weight_max_f": "25",
+                    "weight_min_m": "15",
+                    "weight_max_m": "25",
+                    "weight_display": "15-25 pounds"
+                }
+            },
+            "colors": {
+                "shetland-sheepdog": {
+                    "colors": [
+                        {
+                            "color_index": 1768,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "165",
+                            "color_long": "Sable & White",
+                            "color_short": "SBL & WH"
+                        },
+                        {
+                            "color_index": 1769,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "034",
+                            "color_long": "Black White & Tan",
+                            "color_short": "BLK WH & TN"
+                        },
+                        {
+                            "color_index": 1770,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "052",
+                            "color_long": "Blue Merle White & Tan",
+                            "color_short": "BL MRL WH & TN"
+                        },
+                        {
+                            "color_index": 1771,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "051",
+                            "color_long": "Blue Merle & White",
+                            "color_short": "BL MRL & WH"
+                        },
+                        {
+                            "color_index": 1772,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "019",
+                            "color_long": "Black & White",
+                            "color_short": "BLK & WH"
+                        },
+                        {
+                            "color_index": 1773,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "277",
+                            "color_long": "Sable Merle & White",
+                            "color_short": "SBL MRL & WH"
+                        },
+                        {
+                            "color_index": 1774,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "219",
+                            "color_long": "White Black & Tan",
+                            "color_short": "WH BLK & TN"
+                        },
+                        {
+                            "color_index": 1775,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "202",
+                            "color_long": "White & Black",
+                            "color_short": "WH & BLK"
+                        },
+                        {
+                            "color_index": 1776,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "215",
+                            "color_long": "White & Sable",
+                            "color_short": "WH & SBL"
+                        },
+                        {
+                            "color_index": 1777,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "199",
+                            "color_long": "White",
+                            "color_short": "WH"
+                        },
+                        {
+                            "color_index": 1778,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "265",
+                            "color_long": "White Blue Merle & Tan",
+                            "color_short": "WH BL MRL & TN"
+                        },
+                        {
+                            "color_index": 1779,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "266",
+                            "color_long": "White Blue Merle",
+                            "color_short": "WH BL MRL"
+                        },
+                        {
+                            "color_index": 1780,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "296",
+                            "color_long": "White & Sable Merle",
+                            "color_short": "WH & SBL MRL"
+                        },
+                        {
+                            "color_index": 1781,
+                            "breed_name_url": "shetland-sheepdog",
+                            "breed_name": "Shetland Sheepdog",
+                            "akc_code": "825",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "018",
+                            "color_long": "Black & Tan",
+                            "color_short": "BLK & TN"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "shetland-sheepdog": {
+                    "breed_name_url": "shetland-sheepdog",
+                    "breed_name": "Shetland Sheepdog",
+                    "breed_club_name": "American Shetland Sheepdog Association",
+                    "breed_club_url": "www.assa.org",
+                    "breed_club_pdf_url": "http://nationalsheltierescue.org/Index.php",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "American Shetland Sheepdog Association",
+                    "national_breed_club_url": "www.assa.org",
+                    "breed_referral_contact_name": "Bernadette Biasi",
+                    "breed_referral_contact_phone_number": "(610) 825-1362",
+                    "breed_referral_contact_email": "bernbrite@hotmail.com",
+                    "breed_referral_contact_address": "4106 BARBERRY DR\nLAFAYETTE HILL, PA 19444-1202",
+                    "breed_referral_directory_title": " See Parent Club website - Breeder Network",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1633,
+                            "breed_id": "223",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:24",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 219,
+                            "breed_id": "223",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:12",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Founded in 1929, the American Shetland Sheepdog Association is the AKC Parent Club for the Sheltie."
+                        },
+                        {
+                            "id": 1156,
+                            "breed_id": "223",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1158,
+                            "breed_id": "223",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1155,
+                            "breed_id": "223",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1157,
+                            "breed_id": "223",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "shetland-sheepdog": {
+                    "breed_name_url": "shetland-sheepdog",
+                    "breed_name": "Shetland Sheepdog",
+                    "akc_org_history": "Shetland Sheepdogs were originally bred on the rocky Shetland Islands, the United Kingdom's northernmost point. They were employed by farmers to herd sheep, ponies, and poultry. ('Toonie dog'\u009d was an old slang name for Shelties, 'toon'\u009d being a Shetland word for farm.)\n \n \n \n There's a reason why the Sheltie was bred smaller than his close cousin, the rough-coat Collie. Thanks to their compact size, the Sheltie eats less than the Collie and other large herding dogs. This is an important consideration in the harsh, cold climate of the breed's homeland, where food can be scarce. This also explains the diminutive size of Shetland ponies.\n \n \n \n Exactly when Collies were imported to the island from the Scottish mainland and bred down to Sheltie size is a detail lost to history, as the islands' breeders left behind no written records. And, because the islands were so inaccessible, Shelties lived in virtual isolation from other breeds and were nearly unknown in the rest of Britain until the early 20th century.\n \n \n \n The Sheltie was first recognized by the Kennel Club (England), as the Shetland Collie, in 1909. Under pressure from Collie fanciers, the breed name was changed soon after to Shetland Sheepdog. The AKC registered its first dog of this remarkably bright and obedient breed in 1911.",
+                    "mp_history_job": "Shelties were bred to help farmers herd sheep, ponies, and chickens on farms in the Shetland Islands. Because of the harsh weather, the small size of these animals was preferable as they required less food and had a better chance of survival (this is the same reason that Shetland ponies are also small). Shelties are related to the larger Collie, with a strong family resemblance and similar job descriptions. But the two have been classified as distinctly different breeds for many years.",
+                    "did_you_know": "The Sheltie was officially recognized by the English Kennel Club in 1909 but did not receive separate classification as the Sheltie (apart from Collie) until 1914. | The Sheltie is one of the most successful obedience breeds. | The first Sheltie registered by the AKC (1911) was \"Lord Scott\", who was imported from Shetland by John G. Sherman, Jr. of New York. | The American Shetland Sheepdog Association, parent club of the breed, was organized at the Westminster Kennel Club in 1929, and held its first specialty show in 1933."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25634%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -503,8 +811,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -555,8 +863,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -581,8 +889,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -607,8 +915,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -711,8 +1019,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -722,7 +1030,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1075,53 +1385,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Founded in 1929, the American Shetland Sheepdog Association is the AKC Parent Club for the Sheltie."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Shetland Sheepdogs were originally bred on the rocky Shetland Islands, the United Kingdom\u2019s northernmost point. They were employed by farmers to herd sheep, ponies, and poultry. (\u201cToonie dog\u201d was an old slang name for Shelties, \u201ctoon\u201d being a Shetland word for farm.)</p>\n<p>There\u2019s a reason why the Sheltie was bred smaller than his close cousin, the rough-coat <a href=\"https://www.akc.org/dog-breeds/collie/\" target=\"_blank\" rel=\"noopener\">Collie</a>. Thanks to their compact size, the Sheltie eats less than the Collie and other large <a href=\"/dog-breeds/groups/herding/\">herding dogs</a>. This is an important consideration in the harsh, cold climate of the breed\u2019s homeland, where food can be scarce. This also explains the diminutive size of Shetland ponies.</p>\n<p>Exactly when Collies were imported to the island from the Scottish mainland and bred down to Sheltie size is a detail lost to history, as the islands\u2019 breeders left behind no written records. And, because the islands were so inaccessible, Shelties lived in virtual isolation from other breeds and were nearly unknown in the rest of Britain until the early 20th century.</p>\n<p>The Sheltie was first recognized by the Kennel Club (England), as the Shetland Collie, in 1909. Under pressure from Collie fanciers, the breed name was changed soon after to Shetland Sheepdog. The AKC registered its first dog of this remarkably bright and obedient breed in 1911.</p>\n",
-            "excerpt": "Shetland Sheepdogs were originally bred on the rocky Shetland Islands, the United Kingdom\u2019s northernmost point. They were employed by farmers to herd sheep, ponies, and poultry. (\u201cToonie dog\u201d was an old slang name for Shelties, \u201ctoon\u201d being a Shetland word&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a young woman with Shetland Sheepdog puppies.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-09-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Shetland Sheepdog.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Shetland Sheepdog standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-07-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Vintage photograph of a Shetland Sheepdog on the lap of a boy.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Shetland-Sheepdog-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Shetland Sheepdog standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/ShetlandSheepdog.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/ShetlandSheepdog.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/ShetlandSheepdog-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/ShetlandSheepdog-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/ShetlandSheepdog-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/ShetlandSheepdog-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1130,6 +1401,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Shetland Sheepdog"
+        "breed_name_formatted": "Shetland Sheepdog",
+        "shopCta": false
     }
 }

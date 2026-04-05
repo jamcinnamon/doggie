@@ -19,7 +19,7 @@
                     "akc_org_grooming": "A Norfolk Terrier should have a double coat consisting of a hard outer coat and a soft undercoat that insulates the body from heat and cold. Hand-stripping removes old outer hairs and excess undercoat so that new hair can grow in. Wire coats that are cared for properly by hand-stripping have a beautiful shine and rich color. Learning to hand-strip, or finding a groomer who will hand-strip, is an important consideration in choosing this breed.",
                     "akc_org_exercise": "Long walks, socializing, and games of fetch with his owner will expend some of the Norfolk's boundless energy. With his active nature and extremely high prey drive, the Norfolk should be on leash while on outings, and his yard should be fenced.",
                     "akc_org_training": "Created to hunt in packs, Norfolks are geared to be more gregarious than the typical independent terrier. They are very smart and bond closely with their families, but they may challenge their owner's limits, so obedience training is a must. They have a very strong prey drive and pose a danger to small pets in the home, such as ferrets and hamsters. For this reason they should not be allowed off leash in areas that are not securely fenced. Early socialization and puppy training classes are recommended to ensure that the dog grows into a well-adjusted, well-mannered companion. A Norfolk travels well: He's portable, adaptable, and up for anything.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-16 years",
                     "related_breeds": "Norwich Terrier, Glen of Imaal Terrier, West Highland White Terrier, Cairn Terrier, Sealyham Terrier",
                     "links": [],
+                    "popularity_2025": 126,
                     "popularity_2024": 130,
                     "popularity_2023": 134,
                     "popularity_2022": 138,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Border Terrier, Norfolk Terrier, Australian Terrier, West Highland White Terrier, Cairn Terrier",
                             "links": [],
+                            "popularity_2025": 109,
                             "popularity_2024": 104,
                             "popularity_2023": 105,
                             "popularity_2022": 109,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-15 years",
                             "related_breeds": "Skye Terrier, Dandie Dinmont Terrier, Norfolk Terrier, Sealyham Terrier, Norwich Terrier",
                             "links": [],
+                            "popularity_2025": 165,
                             "popularity_2024": 176,
                             "popularity_2023": 170,
                             "popularity_2022": 169,
@@ -134,6 +137,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Cairn Terrier, Norfolk Terrier, Norwich Terrier, Scottish Terrier, Australian Terrier",
                             "links": [],
+                            "popularity_2025": 45,
                             "popularity_2024": 41,
                             "popularity_2023": 43,
                             "popularity_2022": 45,
@@ -161,6 +165,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Skye Terrier, West Highland White Terrier, Norwich Terrier, Border Terrier, Scottish Terrier",
                             "links": [],
+                            "popularity_2025": 68,
                             "popularity_2024": 71,
                             "popularity_2023": 68,
                             "popularity_2022": 70,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Glen of Imaal Terrier, Norfolk Terrier, Norwich Terrier, Scottish Terrier, Dandie Dinmont Terrier",
                             "links": [],
+                            "popularity_2025": 163,
                             "popularity_2024": 168,
                             "popularity_2023": 169,
                             "popularity_2022": 164,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,7 +463,7 @@
                 "norfolk-terrier": {
                     "breed_name_url": "norfolk-terrier",
                     "breed_name": "Norfolk Terrier",
-                    "akc_org_blurb": "Norfolk Terriers are little, cute, and loyal, and they will gladly curl up in your lap, but don't dare call them lapdogs. Norfolks, despite their toyish qualities, are genuine terriers'feisty, confident, sturdy, and game for adventure.",
+                    "akc_org_blurb": "Norfolk Terriers are little, cute, and loyal, and they will gladly curl up in your lap, but don't dare call them lapdogs. Norfolks, despite their toyish qualities, are genuine terriers'\u00bffeisty, confident, sturdy, and game for adventure.",
                     "akc_org_about": "Norfolk Terriers are among the smallest working terriers, standing no higher than 10 inches at the shoulder. The coat is hard, wiry, and straight. They share many traits with their close cousins, Norwich Terriers. To tell them apart, look at the ears: The Norwich has erect, pointed ears; Norfolk ears are neatly folded over.\n\n\n\n Bred to work in packs, Norfolks are more gregarious than a typical terrier, but they have plenty of the old terrier pep. Few Norfolks these days earn their living hunting rodents, but a good one will fearlessly do so when given a chance. Norfolks bond closely, sometimes jealously, with their owners and make nice watchdogs. They have a reputation as a good traveler: portable, adaptable, and up for anything.",
                     "mp_description": "The Norfolk Terrier is as affectionate and fun-loving at home as he is fearless and determined in the field. This energetic breed is highly adaptable, happy in the city or the country or as a traveling companion, as long as they get lots of daily exercise. Your Norfolk Terrier puppy is energetic and sociable, charming you with his cute ears and expressive face. He gets along with other animals, except very small animals, which he may see as prey. As a family member, he's charming, loyal and up for anything, as long as he can do it with you."
                 }
@@ -504,7 +510,7 @@
                 "norfolk-terrier": {
                     "markings": [
                         {
-                            "marking_index": 92,
+                            "marking_index": 93,
                             "breed_name_url": "norfolk-terrier",
                             "breed_name": "Norfolk Terrier",
                             "akc_code": "216",
@@ -520,7 +526,7 @@
                 "norfolk-terrier": {
                     "colors": [
                         {
-                            "color_index": 323,
+                            "color_index": 329,
                             "breed_name_url": "norfolk-terrier",
                             "breed_name": "Norfolk Terrier",
                             "akc_code": "216",
@@ -531,7 +537,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 324,
+                            "color_index": 330,
                             "breed_name_url": "norfolk-terrier",
                             "breed_name": "Norfolk Terrier",
                             "akc_code": "216",
@@ -542,7 +548,7 @@
                             "color_short": "GRZL"
                         },
                         {
-                            "color_index": 325,
+                            "color_index": 331,
                             "breed_name_url": "norfolk-terrier",
                             "breed_name": "Norfolk Terrier",
                             "akc_code": "216",
@@ -553,7 +559,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 326,
+                            "color_index": 332,
                             "breed_name_url": "norfolk-terrier",
                             "breed_name": "Norfolk Terrier",
                             "akc_code": "216",
@@ -564,7 +570,7 @@
                             "color_short": "RD WHTN"
                         },
                         {
-                            "color_index": 327,
+                            "color_index": 333,
                             "breed_name_url": "norfolk-terrier",
                             "breed_name": "Norfolk Terrier",
                             "akc_code": "216",
@@ -575,7 +581,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 328,
+                            "color_index": 334,
                             "breed_name_url": "norfolk-terrier",
                             "breed_name": "Norfolk Terrier",
                             "akc_code": "216",
@@ -687,8 +693,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25096%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -736,8 +742,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -788,8 +794,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -814,8 +820,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -840,8 +846,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -944,8 +950,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -955,7 +961,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1314,32 +1322,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Frank \u201cRoughrider\u201d Jones, an English dog breeder and horseman of the early 20th century, developed little red terriers as ratters and fox bolters. In the beginning, the Norwich (ears up) and Norfolk (ears down) were considered one breed. In England and North America both dogs were first classified as Norwich Terriers, sometimes called Jones Terriers.</p>\n<p>Over time, the two types diverged. In 1964, after much debate among fanciers, the Kennel Club (England) recognized the Norfolk as a distinct breed. But, as a British authority of the time explained, \u201cActually, there is nothing new about the Norfolk Terrier, but simply the name under which it is registered. The Eastern counties have always produced these principally wheaten, red, and otherwise black-and-tan or grizzle good-ribbed short-legged terriers. \u2026 They go to ground readily and are famous ratters.\u201d The Canadian Kennel Club officially accepted the Norfolk and Norwich as separate breeds in 1977, as did the AKC two years later.</p>\n<p>The names of both breeds refer to their place of origin, the East Anglia town of Norwich in the county of Norfolk that lies just north of London. Among the older terrier breeds thought to factor into the fearless and fun-loving Norfolk\u2019s development include <a href=\"https://www.akc.org/dog-breeds/border-terrier/\">the Border</a>, <a href=\"https://www.akc.org/dog-breeds/cairn-terrier/\">Cairn</a>, and <a href=\"https://www.akc.org/dog-breeds/glen-of-imaal-terrier/\">Glen of Imaal</a> terriers.</p>\n",
-            "excerpt": "Frank \u201cRoughrider\u201d Jones, an English dog breeder and horseman of the early 20th century, developed little red terriers as ratters and fox bolters. In the beginning, the Norwich (ears up) and Norfolk (ears down) were considered one breed. In England&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1348,6 +1338,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Norfolk Terrier"
+        "breed_name_formatted": "Norfolk Terrier",
+        "shopCta": false
     }
 }

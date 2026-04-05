@@ -12,14 +12,14 @@
                 "large-munsterlander": {
                     "breed_name_url": "large-munsterlander",
                     "breed_name": "Large Munsterlander",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Large Munsterlanders are a robust breed. Working with a responsible breeder, those wishing to own a Large Munsterlander can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_health": "<p>Large Munsterlanders are a robust breed. Working with a responsible breeder, those wishing to own a Large Munsterlander can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_nutrition": "<p>Large Munsterlanders have the same kind of nutritional needs as all other sporting breed. &nbsp;Large Munsterlanders are a medium-large breed and may have a lifespan ranging from 12 to 14 years. &nbsp;&nbsp;&nbsp;&nbsp;What you feed your dog is an individual choice, but working with your veterinarian and/or breeder will be the best way to determine frequency of meals as a puppy and the best adult diet to increase his longevity. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Occasional brushings will maintain the quality of the coat with the occasional bath to keep them clean and looking their best. Large Munsterlanders are seasonal shedders and as such it is important to maintain their coats more frequently in the late spring and early fall. Their nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting, and cracking. Their ears should be checked regularly to avoid a buildup of wax and debris, which can result in infection. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>Large Munsterlanders make wonderful family companions, however they do require frequent exercise and stimulation. The breed was born to hunt and that is the task they are happiest at. This is an all-purpose, versatile hunting breed that was developed to hunt, point, retrieve, and track game. &nbsp;&nbsp;&nbsp;&nbsp;The breed's hunting heritage means they have a high activity level and need appropriate outlets for their energy, including daily exercise. If you don't hunt with your Large Munsterlander, be sure to give them other ways to keep active, such as going for a run or playing in a fenced area. &nbsp;If proper stimulation and exercise are not provided, they will wander and self-hunt when left to their own devices.</p>",
                     "akc_org_training": "<p>Large Munsteranders are eager to please, intelligent and very trainable. They possess a high energy and, therefore, need and deserve lots of attention and exercise.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -107,7 +107,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -424,7 +424,7 @@
                 "large-munsterlander": {
                     "colors": [
                         {
-                            "color_index": 208,
+                            "color_index": 209,
                             "breed_name_url": "large-munsterlander",
                             "breed_name": "Large Munsterlander",
                             "akc_code": "153",
@@ -435,7 +435,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 209,
+                            "color_index": 210,
                             "breed_name_url": "large-munsterlander",
                             "breed_name": "Large Munsterlander",
                             "akc_code": "153",
@@ -486,8 +486,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B175442%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -535,8 +535,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -587,8 +587,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -613,8 +613,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -639,8 +639,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -743,8 +743,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -754,7 +754,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1033,43 +1035,43 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114901/Large-Munsterlander-standing-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2023/08/Large-Munsterlander-standing-outdoors.jpg",
                     "alt": "Large Munsterlander standing outdoors.",
                     "caption": "",
                     "credit": "\u00a9Deanna Norwood Photography"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114846/Large-Munsterlander-standing-in-profile-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2023/08/Large-Munsterlander-standing-in-profile-outdoors.jpg",
                     "alt": "Large Munsterlander standing in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9Deanna Norwood Photography"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114644/Large-Munsterlander-sitting-in-a-mountainous-landscape.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2023/08/Large-Munsterlander-sitting-in-a-mountainous-landscape.jpg",
                     "alt": "Large Munsterlander sitting in a mountainous landscape.",
                     "caption": "",
                     "credit": "DieterMeyrl/Getty Images Plus via Getty Images"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114808/Large-Munsterlander-running-and-playing-outdoors-in-a-pond.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2023/08/Large-Munsterlander-running-and-playing-outdoors-in-a-pond.jpg",
                     "alt": "Large Munsterlander running and playing outdoors in a pond.",
                     "caption": "",
                     "credit": "lenkadan - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114523/Large-Munsterlander-walking-in-profile-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2023/08/Large-Munsterlander-walking-in-profile-outdoors.jpg",
                     "alt": "Large Munsterlander walking in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9Deanna Norwood Photography"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114539/Large-Munsterlander-head-portrait-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2023/08/Large-Munsterlander-head-portrait-outdoors.jpg",
                     "alt": "Large Munsterlander head portrait outdoors.",
                     "caption": "",
                     "credit": "\u00a9Deanna Norwood Photography"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114627/Large-Munsterlander-running-fetching-a-toy-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2023/08/Large-Munsterlander-running-fetching-a-toy-outdoors.jpg",
                     "alt": "Large Munsterlander running fetching a toy outdoors.",
                     "caption": "",
                     "credit": "\u00a9Deanna Norwood Photography"
@@ -1085,7 +1087,7 @@
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114555/Large-Munsterlander-laying-down-on-a-white-background.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2023/08/Large-Munsterlander-laying-down-on-a-white-background.jpg",
                 "alt": "Large Munsterlander puppy laying down on a white background."
             },
             "title": "Find Puppies",
@@ -1101,37 +1103,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "",
-            "excerpt": "",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Large Munsterlander standing in profile outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114824/Large-Munsterlander-standing-in-profile-outdoors-copy-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114824/Large-Munsterlander-standing-in-profile-outdoors-copy-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114824/Large-Munsterlander-standing-in-profile-outdoors-copy-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114824/Large-Munsterlander-standing-in-profile-outdoors-copy-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/08/13114824/Large-Munsterlander-standing-in-profile-outdoors-copy-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Deanna Norwood Photography"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1140,6 +1119,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Large Munsterlander"
+        "breed_name_formatted": "Large Munsterlander",
+        "shopCta": false
     }
 }

@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The Treeing Walker is a very low-maintenance breed. His short, smooth coat repels dirt and mud, and he will require only the occasional bath to maintain his handsome appearance. Wiping him down with a damp towel or a hound glove will keep his coat shining. His nails should be trimmed every couple of weeks, as long nails can cause the dog discomfort and structural problems. A hound's ears should be cleaned regularly to keep them free of excess wax or debris and to check for any signs of ear infection. The Treeing Walker will look forward to grooming sessions as bonding experiences with the human he loves.</p>",
                     "akc_org_exercise": "<p>Like most coonhounds, the Treeing Walker is a high-energy breed who delights in stretching his legs in a good, long run. He is an excellent candidate for someone who wants a running or hiking companion. While most coonhounds can quite happily become couch potatoes, most will still appreciate long daily walks at a minimum. Romps in the backyard, chasing a ball, or playing with human or canine friends will help to keep him mentally and physically healthy. The Treeing Walker has a very high prey drive and should be on a leash for walks and hikes, as he may be unable to resist the instinct to pursue an interesting scent.</p>",
                     "akc_org_training": "<p>The Treeing Walker Coonhound is very intelligent and eager to learn. These hounds love to please their people, but they also have a stubborn, independent streak. This can make them seem difficult to a trainer who doesn't understand the coonhound brain. Keeping training lessons fun and entertaining and praising good behavior and jobs well done with treats as well as effusive praise will result in a hound who is a joy to live with.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Thyroid Evaluation",
@@ -40,13 +40,14 @@
                     "matches_oracle": "Treeing Walker Coonhound",
                     "akc_code": "426",
                     "breed_name_plural": "Treeing Walker Coonhounds",
-                    "breed_nicknames": "The People\u00bfs Choice",
+                    "breed_nicknames": "The People's Choice",
                     "origin": "United States",
                     "breed_group": "Hound Group",
                     "year_recognized": "2012",
                     "life_expectancy": "12-13 years",
                     "related_breeds": "Bluetick Coonhound, Treeing Tennessee Brindle, Plott Hound, Redbone Coonhound, Mountain Cur",
                     "links": [],
+                    "popularity_2025": 143,
                     "popularity_2024": 152,
                     "popularity_2023": 155,
                     "popularity_2022": 159,
@@ -80,6 +81,7 @@
                             "life_expectancy": "11-12 years",
                             "related_breeds": "Black and Tan Coonhound, American English Coonhound, Plott Hound, Redbone Coonhound, Treeing Walker Coonhound",
                             "links": [],
+                            "popularity_2025": 132,
                             "popularity_2024": 137,
                             "popularity_2023": 139,
                             "popularity_2022": 133,
@@ -124,6 +126,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Hanoverian Scenthound, Bavarian Mountain Scent Hound, Mountain Cur, Transylvanian Hound",
                             "links": [],
+                            "popularity_2025": 171,
                             "popularity_2024": 173,
                             "popularity_2023": 181,
                             "popularity_2022": 173,
@@ -151,6 +154,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "American English Coonhound, Bluetick Coonhound, Plott Hound, Black and Tan Coonhound, Treeing Walker Coonhound",
                             "links": [],
+                            "popularity_2025": 146,
                             "popularity_2024": 144,
                             "popularity_2023": 140,
                             "popularity_2022": 158,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -436,8 +440,8 @@
                 "treeing-walker-coonhound": {
                     "breed_name_url": "treeing-walker-coonhound",
                     "breed_name": "Treeing Walker Coonhound",
-                    "akc_org_blurb": "A smart, brave, and sensible hunter, the Treeing Walker Coonhound is a genuine American favorite, nicknamed \"The People's Choice.\" Don't let the name fool you' Walkers are runners and are capable of covering a lot of ground in a hurry.",
-                    "akc_org_about": "Few things can quicken a coon hunter's pulse like the sight of this swift tricolored hound in full stride'the long, muscular legs, the powerful and propulsive hindquarters, and the streamlined frame all working to cover maximum ground with minimum effort. Later, basking in the warmth of a campfire after an honest night's work, this sweet-faced hound will look up and stir your soul with his gentle, pleading expression. Mercy, what a pretty picture! No wonder Treeing Walkers are called the People's Choice.",
+                    "akc_org_blurb": "A smart, brave, and sensible hunter, the Treeing Walker Coonhound is a genuine American favorite, nicknamed \"The People's Choice.\" Don't let the name fool you'\u00bf Walkers are runners and are capable of covering a lot of ground in a hurry.",
+                    "akc_org_about": "Few things can quicken a coon hunter's pulse like the sight of this swift tricolored hound in full stride'\u00bfthe long, muscular legs, the powerful and propulsive hindquarters, and the streamlined frame all working to cover maximum ground with minimum effort. Later, basking in the warmth of a campfire after an honest night's work, this sweet-faced hound will look up and stir your soul with his gentle, pleading expression. Mercy, what a pretty picture! No wonder Treeing Walkers are called the People's Choice.",
                     "mp_description": "The Treeing Walker Coonhound has propulsive speed, endurance and an indomitable prey drive. Hunters prize the breed not only for his hunting abilities but for his lovable, soulful companionship. He's openhearted and gets along with everyone, including kids and family pets. Your Treeing Walker Coonhound puppy is smart and eager to learn and needs lots of exercise, both physical and mental. Given his strong prey drive, he should always be walked on a leash. And when work is done, you couldn't ask for a gentler, more loving canine friend."
                 }
             },
@@ -483,7 +487,7 @@
                 "treeing-walker-coonhound": {
                     "markings": [
                         {
-                            "marking_index": 282,
+                            "marking_index": 283,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -493,7 +497,7 @@
                             "markings_short": "BLNK-BCK"
                         },
                         {
-                            "marking_index": 283,
+                            "marking_index": 284,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -503,7 +507,7 @@
                             "markings_short": "BLK SPTS"
                         },
                         {
-                            "marking_index": 284,
+                            "marking_index": 285,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -513,7 +517,7 @@
                             "markings_short": "BLK SPTS TN TRM"
                         },
                         {
-                            "marking_index": 285,
+                            "marking_index": 286,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -523,7 +527,7 @@
                             "markings_short": "SDL-BCK"
                         },
                         {
-                            "marking_index": 286,
+                            "marking_index": 287,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -533,7 +537,7 @@
                             "markings_short": "TN SPTS"
                         },
                         {
-                            "marking_index": 287,
+                            "marking_index": 288,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -549,7 +553,7 @@
                 "treeing-walker-coonhound": {
                     "colors": [
                         {
-                            "color_index": 978,
+                            "color_index": 989,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -560,7 +564,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 979,
+                            "color_index": 990,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -571,7 +575,7 @@
                             "color_short": "TRI"
                         },
                         {
-                            "color_index": 980,
+                            "color_index": 991,
                             "breed_name_url": "treeing-walker-coonhound",
                             "breed_name": "Treeing Walker Coonhound",
                             "akc_code": "426",
@@ -683,8 +687,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25930%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -732,8 +736,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -784,8 +788,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -810,8 +814,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -836,8 +840,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -940,8 +944,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -951,7 +955,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1282,7 +1288,7 @@
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/19125137/Treeing-Walker-Coonhound-puppy-sitting-in-the-yard.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-puppy-sitting-in-the-yard.jpg",
                 "alt": "Treeing Walker Coonhound puppy sitting in the yard."
             },
             "title": "Find Puppies",
@@ -1298,53 +1304,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country.\r\nThe National Treeing Walker Coonhound Association is the official AKC Parent Club representing the Treeing Walker Coonhound."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Let\u2019s unpack the name a word at a time. \u201cTreeing\u201d refers to a hound trailing the scent of his quarry until the quarry scurries up a tree for safety, with the hound camping out below and barking, vigorously and distinctively, for as long as it takes for the gun-toting hunter to arrive. \u201cWalker\u201d is Thomas Walker, of Virginia, who in the mid-1700s was a pivotal figure of the breed\u2019s early development. \u201cCoonhound\u201d is a dog developed to \u201ctree\u201d raccoons and, sometimes, bigger game.</p>\n<p>The Treeing Walker Coonhound was developed from the Walker Foxhound, which evolved from the Virginia Hounds that descended from the earliest <a href=\"https://www.akc.org/dog-breeds/english-foxhound/\">English Foxhounds</a> that were brought to America.\u00a0Originally classified as an English Coonhound, the Treeing Walker&#8217;s breeders broke away from the English version in 1945 and bred to retain the qualities they desired.\u00a0It is a fast, hot-nosed, sensible hunter, with a clear, ringing bugle voice or a steady, clear chop with changeover at the tree.\u00a0It locates its quarry quickly and has superb endurance and treeing ability.\u00a0Known to range widely, it may leave the original track if it picks up a stronger scent. Extremely competitive because of its speed, the Treeing Walker&#8217;s reputation grew as night-hunts achieved popularity.</p>\n<p>Today the Treeing Walker retains the same color and similar conformation to the Walker Foxhound and is occasionally described as a trailing hound with treeing instinct.</p>\n",
-            "excerpt": "Let\u2019s unpack the name a word at a time. \u201cTreeing\u201d refers to a hound trailing the scent of his quarry until the quarry scurries up a tree for safety, with the hound camping out below and barking, vigorously and distinctively,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Treeing Walker Coonhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Treeing Walker Coonhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Treeing Walker Coonhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Treeing Walker Coonhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Treeing Walker Coonhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-05.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-05.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-05-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-05-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Treeing-Walker-Coonhound-History-05-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1353,6 +1320,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Treeing Walker Coonhound"
+        "breed_name_formatted": "Treeing Walker Coonhound",
+        "shopCta": false
     }
 }

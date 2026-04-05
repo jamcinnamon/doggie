@@ -12,14 +12,14 @@
                 "mountain-cur": {
                     "breed_name_url": "mountain-cur",
                     "breed_name": "Mountain Cur",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>null</p>",
                     "akc_org_health": "<p>The Mountain Cur is a generally healthy dog. The proper amount of exercise will keep them in top shape. Working with a responsible breeder, prospective owners can gain the education they need to learn about specific health concerns within the breed.</p>",
                     "akc_org_nutrition": "<p>The Mountain Cur should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
                     "akc_org_grooming": "<p>The short hair of the Mountain Cur is easy to care for. Occasionally brush him to remove the dead and loose hair; a rubber curry comb or shedding blade works well for this. His coat sheds twice a year, so at these times, more frequent brushing may be necessary. Bathe him only when necessary, since it can dry out his skin. Trim nails and clean ears when needed.</p>",
                     "akc_org_exercise": "<p>Mountain Curs are very active dogs. When not hunting, they need to have physical and mental exercise, such as long daily walks, or they may become bored and destructive. During these walks, owners must be sure to make their dog heel to reinforce that they are the leader of the pack. Otherwise, Mountain Curs are great candidates for performance events and enjoy outdoor activities and sports.</p>",
                     "akc_org_training": "<p>Mountain Curs are extremely smart dogs and they love having a job, which is why they excel in dog sports. Some may be difficult to train, while others are more agreeable. Either way, be prepared to be the pack leader. They are friendly with the people they know, but may also see small pets, such as cats, as prey. When they are in their own territory, they are watchful guard dogs and will protect their resources and family. Early socialization is key to keeping a well-mannered pet, and they are trainable enough to become therapy dogs.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -104,6 +104,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Hanoverian Scenthound, Bavarian Mountain Scent Hound, Mountain Cur, Transylvanian Hound",
                             "links": [],
+                            "popularity_2025": 171,
                             "popularity_2024": 173,
                             "popularity_2023": 181,
                             "popularity_2022": 173,
@@ -124,13 +125,14 @@
                             "matches_oracle": "Treeing Walker Coonhound",
                             "akc_code": "426",
                             "breed_name_plural": "Treeing Walker Coonhounds",
-                            "breed_nicknames": "The People\u00bfs Choice",
+                            "breed_nicknames": "The People's Choice",
                             "origin": "United States",
                             "breed_group": "Hound Group",
                             "year_recognized": "2012",
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Bluetick Coonhound, Treeing Tennessee Brindle, Plott Hound, Redbone Coonhound, Mountain Cur",
                             "links": [],
+                            "popularity_2025": 143,
                             "popularity_2024": 152,
                             "popularity_2023": 155,
                             "popularity_2022": 159,
@@ -163,7 +165,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -462,7 +464,7 @@
                 "mountain-cur": {
                     "markings": [
                         {
-                            "marking_index": 336,
+                            "marking_index": 337,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -472,7 +474,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 337,
+                            "marking_index": 338,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -482,7 +484,7 @@
                             "markings_short": "TN PTS"
                         },
                         {
-                            "marking_index": 338,
+                            "marking_index": 339,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -498,7 +500,7 @@
                 "mountain-cur": {
                     "colors": [
                         {
-                            "color_index": 1085,
+                            "color_index": 1096,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -509,7 +511,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1086,
+                            "color_index": 1097,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -520,7 +522,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1087,
+                            "color_index": 1098,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -531,7 +533,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 1088,
+                            "color_index": 1099,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -542,7 +544,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1089,
+                            "color_index": 1100,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -553,7 +555,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1090,
+                            "color_index": 1101,
                             "breed_name_url": "mountain-cur",
                             "breed_name": "Mountain Cur",
                             "akc_code": "452",
@@ -665,8 +667,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25059%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -714,8 +716,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -766,8 +768,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -792,8 +794,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -818,8 +820,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -922,8 +924,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -933,7 +935,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1250,49 +1254,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Mountain Curs are the true All-American Pioneer dog. They were a necessity to the frontier family and it is likely that the Southern Mountains could not have been settled without them. They were one of the biggest assets that the settlers had in the rough and unforgiving country of the Mountains. They guarded the family and livestock against wild animals or intruders.</p>\n<p>They were used to catch, tree, or hole wild game for the family&#8217;s food. Until the 1940s, these dogs were part of the way of life for the frontiersmen. They used money from sold furs that their dogs hunted to provide for their families. The exact origins of this breed are undocumented, as there was no need for an official pedigree among the pioneers.</p>\n<p>The Mountain Cur was declared a breed in 1957 with the organization of the Original Mountain Cur Breeders of America (OMCBA).\u00a0The most common strains of Mountain Cur included the McConnell, Stephens, Ledbetter, Arline and York strains, the categories being named after the owners of the dogs.</p>\n",
-            "excerpt": "Mountain Curs are the true All-American Pioneer dog. They were a necessity to the frontier family and it is likely that the Southern Mountains could not have been settled without them. They were one of the biggest assets that the&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Mountain Curs barking up a tree.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Mountain Cur head portrait indoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-head-portrait-indoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-head-portrait-indoors.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-head-portrait-indoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-head-portrait-indoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-head-portrait-indoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-head-portrait-indoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Mountain Cur standing in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Mountain Cur barking up a tree.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-barking-up-a-tree.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-barking-up-a-tree.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-barking-up-a-tree-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-barking-up-a-tree-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-barking-up-a-tree-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Mountain-Cur-barking-up-a-tree-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1301,6 +1270,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Mountain Cur"
+        "breed_name_formatted": "Mountain Cur",
+        "shopCta": false
     }
 }

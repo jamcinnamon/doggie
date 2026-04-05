@@ -16,10 +16,10 @@
                     "mp_health": "<p>Norwegian Elkhounds are generally a healthy breed. Elkhounds are basically healthy when owners provide good nutrition and exercise. The incidence of genetic health problems in Elkhounds is relatively low.</p>",
                     "akc_org_health": "<p>By and large this is a very healthy breed. The average life span is 12-14 years, with most owners losing their dogs due to cancer or heart issues. Negligible incidences of PRA have been found but can be traced to foreign dogs. hip dysplasia occurs, but by and large dogs that are checked usually get a 'good' or 'fair' evaluation from OFA, with many rating 'excellent.' There have been some bouts of renal (kidney) issues, but this seems to have been put out of the breed's current state of health.</p>",
                     "akc_org_nutrition": "<p>The Norwegian Elkhound should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Most Elkhounds are 'food hounds,' &nbsp;not picky eaters, and will develop pitiful faces in order to weaken their humans into giving them as many treats as can be mustered! A key to assessing whether the Elkhound is in good weight is to watch them when they eat. The area just behind the end of the ribcage should sink in when they eat. &nbsp;Another indication of an overweight dog is a rolling motion on the dog's back or sides when he trots. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
-                    "akc_org_grooming": "<p>The Norwegian Elkhound has a 'two-ply' coat, with a top coat and an undercoat. Elkhound breeders warn potential puppy buyers of the inevitable'that during shedding season they will have 'tumbleweeds' &nbsp;of silver undercoat rolling around their house. The outer coat will shed as well, but not to the degree that the undercoat will. A slicker brush will help you keep the fur storm under control. Five minutes a day of 'back-brushing' (brushing in the opposite direction to which the coat lies) will take care of the problem for most of the year. Daily maintenance of just two minutes a day at other times will keep the coat beautiful, and will give your vacuum a new lease on life! Elkhounds do not have a doggy smell, due to the harshness of the coat. A bath two to three times a year for the family pet is perfect and helps the dead coat to fall out and new, healthy hair to grow in.</p>",
+                    "akc_org_grooming": "<p>The Norwegian Elkhound has a 'two-ply' coat, with a top coat and an undercoat. Elkhound breeders warn potential puppy buyers of the inevitable'\u00bfthat during shedding season they will have 'tumbleweeds' &nbsp;of silver undercoat rolling around their house. The outer coat will shed as well, but not to the degree that the undercoat will. A slicker brush will help you keep the fur storm under control. Five minutes a day of 'back-brushing' (brushing in the opposite direction to which the coat lies) will take care of the problem for most of the year. Daily maintenance of just two minutes a day at other times will keep the coat beautiful, and will give your vacuum a new lease on life! Elkhounds do not have a doggy smell, due to the harshness of the coat. A bath two to three times a year for the family pet is perfect and helps the dead coat to fall out and new, healthy hair to grow in.</p>",
                     "akc_org_exercise": "<p>These are hunting dogs in their native Norway. They track and follow moose, ranging far ahead of the hunter, and they must be able to trot many miles for several days if necessary. Because they must make their own decisions when hunting, and by virtue of the way they hunt, they are independent and lovers of the woods and their freedom. For that reason, when exercising their Norwegian Elkhounds, owners should resist the temptation to allow them to roam the neighborhood or the park off lead. The instinct to travel and to inspect the world is intrinsic to the breed. Most love swimming (a required moose-trailing activity), and many enjoy agility as well as herding trials.</p>",
                     "akc_org_training": "<p>This breed does not tend to be a star performer in the obedience ring. The Elkhound learns very quickly, being highly intelligent, but after this learning process it becomes, 'Didn't we already do this 12 times?' The other difficulty in training this breed for activities is their independent nature, inspired by their hunting traits. As far as simple house manners, they are very clean and quickly respond to correctly managed housebreaking.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -45,8 +45,9 @@
                     "breed_group": "Hound Group",
                     "year_recognized": "1913",
                     "life_expectancy": "12-15 years",
-                    "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku, Karelian Bear Dog, Finnish Spitz",
+                    "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku Ken, Karelian Bear Dog, Finnish Spitz",
                     "links": [],
+                    "popularity_2025": 128,
                     "popularity_2024": 124,
                     "popularity_2023": 115,
                     "popularity_2022": 100,
@@ -61,7 +62,7 @@
                     "related_breeds_items_url": [
                         "norwegian-buhund",
                         "swedish-lapphund",
-                        "shikoku",
+                        "shikoku-ken",
                         "karelian-bear-dog",
                         "finnish-spitz"
                     ],
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Norwegian Elkhound, Swedish Lapphund, Hokkaido, Eurasier, Finnish Spitz",
                             "links": [],
+                            "popularity_2025": 173,
                             "popularity_2024": 184,
                             "popularity_2023": 175,
                             "popularity_2022": 178,
@@ -108,19 +110,19 @@
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "intelligent / playful / lively"
                         },
-                        "shikoku": {
-                            "breed_name_url": "shikoku",
-                            "breed_name": "Shikoku",
-                            "breed_name_oracle": "Shikoku",
-                            "matches_oracle": "Shikoku",
-                            "akc_code": "9999",
-                            "breed_name_plural": "Shikokus",
+                        "shikoku-ken": {
+                            "breed_name_url": "shikoku-ken",
+                            "breed_name": "Shikoku Ken",
+                            "breed_name_oracle": "Shikoku Ken",
+                            "matches_oracle": "Shikoku Ken",
+                            "akc_code": "458",
+                            "breed_name_plural": "Shikoku Kens",
                             "breed_nicknames": "",
                             "origin": "Japan",
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "10-12 years",
-                            "related_breeds": "Kishu Ken, Kai Ken, Shiba Inu, Chow Chow, Hokkaido",
+                            "related_breeds": "Hokkaido, Kishu Ken, Chow Chow, Shiba Inu, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "alert / energetic / enthusiastic"
@@ -156,6 +158,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Norwegian Buhund, Icelandic Sheepdog, Swedish Lapphund, Finnish Lapphund, Norwegian Elkhound",
                             "links": [],
+                            "popularity_2025": 194,
                             "popularity_2024": 194,
                             "popularity_2023": 194,
                             "popularity_2022": 188,
@@ -171,7 +174,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -471,7 +474,7 @@
                 "norwegian-elkhound": {
                     "colors": [
                         {
-                            "color_index": 871,
+                            "color_index": 881,
                             "breed_name_url": "norwegian-elkhound",
                             "breed_name": "Norwegian Elkhound",
                             "akc_code": "414",
@@ -482,7 +485,7 @@
                             "color_short": "GR BLK & SLVR"
                         },
                         {
-                            "color_index": 872,
+                            "color_index": 882,
                             "breed_name_url": "norwegian-elkhound",
                             "breed_name": "Norwegian Elkhound",
                             "akc_code": "414",
@@ -493,7 +496,7 @@
                             "color_short": "SLVR GR & BLK"
                         },
                         {
-                            "color_index": 873,
+                            "color_index": 883,
                             "breed_name_url": "norwegian-elkhound",
                             "breed_name": "Norwegian Elkhound",
                             "akc_code": "414",
@@ -504,7 +507,7 @@
                             "color_short": "GR & BLK"
                         },
                         {
-                            "color_index": 874,
+                            "color_index": 884,
                             "breed_name_url": "norwegian-elkhound",
                             "breed_name": "Norwegian Elkhound",
                             "akc_code": "414",
@@ -515,7 +518,7 @@
                             "color_short": "SLVR & BLK"
                         },
                         {
-                            "color_index": 875,
+                            "color_index": 885,
                             "breed_name_url": "norwegian-elkhound",
                             "breed_name": "Norwegian Elkhound",
                             "akc_code": "414",
@@ -526,7 +529,7 @@
                             "color_short": "BLK WH & SLVR"
                         },
                         {
-                            "color_index": 876,
+                            "color_index": 886,
                             "breed_name_url": "norwegian-elkhound",
                             "breed_name": "Norwegian Elkhound",
                             "akc_code": "414",
@@ -537,7 +540,7 @@
                             "color_short": "BLK & GR"
                         },
                         {
-                            "color_index": 877,
+                            "color_index": 887,
                             "breed_name_url": "norwegian-elkhound",
                             "breed_name": "Norwegian Elkhound",
                             "akc_code": "414",
@@ -561,7 +564,7 @@
                     "national_breed_club": "Norwegian Elkhound Association of America, Inc.",
                     "national_breed_club_url": "http://neaa.net",
                     "breed_referral_contact_name": "Robin Rhoden",
-                    "breed_referral_contact_phone_number": "(303) 463-5425",
+                    "breed_referral_contact_phone_number": "(303) 349-8297",
                     "breed_referral_contact_email": "moosedog@email.msn.com",
                     "breed_referral_contact_address": "8083 W 98TH AVE\nWESTMINSTER, CO 80021-4733",
                     "breed_referral_directory_title": "",
@@ -649,8 +652,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25129%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -698,8 +701,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -750,8 +753,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -776,8 +779,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -802,8 +805,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -906,8 +909,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -917,7 +920,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1220,7 +1225,7 @@
                     "credit": "\u00a9Tiina Tuomaala - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/14153712/Norwegian-Elkhound-moving-through-weaving-poles-in-agility.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Elkhound-moving-through-weaving-poles-in-agility.jpg",
                     "alt": "Norwegian Elkhound moving through weaving poles in agility.",
                     "caption": "",
                     "credit": "David Woo \u00a9American Kennel Club"
@@ -1235,7 +1240,7 @@
                     "src": "https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Elkhound-sitting-on-a-log-bench-outdoors.jpg",
                     "alt": "Norwegian Elkhound sitting on a log bench outdoors.",
                     "caption": "",
-                    "credit": "Vladimir Berny/Shutterstock"
+                    "credit": ""
                 }
             ],
             "standard": {
@@ -1264,53 +1269,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Shipmate of the Vikings, guardian of remote farms, herder of flocks and defender from wolves and bear, a sometime hauler and a hunter always, and a companion to restless wandering men, the Norwegian Elkhound has survived more than six millennia with all his Nordic traits intact, a fearless and friendly dog, devoted to humankind.</p>\n<p>The Elkhound looms in Norse history and myth. We read of him in the epic sagas of ancient times, we find his remains aside his Viking master along with the Viking&#8217;s sword and shield, proof of the high regard in which he was held; and in the Viste Cave at Jaeren, in western Norway, his skeleton was found among the stone tools in stratum dating from 4000 to 5000 b.c. Among the many oft-told tales associated with the breed is one from the 12th century, in which an Elkhound was named king in the land of Throndhjem.</p>\n<p>The name Elkhound acknowledges the breed&#8217;s age-old quarry, the giant elk, or moose. Elkhounds specialized in following the scent trail of these magnificent and dangerous creatures over a distance and holding them at bay while dodging attack until the trailing huntsmen arrived. Elkhounds look nothing like the droopy-eared, sleek-coated scenthounds developed in warmer climes, but they are classified as hounds by virtue of their job description: trailing and holding warm-blooded quarry.</p>\n",
-            "excerpt": "Shipmate of the Vikings, guardian of remote farms, herder of flocks and defender from wolves and bear, a sometime hauler and a hunter always, and a companion to restless wandering men, the Norwegian Elkhound has survived more than six millennia&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"499\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Elkhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-05-500x499.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-05.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-05-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-05-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-05-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Elkhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Elkhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Elkhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Elkhound\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norweigan-Elkhound-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1319,6 +1285,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Norwegian Elkhound"
+        "breed_name_formatted": "Norwegian Elkhound",
+        "shopCta": false
     }
 }

@@ -16,10 +16,10 @@
                     "mp_health": "<p>There are some instances of mild hip dysplasia and some types of cardiac disease. Instances of skin and coat allergies, which are attributed to immune system weaknesses, also have been found. The breed has been afflicted with an inherited disease, Cerebellar Ataxia, that causes a progressive decline in muscle or voluntary coordination (ataxia). This neurological disease shows first signs of appearing usually between 3 and 5 years of age. Affected dogs typically show loss of balance, difficulty cornering, and falling when shaking their head. After many years of research in this area, a screening test has been developed to identify those dogs affected as well as carriers of the gene that causes the disease.</p>",
                     "akc_org_health": "<p>The Am Staff is a robust, healthy breed, and a responsible breeder will screen breeding stock for these health conditions such as canine hip dysplasia, cardiac disease, and skin and coat allergies. A genetic test has recently been developed for cerebellar ataxia, which causes a progressive decline in muscle coordination, first appearing between ages 3 and 5 years; now, by identifying dogs with the mutation, breeders can avoid producing it in their bloodlines. As with all breeds, the ears should be checked regularly, and the dog's teeth should be brushed often.</p>",
                     "akc_org_nutrition": "<p>The AmStaff should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>Taking care of the AmStaff's short, stiff coat is remarkably easy. A quick once-over with a soft bristle brush every week is usually enough to remove any dirt or other foreign matter. What's more, a good brushing distributes skin oils throughout the coat to help keep it healthy. If an Am Staff gets into something particularly messy, a bath will probably be called for. Otherwise, bathing can wait until when and if he develops a 'doggy' smell. As with all breeds, the AmStaff's nails should be trimmed regularly, as overly long nails can be painful and cause the dog problems while walking and running.</p>",
+                    "akc_org_grooming": "<p>Taking care of the AmStaff's short, stiff coat is remarkably easy. A quick once-over with a soft bristle brush every week is usually enough to remove any dirt or other foreign matter. What's more, a good brushing distributes skin oils throughout the coat to help keep it healthy. If an Am Staff gets into something particularly messy, a bath will probably be called for. Otherwise, bathing can wait until when and if he develops a 'doggy'\u009d smell. As with all breeds, the AmStaff'\u00bfs nails should be trimmed regularly, as overly long nails can be painful and cause the dog problems while walking and running.</p>",
                     "akc_org_exercise": "<p>An athletic, energetic dog such as the American Staffordshire Terrier requires a lot of exercise. Leaving the dog out in the yard all day is not the right approach, however: Yes, he can run around, but the AmStaff is a people-oriented dog who thrives when he is made part of the family. Long play sessions with his owner develop his physical and psychological health. In addition, many AmStaffs enjoy taking part in canine sports such as obedience, agility, and dock diving. AmStaffs are even trained in search-and-rescue and excel at it.</p>",
                     "akc_org_training": "<p>Early socialization and puppy training classes are recommended for all breeds, but given the AmStaff's strong will, physical strength, and exuberance, they are a necessity. The breed's intelligence and desire to please make training a fun, easy process. Even so, certain behaviors, such as chewing and digging, may be hard to resolve. It must be noted that dog aggression can develop even in well-socialized Am Staffs; an AmStaff should never under any circumstances be left alone with other dogs.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Thyroid Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-16 years",
                     "related_breeds": "Staffordshire Bull Terrier, Bulldog, Boxer, Miniature Bull Terrier, Bull Terrier",
                     "links": [],
+                    "popularity_2025": 97,
                     "popularity_2024": 77,
                     "popularity_2023": 95,
                     "popularity_2022": 87,
@@ -77,9 +78,10 @@
                             "origin": "England",
                             "breed_group": "Terrier Group",
                             "year_recognized": "1974",
-                            "life_expectancy": "12-14 years",
+                            "life_expectancy": "12-15 years",
                             "related_breeds": "American Staffordshire Terrier, Bull Terrier, Miniature Bull Terrier, Bulldog, Boxer",
                             "links": [],
+                            "popularity_2025": 61,
                             "popularity_2024": 63,
                             "popularity_2023": 72,
                             "popularity_2022": 75,
@@ -107,6 +109,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Bull Terrier, French Bulldog, Bullmastiff, American Staffordshire Terrier, Staffordshire Bull Terrier",
                             "links": [],
+                            "popularity_2025": 10,
                             "popularity_2024": 9,
                             "popularity_2023": 7,
                             "popularity_2022": 6,
@@ -134,6 +137,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Doberman Pinscher, American Staffordshire Terrier, Staffordshire Bull Terrier, Beauceron, Great Dane",
                             "links": [],
+                            "popularity_2025": 18,
                             "popularity_2024": 17,
                             "popularity_2023": 18,
                             "popularity_2022": 16,
@@ -161,6 +165,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Bulldog, Staffordshire Bull Terrier, French Bulldog, American Staffordshire Terrier, Bull Terrier",
                             "links": [],
+                            "popularity_2025": 105,
                             "popularity_2024": 105,
                             "popularity_2023": 107,
                             "popularity_2022": 110,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Miniature Bull Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier, Bulldog",
                             "links": [],
+                            "popularity_2025": 86,
                             "popularity_2024": 72,
                             "popularity_2023": 65,
                             "popularity_2022": 64,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,7 +463,7 @@
                     "breed_name_url": "american-staffordshire-terrier",
                     "breed_name": "American Staffordshire Terrier",
                     "akc_org_blurb": "The American Staffordshire Terrier, known to their fans as AmStaffs, are smart, confident, good-natured companions. Their courage is proverbial. A responsibly bred, well-socialized AmStaff is a loyal, trustworthy friend to the end.",
-                    "akc_org_about": "AmStaffs are stocky, muscular bull-type terriers standing 17 to 19 inches at the shoulder. The head is broad, the jaws well defined, the cheekbones pronounced, and the dark, round eyes are set wide apart. AmStaff movement is agile and graceful, with a springy gait that advertises the breed's innate confidence. The stiff, glossy coat comes in many colors and patterns. AmStaffers describe their dogs as keenly aware of their surroundings, game for anything, and lovable 'personality dogs' around the house. AmStaffs like mental and physical challenges. They are highly trainable, as their many forays into showbiz suggest. When acquiring an AmStaff, there's only one way to go: Do your homework and find a responsible AKC breeder.",
+                    "akc_org_about": "AmStaffs are stocky, muscular bull-type terriers standing 17 to 19 inches at the shoulder. The head is broad, the jaws well defined, the cheekbones pronounced, and the dark, round eyes are set wide apart. AmStaff movement is agile and graceful, with a springy gait that advertises the breed's innate confidence. The stiff, glossy coat comes in many colors and patterns. AmStaffers describe their dogs as keenly aware of their surroundings, game for anything, and lovable 'personality dogs'\u009d around the house. AmStaffs like mental and physical challenges. They are highly trainable, as their many forays into showbiz suggest. When acquiring an AmStaff, there's only one way to go: Do your homework and find a responsible AKC breeder.",
                     "mp_description": "This American breed thrives as part of the family, especially when they have a job to do. Athletic, good-natured and smart, they excel at dog sports like agility, obedience and tracking. Your American Staffordshire puppy needs exercise and training. He's a bit of a comedian with a stubborn streak, so he'll respond best to interesting, fun training, done with patience, kindness and firmness."
                 }
             },
@@ -599,7 +605,7 @@
                 "american-staffordshire-terrier": {
                     "colors": [
                         {
-                            "color_index": 213,
+                            "color_index": 214,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -610,7 +616,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 214,
+                            "color_index": 215,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -621,7 +627,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 215,
+                            "color_index": 216,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -632,7 +638,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 216,
+                            "color_index": 217,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -643,7 +649,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 217,
+                            "color_index": 218,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -654,7 +660,7 @@
                             "color_short": "FN SBL"
                         },
                         {
-                            "color_index": 218,
+                            "color_index": 219,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -665,7 +671,7 @@
                             "color_short": "BL FN"
                         },
                         {
-                            "color_index": 219,
+                            "color_index": 220,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -676,7 +682,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 220,
+                            "color_index": 221,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -687,7 +693,7 @@
                             "color_short": "BL FWN BRNDL"
                         },
                         {
-                            "color_index": 221,
+                            "color_index": 222,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -698,7 +704,7 @@
                             "color_short": "LVR"
                         },
                         {
-                            "color_index": 222,
+                            "color_index": 223,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -709,7 +715,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 223,
+                            "color_index": 224,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -720,7 +726,7 @@
                             "color_short": "FN BRDL"
                         },
                         {
-                            "color_index": 224,
+                            "color_index": 225,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -731,7 +737,7 @@
                             "color_short": "BL BRDL"
                         },
                         {
-                            "color_index": 225,
+                            "color_index": 226,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -742,7 +748,7 @@
                             "color_short": "LVR BRDL"
                         },
                         {
-                            "color_index": 226,
+                            "color_index": 227,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -753,7 +759,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 227,
+                            "color_index": 228,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -764,7 +770,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 228,
+                            "color_index": 229,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -775,7 +781,7 @@
                             "color_short": "SL BRWN"
                         },
                         {
-                            "color_index": 229,
+                            "color_index": 230,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -786,7 +792,7 @@
                             "color_short": "RD SBL"
                         },
                         {
-                            "color_index": 230,
+                            "color_index": 231,
                             "breed_name_url": "american-staffordshire-terrier",
                             "breed_name": "American Staffordshire Terrier",
                             "akc_code": "202",
@@ -898,8 +904,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23324%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -947,8 +953,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -999,8 +1005,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1025,8 +1031,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1051,8 +1057,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1155,8 +1161,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1166,7 +1172,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1513,32 +1521,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Inquiries about adopting a rescue AmStaff can be directed to Joyce Martin at the American Staffordshire Terrier Club of America."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Years ago in Great Britain, several dog breeds were created to excel in blood sports. They were expected to fight one another, or they were turned loose in packs against a staked bear or bull, with spectators betting on the grisly outcome. Such revolting pastimes have long since been outlawed. These sad spectacles did, however, leave us a happy legacy: Several of today\u2019s most loved breeds\u2014<a href=\"https://www.akc.org/dog-breeds/bulldog/\">the Bulldog</a>, the <a href=\"https://www.akc.org/dog-breeds/bull-terrier/\">Bull Terrier</a>, and the American Staffordshire Terrier among them\u2014got their start as fighting and baiting dogs of the 18th and 19th centuries.</p>\n<p>When it comes to the bull-type terrier breeds, all can agree that the common component in their makeup was the Bulldog. (Note that the Bulldog of 200 years ago was a vastly different, more ferocious creature than the lovable \u201csourmugs\u201d of today.) Argument begins when breed experts try to nail down which preexisting terrier breeds reside in the AmStaff\u2019s genetic background. Some suggest that such extinct breeds as the White English Terrier and Black-and-Tan Terrier were part of the genetic mix that led to the creation of the Staffordshire Terrier, forerunner of the AmStaff.</p>\n<p>Whatever the AmStaff\u2019s true genetic composition might be, we are certain that working-class Brits with an interest in blood sports combined the stocky build and punishing jaws of old-style Bulldogs with the innate courage and \u201cgameness\u201d of terriers to create bull-type terrier breeds.</p>\n<p>By the mid-1800s, Staffordshire Terriers had arrived in America. U.S. breeders developed a Staffordshire Terrier that was larger than the English version. Eventually, the AKC recognized the two types as separate breeds: the <a href=\"https://www.akc.org/dog-breeds/staffordshire-bull-terrier/\">Staffordshire Bull Terrier</a> and the American Staffordshire Terrier.</p>\n<p>The well-bred AmStaff of today is a more mellow fellow than his pit-fighting ancestors and has long been a great American favorite. This is suggested by the breed\u2019s many sightings in our popular culture: In 1903, an AmStaff named Bud was along for the ride on America\u2019s first cross-country auto trip (the subject of the Ken Burns documentary \u201cHoratio\u2019s Drive\u201d); Petey, in the old \u201cOur Gang\u201d film comedies of the 1930s, was an AmStaff, as is Tige, the dog in the Buster Brown Shoes logo; and America\u2019s most decorated American war dog was an AmStaff named Sgt. Stubby, a K-9 of World War I who counted three U.S. presidents among his admirers.</p>\n",
-            "excerpt": "Years ago in Great Britain, several dog breeds were created to excel in blood sports. They were expected to fight one another, or they were turned loose in packs against a staked bear or bull, with spectators betting on the&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1547,6 +1537,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "American Staffordshire Terrier"
+        "breed_name_formatted": "American Staffordshire Terrier",
+        "shopCta": false
     }
 }

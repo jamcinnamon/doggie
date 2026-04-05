@@ -16,10 +16,10 @@
                     "mp_health": "<p>Irish Wolfhounds are generally a healthy breed. Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease and cardiac disease. Some dogs may be faced with these health challenges in their lives, but the majority of Irish Wolfhounds are healthy dogs.</p>",
                     "akc_org_health": "<p>Like other large and deep-chested breeds, Wolfhounds can experience bloat, a sudden and life-threatening swelling of the abdomen, and owners should educate themselves about its symptoms and what to do should bloat occur. Responsible breeders will screen their breeding stock for health and genetic conditions such as pneumonia, heart disease, certain cancers and liver shunt. An annual examination, preferably by a veterinarian familiar with sighthounds, is recommended and should include an EKG. Extensive health information is available on the sites of the AKC breed club, the Irish Wolfhound Club of America, and its sister health organization, the Irish Wolfhound Foundation.</p>",
                     "akc_org_nutrition": "<p>A high-quality dog food appropriate for the dog's age (puppy, adult, or senior) and ideally formulated for large breeds should have all the nutrients the Irish Wolfhound needs. Because of the risk of bloat, strenuous exercise is not recommended before or after feeding time. Check with the dog's breeder and your vet if you have any questions or concerns about your dog's weight, diet, or feeding schedule.</p>",
-                    "akc_org_grooming": "<p>Irish Wolfhounds have a double coat that consists of a harsh, wiry outer coat covering a soft undercoat. They shed throughout the year, but not to an excessive degree. A thorough brushing once a week or so will help to remove dirt and loose hair and keep the dog looking his best. Unlike many double-coated breeds, Irish Wolfhounds don't 'blow out' their coats during an annual or semi-annual shedding season. As with all breeds, the nails should be trimmed regularly, as overly long nails can be painful to the dog and cause problems walking and running.</p>",
+                    "akc_org_grooming": "<p>Irish Wolfhounds have a double coat that consists of a harsh, wiry outer coat covering a soft undercoat. They shed throughout the year, but not to an excessive degree. A thorough brushing once a week or so will help to remove dirt and loose hair and keep the dog looking his best. Unlike many double-coated breeds, Irish Wolfhounds don't 'blow out'\u009d their coats during an annual or semi-annual shedding season. As with all breeds, the nails should be trimmed regularly, as overly long nails can be painful to the dog and cause problems walking and running.</p>",
                     "akc_org_exercise": "<p>Wolfhounds need exercise throughout their lives. Because they retain a strong instinct to hunt and chase prey, they should only be allowed loose in areas that are securely fenced, and any walks must be taken on a leash. As adults, Irish Wolfhounds can become couch potatoes if allowed to, but regular exercise such as long walks or play sessions will help keep them physically and mentally healthy. A home with a fairly large fenced area is necessary to provide the kind of environment in which they can thrive. The breed can also exercise mind and body by participating in canine sports like tracking, agility, and lure coursing.</p>",
                     "akc_org_training": "<p>Wolfhound puppies take 18 months or more to mature, and they can be very destructive, and possibly prone to injuring themselves, when left alone for extended periods. Puppies should have reasonable access to age-appropriate free play, but not with adult dogs, and with no forced exercise. Early socialization and puppy training classes (using positive training methods only) are recommended. Because of their intelligence, Irish Wolfhounds are fast learners. Wolfhounds crave the company of their people, and their sensitivity to humans makes them excellent candidates for therapy work.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "6-8 years",
                     "related_breeds": "Scottish Deerhound, Greyhound, Afghan Hound, Great Dane, Borzoi",
                     "links": [],
+                    "popularity_2025": 75,
                     "popularity_2024": 76,
                     "popularity_2023": 73,
                     "popularity_2022": 89,
@@ -80,6 +81,7 @@
                             "life_expectancy": "8-11 years",
                             "related_breeds": "Greyhound, Irish Wolfhound, Otterhound, Afghan Hound, Borzoi",
                             "links": [],
+                            "popularity_2025": 156,
                             "popularity_2024": 165,
                             "popularity_2023": 171,
                             "popularity_2022": 155,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Italian Greyhound, Whippet, Saluki, Azawakh, Sloughi",
                             "links": [],
+                            "popularity_2025": 151,
                             "popularity_2024": 118,
                             "popularity_2023": 127,
                             "popularity_2022": 129,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-18 years",
                             "related_breeds": "Borzoi, Saluki, Scottish Deerhound, Greyhound, Azawakh",
                             "links": [],
+                            "popularity_2025": 117,
                             "popularity_2024": 110,
                             "popularity_2023": 111,
                             "popularity_2022": 117,
@@ -164,6 +168,7 @@
                                 "mp_url": "marketplace.akc.org/puppies/",
                                 "akc_url": "https://akc.org/dog-breeds/golden-retrievers"
                             },
+                            "popularity_2025": 22,
                             "popularity_2024": 21,
                             "popularity_2023": 19,
                             "popularity_2022": 19,
@@ -191,6 +196,7 @@
                             "life_expectancy": "9-14 years",
                             "related_breeds": "Irish Wolfhound, Saluki, Scottish Deerhound, Azawakh, Greyhound",
                             "links": [],
+                            "popularity_2025": 99,
                             "popularity_2024": 102,
                             "popularity_2023": 101,
                             "popularity_2022": 101,
@@ -206,7 +212,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -460,7 +466,7 @@
                     "breed_name_url": "irish-wolfhound",
                     "breed_name": "Irish Wolfhound",
                     "akc_org_blurb": "<p>The calm, dignified, and kindly Irish Wolfhound is the tallest of all AKC breeds. Once fearless big-game hunters capable of dispatching a wolf in single combat, Wolfhounds today are the most serene and agreeable of companions.</p>",
-                    "akc_org_about": "<p>The amiable Irish Wolfhound is an immense, muscular hound gracefully built along classic Greyhound lines, capable of great speed at the gallop. A male might stand nearly 3 feet at the shoulder and weigh up to 180 pounds. Females will run smaller but are still a whole lot of hound. The rough, hard coat comes in many colors, including white, gray, brindle, red, black, and fawn. &nbsp;&nbsp;&nbsp;&nbsp;IWs are too serene to be fierce guard dogs, but just the sight of them is enough to deter intruders. IWs are characteristically patient with kids, though animals their size should be supervised around small children. Owning an Irish Wolfhound is a unique, rewarding experience'but acquiring a giant galloping hound is a commitment as big as the dog itself.</p>",
+                    "akc_org_about": "<p>The amiable Irish Wolfhound is an immense, muscular hound gracefully built along classic Greyhound lines, capable of great speed at the gallop. A male might stand nearly 3 feet at the shoulder and weigh up to 180 pounds. Females will run smaller but are still a whole lot of hound. The rough, hard coat comes in many colors, including white, gray, brindle, red, black, and fawn. &nbsp;&nbsp;&nbsp;&nbsp;IWs are too serene to be fierce guard dogs, but just the sight of them is enough to deter intruders. IWs are characteristically patient with kids, though animals their size should be supervised around small children. Owning an Irish Wolfhound is a unique, rewarding experience'\u00bfbut acquiring a giant galloping hound is a commitment as big as the dog itself.</p>",
                     "mp_description": "<p>Consider the size of your house, car and yard if you're planning to add an Irish Wolfhound to the family. The tallest of breeds, he's a muscular, graceful dog, weighing up to 120 pounds. The breed dates back centuries in Ireland, where they were big-game and wolf hunters as well as mellow, calm family companions. Your Irish Wolfhound puppy will grow up (and up and up) to be a great family dog, good with kids and gentle around the house. With his athleticism, he'll thrive on the time and space for exercise and a full-out gallop.</p>"
                 }
             },
@@ -506,7 +512,7 @@
                 "irish-wolfhound": {
                     "markings": [
                         {
-                            "marking_index": 243,
+                            "marking_index": 244,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -516,7 +522,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 244,
+                            "marking_index": 245,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -526,7 +532,7 @@
                             "markings_short": "GR MKGS"
                         },
                         {
-                            "marking_index": 245,
+                            "marking_index": 246,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -542,7 +548,7 @@
                 "irish-wolfhound": {
                     "colors": [
                         {
-                            "color_index": 857,
+                            "color_index": 868,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -553,7 +559,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 858,
+                            "color_index": 869,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -564,7 +570,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 859,
+                            "color_index": 870,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -575,7 +581,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 860,
+                            "color_index": 871,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -586,7 +592,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 861,
+                            "color_index": 872,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -597,7 +603,7 @@
                             "color_short": "GR & BRDL"
                         },
                         {
-                            "color_index": 862,
+                            "color_index": 873,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -608,7 +614,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 863,
+                            "color_index": 874,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -619,7 +625,7 @@
                             "color_short": "RD & BRDL"
                         },
                         {
-                            "color_index": 864,
+                            "color_index": 875,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -630,7 +636,7 @@
                             "color_short": "RD WHTN"
                         },
                         {
-                            "color_index": 865,
+                            "color_index": 876,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -641,7 +647,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 866,
+                            "color_index": 877,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -652,7 +658,7 @@
                             "color_short": "WHTN"
                         },
                         {
-                            "color_index": 867,
+                            "color_index": 878,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -663,7 +669,7 @@
                             "color_short": "WHTN & BRDL"
                         },
                         {
-                            "color_index": 868,
+                            "color_index": 879,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -674,7 +680,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 869,
+                            "color_index": 880,
                             "breed_name_url": "irish-wolfhound",
                             "breed_name": "Irish Wolfhound",
                             "akc_code": "413",
@@ -700,7 +706,7 @@
                     "breed_referral_contact_name": "David Smith",
                     "breed_referral_contact_phone_number": "(484) 201-5667",
                     "breed_referral_contact_email": "president@iwclubofamerica.org",
-                    "breed_referral_contact_address": "2530 route 317\nCoppersburg, PA 18036",
+                    "breed_referral_contact_address": "180 WALKER MEADOWS LN\nMUNFORD, TN 38058-5021",
                     "breed_referral_directory_title": "website",
                     "breed_referral_directory_url": "http://www.iwclubofamerica.org/contacts.htm",
                     "breed_referral_regional_club_title": "website",
@@ -786,8 +792,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775202168",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24759%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -835,8 +841,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -887,8 +893,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -913,8 +919,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -939,8 +945,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1043,8 +1049,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1054,7 +1060,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1419,32 +1427,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Wolfhound\u2019s long history goes back to antiquity and over the centuries has acquired a patina of myth and legend. It can be reliably stated, however, that they were created by breeding the indigenous large dogs of Britain to the Middle Eastern coursing hounds that were bartered around the known world in the earliest days of international trade.</p>\n<p>By the time the Roman Empire had gained a toehold in the British Isles, the giant hounds of Ireland were already long established. In the year 391 the Roman consul received a gift of seven of these hounds that \u201call Rome viewed with wonder.\u201d These majestic hunters, whose motto was \u201cGentle when stroked, fierce when provoked,\u201d were used on such quarry as the now-extinct Irish elk, a massive, ferocious beast said to stand six feet at the shoulder.</p>\n<p>In 15th-century Ireland, wolves were overrunning the countryside. The Irish hounds, already renowned big-game hunters, began to specialize on wolves. By the late 1700s, when wolves and other big-game animals of Ireland were hunted to extinction, IWs lost their job and nearly went extinct themselves. This was a case of a breed doing its job too well for its own good.</p>\n<p>In 1862, British army captain George Augustus Graham began scouring the country for remaining specimens of Ireland\u2019s national hound. Graham made it his life\u2019s work to protect, standardize, and promote the breed, and today his name is still spoken with reverence wherever IW fanciers gather.</p>\n<p>Among the many Irish legends inspired by the breed is the melancholy tale of loyalty and remorse \u201cGelert, the Faithful Hound.\u201d</p>\n",
-            "excerpt": "The Wolfhound\u2019s long history goes back to antiquity and over the centuries has acquired a patina of myth and legend. It can be reliably stated, however, that they were created by breeding the indigenous large dogs of Britain to the&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1453,6 +1443,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Irish Wolfhound"
+        "breed_name_formatted": "Irish Wolfhound",
+        "shopCta": false
     }
 }

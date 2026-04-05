@@ -17,9 +17,9 @@
                     "akc_org_health": "<p>Protecting the Boston Terrier's beautiful but prominent eyes is of special importance. The eyes should be checked daily for redness or irritation. Some owners carry saline eye drops to flush out dust or debris. Responsible breeders screen their stock for eye problems such as cataracts, corneal ulcers, and glaucoma, as well as deafness and patellar luxation (comparable to a \"trick knee\" in humans). Like all flat-faced breeds, Bostons can experience difficulty breathing when not given adequate shelter from excessive heat or humidity.</p>",
                     "akc_org_nutrition": "<p>The Boston Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Boston's sleek, fine coat does shed somewhat, though not a lot. Weekly brushing with a soft-bristle brush, a rubber grooming mitt or tool, or a hound glove will help to remove the loose hair. A good brushing also promotes new hair growth and distributes skin oils throughout the coat to help keep it healthy. Bostons need to be bathed only occasionally, unless they get into something messy. As with all breeds, the Boston's nails should be trimmed regularly, because overly long nails can cause the dog pain as well as problems walking and running.</p>",
-                    "akc_org_exercise": "<p>The Boston's need for exercise varies from individual to individual. For some, a brisk walk once or twice a day will be enough. Others will need more time to run and play every day and let off steam. Simply letting a Boston out into the backyard doesn't count as exercise'he'll probably just sit at the door waiting to be let back in. Left alone for long periods of time, a Boston will tend to become frustrated and develop undesirable behaviors. Throw him a ball or a toy, however, and he'll be more than happy to play with you. Participation in canine sports such as agility, obedience, flyball, and rally is an enjoyable way to channel the breed's energy.</p>",
-                    "akc_org_training": "<p>As with all breeds, early socialization and puppy training classes are recommended. Socialization'gently exposing the puppy to a wide variety of people, places, and situations'will help him develop into a well-adjusted, well-mannered adult. Treats make a great training incentive. Many Bostons are quite sensitive; for them, gentle corrections should be followed by warmth and praise.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_exercise": "<p>The Boston's need for exercise varies from individual to individual. For some, a brisk walk once or twice a day will be enough. Others will need more time to run and play every day and let off steam. Simply letting a Boston out into the backyard doesn't count as exercise'\u00bfhe'll probably just sit at the door waiting to be let back in. Left alone for long periods of time, a Boston will tend to become frustrated and develop undesirable behaviors. Throw him a ball or a toy, however, and he'll be more than happy to play with you. Participation in canine sports such as agility, obedience, flyball, and rally is an enjoyable way to channel the breed's energy.</p>",
+                    "akc_org_training": "<p>As with all breeds, early socialization and puppy training classes are recommended. Socialization'\u00bfgently exposing the puppy to a wide variety of people, places, and situations'\u00bfwill help him develop into a well-adjusted, well-mannered adult. Treats make a great training incentive. Many Bostons are quite sensitive; for them, gentle corrections should be followed by warmth and praise.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "BAER Testing",
@@ -47,6 +47,7 @@
                     "life_expectancy": "11-13 years",
                     "related_breeds": "French Bulldog, Affenpinscher, Pug, Rat Terrier",
                     "links": [],
+                    "popularity_2025": 23,
                     "popularity_2024": 23,
                     "popularity_2023": 23,
                     "popularity_2022": 24,
@@ -78,6 +79,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Boston Terrier, Bulldog, Bull Terrier, Miniature Bull Terrier, Pug",
                             "links": [],
+                            "popularity_2025": 1,
                             "popularity_2024": 1,
                             "popularity_2023": 1,
                             "popularity_2022": 1,
@@ -132,6 +134,7 @@
                             "life_expectancy": "12-18 years",
                             "related_breeds": "Toy Fox Terrier, Smooth Fox Terrier, American Hairless Terrier, Teddy Roosevelt Terrier, Parson Russell Terrier",
                             "links": [],
+                            "popularity_2025": 84,
                             "popularity_2024": 81,
                             "popularity_2023": 86,
                             "popularity_2022": 85,
@@ -147,7 +150,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -400,8 +403,8 @@
                 "boston-terrier": {
                     "breed_name_url": "boston-terrier",
                     "breed_name": "Boston Terrier",
-                    "akc_org_blurb": "The Boston Terrier is a lively little companion recognized by his tight tuxedo jacket, sporty but compact body, and the friendly glow in his big, round eyes. His impeccable manners have earned him the nickname 'The American Gentleman.'",
-                    "akc_org_about": "Boston Terriers are compact, short-tailed, well-balanced little dogs weighing no more than 25 pounds. The stylish 'tuxedo' coat can be white and either black, brindle, or seal (dark brown). The head is square, the muzzle is short, and the large, round eyes can shine with kindness, curiosity, or mischief. Ever alert to their surroundings, Bostons move with a jaunty, rhythmic step.\n\n\n\n It's a safe bet that a breed named for a city'the Havanese or Brussels Griffon, for instance'will make an excellent urban pet. Bostons are no exception: they are sturdy but portable, people-oriented, and always up for a brisk walk to the park or outdoor cafe. A bright dog with a natural gift for comedy, the dapper Bostonian is a steady source of smiles.",
+                    "akc_org_blurb": "The Boston Terrier is a lively little companion recognized by his tight tuxedo jacket, sporty but compact body, and the friendly glow in his big, round eyes. His impeccable manners have earned him the nickname 'The American Gentleman.'\u009d",
+                    "akc_org_about": "Boston Terriers are compact, short-tailed, well-balanced little dogs weighing no more than 25 pounds. The stylish 'tuxedo'\u009d coat can be white and either black, brindle, or seal (dark brown). The head is square, the muzzle is short, and the large, round eyes can shine with kindness, curiosity, or mischief. Ever alert to their surroundings, Bostons move with a jaunty, rhythmic step.\n\n\n\n It's a safe bet that a breed named for a city'\u00bfthe Havanese or Brussels Griffon, for instance'\u00bfwill make an excellent urban pet. Bostons are no exception: they are sturdy but portable, people-oriented, and always up for a brisk walk to the park or outdoor cafe. A bright dog with a natural gift for comedy, the dapper Bostonian is a steady source of smiles.",
                     "mp_description": "Boston born and bred, the Boston Terrier is a true American gentleman. He's happy as an apartment-dwelling city dog or living anywhere his people are. Your Boston Terrier puppy, with his sturdy body and lively intelligence, is easily trained and always ready to play. Gentle, people-oriented and absolutely adorable, your pup will quickly become a beloved family member. His antics will keep you entertained and his eager affection will turn everyone he meets into a fan."
                 }
             },
@@ -447,7 +450,7 @@
                 "boston-terrier": {
                     "colors": [
                         {
-                            "color_index": 473,
+                            "color_index": 479,
                             "breed_name_url": "boston-terrier",
                             "breed_name": "Boston Terrier",
                             "akc_code": "301",
@@ -458,7 +461,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 474,
+                            "color_index": 480,
                             "breed_name_url": "boston-terrier",
                             "breed_name": "Boston Terrier",
                             "akc_code": "301",
@@ -469,7 +472,7 @@
                             "color_short": "BLK BRDL & WH"
                         },
                         {
-                            "color_index": 475,
+                            "color_index": 481,
                             "breed_name_url": "boston-terrier",
                             "breed_name": "Boston Terrier",
                             "akc_code": "301",
@@ -480,7 +483,7 @@
                             "color_short": "BRDL & WH"
                         },
                         {
-                            "color_index": 476,
+                            "color_index": 482,
                             "breed_name_url": "boston-terrier",
                             "breed_name": "Boston Terrier",
                             "akc_code": "301",
@@ -491,7 +494,7 @@
                             "color_short": "SL & WH"
                         },
                         {
-                            "color_index": 477,
+                            "color_index": 483,
                             "breed_name_url": "boston-terrier",
                             "breed_name": "Boston Terrier",
                             "akc_code": "301",
@@ -514,10 +517,10 @@
                     "breed_rescue_url": "http://www.bostonterrierclubofamerica.org/about-boston-terriers/boston-terrier-rescue.htm",
                     "national_breed_club": "Boston Terrier Club of America, Inc.",
                     "national_breed_club_url": "www.bostonterrierclubofamerica.org/",
-                    "breed_referral_contact_name": "Claudia Dickinson",
-                    "breed_referral_contact_phone_number": "(631) 668-5125",
-                    "breed_referral_contact_email": "ivyrose@optonline.net",
-                    "breed_referral_contact_address": "PO BOX 5078\nMONTAUK, NY 11954-0945",
+                    "breed_referral_contact_name": "Sandie Friend",
+                    "breed_referral_contact_phone_number": "(804) 833-7030",
+                    "breed_referral_contact_email": "sandie1205@earthlink.net",
+                    "breed_referral_contact_address": "3503 BEKAH LN\nGLEN ALLEN, VA 23059-4823",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -603,8 +606,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23729%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -652,8 +655,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -704,8 +707,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -730,8 +733,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -756,8 +759,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -860,8 +863,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -871,7 +874,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1150,7 +1155,7 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/08134610/Boston-Terrier-head-portrait-outdoors1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Boston-Terrier-head-portrait-outdoors1.jpg",
                     "alt": "Boston Terrier head portrait outdoors.",
                     "caption": "",
                     "credit": "Tereza Jancikova/Getty Images Plus"
@@ -1218,32 +1223,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. The Boston Terrier Club of America, founded in 1891, is the official AKC Parent Club for the Boston Terrier."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The popularity of blood sports in 19th-century England led to a mania for crossing terriers and bull-type breeds to produce dogs who could excel at pit fighting and ratting contests. In Liverpool, sometime in the late 1860s, a cross between a <a href=\"https://www.akc.org/dog-breeds/bulldog/\" target=\"_blank\" rel=\"noopener\">Bulldog</a> and the now-extinct white English Terrier resulted in a tough, muscular dog named Judge.</p>\n<p>Judge&#8217;s owner sold him to an American named William O\u2019Brien, who brought his new dog home to Boston. In 1870, O\u2019Brien sold Judge to a fellow Bostonian, Robert C. Hooper. Judge, from then on known in breed histories as \u201cHooper\u2019s Judge,\u201d became the patriarch of the Boston Terrier breed and the common ancestor of almost all true Bostons.</p>\n<p>A breed historian describes Judge as a \u201cstrongly built, high stationed dog of about thirty-two pounds weight. In color he was a dark brindle, with a white stripe in the face. His head was square and blocky, and he resembled the present Boston Terrier in that he had a nearly even mouth.\u201d</p>\n<p>Hooper bred Judge to a small white female named Burnett\u2019s Gyp, owned by Edward Burnett, of Southboro, Massachusetts. And, in the genealogy so familiar to Boston Terrier fanciers, Judge and Gyp begot Well\u2019s Eph, who begot Tobin\u2019s Kate, and on through the seminal generations of the Boston\u2019s U.S. history. During the breed\u2019s formative decades, selective breeding transformed the bulky fighter of Judge\u2019s time into a smaller, sweeter, and more attractive companion dog, originally called the Round Head by its partisans.</p>\n<p>In honor of the city where these happy-go-lucky dogs were so painstakingly developed, the breed name was changed to Boston Terrier. The Boston Terrier Club of America was formed in 1891, and two years later the AKC registered its first dog of the breed.</p>\n<p>To this day, Boston Terriers are a point of hometown pride. The Boston Terrier has been the official mascot of Boston University for nearly 100 years, and in 1979 the state legislature named the \u201cAmerican Gentleman\u201d the official dog of Massachusetts.</p>\n",
-            "excerpt": "The popularity of blood sports in 19th-century England led to a mania for crossing terriers and bull-type breeds to produce dogs who could excel at pit fighting and ratting contests. In Liverpool, sometime in the late 1860s, a cross between&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1252,6 +1239,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Boston Terrier"
+        "breed_name_formatted": "Boston Terrier",
+        "shopCta": false
     }
 }

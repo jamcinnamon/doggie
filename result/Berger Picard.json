@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The Berger Picard's double coat consists of a soft, dense undercoat for insulation covered by a shaggy, wiry, waterproof topcoat. During shedding season, brushing every day or two with a rake and a slicker brush will remove the dead hair before it ends up on the floor and furniture. The rest of the year, a Picard only needs to be brushed once a month. The breed should be bathed only occasionally, and shampoos formulated for crisp coats are recommended. As with all breeds, the Picard's nails should be trimmed regularly.</p>",
                     "akc_org_exercise": "<p>Bred to work in the fields, the Berger Picard is active and athletic, with plenty of stamina and drive. This high-energy breed needs lots of daily exercise and mental stimulation. The Picard must have a good outlet for all his energy, or he may become destructive and unhappy. Owners should expect to go on at least one long walk every day. Picards also make excellent companions on hikes and bike rides, and they enjoy swimming and playing fetch. Many Picards participate in agility, tracking, obedience, Schutzhund (protection), flyball, French ring sport, rally, and herding competitions.</p>",
                     "akc_org_training": "<p>As with all breeds, early socialization and puppy training classes are a must. Training should begin as early as possible to prevent bad habits from developing. Picards have a stubborn streak, but they are very intelligent and eager to please, so training is usually fairly easy. They are more likely to respond to praise and affection than to food, and are unlikely to respond to harsh training methods.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-13 years",
                     "related_breeds": "Pyrenean Shepherd, Briard, Portuguese Podengo, Dutch Shepherd, Belgian Laekenois",
                     "links": [],
+                    "popularity_2025": 166,
                     "popularity_2024": 166,
                     "popularity_2023": 157,
                     "popularity_2022": 153,
@@ -79,6 +80,7 @@
                             "life_expectancy": "17-19 years",
                             "related_breeds": "Berger Picard, Dutch Shepherd, Croatian Sheepdog, Romanian Mioritic Shepherd Dog, Mudi",
                             "links": [],
+                            "popularity_2025": 191,
                             "popularity_2024": 188,
                             "popularity_2023": 187,
                             "popularity_2022": 190,
@@ -106,6 +108,7 @@
                             "life_expectancy": "12 years",
                             "related_breeds": "Schapendoes, Beauceron, Polish Lowland Sheepdog, Berger Picard, Pyrenean Shepherd",
                             "links": [],
+                            "popularity_2025": 172,
                             "popularity_2024": 145,
                             "popularity_2023": 150,
                             "popularity_2022": 151,
@@ -167,6 +170,8 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Belgian Malinois, Belgian Sheepdog, Schipperke, Dutch Shepherd, Belgian Tervuren",
                             "links": [],
+                            "popularity_2025": 196,
+                            "popularity_2024": 190,
                             "popularity_2023": 195,
                             "popularity_2022": 195,
                             "popularity_2021": 194,
@@ -175,7 +180,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -429,7 +434,7 @@
                     "breed_name_url": "berger-picard",
                     "breed_name": "Berger Picard",
                     "akc_org_blurb": "<p>The Berger Picard is a lanky herding dog of strong bone and sturdy build. Picards spent centuries as take-charge independent problem-solvers, so early socialization and positive training are necessary to cope with their stubborn streak.</p>",
-                    "akc_org_about": "<p>You can spot a Berger Picard a mile away thanks to his erect ears standing 4 to 5 inches high, a wavy fawn or brindle coat, and a strong tail that tapers to a distinctive J-hook. Males stand as high as 26 inches, and females as low as 21 inches. The eyes are dark and glistening, and the rectangular head is furnished with shaggy eyebrows, beard, and mustache' the very image of a sagacious and worldly Frenchman. &nbsp;&nbsp;&nbsp;&nbsp;The Berger Picard is an ideal companion for athletic owners. Their rugged constitution, agility, and boundless energy make them eager partners in all kinds of sports, games, and outdoor pastimes. Exercise is a must; prolonged idleness and neglect will likely lead these sensitive, super-smart dogs to destructive behavior.</p>\n<p><br></p>\n<p>Pronunciation - Bare-Zhay Pee-Char</p>",
+                    "akc_org_about": "<p>You can spot a Berger Picard a mile away thanks to his erect ears standing 4 to 5 inches high, a wavy fawn or brindle coat, and a strong tail that tapers to a distinctive J-hook. Males stand as high as 26 inches, and females as low as 21 inches. The eyes are dark and glistening, and the rectangular head is furnished with shaggy eyebrows, beard, and mustache'\u00bf the very image of a sagacious and worldly Frenchman. &nbsp;&nbsp;&nbsp;&nbsp;The Berger Picard is an ideal companion for athletic owners. Their rugged constitution, agility, and boundless energy make them eager partners in all kinds of sports, games, and outdoor pastimes. Exercise is a must; prolonged idleness and neglect will likely lead these sensitive, super-smart dogs to destructive behavior.</p>\n<p><br></p>\n<p>Pronunciation - Bare-Zhay Pee-Char</p>",
                     "mp_description": "<p>This hard-working herding dog hails from the farms of France. He will work alongside you enthusiastically and respond well to positive training. The Berger Picard is alert and confident, although he may get a bit stubborn during training. As with any herding dog, he needs lots of exercise to channel all that drive and energy. Berger Picard puppies should be socialized and trained early and you'll be rewarded with a good-natured companion both in the house and outdoors, energetically performing any task you give him.</p>"
                 }
             },
@@ -475,7 +480,7 @@
                 "berger-picard": {
                     "markings": [
                         {
-                            "marking_index": 612,
+                            "marking_index": 613,
                             "breed_name_url": "berger-picard",
                             "breed_name": "Berger Picard",
                             "akc_code": "856",
@@ -485,7 +490,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 613,
+                            "marking_index": 614,
                             "breed_name_url": "berger-picard",
                             "breed_name": "Berger Picard",
                             "akc_code": "856",
@@ -501,7 +506,7 @@
                 "berger-picard": {
                     "colors": [
                         {
-                            "color_index": 1954,
+                            "color_index": 1969,
                             "breed_name_url": "berger-picard",
                             "breed_name": "Berger Picard",
                             "akc_code": "856",
@@ -512,7 +517,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1955,
+                            "color_index": 1970,
                             "breed_name_url": "berger-picard",
                             "breed_name": "Berger Picard",
                             "akc_code": "856",
@@ -531,7 +536,7 @@
                     "breed_name": "Berger Picard",
                     "breed_club_name": "Berger Picard Club of America",
                     "breed_club_url": "bpclubofamerica.org",
-                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2022/12/15123211/Berger-Picard-Club-Flier-20220422.pdf",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/06/06084235/Berger-Picard-Club-Flier-20250603.pdf",
                     "breed_rescue_url": null,
                     "national_breed_club": "Berger Picard Club of America",
                     "national_breed_club_url": "bpclubofamerica.org",
@@ -624,8 +629,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23569%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -673,8 +678,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -725,8 +730,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -751,8 +756,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -777,8 +782,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -881,8 +886,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -892,7 +897,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1251,41 +1258,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Since October 2011, the Berger Picard Club of America has served as the AKC Parent Club for the Berger Picard in the United States."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>France remained an agricultural nation long after the Industrial Revolution began in other parts of Europe. And even today, livestock and dairy are integral parts of the French national character. Among the many pasture dogs developed by French shepherds over the centuries, the Berger Picard (bare ZHAY pee CARR) might be the oldest.</p>\n<p>This rustic herder was reputedly brought to northern France by the central-European Celts who invaded Gaul in prehistory. While not every authority buys into this theory, all can agree that the Picard is a breed of great antiquity, with close family ties to such French herders as the <a href=\"https://www.akc.org/dog-breeds/briard/\">Briard</a> and <a href=\"https://www.akc.org/dog-breeds/beauceron/\">Beauceron</a>.</p>\n<p>The breed\u2019s name is derived from its home region, Picardy. (In some countries, the Berger Picard is known as the Picardy Shepherd.) Picardy, today part of the Hauts-de-France region, has always been known as a great agricultural center and home to miles of rich pastureland. It comes as no surprise, then, that the farmers and cattlemen of the region took such pride in their indigenous sheepdog. It was exhibited in France\u2019s first dog show, in 1863, and by the turn of the century dedicated breeders were at work fixing the Picard\u2019s breed type.</p>\n<p>The 20th century\u2019s two world wars decimated the European populations of many breeds, but the ravages of war were especially hard on the Picard. Picardy, in the valley of the river Somme, was the site of ferocious battles in both wars, turning serene pastures into killing fields. The Picard nearly went extinct, but this spirited and assertive dog, though still rare, has made a comeback in recent years. The breed\u2019s visibility was boosted when a Berger Picard played the title role in the 2005 movie \u201cBecause of Winn Dixie.\u201d The breed received another splash of recognition in 2015, when the Berger Picard Club of America was admitted to the American Kennel Club.</p>\n",
-            "excerpt": "France remained an agricultural nation long after the Industrial Revolution began in other parts of Europe. And even today, livestock and dairy are integral parts of the French national character. Among the many pasture dogs developed by French shepherds over&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Historical photo of a Berger Picard standing facing right.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Berger Picard puppy in a garden.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-puppy.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-puppy.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-puppy-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-puppy-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-puppy-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Berger-Picard-puppy-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1294,6 +1274,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Berger Picard"
+        "breed_name_formatted": "Berger Picard",
+        "shopCta": false
     }
 }

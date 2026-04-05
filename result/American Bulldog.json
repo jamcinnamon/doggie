@@ -12,14 +12,14 @@
                 "american-bulldog": {
                     "breed_name_url": "american-bulldog",
                     "breed_name": "American Bulldog",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>The American Bulldog is considered a healthy breed. Owners should maintain a schedule of examinations and vaccinations as recommended by their veterinarian. Hip and joint problems are a concern for this breed, hip and elbow evaluations should also be done. Just like other breeds, the American Bulldog has the potential to develop genetic health problems. Breeders should pre-screen any potential breeding pairs for genetic diseases.</p>",
                     "akc_org_health": "<p>The American Bulldog is considered a healthy breed. Owners should maintain a schedule of examinations and vaccinations as recommended by their veterinarian. Hip and joint problems are a concern for this breed, hip and elbow evaluations should also be done. Just like other breeds, the American Bulldog has the potential to develop genetic health problems. Breeders should pre-screen any potential breeding pairs for genetic diseases.</p>",
                     "akc_org_nutrition": "<p>American Bulldogs are healthy dogs and will do very well with a variety of quality dog foods. American Bulldog puppies should be fed a large-breed puppy food for the first 14 months of their life in order to ensure slow and steady growth. Puppies should not be fed added calcium until they are advanced to adult food. Adult dogs should be fed a quality large-breed food along with added supplements for joint, muscle and coat care.</p>",
                     "akc_org_grooming": "<p>Grooming your American Bulldog can be a pretty easy task. This breed does not need to be bathed often, only occasional baths when they become dirty. Regular brushing will help keep their coat clean and shiny. Their nails should be trimmed every few weeks and ears should be cleaned once a month or as needed. Their teeth should be brushed regularly. Seasonal shedding is to be expected.</p>",
                     "akc_org_exercise": "<p>The American Bulldog is an athlete. For puppies, owners will need to practice non-impact exercises to decrease possible bone and joint damage. As adults, the American Bulldog will need a range of activities from jogs, hikes, tug-a-war games, to training exercises. The breed does not do well being left alone in a back yard. As this may lead to a variety of behavior problems related to pent-up energy. This breed requires frequent exercise and constant stimulation. Developing his athletic abilities will help this breed stay fit and happy.</p>",
                     "akc_org_training": "<p>Early socialization and puppy training classes are vital in channeling the American Bulldog's energy. Rules and routines should be put in place early and adhered to as dogs grow up. They require a firm but loving hand to establish and retain proper boundaries. The more exposure to good training practices, other dogs, and people, the more likely the success at being managed both inside and outside of their environment.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -68,6 +68,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Bull Terrier, French Bulldog, Bullmastiff, American Staffordshire Terrier, Staffordshire Bull Terrier",
                             "links": [],
+                            "popularity_2025": 10,
                             "popularity_2024": 9,
                             "popularity_2023": 7,
                             "popularity_2022": 6,
@@ -95,6 +96,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Miniature Bull Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier, Bulldog",
                             "links": [],
+                            "popularity_2025": 86,
                             "popularity_2024": 72,
                             "popularity_2023": 65,
                             "popularity_2022": 64,
@@ -122,6 +124,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Staffordshire Bull Terrier, Bulldog, Boxer, Miniature Bull Terrier, Bull Terrier",
                             "links": [],
+                            "popularity_2025": 97,
                             "popularity_2024": 77,
                             "popularity_2023": 95,
                             "popularity_2022": 87,
@@ -137,7 +140,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -162,7 +165,7 @@
                         "affectionate_with_family": {
                             "selected": [],
                             "choices": false,
-                            "score": 0,
+                            "score": 3,
                             "traits_url": "affectionate_with_family",
                             "traits": "Affectionate With Family",
                             "description": "How affectionate a breed is likely to be with family members, or other people he knows well. Some breeds can be aloof with everyone but their owner, while other breeds treat everyone they know like their best friend.",
@@ -188,7 +191,7 @@
                         "coat_grooming_frequency": {
                             "selected": [],
                             "choices": false,
-                            "score": 0,
+                            "score": 2,
                             "traits_url": "coat_grooming_frequency",
                             "traits": "Coat Grooming Frequency",
                             "description": "How frequently a breed requires bathing, brushing, trimming, or other kinds of coat maintenance. Consider how much time, patience, and budget you have for this type of care when looking at the grooming effort needed. All breeds require regular nail trimming.",
@@ -271,7 +274,7 @@
                         "energy_level": {
                             "selected": [],
                             "choices": false,
-                            "score": 0,
+                            "score": 3,
                             "traits_url": "energy_level",
                             "traits": "Energy Level",
                             "description": "The amount of exercise and mental stimulation a breed needs. High energy breeds are ready to go and eager for their next adventure. They'll spend their time running, jumping, and playing throughout the day. Low energy breeds are like couch potatoes - they're happy to simply lay around and snooze.",
@@ -310,7 +313,7 @@
                         "openness_to_strangers": {
                             "selected": [],
                             "choices": false,
-                            "score": 0,
+                            "score": 2,
                             "traits_url": "openness_to_strangers",
                             "traits": "Openness To Strangers",
                             "description": "How welcoming a breed is likely to be towards strangers. Some breeds will be reserved or cautious around all strangers, regardless of the location, while other breeds will be happy to meet a new human whenever one is around!",
@@ -323,7 +326,7 @@
                         "playfulness_level": {
                             "selected": [],
                             "choices": false,
-                            "score": 0,
+                            "score": 2,
                             "traits_url": "playfulness_level",
                             "traits": "Playfulness Level",
                             "description": "How enthusiastic about play a breed is likely to be, even past the age of puppyhood. Some breeds will continue wanting to play tug-of-war or fetch well into their adult years, while others will be happy to just relax on the couch with you most of the time.",
@@ -437,7 +440,7 @@
                 "american-bulldog": {
                     "markings": [
                         {
-                            "marking_index": 511,
+                            "marking_index": 513,
                             "breed_name_url": "american-bulldog",
                             "breed_name": "American Bulldog",
                             "akc_code": "673",
@@ -447,7 +450,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 512,
+                            "marking_index": 514,
                             "breed_name_url": "american-bulldog",
                             "breed_name": "American Bulldog",
                             "akc_code": "673",
@@ -457,7 +460,7 @@
                             "markings_short": "BRDL MKGS"
                         },
                         {
-                            "marking_index": 513,
+                            "marking_index": 515,
                             "breed_name_url": "american-bulldog",
                             "breed_name": "American Bulldog",
                             "akc_code": "673",
@@ -467,7 +470,7 @@
                             "markings_short": "TN MKGS"
                         },
                         {
-                            "marking_index": 514,
+                            "marking_index": 516,
                             "breed_name_url": "american-bulldog",
                             "breed_name": "American Bulldog",
                             "akc_code": "673",
@@ -477,7 +480,7 @@
                             "markings_short": "BR MKGS"
                         },
                         {
-                            "marking_index": 515,
+                            "marking_index": 517,
                             "breed_name_url": "american-bulldog",
                             "breed_name": "American Bulldog",
                             "akc_code": "673",
@@ -493,7 +496,7 @@
                 "american-bulldog": {
                     "colors": [
                         {
-                            "color_index": 1628,
+                            "color_index": 1643,
                             "breed_name_url": "american-bulldog",
                             "breed_name": "American Bulldog",
                             "akc_code": "673",
@@ -605,8 +608,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B96298%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -654,8 +657,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -706,8 +709,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -732,8 +735,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -758,8 +761,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -862,8 +865,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -873,7 +876,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1170,7 +1175,7 @@
                     "credit": "\u00a9\u042e\u043b\u0438\u044f \u0413\u043e\u043b\u043b\u0430\u043d\u0434 - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2020/01/14135827/American-Bulldog-running-in-Fast-Cat.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-running-in-Fast-Cat.jpg",
                     "alt": "American Bulldog running in Fast Cat.",
                     "caption": "",
                     "credit": "Mark L. Baer/MLBaer Photography"
@@ -1238,45 +1243,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The American Bulldog is a powerfully built dog whose original function was that of a farm utility dog and family companion and protector. The American Bulldog is thought to have been in the United States as early as the 1700s and many arrived with their owners and families during the 17th and 18th centuries. The breed was well known for their abilities for catching feral cattle and pigs and became a useful tool to the small farmers and ranchers. The breed largely survived, particularly in the southern states, due to this ability. The breed almost died out during WWI and WWII, with the only surviving dogs kept on farms primarily in the southeast. The two men who are recognized as the pioneers of bringing the breed back from possible extinction are John D. Johnson and Alan Scott.</p>\n",
-            "excerpt": "The American Bulldog is a powerfully built dog whose original function was that of a farm utility dog and family companion and protector. The American Bulldog is thought to have been in the United States as early as the 1700s&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"American Bulldog standing in the yard.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history.2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history.2.jpg 500w, https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history.2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history.2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history.2-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history.2-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"American Bulldog laying outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2019/12/American-Bulldog.5.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2019/12/American-Bulldog.5.jpg 500w, https://www.akc.org/wp-content/uploads/2019/12/American-Bulldog.5-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2019/12/American-Bulldog.5-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2019/12/American-Bulldog.5-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2019/12/American-Bulldog.5-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"American Bulldog standing in the yard.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history.jpg 500w, https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2020/01/American-Bulldog-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1285,6 +1259,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "American Bulldog"
+        "breed_name_formatted": "American Bulldog",
+        "shopCta": false
     }
 }

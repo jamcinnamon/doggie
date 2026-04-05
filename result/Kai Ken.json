@@ -12,14 +12,14 @@
                 "kai-ken": {
                     "breed_name_url": "kai-ken",
                     "breed_name": "Kai Ken",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Kai Ken are an overall healthy breed, and responsible breeders screen their stock for health conditions such as allergies, luxating patella, PRA, and seizures. Those wishing to own a Kai Ken can work with a responsible breeder to gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_health": "<p>Kai Ken are an overall healthy breed, and responsible breeders screen their stock for health conditions such as allergies, luxating patella, and seizures. Those wishing to own a Kai Ken can work with a responsible breeder to gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_nutrition": "<p>TheKai Ken should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Kai Ken are a breed known to self-regulate their food intake, so it is not unusual to see variability in the quantity of food consumed.Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Kai Ken have a medium-length double coat. They are a naturally clean dog that only requires the occasional bath. &nbsp;Being a double-coated breed, they do lose their undercoat twice a year. During this time, additional bathing and brushing will help remove the thick undercoat. When not shedding their undercoat, occasional brushing will keep their coat in good condition. Their nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting, and cracking. Their ears should be checked regularly to avoid a buildup of wax and debris, which can result in infection. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>The Kai Ken is a moderately active breed. They require daily exercise and mental stimulation. Options for exercise include play time in the (preferably fenced) backyard or walks several times a day. Exercise can also come in the form of indoor activities such as hide-and-seek, chasing a ball rolled along the floor, or learning new tricks. Kai Ken can be good apartment dogs if their exercise needs are met. If the Kai does not get the proper amount of exercise, they can become destructive inside the home.</p>",
                     "akc_org_training": "<p>Kai Ken can make excellent companions if given the attention, training, and exercise they need. Kai Ken are often considered to be soft dogs when it comes to training, and positive training methods should be used. Early training is encouraged to establish a solid foundation and also offer socialization. Due to the strong desire to hunt, it is not recommended that Kai Ken be allowed off leash in unfenced areas.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -45,30 +45,30 @@
                     "breed_group": "Miscellaneous Class",
                     "year_recognized": 0,
                     "life_expectancy": "12-15 years",
-                    "related_breeds": "Shikoku, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
+                    "related_breeds": "Shikoku Ken, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
                     "links": [],
                     "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                     "related_breeds_items_url": [
-                        "shikoku",
+                        "shikoku-ken",
                         "kishu-ken",
                         "korean-jindo-dog",
                         "hokkaido",
                         "shiba-inu"
                     ],
                     "related_breeds_items": {
-                        "shikoku": {
-                            "breed_name_url": "shikoku",
-                            "breed_name": "Shikoku",
-                            "breed_name_oracle": "Shikoku",
-                            "matches_oracle": "Shikoku",
-                            "akc_code": "9999",
-                            "breed_name_plural": "Shikokus",
+                        "shikoku-ken": {
+                            "breed_name_url": "shikoku-ken",
+                            "breed_name": "Shikoku Ken",
+                            "breed_name_oracle": "Shikoku Ken",
+                            "matches_oracle": "Shikoku Ken",
+                            "akc_code": "458",
+                            "breed_name_plural": "Shikoku Kens",
                             "breed_nicknames": "",
                             "origin": "Japan",
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "10-12 years",
-                            "related_breeds": "Kishu Ken, Kai Ken, Shiba Inu, Chow Chow, Hokkaido",
+                            "related_breeds": "Hokkaido, Kishu Ken, Chow Chow, Shiba Inu, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "alert / energetic / enthusiastic"
@@ -85,7 +85,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Hokkaido, Shikoku, Shiba Inu, Korean Jindo Dog, Kai Ken",
+                            "related_breeds": "Hokkaido, Shikoku Ken, Shiba Inu, Korean Jindo Dog, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "alert / good-natured / confident"
@@ -102,7 +102,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "14-15 years",
-                            "related_breeds": "Kishu Ken, Shikoku, Akita, Kai Ken, Hokkaido, Shiba Inu",
+                            "related_breeds": "Kishu Ken, Shikoku Ken, Akita, Kai Ken, Hokkaido, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "alert / loyal / intelligent"
@@ -119,7 +119,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Kai Ken, Shikoku, Kishu Ken, Akita, Shiba Inu",
+                            "related_breeds": "Kai Ken, Shikoku Ken, Kishu Ken, Akita, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "dignified / alert / devoted"
@@ -136,8 +136,9 @@
                             "breed_group": "Non-Sporting Group",
                             "year_recognized": "1992",
                             "life_expectancy": "13-16 years",
-                            "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku, Hokkaido",
+                            "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku Ken, Hokkaido",
                             "links": [],
+                            "popularity_2025": 44,
                             "popularity_2024": 42,
                             "popularity_2023": 46,
                             "popularity_2022": 43,
@@ -153,7 +154,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -401,12 +402,194 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "kai-ken": {
+                    "breed_name_url": "kai-ken",
+                    "breed_name": "Kai Ken",
+                    "akc_org_blurb": "<p>The Kai Ken is a medium-sized dog and is one of the six native Japanese breeds. Traditionally used to hunt a wide range of game in the mountains of Japan, the Kai Ken is considered a rare breed even in Japan. The Kai is highly intelligent and learns quickly. They seem to learn as fast as the other Japanese breeds if not faster. They are not as independent and are more willing to please their companions. The Japanese describe the Kai Ken as a trustworthy guardian and extremely devoted to his master.</p>",
+                    "akc_org_about": "<p>Kai Ken are athletic and intelligent with a strong desire to hunt. The Kai is an independent thinker and can form a strong bond with their family. They are excellent swimmers and climbers and have been known to climb trees and swim rivers in pursuit of game. Kai have a distinct brindle coat that comes in three colors: Black Brindle (Kuro-Tora), Brindle (Chu-Tora), and Red Brindle (Aka-Tora). Red brindle is the rarest of the coat colors. The distinct coloring and brindle pattern enabled the dog to blend in to the mountainous forests in which it hunted, camouflaging it against prey and predators in ancient times. The amount of brindle will vary from dog to dog as well as the brindle pattern. Most puppies are born completely black and their brindle will emerge as they age and will continue to change for around the first five years of their life. In the home, the Kai Ken requires basic canine care. They can be kept in an apartment setting provided they receive regular exercise in the form of leashed walks. Being a naturally clean breed, bathing should be limited to only when dirty. Brushing is recommended, especially during twice-a-year coat blowing.&nbsp;</p>\n<p><br>\n&nbsp;</p>\n<p>Club Contact Details&nbsp;</p>\n<p><br>\n&nbsp;</p>\n<p>Kai Ken Society of America&nbsp;</p>\n<p>www.kaisociety.com</p>\n<p>club@kaisociety.com&nbsp;</p>\n<p><br></p>",
+                    "mp_description": "<p>The Kishu Ken is a large game hound used in the densely forested mountains of Japan. They are spirited, alert, and rustic dogs with compact, well-developed muscles. Kishu are often white-coated, medium-sized, with erect ears, a tail held over the back, and keen expression.</p>"
+                }
+            },
+            "standards": {
+                "kai-ken": {
+                    "breed_name_url": "kai-ken",
+                    "breed_name": "Kai Ken",
+                    "title_1": "",
+                    "description_1": "",
+                    "title_2": "",
+                    "description_2": "",
+                    "title_3": "",
+                    "description_3": "",
+                    "title_4": "",
+                    "description_4": "",
+                    "title_5": "",
+                    "description_5": "",
+                    "title_6": "",
+                    "description_6": "",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "15.5",
+                    "height_max": "19.5",
+                    "weight_min": "20",
+                    "weight_max": "40",
+                    "size": "<p>Medium</p>",
+                    "breed_standard_PDF": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/05/09095006/Kai-Ken.pdf",
+                    "height_min_f": "15.5",
+                    "height_max_f": "17",
+                    "height_min_m": "18.5",
+                    "height_max_m": "19.5",
+                    "height_display": "18.5 - 19.5 (males), 15.5 - 17 (females)",
+                    "weight_min_f": "25",
+                    "weight_max_f": "35",
+                    "weight_min_m": "30",
+                    "weight_max_m": "40",
+                    "weight_display": "30-40 (males), 25-35 (females)"
+                }
+            },
+            "colors": {
+                "kai-ken": {
+                    "colors": [
+                        {
+                            "color_index": 1555,
+                            "breed_name_url": "kai-ken",
+                            "breed_name": "Kai Ken",
+                            "akc_code": "645",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "148",
+                            "color_long": "Red Brindle",
+                            "color_short": "RD BRDL"
+                        },
+                        {
+                            "color_index": 1556,
+                            "breed_name_url": "kai-ken",
+                            "breed_name": "Kai Ken",
+                            "akc_code": "645",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "279",
+                            "color_long": "Black Brindle",
+                            "color_short": "BLK BRDL"
+                        },
+                        {
+                            "color_index": 1557,
+                            "breed_name_url": "kai-ken",
+                            "breed_name": "Kai Ken",
+                            "akc_code": "645",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "057",
+                            "color_long": "Brindle",
+                            "color_short": "BRDL"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "kai-ken": {
+                    "breed_name_url": "kai-ken",
+                    "breed_name": "Kai Ken",
+                    "breed_club_name": "Kai Ken Society of America",
+                    "breed_club_url": "http://kaisociety.org/",
+                    "breed_club_pdf_url": "",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Kai Ken Society of America",
+                    "national_breed_club_url": "http://kaisociety.org/",
+                    "breed_referral_contact_name": "Sheilagh Morlan",
+                    "breed_referral_contact_phone_number": "(206) 661-5828",
+                    "breed_referral_contact_email": "nosulu.kaiken@gmail.com",
+                    "breed_referral_contact_address": "125 244TH ST SW\nBOTHELL, WA 98021-8647",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1556,
+                            "breed_id": "143",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 142,
+                            "breed_id": "143",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+                        },
+                        {
+                            "id": 848,
+                            "breed_id": "143",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 850,
+                            "breed_id": "143",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 847,
+                            "breed_id": "143",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 849,
+                            "breed_id": "143",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "kai-ken": {
+                    "breed_name_url": "kai-ken",
+                    "breed_name": "Kai Ken",
+                    "akc_org_history": "<p>The Kai Ken is one of the six native Japanese breeds. The breed was discovered in 1929 in the mountainous regions of Kai province near Mount Fuji. In 1931, the Kai Ken Aigokai was formed and is the oldest and largest Kai Ken registry. Due to the breed's hunting prowess and agility, it was traditionally used to hunt a wide range of game from pheasants to bear. &nbsp;&nbsp;The Kai was recognized in 1934 by the Japanese Kennel Club. Because of the language barrier, there is very limited information on the breed, but it is believed that the first Kai Kens were brought to the United States in the 1950s by US servicemen in the military. A pair was also sent to Salt Lake City. It is not known what happened to these dogs or if there are any surviving offspring. The next known arrival of the breed was in 1990 when a four-year-old male was brought over and, shortly after that, three females puppies. In 1991, six more puppies were brought over and in the following year, one more male puppy was imported. These dogs made up the genetic pool for all the American bred Kai Ken; they are the foundation of the Kai we have today. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There were originally two types of Kai Kens from two great foundation studs. KAIKURO willed the \"shishi-inu-gata\" type which is a thicker, stockier dog with a more bear-type face. DAIRO, famed for his deer hunting, is credited for the thinner, longer bodies with foxier faces called the \"shika-inu-gata\" type. Each dog gave strength, speed, agility and quick thinking to its descendants as evidenced in the breed today. Currently in Japan, the Kai is regarded very highly by the Japanese people, they do not distinguish the two types anymore, and no one type is perferred over the other. The Japanese describe the Kai as a trustworthy guardian, extremely devoted to his master, and they say a Kai will lay down its life to protect its master. They are very loved and protected in their native country and is considered a natural treasure in Japan.</p>",
+                    "mp_history_job": "<p></p>",
+                    "did_you_know": "The Kai Ken has been assigned the Working Group designation. | The Kai has been given the nickname of Tora dog, meaning tiger in Japanese, because of the brindle color. | The Kai was designated a natural treasure in Japan in 1934 and is protected by law. | The Kai Ken has been recorded in the Foundation Stock Service since 1997. | The Kai Ken was approved to compete in AKC Companion Events effective January 1, 2010. | The Kai Ken was approved to move to Miscellaneous Class July 2022."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674540",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24806%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -454,8 +637,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -506,8 +689,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -532,8 +715,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -558,8 +741,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -662,8 +845,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -673,7 +856,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -952,43 +1137,43 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173549/Kai-Ken-standing-in-profile-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Kai-Ken-standing-in-profile-outdoors.jpg",
                     "alt": "Kai Ken standing in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9Autumn Arsenault"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173502/Kai-Kens-greeting-each-other-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Kai-Kens-greeting-each-other-outdoors.jpg",
                     "alt": "Kai Kens greeting each other outdoors.",
                     "caption": "",
                     "credit": "\u00a9Autumn Arsenault"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173650/Kai-Ken-running-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Kai-Ken-running-outdoors.jpg",
                     "alt": "Kai Ken running outdoors.",
                     "caption": "",
                     "credit": "\u00a9Autumn Arsenault"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173516/Kai-Ken-wading-into-a-river.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Kai-Ken-wading-into-a-river.jpg",
                     "alt": "Kai Ken wading into a river.",
                     "caption": "",
                     "credit": "Melissa Grisham/Shutterstock"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173603/Kai-Ken-standing-in-a-rocky-landscape-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Kai-Ken-standing-in-a-rocky-landscape-outdoors.jpg",
                     "alt": "Kai Ken standing in a rocky landscape outdoors.",
                     "caption": "",
                     "credit": "\u00a9Autumn Arsenault"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04175451/Kai-Ken-sitting-near-a-waterfall-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Kai-Ken-sitting-near-a-waterfall-outdoors.jpg",
                     "alt": "Kai Ken sitting near a waterfall outdoors.",
                     "caption": "",
                     "credit": "\u00a9Autumn Arsenault"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173703/Kai-Ken-laying-down-on-steps-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Kai-Ken-laying-down-on-steps-outdoors.jpg",
                     "alt": "Kai Ken laying down on steps outdoors.",
                     "caption": "",
                     "credit": "\u00a9Autumn Arsenault"
@@ -1020,45 +1205,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Kai Ken is one of the six native Japanese breeds. The breed was discovered in 1929 in the mountainous regions of Kai province near Mount Fuji. In 1931, the Kai Ken Aigokai was formed and is the oldest and largest Kai Ken registry. Due to the breed&#8217;s hunting prowess and agility, it was traditionally used to hunt a wide range of game from pheasants to bear.</p>\n<p>The Kai was recognized in 1934 by the Japanese Kennel Club. Because of the language barrier, there is very limited information on the breed, but it is believed that the first Kai Kens were brought to the United States in the 1950s by US servicemen in the military. A pair was also sent to Salt Lake City. It is not known what happened to these dogs or if there are any surviving offspring. The next known arrival of the breed was in 1990 when a four-year-old male was brought over and, shortly after that, three females puppies. In 1991, six more puppies were brought over and in the following year, one more male puppy was imported. These dogs made up the genetic pool for all the American bred Kai Ken; they are the foundation of the Kai we have today.</p>\n<p>There were originally two types of Kai Kens from two great foundation studs. KAIKURO willed the &#8220;shishi-inu-gata&#8221; type which is a thicker, stockier dog with a more bear-type face. DAIRO, famed for his deer hunting, is credited for the thinner, longer bodies with foxier faces called the &#8220;shika-inu-gata&#8221; type. Each dog gave strength, speed, agility and quick thinking to its descendants as evidenced in the breed today. Currently in Japan, the Kai is regarded very highly by the Japanese people, they do not distinguish the two types anymore, and no one type is preferred over the other. The Japanese describe the Kai as a trustworthy guardian, extremely devoted to his master, and they say a Kai will lay down its life to protect its master. They are very loved and protected in their native country and is considered a natural treasure in Japan.</p>\n",
-            "excerpt": "The Kai Ken is one of the six native Japanese breeds. The breed was discovered in 1929 in the mountainous regions of Kai province near Mount Fuji. In 1931, the Kai Ken Aigokai was formed and is the oldest and&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Kai Ken sitting outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173630/Kai-Ken-sitting-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173630/Kai-Ken-sitting-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173630/Kai-Ken-sitting-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173630/Kai-Ken-sitting-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173630/Kai-Ken-sitting-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Melissa Grisham/Shutterstock"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Kai Ken standing on a road in fall.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173529/Kai-Ken-standing-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173529/Kai-Ken-standing-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173529/Kai-Ken-standing-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173529/Kai-Ken-standing-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173529/Kai-Ken-standing-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Melissa Grisham/Shutterstock"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Kai Ken standing on a white background\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173617/Kai-Ken-standing-for-a-portrait-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173617/Kai-Ken-standing-for-a-portrait-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173617/Kai-Ken-standing-for-a-portrait-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173617/Kai-Ken-standing-for-a-portrait-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/04173617/Kai-Ken-standing-for-a-portrait-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Elles Rijsdijk/Getty Images Plus"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1067,6 +1221,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Kai Ken"
+        "breed_name_formatted": "Kai Ken",
+        "shopCta": false
     }
 }

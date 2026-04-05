@@ -16,10 +16,10 @@
                     "mp_health": "The Dalmatian is a comparatively healthy breed with few known health issues. The sire and dam of your Dalmatian should both have completed their health testing with normal results. It is very important to make sure that your puppy has completed his series of vaccinations, in particular the series for parvovirus. Regular veterinary care, yearly vaccinations and proper diet are essential to maintaining your dog's good health. A peculiarity intrinsic to the Dalmatian is the tendency to form urinary stones. This occurs in some male Dalmatians and occasionally in females. Constant availability of fresh water and frequent opportunity to urinate are very important. If your dog has trouble urinating or if you see blood in the urine, contact your veterinarian. Dalmatians do not require a special diet for this unless the problem is present.",
                     "akc_org_health": "If your Dalmatian came from a reputable breeder, you will have a record of genetic health testing done on the parents. Deafness is present in the breed, and responsible breeders will have had the parents tested and will have entire litters tested to be certain that all can hear. A unilaterally hearing dog (deaf in one ear) can usually lead a fairly normal life; a bilaterally (both sides) deaf dog often cannot and will require special considerations. Kidney stones are also present in Dals. Your breeder or vet can tell you what you should feed to avoid the problem. Usually quite healthy, Dalmatians aren't picky eaters and don't require a lot of supplements to keep them looking fit.",
                     "akc_org_nutrition": "A high-quality dog food appropriate for the dog's age (puppy, adult, or senior) will have all the nutrients the Dalmatian needs. To avoid tipping the scales, watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.",
-                    "akc_org_grooming": "The Dalmatian's coat is a thing of beauty with its colored spots on a sparkling white background, and it doesn't take much work to keep it in good condition. Occasional baths and weekly brushing with a horsehair mitt or rubber curry comb to pull away dead hairs will keep the Dal looking his best. His nails should be trimmed at least monthly. Because his ears flop down, they should be checked regularly'your breeder and your veterinarian can suggest a good routine and cleaning materials, and will show you how to care for them.",
+                    "akc_org_grooming": "The Dalmatian's coat is a thing of beauty with its colored spots on a sparkling white background, and it doesn't take much work to keep it in good condition. Occasional baths and weekly brushing with a horsehair mitt or rubber curry comb to pull away dead hairs will keep the Dal looking his best. His nails should be trimmed at least monthly. Because his ears flop down, they should be checked regularly'\u00bfyour breeder and your veterinarian can suggest a good routine and cleaning materials, and will show you how to care for them.",
                     "akc_org_exercise": "All Dalmatians need regular exercise to stay fit and happy. This exercise can consist of chasing a ball tossed across the backyard, running alongside a biking or jogging owner, or taking a nice, long hike through the woods. Since a puppy's bones and joints aren't at their mature strength until two years of age, be wary of strenuously exercising the dog before then. Dalmatians can be very high-energy dogs and can easily get into mischief if they don't have enough opportunity for physical and mental exercise.",
                     "akc_org_training": "It is very important that you expose your puppy to as many new and unusual but pleasant situations as possible as part of his training. If he understands that new places and people are nothing to be afraid of, it will not only make his life happier but will make life with him much easier for you. He should be taught to behave from the very beginning, but Dalmatians can be very sensitive, so positive, reward-based training is a must. Early socialization and puppy training classes will help to ensure that your Dal grows into a well-adjusted, well-mannered companion.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "BAER Testing",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "11-13 years",
                     "related_breeds": "German Shorthaired Pointer, Weimaraner, Pointer, Rhodesian Ridgeback, Vizsla",
                     "links": [],
+                    "popularity_2025": 50,
                     "popularity_2024": 48,
                     "popularity_2023": 47,
                     "popularity_2022": 49,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "German Wirehaired Pointer, Portuguese Pointer, Slovakian Wirehaired Pointer, German Longhaired Pointer, Pointer",
                             "links": [],
+                            "popularity_2025": 9,
                             "popularity_2024": 10,
                             "popularity_2023": 10,
                             "popularity_2022": 10,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Vizsla, Pointer, Dalmatian, Braque Francais Pyrenean, German Shorthaired Pointer",
                             "links": [],
+                            "popularity_2025": 54,
                             "popularity_2024": 55,
                             "popularity_2023": 48,
                             "popularity_2022": 44,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Portuguese Pointer, German Shorthaired Pointer, Slovakian Wirehaired Pointer, Pudelpointer, Braque du Bourbonnais",
                             "links": [],
+                            "popularity_2025": 111,
                             "popularity_2024": 121,
                             "popularity_2023": 125,
                             "popularity_2022": 107,
@@ -161,6 +165,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Boerboel, Thai Ridgeback, Weimaraner, Great Dane, Vizsla",
                             "links": [],
+                            "popularity_2025": 41,
                             "popularity_2024": 43,
                             "popularity_2023": 41,
                             "popularity_2022": 41,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Wirehaired Vizsla, German Shorthaired Pointer, Pointer, Weimaraner",
                             "links": [],
+                            "popularity_2025": 36,
                             "popularity_2024": 35,
                             "popularity_2023": 35,
                             "popularity_2022": 33,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -456,9 +462,9 @@
                 "dalmatian": {
                     "breed_name_url": "dalmatian",
                     "breed_name": "Dalmatian",
-                    "akc_org_blurb": "The dignified Dalmatian, dogdom's citizen of the world, is famed for his spotted coat and unique job description. During their long history, these \"coach dogs\" have accompanied the horse-drawn rigs of nobles, gypsies, and firefighters.",
-                    "akc_org_about": "The Dalmatian's delightful, eye-catching spots of black or liver adorn one of the most distinctive coats in the animal kingdom. Beneath the spots is a graceful, elegantly proportioned trotting dog standing between 19 and 23 inches at the shoulder. Dals are muscular, built to go the distance; the powerful hindquarters provide the drive behind the smooth, effortless gait.\n\n\n\n The Dal was originally bred to guard horses and coaches, and some of the old protective instinct remains. Reserved and dignified, Dals can be aloof with strangers and are dependable watchdogs. With their preferred humans, Dals are bright, loyal, and loving house dogs. They are strong, active athletes with great stamina'a wonderful partner for runners and hikers.",
-                    "mp_description": "The Dalmatian is one of the most recognizable dogs, but he's so much more than his spots. Your Dalmatian puppy, as cute as a plush toy, has a unique history as a 'coach dog,' protecting and following horse-drawn vehicles. The breed has many other assets, including intelligence, endurance and speed. He's warm and affectionate with his family and a star performer in agility and the show ring. The Dalmatian is a strong, high-energy dog who thrives on physical activity, like running and hiking, with his family."
+                    "akc_org_blurb": "<p>The dignified Dalmatian, dogdom's citizen of the world, is famed for his spotted coat and unique job description. During their long history, these \"coach dogs\" have accompanied the horse-drawn rigs of nobles and firefighters.</p>",
+                    "akc_org_about": "<p>The Dalmatian's delightful, eye-catching spots of black or liver adorn one of the most distinctive coats in the animal kingdom. Beneath the spots is a graceful, elegantly proportioned trotting dog standing between 19 and 23 inches at the shoulder. Dals are muscular, built to go the distance; the powerful hindquarters provide the drive behind the smooth, effortless gait. &nbsp;&nbsp;&nbsp;&nbsp;The Dal was originally bred to guard horses and coaches, and some of the old protective instinct remains. Reserved and dignified, Dals can be aloof with strangers and are dependable watchdogs. With their preferred humans, Dals are bright, loyal, and loving house dogs. They are strong, active athletes with great stamina's a wonderful partner for runners and hikers.</p>",
+                    "mp_description": "<p>The Dalmatian is one of the most recognizable dogs, but he's so much more than his spots. Your Dalmatian puppy, as cute as a plush toy, has a unique history as a 'coach dog,' protecting and following horse-drawn vehicles. The breed has many other assets, including intelligence, endurance and speed. He's warm and affectionate with his family and a star performer in agility and the show ring. The Dalmatian is a strong, high-energy dog who thrives on physical activity, like running and hiking, with his family.</p>"
                 }
             },
             "standards": {
@@ -503,7 +509,7 @@
                 "dalmatian": {
                     "colors": [
                         {
-                            "color_index": 496,
+                            "color_index": 500,
                             "breed_name_url": "dalmatian",
                             "breed_name": "Dalmatian",
                             "akc_code": "304",
@@ -514,7 +520,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 497,
+                            "color_index": 501,
                             "breed_name_url": "dalmatian",
                             "breed_name": "Dalmatian",
                             "akc_code": "304",
@@ -525,7 +531,7 @@
                             "color_short": "WH & LVR BR"
                         },
                         {
-                            "color_index": 498,
+                            "color_index": 502,
                             "breed_name_url": "dalmatian",
                             "breed_name": "Dalmatian",
                             "akc_code": "304",
@@ -536,7 +542,7 @@
                             "color_short": "WH & ORG"
                         },
                         {
-                            "color_index": 499,
+                            "color_index": 503,
                             "breed_name_url": "dalmatian",
                             "breed_name": "Dalmatian",
                             "akc_code": "304",
@@ -547,7 +553,7 @@
                             "color_short": "WH & LMN"
                         },
                         {
-                            "color_index": 500,
+                            "color_index": 504,
                             "breed_name_url": "dalmatian",
                             "breed_name": "Dalmatian",
                             "akc_code": "304",
@@ -558,7 +564,7 @@
                             "color_short": "WH BLK & TN"
                         },
                         {
-                            "color_index": 501,
+                            "color_index": 505,
                             "breed_name_url": "dalmatian",
                             "breed_name": "Dalmatian",
                             "akc_code": "304",
@@ -670,8 +676,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775351598",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24183%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -719,8 +725,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -771,8 +777,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -797,8 +803,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -823,8 +829,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -927,8 +933,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -938,7 +944,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1261,45 +1269,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Many AKC breeds have obscure and disputed origins, none more so than the Dalmatian. Researchers have used ancient artifacts and writings to support theories placing the Dal&#8217;s birth in the British Isles, Europe, North Africa, and Asia. There is no doubt, however, that by the early 1800s the breed was closely associated with a swath of Central Europe along the Adriatic Sea, the region once known as Dalmatia.</p>\n<p>Dalmatians have a job description unique among AKC breeds: coach dog. Their traditional occupation was to trot beside horse-drawn coaches, and to guard the horses and rig when otherwise unattended. Dals were alongside the caravans of the Romani people during their ceaseless wanderings around Europe. This association with the peripatetic Romani helps explain why Dal origins are so difficult to pin down\u2014as with the travelers themselves, the world was their home.</p>\n<p>British nobles, too, employed Dals as handsome accents to their livery. The English had a close affinity with the breed and gave it such nicknames as the English Coach Dog, Spotted Dick, and the Plum Pudding Dog (the Dal&#8217;s spots resembling the candied fruit and nuts that fleck Britain&#8217;s traditional holiday dessert). Back in the 1800s, when horses pulled fire engines, Dals began their long association with firefighters. These days, Dals accompany the famous Budweiser Clydesdales on parade.</p>\n<p>Dals entered the AKC Stud Book in 1888. The Dalmatian Club of America holds road trials to test their dogs\u2019 \u201ccoach dog\u201d ability.</p>\n",
-            "excerpt": "Many AKC breeds have obscure and disputed origins, none more so than the Dalmatian. Researchers have used ancient artifacts and writings to support theories placing the Dal&#8217;s birth in the British Isles, Europe, North Africa, and Asia. There is no&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Dalmatian\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-06-e1512599317862-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-06-e1512599317862-500x501.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-06-e1512599317862-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-06-e1512599317862-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-06-e1512599317862-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-06-e1512599317862.jpg 501w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Dalmatian\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-08-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Dalmatian\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-09.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Dalmatian-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1308,6 +1285,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Dalmatian"
+        "breed_name_formatted": "Dalmatian",
+        "shopCta": false
     }
 }

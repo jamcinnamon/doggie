@@ -16,10 +16,10 @@
                     "mp_health": "<p>Cirnecos are generally a healthy breed. Like all breeds there may be some health issues. Some dogs may be faced with these health challenges in their lives, but the majority of Cirnecos are healthy dogs.</p>",
                     "akc_org_health": "<p>The Cirneco dell'Etna is a very hardy and healthy breed. Given excellent nutrition, regular veterinary care, parasite control, and the mental and physical stimulation he needs, he will be a happy and long-lived companion. Every week the owner should do a quick check of the dog's ears for any signs of infection, and the Cirneco's teeth should be brushed often, using a toothpaste designed for dogs.</p>",
                     "akc_org_nutrition": "<p>The Cirneco should be fed a high-quality dog food appropriate to the dog's age (puppy, adult, or senior) and activity level. Learn about which human foods are safe for dogs, and which are not. Check with your vet or the dog's breeder if you have any questions or concerns about your dog's weight or diet. Clean, fresh water should always be available.</p>",
-                    "akc_org_grooming": "<p>The Cirneco's short-haired, smooth coat requires minimal care. Gentle weekly brushing with a soft bristle brush or hound glove should keep him looking his best, with an occasional bath only as needed. His ears should be regularly inspected for dirt or buildup of excess wax and cleaned if needed with soft gauze and an ear-cleaning solution'the dog's breeder or the veterinarian can recommend a good brand to use. The nails should be trimmed often if not worn down naturally, as overly long nails can cause the dog discomfort.</p>",
+                    "akc_org_grooming": "<p>The Cirneco's short-haired, smooth coat requires minimal care. Gentle weekly brushing with a soft bristle brush or hound glove should keep him looking his best, with an occasional bath only as needed. His ears should be regularly inspected for dirt or buildup of excess wax and cleaned if needed with soft gauze and an ear-cleaning solution'\u00bfthe dog's breeder or the veterinarian can recommend a good brand to use. The nails should be trimmed often if not worn down naturally, as overly long nails can cause the dog discomfort.</p>",
                     "akc_org_exercise": "<p>Moderate physical exercise and mental stimulation are essential to satisfy the Cirneco's intensely intelligent and inquisitive nature. He does best when he has a function, whether that means competing in the show ring or other canine events or being an interactive family member. He enjoys long walks and activities with his people. Because of his strong hunting instincts, he should not be allowed off lead in areas that are not securely enclosed, as he may not be able to resist the urge to run off after perceived prey. He does well with a fenced backyard where he can enjoy playtime with his owner, although he should not be just left alone outside with no attention for long periods, as he would be lonely and unhappy.</p>",
                     "akc_org_training": "<p>The Cirneco has a strong, independent temperament necessary for a hunter but is friendly and affectionate and makes an excellent family pet. They respond well to gentle methods of training and can be successfully trained for obedience, rally, agility, tracking, and of course the breed's historical reason for existence: hunting. Many Cirnechi especially enjoy lure coursing. Due to the breed's strong prey drive, care must be exercised when introducing the Cirneco to cats and small animals. Early socialization and puppy training classes are recommended and help to ensure that the Cirneco grows into a well-adjusted, well-mannered companion.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "No recommended health tests",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "15-16 years",
                     "related_breeds": "Pharaoh Hound, Sloughi, Ibizan Hound, Azawakh, Portuguese Podengo",
                     "links": [],
+                    "popularity_2025": 184,
                     "popularity_2024": 191,
                     "popularity_2023": 184,
                     "popularity_2022": 184,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Portuguese Podengo, Greyhound, Saluki, Azawakh, Ibizan Hound",
                             "links": [],
+                            "popularity_2025": 180,
                             "popularity_2024": 185,
                             "popularity_2023": 176,
                             "popularity_2022": 174,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-15 years",
                             "related_breeds": "Azawakh, Saluki, Borzoi, Greyhound, Pharaoh Hound",
                             "links": [],
+                            "popularity_2025": 201,
                             "popularity_2024": 197,
                             "popularity_2023": 200,
                             "popularity_2022": 197,
@@ -133,6 +136,7 @@
                             "life_expectancy": "11-14 years",
                             "related_breeds": "Pharaoh Hound, Basenji, Greyhound, Portuguese Podengo, Cirneco dell'Etna",
                             "links": [],
+                            "popularity_2025": 174,
                             "popularity_2024": 174,
                             "popularity_2023": 166,
                             "popularity_2022": 172,
@@ -160,6 +164,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Greyhound, Sloughi, Borzoi, Ibizan Hound, Saluki",
                             "links": [],
+                            "popularity_2025": 195,
                             "popularity_2024": 192,
                             "popularity_2023": 196,
                             "popularity_2022": 194,
@@ -188,7 +193,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -443,7 +448,7 @@
                     "breed_name": "Cirneco dell'Etna",
                     "akc_org_blurb": "<p>The sleek and sinewy Cirneco dell'Etna, the ancient coursing hound of Sicily, is an athletic hunter given to quick bursts of speed. As housedogs, Cirnechi are mild, low-maintenance companions cherished for their loyal and gentle nature.</p>",
                     "akc_org_about": "<p>Standing under 20 inches, the Cirneco ('cheer-NEK-o'; Cirnechi is the plural) is often described as resembling a smaller version of the Pharaoh Hound, its cousin from the island of Malta. This slender but rugged hunter's coat ranges from light to dark tan or chestnut. The large, upright ears point up the alert expression of the eyes, whose amber or ochre color smartly complements the coat. &nbsp;&nbsp;&nbsp;&nbsp;In many ways, these lithe and leggy Sicilians are typical sighthounds: sweet-natured, independent and, of course, breathtakingly swift. It is said, though, that Cirnechi are a bit more trainable than the usual sighthound. These living artifacts of antiquity have sprinted into the 21st century relatively unchanged by passing fads and fancies.</p>\n<p><br></p>\n<p>Pronunciation - Cheer-Nek-o dell-et-na</p>",
-                    "mp_description": "<p>Standing under 20 inches, the Cirneco (cheer-NEK-o; Cirnechi is the plural) is often described as resembling a smaller version of the Pharaoh Hound, its cousin from the island of Malta. This slender but rugged hunters coat ranges from light to dark tan or chestnut. The large, upright ears point up the alert expression of the eyes, whose amber or ochre color smartly complements the coat. &nbsp;In many ways, these lithe and leggy Sicilians are typical sighthounds: sweet-natured, independent and, of course, breathtakingly swift. It is said, though, that Cirnechi are a bit more trainable than the usual sighthound. These living artifacts of antiquity have sprinted into the 21st century relatively unchanged by passing fads and fancies.</p>"
+                    "mp_description": "<p>Standing under 20 inches, the Cirneco (cheer-NEK-o; Cirnechi is the plural) is often described as resembling a smaller version of the Pharaoh Hound, its cousin from the island of Malta. This slender but rugged hunter\u00bfs coat ranges from light to dark tan or chestnut. The large, upright ears point up the alert expression of the eyes, whose amber or ochre color smartly complements the coat. &nbsp;In many ways, these lithe and leggy Sicilians are typical sighthounds: sweet-natured, independent and, of course, breathtakingly swift. It is said, though, that Cirnechi are a bit more trainable than the usual sighthound. These living artifacts of antiquity have sprinted into the 21st century relatively unchanged by passing fads and fancies.</p>"
                 }
             },
             "standards": {
@@ -504,7 +509,7 @@
                 "cirneco-delletna": {
                     "colors": [
                         {
-                            "color_index": 1044,
+                            "color_index": 1054,
                             "breed_name_url": "cirneco-delletna",
                             "breed_name": "Cirneco dell'Etna",
                             "akc_code": "440",
@@ -616,8 +621,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24075%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -665,8 +670,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -717,8 +722,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -743,8 +748,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -769,8 +774,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -873,8 +878,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -884,7 +889,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1163,7 +1170,7 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/27154244/Cirneco-dellEtna-hunting.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dellEtna-hunting.jpg",
                     "alt": "Cirneco dell'Etna hunting.",
                     "caption": "",
                     "credit": "\u00a9Lucia Prieto"
@@ -1181,25 +1188,25 @@
                     "credit": "David Woo \u00a9American Kennel Club"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/27154226/Cirneco-dellEtna-hunting-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dellEtna-hunting-outdoors.jpg",
                     "alt": "Cirneco dell'Etna hunting.",
                     "caption": "",
                     "credit": "\u00a9Lucia Prieto"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/27154151/Cirnechi-coursing-in-a-field.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Cirnechi-coursing-in-a-field.jpg",
                     "alt": "Cirnechi coursing through a field.",
                     "caption": "",
                     "credit": "\u00a9Shot on Site"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/27154208/Cirnechi-hunting-in-a-hole-in-the-ground.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Cirnechi-hunting-in-a-hole-in-the-ground.jpg",
                     "alt": "Cirnechi hunting in a hole in the ground.",
                     "caption": "",
                     "credit": "\u00a9Lucia Prieto"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/27154302/Cirneco-dellEtna-searching-and-hunting.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dellEtna-searching-and-hunting.jpg",
                     "alt": "Cirneco dell'Etna hunting.",
                     "caption": "",
                     "credit": "\u00a9Lucia Prieto"
@@ -1231,49 +1238,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>It is thought that ancient Egyptians perfected \u201csighthounds\u201d or \u201ccoursing hounds,\u201d the canine clan of explosively fast hunters struck from the Greyhound template. In antiquity, offshoots of the \u201cEgyptian Hound\u201d were developed and bartered around the Middle East and Mediterranean basin.</p>\n<p>A clue to the Cirneco\u2019s origin is in its name: Cirneco is derived from a Greek word meaning \u201cdog of Cyrene (Libya).\u201d It is likely that the breed has existed in Sicily since its ancestors arrived on its craggy shores some 3,000 years ago in the holds of ships piloted by those master traders of the ancient world, the Phoenicians. As far back as 500 b.c., dogs resembling Cirnechi appeared on Sicilian coins.<br />\nFor thousands of years Cirnechi (sometimes called Sicilian Greyhounds) have been chasing rabbit, hare, and game birds across the rocky slopes of Mount Etna, Europe\u2019s largest active volcano. Don\u2019t be fooled by the breed\u2019s delicate appearance; the Cirneco dell\u2019Etna is a tough and durable worker, able to go without food or water for hours on the hunt in the hot climate and rugged terrain of its homeland.</p>\n<p>By the early 1930s, the Cirneco was on the verge of oblivion. Dr. Maurizio Migneco, a veterinarian, wrote a passionate article about the breed\u2019s imminent demise. It caught the attention of a Sicilian aristocrat, Baroness Agata Patern\u00f3 Castello, who spent the next 26 years reviving the breed in Sicily.</p>\n<p>The Cirneco was recognized by Italy\u2019s national kennel club in 1939, and the AKC recognized the breed in 2015.</p>\n",
-            "excerpt": "It is thought that ancient Egyptians perfected \u201csighthounds\u201d or \u201ccoursing hounds,\u201d the canine clan of explosively fast hunters struck from the Greyhound template. In antiquity, offshoots of the \u201cEgyptian Hound\u201d were developed and bartered around the Middle East and Mediterranean&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Cirneco dell\u2019Etna\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Cirneco dell Etna History\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-05.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-05.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-05-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-05-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-05-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Cirneco dell\u2019Etna\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Cirneco dell\u2019Etna\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Cirneco-dell-Etna-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1282,6 +1254,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Cirneco Delletna"
+        "breed_name_formatted": "Cirneco Delletna",
+        "shopCta": false
     }
 }

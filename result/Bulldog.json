@@ -16,10 +16,10 @@
                     "mp_health": "<p>Like all breeds there may be some health issues. Because of their brachycephalic (short-nosed) build, Bulldogs frequently have breathing difficulties relating to their elongated soft-palate blocking their airways. If this develops into a chronic problem, a simple surgery can correct the blockage. Other health issues reported in Bulldogs are, 'cherry eye' &amp; skin infections which can be treated by cleaning the skin-folds regularly. Some dogs may be faced with these health challenges in their lives, but the majority of well-bred Bulldogs are healthy dogs.</p>",
                     "akc_org_health": "<p>Bulldog owners should be vigilant to ensure their dog does not become overheated. A Bulldog should not be left out in the hot sun unsupervised or without access to shade and water, and of course no dog should be left in an enclosed car in even mildly warm weather. If a Bulldog is overexcited or breathing too hard, his tongue will hang out unusually far and have a bluish cast instead of the normal pink. Immediate soaking with cool water and giving ice can help to cool the dog. The Bulldog Club of America provides additional detailed advice on Bulldog health and care.</p>",
                     "akc_org_nutrition": "<p>The Bulldog should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>An all-over brushing with a soft brush for 10 minutes two or three times a week will keep the Bulldog looking his best. During periods of heavier shedding, it can help to first use a rubber curry brush. The wrinkles on the Bulldog's face need to be regularly checked to make sure the skin is clean and dry, as food or moisture can get trapped and cause irritation or infection. A cotton ball dipped in peroxide can be used to clean the wrinkles, and cornstarch can be applied afterward to aid in drying'although neither should be used near the eyes. The ears and the area under the tail should be kept clean, and the dog's nails trimmed every two weeks or so.</p>",
+                    "akc_org_grooming": "<p>An all-over brushing with a soft brush for 10 minutes two or three times a week will keep the Bulldog looking his best. During periods of heavier shedding, it can help to first use a rubber curry brush. The wrinkles on the Bulldog's face need to be regularly checked to make sure the skin is clean and dry, as food or moisture can get trapped and cause irritation or infection. A cotton ball dipped in peroxide can be used to clean the wrinkles, and cornstarch can be applied afterward to aid in drying'\u00bfalthough neither should be used near the eyes. The ears and the area under the tail should be kept clean, and the dog's nails trimmed every two weeks or so.</p>",
                     "akc_org_exercise": "<p>Bulldogs are mellow and are happy to relax next to their owner's feet, but they also enjoy an occasional romp and going on walks. Moderate exercise will help the dog to stay trim. Very warm days are best spent in front of an air-conditioner, however, as the Bulldog's short muzzle can make breathing difficult in heat and humidity. Stairs and pools also present major safety hazards. Bulldogs enjoy wading in very shallow water, but they should never be allowed in water that's more than elbow deep unless supervised closely.</p>",
-                    "akc_org_training": "<p>Bulldogs are sweet, devoted, and easygoing, and they want to please their owner. As with all breeds, early socialization is vital to help give the dog a good start in life. Puppy training classes are highly recommended as well and allow the owner to learn how to curb any undesirable behaviors. Bulldogs love to chew'most will enjoy chew toys their entire life. They also love to play tug-of-war, but it is important to teach the dog when he is young to release what's in his mouth on command. From the start the young Bulldog should also be taught to accept having people take food from his bowl while he is eating, so that he does not develop a habit of being protective of his food.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>Bulldogs are sweet, devoted, and easygoing, and they want to please their owner. As with all breeds, early socialization is vital to help give the dog a good start in life. Puppy training classes are highly recommended as well and allow the owner to learn how to curb any undesirable behaviors. Bulldogs love to chew'\u00bfmost will enjoy chew toys their entire life. They also love to play tug-of-war, but it is important to teach the dog when he is young to release what's in his mouth on command. From the start the young Bulldog should also be taught to accept having people take food from his bowl while he is eating, so that he does not develop a habit of being protective of his food.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Tracheal Hypoplasia Radiographic Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "8-10 years",
                     "related_breeds": "Bull Terrier, French Bulldog, Bullmastiff, American Staffordshire Terrier, Staffordshire Bull Terrier",
                     "links": [],
+                    "popularity_2025": 10,
                     "popularity_2024": 9,
                     "popularity_2023": 7,
                     "popularity_2022": 6,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Miniature Bull Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier, Bulldog",
                             "links": [],
+                            "popularity_2025": 86,
                             "popularity_2024": 72,
                             "popularity_2023": 65,
                             "popularity_2022": 64,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Boston Terrier, Bulldog, Bull Terrier, Miniature Bull Terrier, Pug",
                             "links": [],
+                            "popularity_2025": 1,
                             "popularity_2024": 1,
                             "popularity_2023": 1,
                             "popularity_2022": 1,
@@ -134,6 +137,7 @@
                             "life_expectancy": "7-9 years",
                             "related_breeds": "Mastiff, Neapolitan Mastiff, Rottweiler, Dogue de Bordeaux, Cane Corso",
                             "links": [],
+                            "popularity_2025": 78,
                             "popularity_2024": 67,
                             "popularity_2023": 60,
                             "popularity_2022": 61,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Staffordshire Bull Terrier, Bulldog, Boxer, Miniature Bull Terrier, Bull Terrier",
                             "links": [],
+                            "popularity_2025": 97,
                             "popularity_2024": 77,
                             "popularity_2023": 95,
                             "popularity_2022": 87,
@@ -185,9 +190,10 @@
                             "origin": "England",
                             "breed_group": "Terrier Group",
                             "year_recognized": "1974",
-                            "life_expectancy": "12-14 years",
+                            "life_expectancy": "12-15 years",
                             "related_breeds": "American Staffordshire Terrier, Bull Terrier, Miniature Bull Terrier, Bulldog, Boxer",
                             "links": [],
+                            "popularity_2025": 61,
                             "popularity_2024": 63,
                             "popularity_2023": 72,
                             "popularity_2022": 75,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -456,8 +462,8 @@
                 "bulldog": {
                     "breed_name_url": "bulldog",
                     "breed_name": "Bulldog",
-                    "akc_org_blurb": "<p>Kind but courageous, friendly but dignified, the Bulldog is a thick-set, low-slung, well-muscled bruiser whose 'sourmug' face is the universal symbol of courage and tenacity. These docile, loyal companions adapt well to town or country.&nbsp;</p>",
-                    "akc_org_about": "<p>You can't mistake a Bulldog for any other breed. The loose skin of the head, furrowed brow, pushed-in nose, small ears, undershot jaw with hanging chops on either side, and the distinctive rolling gait all practically scream 'I'm a Bulldog!' The coat, seen in a variety of colors and patterns, is short, smooth, and glossy. Bulldogs can weigh up to 50 pounds, but that won't stop them from curling up in your lap, or at least trying to. But don't mistake their easygoing ways for laziness'Bulldogs enjoy brisk walks and need regular moderate exercise, along with a careful diet, to stay trim. Summer afternoons are best spent in an air-conditioned room as a Bulldog's short snout can cause labored breathing in hot and humid weather.</p>",
+                    "akc_org_blurb": "<p>Kind but courageous, friendly but dignified, the Bulldog is a thick-set, low-slung, well-muscled bruiser whose 'sourmug'\u009d face is the universal symbol of courage and tenacity. These docile, loyal companions adapt well to town or country.&nbsp;</p>",
+                    "akc_org_about": "<p>You can't mistake a Bulldog for any other breed. The loose skin of the head, furrowed brow, pushed-in nose, small ears, undershot jaw with hanging chops on either side, and the distinctive rolling gait all practically scream 'I'm a Bulldog!'\u009d The coat, seen in a variety of colors and patterns, is short, smooth, and glossy. Bulldogs can weigh up to 50 pounds, but that won't stop them from curling up in your lap, or at least trying to. But don't mistake their easygoing ways for laziness'\u00bfBulldogs enjoy brisk walks and need regular moderate exercise, along with a careful diet, to stay trim. Summer afternoons are best spent in an air-conditioned room as a Bulldog's short snout can cause labored breathing in hot and humid weather.</p>",
                     "mp_description": "<p>With his short face and wrinkly body, your Bulldog puppy is a far cry from his fierce ancestors. The modern Bulldog is beloved for his even-tempered gentleness, and your pup will grow up to be a mellow companion and your kids' best friend. Instantly recognizable by his wrinkled brow, hanging jowls and rolling gait, the Bulldog has the physique of a muscled, thick-set tough guy combined with a lovable and mellow personality.</p>"
                 }
             },
@@ -569,7 +575,7 @@
                 "bulldog": {
                     "colors": [
                         {
-                            "color_index": 480,
+                            "color_index": 484,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -580,7 +586,7 @@
                             "color_short": "BRDL & WH"
                         },
                         {
-                            "color_index": 481,
+                            "color_index": 485,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -591,7 +597,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 482,
+                            "color_index": 486,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -602,7 +608,7 @@
                             "color_short": "FN & WH"
                         },
                         {
-                            "color_index": 483,
+                            "color_index": 487,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -613,7 +619,7 @@
                             "color_short": "FN BRDL & WH"
                         },
                         {
-                            "color_index": 484,
+                            "color_index": 488,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -624,7 +630,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 485,
+                            "color_index": 489,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -635,7 +641,7 @@
                             "color_short": "RD & WH"
                         },
                         {
-                            "color_index": 486,
+                            "color_index": 490,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -646,7 +652,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 487,
+                            "color_index": 491,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -657,7 +663,7 @@
                             "color_short": "RD BRDL & WH"
                         },
                         {
-                            "color_index": 488,
+                            "color_index": 492,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -668,7 +674,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 489,
+                            "color_index": 493,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -679,7 +685,7 @@
                             "color_short": "FN & BRDL"
                         },
                         {
-                            "color_index": 490,
+                            "color_index": 494,
                             "breed_name_url": "bulldog",
                             "breed_name": "Bulldog",
                             "akc_code": "302",
@@ -791,8 +797,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23854%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -840,8 +846,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -892,8 +898,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -918,8 +924,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -944,8 +950,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1048,8 +1054,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1059,7 +1065,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1424,32 +1432,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Historical evidence suggests that Bulldogs were created in 13th-century England, during the reign of King John, for the \u201csport\u201d of bullbaiting, in which a staked bull fought a pack of dogs while spectators bet on the outcome. The dogs used in this grisly pastime, the ancestors of today\u2019s Bulldog, were ferocious brutes with huge jaws, unbelievably brave and seemingly impervious to pain.</p>\n<p>A turning point in Bulldog history came in 1835, when England banned blood sports with animals. Blood sports went underground, literally, as bullbaiting gave way to pit-dog fighting in cellars. This illicit activity required quicker, more animated dogs than the plodding Bulldog of the early 19th century. Gamblers created their fiery, four-legged gladiators by crossing various terriers with Bulldogs, and in so doing put forth early prototypes of the <a href=\"https://www.akc.org/dog-breeds/bull-terrier/\" target=\"_blank\" rel=\"noopener\">Bull Terrier</a>, <a href=\"https://www.akc.org/dog-breeds/staffordshire-bull-terrier/\" target=\"_blank\" rel=\"noopener\">Staffordshire Bull Terrier</a>, and other bull-type terrier breeds still popular today.</p>\n<p>With bullbaiting obsolete, the Bulldog faced extinction. In response, Bulldog admirers began the long process of transforming the breed from brawler to companion. They refined the physical contours to make the dog more attractive, and they also tamped down the Bulldog\u2019s ferociousness and reconceived the breed as a sweet and mellow pet who is especially fond of children. By 1886, Bulldog fanciers on both sides of the Atlantic had done their work well enough to see the breed recognized by the AKC.</p>\n<p>The Bulldog has long since been the national symbol of England. During World War II much was made of the similarities between the jowly, tenacious Bulldog and the jowly, tenacious Prime Minister Winston Churchill. In America, the breed is the mascot of myriad sports team, including those representing Yale University. Yale\u2019s Bulldog mascot, Handsome Dan, was said to be the first animal mascot in all of sports. Another famous Bulldog football mascot is Uga, who enjoys the exploits of the University of Georgia Bulldogs from the comfort of an air-conditioned doghouse on the sidelines. The Bulldog also serves as the wrinkly face of the Mack Truck company and the U.S. Marine Corps.</p>\n",
-            "excerpt": "Historical evidence suggests that Bulldogs were created in 13th-century England, during the reign of King John, for the \u201csport\u201d of bullbaiting, in which a staked bull fought a pack of dogs while spectators bet on the outcome. The dogs used&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1458,6 +1448,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Bulldog"
+        "breed_name_formatted": "Bulldog",
+        "shopCta": false
     }
 }

@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>A Shih Tzu with a long coat requires daily brushing. Use a good-quality wire brush with flexible pins, and layer the hair to be sure you reach to the skin. A bath about every three or four weeks will help to keep the coat clean and at its best. Remember to comb the mustache and topknot daily, and gently clean the corner of the &nbsp;eyes with a damp cloth. To protect the Shih Tzu's eyes from being irritated, the hair on the top of the head should be trimmed short or tied up into a topknot. If you don't want to have to spend time on your dog's coat, the Shih Tzu can look adorable when clipped into a \"puppy trim\" by a professional groomer. Trimming nails and cleaning ears should be part of the Shih Tzu's grooming routine.</p>",
                     "akc_org_exercise": "<p>The Shih Tzu was bred to be a house companion. As such, they require minimal exercise. Short daily walks with their owner and indoor playtime will satisfy the activity needs of this small, short-legged companion.</p>",
                     "akc_org_training": "<p>Training a Shih Tzu can be both an amusing and a frustrating experience. The breed tends to charm his owner into letting him have his own way, which can result in a chubby, less-than-completely-housebroken pet who is difficult to groom. Because Shih Tzu are such people dogs, training methods based on praise and rewards work best. Harsh corrections should not be used with this breed. Introduce desired new behaviors a bit at a time, be firm, and never give in while the dog is misbehaving. If he nips or jumps up on you, ignore him until he settles down, then praise him. Early socialization and puppy training classes are recommended and help to ensure that the Shih Tzu grows into a well-adjusted, well-mannered companion. When enrolling in a puppy class, be sure that the training methods used in the class are based on positive reinforcement.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "No recommended health tests",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-18 years",
                     "related_breeds": "Tibetan Spaniel, Tibetan Terrier, Russian Tsvetnaya Bolonka, Lhasa Apso, Havanese",
                     "links": [],
+                    "popularity_2025": 21,
                     "popularity_2024": 20,
                     "popularity_2023": 20,
                     "popularity_2022": 20,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "English Toy Spaniel, Japanese Chin, Pug, Tibetan Terrier, Pekingese",
                             "links": [],
+                            "popularity_2025": 122,
                             "popularity_2024": 126,
                             "popularity_2023": 121,
                             "popularity_2022": 127,
@@ -107,6 +109,7 @@
                             "life_expectancy": "15-16 years",
                             "related_breeds": "Shih Tzu, Lhasa Apso, Tibetan Mastiff, Tibetan Spaniel, L\u00f6wchen",
                             "links": [],
+                            "popularity_2025": 118,
                             "popularity_2024": 117,
                             "popularity_2023": 108,
                             "popularity_2022": 106,
@@ -129,7 +132,7 @@
                             "breed_name_plural": "Russian Tysvetnaya Bolonki",
                             "breed_nicknames": "Bolonka",
                             "origin": "Russia",
-                            "breed_group": "Miscellaneous Class",
+                            "breed_group": "Toy Group",
                             "year_recognized": 0,
                             "life_expectancy": "14-20 years",
                             "related_breeds": "Bolognese, Lhasa Apso, Havanese, Coton de Tulear, Shih Tzu",
@@ -151,6 +154,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Shih Tzu, Havanese, Russian Tsvetnaya Bolonka, Bolognese, Coton de Tulear",
                             "links": [],
+                            "popularity_2025": 83,
                             "popularity_2024": 94,
                             "popularity_2023": 85,
                             "popularity_2022": 86,
@@ -178,6 +182,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Lhasa Apso, Bolognese, Coton de Tulear, Russian Tsvetnaya Bolonka, Silky Terrier",
                             "links": [],
+                            "popularity_2025": 25,
                             "popularity_2024": 25,
                             "popularity_2023": 25,
                             "popularity_2022": 25,
@@ -193,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -446,8 +451,8 @@
                 "shih-tzu": {
                     "breed_name_url": "shih-tzu",
                     "breed_name": "Shih Tzu",
-                    "akc_org_blurb": "That face! Those big dark eyes looking up at you with that sweet expression! It's no surprise that Shih Tzu owners have been so delighted with this little 'Lion Dog' for a thousand years. Where Shih Tzu go, giggles and mischief follow.",
-                    "akc_org_about": "Shi Tsu (pronounced in the West 'sheed-zoo' or 'sheet-su'; the Chinese say 'sher-zer'), weighing between 9 to 16 pounds, and standing between 8 and 11 inches, are surprisingly solid for dogs their size. The coat, which comes in many colors, is worth the time you will put into it'few dogs are as beautiful as a well-groomed Shih Tzu.\n\n\n\n Being cute is a way of life for this lively charmer. The Shih Tzu is known to be especially affectionate with children. As a small dog bred to spend most of their day inside royal palaces, they make a great pet if you live in an apartment or lack a big backyard. Some dogs live to dig holes and chase cats, but a Shih Tzu's idea of fun is sitting in your lap acting adorable as you try to watch TV.",
+                    "akc_org_blurb": "That face! Those big dark eyes looking up at you with that sweet expression! It's no surprise that Shih Tzu owners have been so delighted with this little 'Lion Dog'\u009d for a thousand years. Where Shih Tzu go, giggles and mischief follow.",
+                    "akc_org_about": "Shi Tsu (pronounced in the West 'sheed-zoo'\u009d or 'sheet-su'\u009d; the Chinese say 'sher-zer'\u009d), weighing between 9 to 16 pounds, and standing between 8 and 11 inches, are surprisingly solid for dogs their size. The coat, which comes in many colors, is worth the time you will put into it'\u00bffew dogs are as beautiful as a well-groomed Shih Tzu.\n\n\n\n Being cute is a way of life for this lively charmer. The Shih Tzu is known to be especially affectionate with children. As a small dog bred to spend most of their day inside royal palaces, they make a great pet if you live in an apartment or lack a big backyard. Some dogs live to dig holes and chase cats, but a Shih Tzu's idea of fun is sitting in your lap acting adorable as you try to watch TV.",
                     "mp_description": "With an elegant carriage and luxurious coat, the little Shih Tzu is canine royalty, prized as a pet for centuries. The adorable bundle of fur with dark shining eyes will grow up to be a charming and lively companion. Small in stature, but sturdy and big-hearted, Shih Tzu puppies are playful and entertaining, working hard at their only job, which is to love their people. Spend some time playing hairdresser to that flowing coat and your pup will be as gorgeous as he is lovable."
                 }
             },
@@ -493,7 +498,7 @@
                 "shih-tzu": {
                     "markings": [
                         {
-                            "marking_index": 387,
+                            "marking_index": 389,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -503,7 +508,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 388,
+                            "marking_index": 390,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -513,7 +518,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 389,
+                            "marking_index": 391,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -523,7 +528,7 @@
                             "markings_short": "TN MKGS"
                         },
                         {
-                            "marking_index": 390,
+                            "marking_index": 392,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -539,7 +544,7 @@
                 "shih-tzu": {
                     "colors": [
                         {
-                            "color_index": 1250,
+                            "color_index": 1266,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -550,7 +555,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1251,
+                            "color_index": 1267,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -561,7 +566,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 1252,
+                            "color_index": 1268,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -572,7 +577,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 1253,
+                            "color_index": 1269,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -583,7 +588,7 @@
                             "color_short": "BRDL & WH"
                         },
                         {
-                            "color_index": 1254,
+                            "color_index": 1270,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -594,7 +599,7 @@
                             "color_short": "GLD"
                         },
                         {
-                            "color_index": 1255,
+                            "color_index": 1271,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -605,7 +610,7 @@
                             "color_short": "GLD & WH"
                         },
                         {
-                            "color_index": 1256,
+                            "color_index": 1272,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -616,7 +621,7 @@
                             "color_short": "RD & WH"
                         },
                         {
-                            "color_index": 1257,
+                            "color_index": 1273,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -627,7 +632,7 @@
                             "color_short": "SLVR & WH"
                         },
                         {
-                            "color_index": 1258,
+                            "color_index": 1274,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -638,7 +643,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1259,
+                            "color_index": 1275,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -649,7 +654,7 @@
                             "color_short": "BL & WH"
                         },
                         {
-                            "color_index": 1260,
+                            "color_index": 1276,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -660,7 +665,7 @@
                             "color_short": "LVR"
                         },
                         {
-                            "color_index": 1261,
+                            "color_index": 1277,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -671,7 +676,7 @@
                             "color_short": "LVR & WH"
                         },
                         {
-                            "color_index": 1262,
+                            "color_index": 1278,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -682,7 +687,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 1263,
+                            "color_index": 1279,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -693,7 +698,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1264,
+                            "color_index": 1280,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -704,7 +709,7 @@
                             "color_short": "BLK GLD & SLVR"
                         },
                         {
-                            "color_index": 1265,
+                            "color_index": 1281,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -715,7 +720,7 @@
                             "color_short": "BLK WH & SLVR"
                         },
                         {
-                            "color_index": 1266,
+                            "color_index": 1282,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -726,7 +731,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1267,
+                            "color_index": 1283,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -737,7 +742,7 @@
                             "color_short": "SLVR GLD & WH"
                         },
                         {
-                            "color_index": 1268,
+                            "color_index": 1284,
                             "breed_name_url": "shih-tzu",
                             "breed_name": "Shih Tzu",
                             "akc_code": "513",
@@ -849,8 +854,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25664%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -898,8 +903,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -950,8 +955,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -976,8 +981,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1002,8 +1007,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1106,8 +1111,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1117,7 +1122,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop Shih Tzu Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/shih-tzu?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Shih_Tzu/shih-tzu",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Shih-Tzu-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1458,32 +1474,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>When you own a Shih Tzu, you own a little bit of Chinese history. Imperial breeders in the palace of the Chinese emperor developed the Shih Tzu (meaning \u201clion dog\u201d) centuries ago from Tibetan breeding stock. The breed is most likely the product of crosses of two even older Sino-Tibetan breeds, the Lhaso Apso and the Pekingese.</p>\n<p>For hundreds of years, Shih Tzu lived the life of royal lap warmers and were pampered by emperors and their families. It is said emperors would give valuable gifts to breeders of Shih Tzu who produced the most beautiful and affectionate dogs.</p>\n<p>The breed remained hidden behind palace walls, virtually unknown to the outside world, until the1930s. Breed clubs formed in Peking and later England further refined the breed, not without much debate among fanciers as to proper type. The Shih Tzu entered the AKC Stud Book in 1969.</p>\n<p>Since then, the Shih Tzu has been one of the most popular toy dogs here and in the United Kingdom. And they still treat their owners, no matter who they might be, like royalty. Owners as diverse as Queen Elizabeth II and Miley Cyrus have succumbed to the Shih Tzu&#8217;s exotic charms.</p>\n",
-            "excerpt": "When you own a Shih Tzu, you own a little bit of Chinese history. Imperial breeders in the palace of the Chinese emperor developed the Shih Tzu (meaning \u201clion dog\u201d) centuries ago from Tibetan breeding stock. The breed is most&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1492,6 +1490,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Shih Tzu"
+        "breed_name_formatted": "Shih Tzu",
+        "shopCta": {
+            "title": "Shop Shih Tzu Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/shih-tzu?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Shih_Tzu/shih-tzu",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Shih-Tzu-Merchandise-Collection.png"
+        }
     }
 }

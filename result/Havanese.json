@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The long, soft, and silky coat of the Havanese needs to be groomed daily to be kept free of mats and tangles. This can be done by gently running a comb or soft brush over the dog while he is on your lap. Pet owners often choose to have their dog's coat clipped to a short trim to reduce grooming time. The Havanese should also be bathed occasionally as needed. The corners of the eyes should be gently cleaned daily to prevent tear-stain of the lighter-colored hair in the area. Check the ears often to remove excess wax or accumulated debris, and wipe out the inside of the ear-flap with a slightly moistened gauze or paper towel.</p>",
                     "akc_org_exercise": "<p>The Havanese has moderate exercise needs. They will benefit from a brisk daily walk or a fun playtime with their owner in the backyard, as they are happiest when someone is with them. Romping inside the home can also provide enough activity. Never over-exercise a Havanese of any age. If they are panting and struggling to keep up, it is time to go home. Havanese do well in both houses and apartments, but they are not happy left alone for hours at a time.</p>",
                     "akc_org_training": "<p>Havanese are highly intelligent and eager to please, and they are easily trained so long as you use only positive methods. This can be a sensitive breed, so care must be taken to not scold them harshly. Socialization from an early age is very important. Expose them calmly to a wide variety of new places and new people, always ensuring that the experiences are positive and not intimidating. Gentle, patient training will result in a wonderful companion dog. They are affectionate with people and get along with other nonaggressive pets.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "14-16 years",
                     "related_breeds": "Lhasa Apso, Bolognese, Coton de Tulear, Russian Tsvetnaya Bolonka, Silky Terrier",
                     "links": [],
+                    "popularity_2025": 25,
                     "popularity_2024": 25,
                     "popularity_2023": 25,
                     "popularity_2022": 25,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Shih Tzu, Havanese, Russian Tsvetnaya Bolonka, Bolognese, Coton de Tulear",
                             "links": [],
+                            "popularity_2025": 83,
                             "popularity_2024": 94,
                             "popularity_2023": 85,
                             "popularity_2022": 86,
@@ -124,6 +126,7 @@
                             "life_expectancy": "15-19 years",
                             "related_breeds": "Bichon Frise, Bolognese, Havanese, Russian Tsvetnaya Bolonka, Maltese",
                             "links": [],
+                            "popularity_2025": 79,
                             "popularity_2024": 92,
                             "popularity_2023": 90,
                             "popularity_2022": 84,
@@ -146,7 +149,7 @@
                             "breed_name_plural": "Russian Tysvetnaya Bolonki",
                             "breed_nicknames": "Bolonka",
                             "origin": "Russia",
-                            "breed_group": "Miscellaneous Class",
+                            "breed_group": "Toy Group",
                             "year_recognized": 0,
                             "life_expectancy": "14-20 years",
                             "related_breeds": "Bolognese, Lhasa Apso, Havanese, Coton de Tulear, Shih Tzu",
@@ -168,6 +171,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Maltese, Biewer Terrier, Skye Terrier, Australian Terrier, Yorkshire Terrier",
                             "links": [],
+                            "popularity_2025": 116,
                             "popularity_2024": 111,
                             "popularity_2023": 114,
                             "popularity_2022": 122,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -438,7 +442,7 @@
                     "breed_name_url": "havanese",
                     "breed_name": "Havanese",
                     "akc_org_blurb": "Havanese, the only dog breed native to Cuba, are cheerful little dogs with a spring in their step and a gleam in their big, brown eyes. These vivacious and sociable companions are becoming especially popular with American city dwellers.",
-                    "akc_org_about": "Distinctive features of the Havanese include a curled-over tail and a gorgeous silky coat, which comes in a variety of colors. Some owners enjoy cording the coat, in the manner of a Puli, and others clip it short to reduce grooming time. Happily, Havenese are just as cute no matter what hairdo you give them.\n\n\n\n Their small but sturdy bodies, adaptable nature, and social skills make Havanese an ideal city dog, but they are content to be anywhere that they can command the attention of admirers young and old alike. Havanese, smart and trainable extroverts with the comic instincts of a born clown, are natural trick dogs. Havanese are also excellent watchdogs and take the job seriously, but will usually keep the barking to a minimum.",
+                    "akc_org_about": "\u00bfDistinctive features of the Havanese include a curled-over tail and a gorgeous silky coat, which comes in a variety of colors. Some owners enjoy cording the coat, in the manner of a Puli, and others clip it short to reduce grooming time. Happily, Havenese are just as cute no matter what hairdo you give them.\n\n\n\n Their small but sturdy bodies, adaptable nature, and social skills make Havanese an ideal city dog, but they are content to be anywhere that they can command the attention of admirers young and old alike. Havanese, smart and trainable extroverts with the comic instincts of a born clown, are natural trick dogs. Havanese are also excellent watchdogs and take the job seriously, but will usually keep the barking to a minimum.",
                     "mp_description": "The nickname \"Havana Silk Dog\" perfectly fits the Havanese, with his gorgeous long and silky coat. This small breed, the National Dog of Cuba, is not only friendly and outgoing, but he's a loyal watchdog for his family. Your Havanese puppy is smart and easily trained. He'll enjoy a romp with the kids and lots of human attention. That cute bundle of fluff will grow up to be an adorable and affectionate companion. As an added plus, Havanese are non-shedding, which makes them a good choice for allergy sufferers."
                 }
             },
@@ -484,7 +488,7 @@
                 "havanese": {
                     "markings": [
                         {
-                            "marking_index": 395,
+                            "marking_index": 396,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -494,7 +498,7 @@
                             "markings_short": "PRTI"
                         },
                         {
-                            "marking_index": 396,
+                            "marking_index": 397,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -504,7 +508,7 @@
                             "markings_short": "IRSH PIED"
                         },
                         {
-                            "marking_index": 397,
+                            "marking_index": 398,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -514,7 +518,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 398,
+                            "marking_index": 399,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -524,7 +528,7 @@
                             "markings_short": "CR MKGS"
                         },
                         {
-                            "marking_index": 399,
+                            "marking_index": 400,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -534,7 +538,7 @@
                             "markings_short": "SLVR MKGS"
                         },
                         {
-                            "marking_index": 400,
+                            "marking_index": 401,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -544,7 +548,7 @@
                             "markings_short": "TN PTS"
                         },
                         {
-                            "marking_index": 401,
+                            "marking_index": 402,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -554,7 +558,7 @@
                             "markings_short": "SLVR PNTS"
                         },
                         {
-                            "marking_index": 402,
+                            "marking_index": 403,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -570,7 +574,7 @@
                 "havanese": {
                     "colors": [
                         {
-                            "color_index": 1304,
+                            "color_index": 1319,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -581,7 +585,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1305,
+                            "color_index": 1320,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -592,7 +596,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1306,
+                            "color_index": 1321,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -603,7 +607,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 1307,
+                            "color_index": 1322,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -614,7 +618,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1308,
+                            "color_index": 1323,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -625,7 +629,7 @@
                             "color_short": "BL BRDL"
                         },
                         {
-                            "color_index": 1309,
+                            "color_index": 1324,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -636,7 +640,7 @@
                             "color_short": "CHLT"
                         },
                         {
-                            "color_index": 1310,
+                            "color_index": 1325,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -647,7 +651,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 1311,
+                            "color_index": 1326,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -658,7 +662,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1312,
+                            "color_index": 1327,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -669,7 +673,7 @@
                             "color_short": "GLD"
                         },
                         {
-                            "color_index": 1313,
+                            "color_index": 1328,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -680,7 +684,7 @@
                             "color_short": "GLD BRDL"
                         },
                         {
-                            "color_index": 1314,
+                            "color_index": 1329,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -691,7 +695,7 @@
                             "color_short": "GLD SBL"
                         },
                         {
-                            "color_index": 1315,
+                            "color_index": 1330,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -702,7 +706,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1316,
+                            "color_index": 1331,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -713,7 +717,7 @@
                             "color_short": "RD SBL"
                         },
                         {
-                            "color_index": 1317,
+                            "color_index": 1332,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -724,7 +728,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 1318,
+                            "color_index": 1333,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -735,7 +739,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 1319,
+                            "color_index": 1334,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -746,7 +750,7 @@
                             "color_short": "SLVR BRDL"
                         },
                         {
-                            "color_index": 1320,
+                            "color_index": 1335,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -757,7 +761,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1321,
+                            "color_index": 1336,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -768,7 +772,7 @@
                             "color_short": "BLK & SLVR"
                         },
                         {
-                            "color_index": 1322,
+                            "color_index": 1337,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -779,7 +783,7 @@
                             "color_short": "FN BRDL"
                         },
                         {
-                            "color_index": 1323,
+                            "color_index": 1338,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -790,7 +794,7 @@
                             "color_short": "FN SBL"
                         },
                         {
-                            "color_index": 1324,
+                            "color_index": 1339,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -801,7 +805,7 @@
                             "color_short": "CHLT SBL"
                         },
                         {
-                            "color_index": 1325,
+                            "color_index": 1340,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -812,7 +816,7 @@
                             "color_short": "CHLT BRDL"
                         },
                         {
-                            "color_index": 1326,
+                            "color_index": 1341,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -823,7 +827,7 @@
                             "color_short": "BLK & TN BRDL"
                         },
                         {
-                            "color_index": 1327,
+                            "color_index": 1342,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -834,7 +838,7 @@
                             "color_short": "BLK $ SLVR BRDL"
                         },
                         {
-                            "color_index": 1328,
+                            "color_index": 1343,
                             "breed_name_url": "havanese",
                             "breed_name": "Havanese",
                             "akc_code": "518",
@@ -853,7 +857,7 @@
                     "breed_name": "Havanese",
                     "breed_club_name": "Havanese Club of America",
                     "breed_club_url": "www.havanese.org",
-                    "breed_club_pdf_url": "http://cdn.akc.org/Havenese-club-flier.pdf",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/08/09054812/Havanese-Club-Flyer-071425.pdf",
                     "breed_rescue_url": "http://www.havaneserescue.com/",
                     "national_breed_club": "Havanese Club of America",
                     "national_breed_club_url": "www.havanese.org",
@@ -946,8 +950,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24653%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -995,8 +999,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -1047,8 +1051,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1073,8 +1077,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1099,8 +1103,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1203,8 +1207,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1214,7 +1218,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop Havanese Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/havanese?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Havanese/havanese",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Havanese-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1573,37 +1588,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1979, the Havanese Club of America is the official AKC Parent Club for the Havanese."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Havanese (singular or plural, the name\u2019s the same) is from the ancient Bichon family of little white dogs and claims such breeds as the <a href=\"https://www.akc.org/dog-breeds/bichon-frise/\" target=\"_blank\" rel=\"noopener\">Bichon Frise</a> and <a href=\"https://www.akc.org/dog-breeds/maltese/\" target=\"_blank\" rel=\"noopener\">Maltese</a> as probable common ancestors. Since the earliest days of human civilization, lively lapdogs of this type were bartered around the world by seafaring merchants. In all times and places, small, clever dogs that did no useful work were among the possessions that set royals and aristocrats apart from lower social classes.</p>\n<p>The native lapdog of Cuba\u2019s aristocrats and wealthy planters was the Havanese, named for the capital city of Havana, where the breed gained greatest favor. Depending on the source, the breed\u2019s forerunners were said to be brought to the island nation by Italian sea captains or by the Spaniards charged with colonizing the New World in the 1600s.</p>\n<p>During its approximately 300 years in the lap of Cuban luxury, the breed was refined, perhaps with Poodle crosses, into today\u2019s Havanese, once called the Blanquito de la Habana (Havana Silk Dog). The pivotal event in the breed\u2019s history came in 1959, with the Communist takeover of Cuba. Many well-heeled Cubans fleeing Fidel Castro\u2019s revolution brought their little dogs with them to America. With the help of American fanciers, the refugees preserved and perpetuated the Havanese. The breed is now a popular choice for discerning pet owners around the world.</p>\n<p>Among celebrity Havanese owners were two of the world\u2019s most celebrated writers. Ernest Hemingway fell under the Havanese spell during his 20 years in Cuba. About a hundred years earlier, Charles Dickens owned a tiny Havanese named Tim.</p>\n",
-            "excerpt": "The Havanese (singular or plural, the name\u2019s the same) is from the ancient Bichon family of little white dogs and claims such breeds as the Bichon Frise and Maltese as probable common ancestors. Since the earliest days of human civilization,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Havanese\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Havanese-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Havanese-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Havanese-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Havanese-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Havanese-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1612,6 +1604,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Havanese"
+        "breed_name_formatted": "Havanese",
+        "shopCta": {
+            "title": "Shop Havanese Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/havanese?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Havanese/havanese",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Havanese-Merchandise-Collection.png"
+        }
     }
 }

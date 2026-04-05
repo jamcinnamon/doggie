@@ -12,24 +12,24 @@
                 "biewer-terrier": {
                     "breed_name_url": "biewer-terrier",
                     "breed_name": "Biewer Terrier",
-                    "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/12/11103752/Biewer-Terrier-Health-Statement-March-2020.pdf",
+                    "parent_club_health_statement_link": "https://www.akc.org/wp-content/uploads/2026/01/Biewer-Terrier-Health-Statement-December-2025-Final.pdf",
                     "mp_health": "<p></p>",
                     "akc_org_health": "<p>Like all breeds, there may be some health issues. Some dogs may be faced with these health challenges in their lives, but the majority of Biewer Terriers are healthy dogs. Sensitive GI systems are common in the Biewer Terrier, so they may have an occasional soft or discolored stool. Although not life-threatening, if your dog has persistent problems with diarrhea or discolored stools, you should take him/her to the vet immediately. The Biewer Terrier is a relatively healthy dog, with no known excessive issues. That being said, we recommend the following tests for dogs before breeding.</p>",
                     "akc_org_nutrition": "<p>The Biewer Terrier may have a sensitive GI system and should be fed a low-protein, well-balanced diet. Kibble is recommended as canned food increases plaque build-up. If you notice your dog chewing on his feet and scratching a lot, change his food to a lamb or fish base. For the most part, you can free feed your Biewer, but if you notice weight gain, pick up that food and feed them 2 to 3 times per day. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Biewer Terrier has a long coat that requires daily brushing. There is minimal matting with the silkier coat, but the soft coats may get some mats. If you choose to keep your Biewer in a short coat, minimal grooming is needed. Good-quality products are recommended to keep the coat in its soft, silky condition. &nbsp;&nbsp;&nbsp;&nbsp;Grooming can be a wonderful bonding experience for you and your dog. Beyond regular brushing, the occasional bath will keep them clean and looking their best, again using good quality products. Their nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting and cracking. Their ears should be checked regularly to avoid a buildup of wax and debris, which can result in an infection. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>The Biewer Terrier is a rather mellow, easy-going dog. Their playful attitudes provide them with a natural means of self-exercising, along with the time spent playing with their human families. Indoor activities could include hide-and-seek, chasing a ball rolled along the floor, or teaching them new tricks. Biewers are also excellent on walks, quite agile and love to go on outings. If you live in an apartment, even short walks in the hallways can give your dog some exercise, especially during inclement weather.</p>",
                     "akc_org_training": "<p>The Biewer's dedication and loyalty make them the perfect family pet. Having a fun-loving, childlike attitude makes them a great companion for people of all ages and able to make friends with animals of any origin. Being extremely intelligent, they are easy to train, although potty training may take a little longer.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Eye Examination by a board Certified ACVO Ophthalmologist",
-                    "test_2": "Primary Lens Luxation (PLL) - DNA Test",
-                    "test_3": "Progressive Retinal Atrophy, PRCD (PRA-prcd, PRCD) - DNA Test",
-                    "test_4": "",
+                    "test_2": "Patellar Luxation",
+                    "test_3": "Primary Lens Luxation (PLL) - DNA Test",
+                    "test_4": "Progressive Retinal Atrophy, PRCD (PRA-prcd, PRCD) - DNA Test",
                     "test_5": "",
                     "test_6": "",
                     "test_7": "",
                     "test_8": "",
                     "test_9": "",
-                    "tests_pipe_delimited_list": "Eye Examination by a board Certified ACVO Ophthalmologist | Primary Lens Luxation (PLL) - DNA Test | Progressive Retinal Atrophy, PRCD (PRA-prcd, PRCD) - DNA Test"
+                    "tests_pipe_delimited_list": "Eye Examination by a board Certified ACVO Ophthalmologist | Patellar Luxation | Primary Lens Luxation (PLL) - DNA Test | Progressive Retinal Atrophy, PRCD (PRA-prcd, PRCD) - DNA Test"
                 }
             },
             "basics": {
@@ -47,6 +47,7 @@
                     "life_expectancy": "16 years",
                     "related_breeds": "Yorkshire Terrier, Silky Terrier, Toy Fox Terrier, West Highland White Terrier, Sealyham Terrier",
                     "links": [],
+                    "popularity_2025": 74,
                     "popularity_2024": 70,
                     "popularity_2023": 78,
                     "popularity_2022": 77,
@@ -74,6 +75,7 @@
                             "life_expectancy": "11-15 years",
                             "related_breeds": "Silky Terrier, Biewer Terrier, Scottish Terrier, Australian Terrier, Maltese",
                             "links": [],
+                            "popularity_2025": 13,
                             "popularity_2024": 11,
                             "popularity_2023": 13,
                             "popularity_2022": 13,
@@ -101,6 +103,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Maltese, Biewer Terrier, Skye Terrier, Australian Terrier, Yorkshire Terrier",
                             "links": [],
+                            "popularity_2025": 116,
                             "popularity_2024": 111,
                             "popularity_2023": 114,
                             "popularity_2022": 122,
@@ -128,6 +131,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Smooth Fox Terrier, Chihuahua, Manchester Terrier (Toy), Russian Toy, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 106,
                             "popularity_2024": 108,
                             "popularity_2023": 110,
                             "popularity_2022": 108,
@@ -155,6 +159,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Cairn Terrier, Norfolk Terrier, Norwich Terrier, Scottish Terrier, Australian Terrier",
                             "links": [],
+                            "popularity_2025": 45,
                             "popularity_2024": 41,
                             "popularity_2023": 43,
                             "popularity_2022": 45,
@@ -182,6 +187,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Glen of Imaal Terrier, Norfolk Terrier, Norwich Terrier, Scottish Terrier, Dandie Dinmont Terrier",
                             "links": [],
+                            "popularity_2025": 163,
                             "popularity_2024": 168,
                             "popularity_2023": 169,
                             "popularity_2022": 164,
@@ -197,7 +203,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -497,7 +503,7 @@
                 "biewer-terrier": {
                     "colors": [
                         {
-                            "color_index": 1348,
+                            "color_index": 1359,
                             "breed_name_url": "biewer-terrier",
                             "breed_name": "Biewer Terrier",
                             "akc_code": "548",
@@ -508,7 +514,7 @@
                             "color_short": "CHLT TN & WH"
                         },
                         {
-                            "color_index": 1349,
+                            "color_index": 1360,
                             "breed_name_url": "biewer-terrier",
                             "breed_name": "Biewer Terrier",
                             "akc_code": "548",
@@ -519,7 +525,7 @@
                             "color_short": "BLK TN & WH"
                         },
                         {
-                            "color_index": 1350,
+                            "color_index": 1361,
                             "breed_name_url": "biewer-terrier",
                             "breed_name": "Biewer Terrier",
                             "akc_code": "548",
@@ -538,14 +544,14 @@
                     "breed_name": "Biewer Terrier",
                     "breed_club_name": "Biewer Terrier Club of America",
                     "breed_club_url": "https://biewerterrierclubofamerica.org/",
-                    "breed_club_pdf_url": "",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/09/19104610/Biewer-Terrier-Club-Flyer-071525.pdf",
                     "breed_rescue_url": null,
                     "national_breed_club": "Biewer Terrier Club of America",
                     "national_breed_club_url": "https://biewerterrierclubofamerica.org/",
-                    "breed_referral_contact_name": "Shelley Donati",
-                    "breed_referral_contact_phone_number": "(831) 902-5527",
-                    "breed_referral_contact_email": "secretary@BiewerTerrierClubOfAmerica.org",
-                    "breed_referral_contact_address": "21020 COUNTRY PARK RD\nCORRAL DE TIERRA, CA 93908-1400",
+                    "breed_referral_contact_name": "Debarah Billings",
+                    "breed_referral_contact_phone_number": "(423) 483-9242",
+                    "breed_referral_contact_email": "debarah@gmail.com",
+                    "breed_referral_contact_address": "212 DECK VALLEY DR\nBLOUNTVILLE, TN 37617-3609",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -631,8 +637,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23608%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -680,8 +686,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -732,8 +738,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -758,8 +764,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -784,8 +790,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -888,8 +894,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -899,7 +905,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1178,13 +1186,13 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/14124534/Biewer-Terrier-standing-on-a-white-background1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-standing-on-a-white-background1.jpg",
                     "alt": "Biewer Terrier standing in profile on a white background.",
                     "caption": "",
                     "credit": "\u00a9American Kennel Club"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06113940/Biewer-Terriers-sitting-outdoors-in-the-yard-in-the-fall.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terriers-sitting-outdoors-in-the-yard-in-the-fall.jpg",
                     "alt": "Biewer Terriers sitting in the yard in the fall.",
                     "caption": "",
                     "credit": "\u00a9Rose Kitta"
@@ -1236,7 +1244,7 @@
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06113341/Biewer-Terrier-puppy-standing-in-profile-in-the-grass.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-puppy-standing-in-profile-in-the-grass.jpg",
                 "alt": "Biewer Terrier puppy standing in the grass."
             },
             "title": "Find Puppies",
@@ -1252,53 +1260,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. The Biewer Terrier Club of America has been designated the AKC Parent Club to represent the Biewer Terrier. Those interested in adoption can connect with the Biewer Terrier Rescue Association."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The heritage of the Biewer Terrier has been an interesting and much discussed topic over the years. It started with Mr. and Mrs. Biewer, who instead of having children, bred, raised, sold, and showed <a href=\"https://www.akc.org/dog-breeds/yorkshire-terrier/\">Yorkshire Terriers</a>. They had a very large and successful breeding program throughout the 1970s and into the &#8217;80s. By 1981, their enthusiasm for showing the standard Yorkshire Terriers tapered off.</p>\n<p>The first documented black, white and tan puppy born was Schneeflockchen von Friedheck on\u00a0January 20, 1984.\u00a0Three months later, another black, white and tan puppy was born named Schneeman. These puppies were unique and rare, as they possessed the recessive piebald gene, a gene not usually found in Yorkies.\u00a0During a visit one day, their vet and friend, Dr. Bardeleben, suggested they name the dogs after Mrs. Biewer. They chuckled as they contemplated the name, &#8220;Gertrud Biewer Yorkshire Terrier.&#8221; After much consideration, they found the &#8220;Biewer Yorkshire Terrier&#8221; to be a more suitable name. Documentation shows that both of these puppies were sold to the famous German singer, Margot Eskens, who suggested adding &#8220;a la Pom Pon&#8221; to their name.\u00a0The Biewer Yorkshire Terrier a la Pom Pon made its actual public debut in 1986.</p>\n<p>The demand was hard to meet for these exclusive dogs, as the Biewer family did not produce many Biewer-type dogs and they were very selective where their dogs were placed. Many breeders tried to replicate the &#8220;Biewer Dog&#8221; by mixing other breeds together. It wasn&#8217;t long before Mr. Biewer became ill and was unable to help Mrs. Biewer carry on the dream they had set out to accomplish for the Biewer breed. Sadly, Mrs. Biewer soon phased out their breeding program in order to better care for her husband during his illness.</p>\n",
-            "excerpt": "The heritage of the Biewer Terrier has been an interesting and much discussed topic over the years. It started with Mr. and Mrs. Biewer, who instead of having children, bred, raised, sold, and showed Yorkshire Terriers. They had a very&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Biewer Terrier standing stacked on a table with handler behind.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-02-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-02-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-02-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-02-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-02-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Biewer Terriers lounging on a couch at home.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-4-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-4-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-4-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-4-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-4-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Biewer Terrier enjoying the sunshine outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Biewer Terrier puppy sitting in three-quarter view.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Young Biewer Terriers sitting together outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-05-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-05-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-05-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-05-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Biewer-Terrier-History-05-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1307,6 +1276,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Biewer Terrier"
+        "breed_name_formatted": "Biewer Terrier",
+        "shopCta": false
     }
 }

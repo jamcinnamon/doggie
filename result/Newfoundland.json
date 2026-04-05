@@ -18,8 +18,8 @@
                     "akc_org_nutrition": "<p>The Newfoundland should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. The breed can experience bloat, a life-threatening condition where the stomach distends and twists. The causes of bloat aren't fully understood, but experts agree that multiple, small meals per day and preventing vigorous exercise around mealtimes may help reduce the chances of it happening.</p>",
                     "akc_org_grooming": "<p>The Newfoundland's heavy coat requires thorough brushing at least once a week. A thorough going-over with a slicker brush and a long-toothed comb will remove dead hair and prevent mats from forming. These will become daily sessions during shedding season, which generally occurs twice a year; however, spayed and neutered Newfs shed year-round and will probably need to be brushed out several times a week. As with all breeds, the nails should be trimmed regularly, as overly long nails can cause discomfort and structural problems.</p>",
                     "akc_org_exercise": "<p>The Newfoundland is a multipurpose dog, at home on land and in water. As well as being a devoted companion, he is adept at draft work and has natural lifesaving abilities. Newfoundlands need at least a half-hour of moderate exercise daily to stay healthy and happy. While they are definitely meant to live indoors with their human family, Newfs enjoy outdoor activities, especially swimming, and make great companions on long walks or hikes. Newfs enjoy pulling a cart, and some even participate in carting and drafting competitions. Other canine activities in which Newfs participate and excel include agility, dock jumping, flyball, herding, obedience, rally, and tracking.</p>",
-                    "akc_org_training": "<p>The Newfoundland puppy is outgoing, intelligent, and curious'never timid, skittish, or aggressive. Daily human contact is absolutely essential for any Newfie. Early socialization and puppy training classes are recommended and help to ensure that the Newfoundland grows into a well-adjusted, well-mannered companion. A puppy who is going to be trained for water work should be carefully introduced to water by the age of 4 months. Newfs are eager to please and generally easy to train. They are also affectionate and trusting; they respond well to gentle guidance but don't respond well to harsh corrections or training methods.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>The Newfoundland puppy is outgoing, intelligent, and curious'\u00bfnever timid, skittish, or aggressive. Daily human contact is absolutely essential for any Newfie. Early socialization and puppy training classes are recommended and help to ensure that the Newfoundland grows into a well-adjusted, well-mannered companion. A puppy who is going to be trained for water work should be carefully introduced to water by the age of 4 months. Newfs are eager to please and generally easy to train. They are also affectionate and trusting; they respond well to gentle guidance but don't respond well to harsh corrections or training methods.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "9-10 years",
                     "related_breeds": "Bernese Mountain Dog, Leonberger, Tornjak, Estrela Mountain Dog, Saint Bernard",
                     "links": [],
+                    "popularity_2025": 46,
                     "popularity_2024": 47,
                     "popularity_2023": 42,
                     "popularity_2022": 42,
@@ -80,6 +81,7 @@
                             "life_expectancy": "7-10 years",
                             "related_breeds": "Greater Swiss Mountain Dog, Entlebucher Mountain Dog, Estrela Mountain Dog, Great Pyrenees, Appenzeller Sennenhund",
                             "links": [],
+                            "popularity_2025": 20,
                             "popularity_2024": 19,
                             "popularity_2023": 21,
                             "popularity_2022": 22,
@@ -107,6 +109,7 @@
                             "life_expectancy": "7 years",
                             "related_breeds": "Estrela Mountain Dog, Saint Bernard, Bernese Mountain Dog, Hovawart, Newfoundland",
                             "links": [],
+                            "popularity_2025": 96,
                             "popularity_2024": 99,
                             "popularity_2023": 98,
                             "popularity_2022": 114,
@@ -168,6 +171,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Pyrenean Mastiff, Bernese Mountain Dog, Tibetan Mastiff, Spanish Mastiff, Caucasian Shepherd Dog",
                             "links": [],
+                            "popularity_2025": 63,
                             "popularity_2024": 62,
                             "popularity_2023": 55,
                             "popularity_2022": 56,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -436,7 +440,7 @@
                 "newfoundland": {
                     "breed_name_url": "newfoundland",
                     "breed_name": "Newfoundland",
-                    "akc_org_blurb": "<p>The massive Newfoundland is a strikingly large, powerful working dog of heavy bone and dignified bearing. The sweet-tempered Newfie is a famously good companion and has earned a reputation as a patient and watchful 'nanny dog' for kids.</p>",
+                    "akc_org_blurb": "<p>The massive Newfoundland is a strikingly large, powerful working dog of heavy bone and dignified bearing. The sweet-tempered Newfie is a famously good companion and has earned a reputation as a patient and watchful 'nanny dog'\u009d for kids.</p>",
                     "akc_org_about": "<p>A male Newfoundland can weigh up to 150 pounds and stand 28 inches at the shoulder; females typically go 100 to 120 pounds. The Newf head is majestic, the expression soft and soulful. The outer coat is flat and coarse. Colors are gray, brown, black, and a black-and-white coat named for artist Sir Edwin Landseer, who popularized the look in his paintings. The Newfie breed standard says that a sweet temperament is the \"most important single characteristic of the breed.\" The Newf's sterling character is expressed in their affinity for kids. Trusting and trainable, Newfs respond well to gentle guidance. These noble giants are among the world's biggest dogs, and acquiring a pet that could outweigh you comes with obvious challenges.</p>",
                     "mp_description": "<p>This giant of a dog, weighing up to 150 pounds, can save a drowning man, pull fishing nets from the sea or haul lumber. But what really sets the Newfoundland apart is his sweet personality. As big and strong as he'll grow to be, your Newfoundland puppy has a naturally loving nature and is especially fond of kids. He's an ideal family companion; with affection, room to play and romp and some gentle guidance, you'll have a devoted friend for life.</p>"
                 }
@@ -483,7 +487,7 @@
                 "newfoundland": {
                     "markings": [
                         {
-                            "marking_index": 436,
+                            "marking_index": 438,
                             "breed_name_url": "newfoundland",
                             "breed_name": "Newfoundland",
                             "akc_code": "619",
@@ -499,7 +503,7 @@
                 "newfoundland": {
                     "colors": [
                         {
-                            "color_index": 1420,
+                            "color_index": 1436,
                             "breed_name_url": "newfoundland",
                             "breed_name": "Newfoundland",
                             "akc_code": "619",
@@ -510,7 +514,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1421,
+                            "color_index": 1437,
                             "breed_name_url": "newfoundland",
                             "breed_name": "Newfoundland",
                             "akc_code": "619",
@@ -521,7 +525,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1422,
+                            "color_index": 1438,
                             "breed_name_url": "newfoundland",
                             "breed_name": "Newfoundland",
                             "akc_code": "619",
@@ -532,7 +536,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1423,
+                            "color_index": 1439,
                             "breed_name_url": "newfoundland",
                             "breed_name": "Newfoundland",
                             "akc_code": "619",
@@ -543,7 +547,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 1424,
+                            "color_index": 1440,
                             "breed_name_url": "newfoundland",
                             "breed_name": "Newfoundland",
                             "akc_code": "619",
@@ -554,7 +558,7 @@
                             "color_short": "BG"
                         },
                         {
-                            "color_index": 1425,
+                            "color_index": 1441,
                             "breed_name_url": "newfoundland",
                             "breed_name": "Newfoundland",
                             "akc_code": "619",
@@ -565,7 +569,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1426,
+                            "color_index": 1442,
                             "breed_name_url": "newfoundland",
                             "breed_name": "Newfoundland",
                             "akc_code": "619",
@@ -584,7 +588,7 @@
                     "breed_name": "Newfoundland",
                     "breed_club_name": "Newfoundland Club of America, Inc.",
                     "breed_club_url": "www.ncanewfs.org",
-                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/12/06110821/Newfoundland20210204.pdf",
+                    "breed_club_pdf_url": "https://www.akc.org/wp-content/uploads/2025/12/Newfoundland-club-flyer-20251202.pdf",
                     "breed_rescue_url": "http://www.ncarescue.org/",
                     "national_breed_club": "Newfoundland Club of America, Inc.",
                     "national_breed_club_url": "www.ncanewfs.org",
@@ -677,8 +681,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775369586",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25081%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -726,8 +730,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -778,8 +782,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -804,8 +808,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -830,8 +834,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -934,8 +938,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -945,7 +949,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1242,7 +1248,7 @@
                     "credit": "\u00a9hemlep - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/15122032/Newfoundland-laying-down-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Newfoundland-laying-down-outdoors.jpg",
                     "alt": "Newfoundland laying down outdoors.",
                     "caption": "",
                     "credit": "\u00a9deviddo - stock.adobe.com"
@@ -1260,25 +1266,25 @@
                     "credit": "Photo by HOTdog"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/15122046/Newfoundland-wading-in-a-lake-in-the-summer.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Newfoundland-wading-in-a-lake-in-the-summer.jpg",
                     "alt": "Newfoundland wading in a lake in the summer.",
                     "caption": "",
                     "credit": "\u00a9rzoze19 - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/15122101/Newfoundland-jumping-in-a-Rally-course.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Newfoundland-jumping-in-a-Rally-course.jpg",
                     "alt": "Newfoundland jumping in a Rally course.",
                     "caption": "",
                     "credit": "Photo by Pix 'n Pages"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/15122407/Newfoundland-standing-in-the-garden.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Newfoundland-standing-in-the-garden.jpg",
                     "alt": "Newfoundland standing in the garden.",
                     "caption": "",
                     "credit": "\u00a9Ricant Images - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/15122726/Newfoundland-running-in-a-field1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Newfoundland-running-in-a-field1.jpg",
                     "alt": "Newfoundland running in a field.",
                     "caption": "",
                     "credit": "\u00a9hemlep - stock.adobe.com"
@@ -1310,32 +1316,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 1930, the Newfoundland Club of America is the official AKC Parent Club for the Newfoundland."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Canadian fisherman long relied on Newfoundlands as peerless shipboard working dogs who specialized in dramatic water rescues. Newfs are born swimmers, complete with partially webbed feet, and strong enough to save a grown man from drowning. Their prowess as rescuers is the stuff of legend: What the <a href=\"https://www.akc.org/dog-breeds/st-bernard/\" target=\"_blank\" rel=\"noopener\">Saint Bernard</a> is to the Alps, the Newfoundland is to the icy waters of the North Atlantic. Newfs also earned their keep by hauling fishing nets to shore and carting the day\u2019s catch to market. Although the Newfoundland&#8217;s career as a seagoing deckhand is mostly a thing of the past, the breed is still considered the premium water-rescue dog and is employed in that role the world over.</p>\n<p>The Newf is one of the world\u2019s most beloved breeds, and history is rife with examples of their dedication to humankind. In 1802, when Lewis and Clark began their historic 8,000-mile trek across the American continent, a Newfoundland named Seaman was part of the expedition. He was useful as a hunter and guard dog, once saving lives by running off a rogue buffalo that was charging the camp. Today, Seaman is depicted in 10 different Lewis and Clark monuments across the country.</p>\n<p>A well-visited tourist attraction in England, where Newfoundlands have always been a great favorite, is a monument erected by Lord Byron at Newstead Abbey for his cherished Newf, Boatswain. The monument\u2019s inscription, devised by the great poet himself, eulogizes Boatswain, \u201cWho possessed Beauty without Vanity/Strength without Insolence/Courage without Ferocity/And all the Virtues of Man without his Vices.\u201d Such was Byron\u2019s regard for his Newfoundland that Boatswain\u2019s tomb at the abbey is larger than his own.</p>\n",
-            "excerpt": "Canadian fisherman long relied on Newfoundlands as peerless shipboard working dogs who specialized in dramatic water rescues. Newfs are born swimmers, complete with partially webbed feet, and strong enough to save a grown man from drowning. Their prowess as rescuers&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1344,6 +1332,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Newfoundland"
+        "breed_name_formatted": "Newfoundland",
+        "shopCta": false
     }
 }

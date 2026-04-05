@@ -12,14 +12,14 @@
                 "slovakian-wirehaired-pointer": {
                     "breed_name_url": "slovakian-wirehaired-pointer",
                     "breed_name": "Slovakian Wirehaired Pointer",
-                    "parent_club_health_statement_link": "",
-                    "mp_health": "",
+                    "parent_club_health_statement_link": null,
+                    "mp_health": null,
                     "akc_org_health": "The Slovakian Wirehaired Pointer is a generally healthy breed, and responsible breeders screen their breeding stock for health conditions such as elbow and hip dysplasia, progressive retinal atrophy and cataracts.",
                     "akc_org_nutrition": "All high-energy sporting breeds require a nutrient-dense diet when they are working. This food is very different from the food they will need as a puppy, or as a sedentary pet, or at various other stages of life. WVs are very food oriented, so watch your dog's calorie consumption and weight level.",
                     "akc_org_grooming": "The Slovakian Wirehaired Pointer requires only minimal grooming to maintain their good condition. Wiping them down with a damp cloth is usually sufficient in between baths. Using a grooming mitt or shedding knife on their coat during shedding season can help keep down the amount of hair they shed in your home. Toenails should be trimmed every four weeks. A dental care regimen should be begun at an early age to avoid issues later in life.",
-                    "akc_org_exercise": "The Slovakian Wirehaired Pointers are happiest doing things with their owner. This makes the breed a great candidate as a canine partner for owners who love to hike, bicycle, or jog. It is imperative that they have opportunities to run freely'preferably in a securely fenced area, as their hunting instinct is very strong, and the dog will not be able to resist the urge to pursue prey.",
+                    "akc_org_exercise": "The Slovakian Wirehaired Pointers are happiest doing things with their owner. This makes the breed a great candidate as a canine partner for owners who love to hike, bicycle, or jog. It is imperative that they have opportunities to run freely'\u00bfpreferably in a securely fenced area, as their hunting instinct is very strong, and the dog will not be able to resist the urge to pursue prey.",
                     "akc_org_training": "The Slovakian Wirehaired Pointer is lively, happy, and eager to please. They have a lot of energy and are very smart but get bored easily. This can sometimes make training a bit difficult, and you must work to keep training sessions fun, interesting, and not too long. They need a firm and consistent hand in discipline with structure and boundaries. Harsh words or physical punishment should be avoided. They have a strong bond with their families, and can develop separation anxiety without proper conditioning.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -70,6 +70,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Wirehaired Vizsla, German Shorthaired Pointer, Pointer, Weimaraner",
                             "links": [],
+                            "popularity_2025": 36,
                             "popularity_2024": 35,
                             "popularity_2023": 35,
                             "popularity_2022": 33,
@@ -97,6 +98,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Portuguese Pointer, German Shorthaired Pointer, Slovakian Wirehaired Pointer, Pudelpointer, Braque du Bourbonnais",
                             "links": [],
+                            "popularity_2025": 111,
                             "popularity_2024": 121,
                             "popularity_2023": 125,
                             "popularity_2022": 107,
@@ -141,6 +143,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "German Shorthaired Pointer, Wirehaired Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Pointing Griffon",
                             "links": [],
+                            "popularity_2025": 58,
                             "popularity_2024": 61,
                             "popularity_2023": 61,
                             "popularity_2022": 59,
@@ -173,7 +176,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -421,12 +424,231 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "slovakian-wirehaired-pointer": {
+                    "breed_name_url": "slovakian-wirehaired-pointer",
+                    "breed_name": "Slovakian Wirehaired Pointer",
+                    "akc_org_blurb": "<p>Slovakian Wirehaired Pointer is a dog of moderate strength, working type, but with nobleness in his lines.</p>",
+                    "akc_org_about": "<p>The basic color of the coat is called 'grey' and the hair is harsh (hard). He must be fit and able to work on the plain, in the woods and in the water, and especially to work after the shooting, searching and retrieving wounded game. He is obedient and easy to train.</p>",
+                    "mp_description": "<p>Enter a Marketplace description</p>"
+                }
+            },
+            "standards": {
+                "slovakian-wirehaired-pointer": {
+                    "breed_name_url": "slovakian-wirehaired-pointer",
+                    "breed_name": "Slovakian Wirehaired Pointer",
+                    "title_1": "",
+                    "description_1": "",
+                    "title_2": "",
+                    "description_2": "",
+                    "title_3": "",
+                    "description_3": "",
+                    "title_4": "",
+                    "description_4": "",
+                    "title_5": "",
+                    "description_5": "",
+                    "title_6": "",
+                    "description_6": "",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "22.5",
+                    "height_max": "26.5",
+                    "weight_min": "50",
+                    "weight_max": "65",
+                    "size": "Medium",
+                    "breed_standard_PDF": "http://www.fci.be/Nomenclature/Standards/320g07-en.pdf",
+                    "height_min_f": "22.5",
+                    "height_max_f": "26.5",
+                    "height_min_m": "22.5",
+                    "height_max_m": "26.5",
+                    "height_display": "24.5-26.5 in (male), 22.5-26 in (female)",
+                    "weight_min_f": "50",
+                    "weight_max_f": "65",
+                    "weight_min_m": "50",
+                    "weight_max_m": "65",
+                    "weight_display": "50-65 lbs"
+                }
+            },
+            "markings": {
+                "slovakian-wirehaired-pointer": {
+                    "markings": [
+                        {
+                            "marking_index": 71,
+                            "breed_name_url": "slovakian-wirehaired-pointer",
+                            "breed_name": "Slovakian Wirehaired Pointer",
+                            "akc_code": "149",
+                            "standard_alternate": "S",
+                            "cde_markings": "014",
+                            "markings_long": "White Markings",
+                            "markings_short": "WH MKGS"
+                        },
+                        {
+                            "marking_index": 72,
+                            "breed_name_url": "slovakian-wirehaired-pointer",
+                            "breed_name": "Slovakian Wirehaired Pointer",
+                            "akc_code": "149",
+                            "standard_alternate": "S",
+                            "cde_markings": "036",
+                            "markings_long": "Roan",
+                            "markings_short": "RN"
+                        }
+                    ]
+                }
+            },
+            "colors": {
+                "slovakian-wirehaired-pointer": {
+                    "colors": [
+                        {
+                            "color_index": 199,
+                            "breed_name_url": "slovakian-wirehaired-pointer",
+                            "breed_name": "Slovakian Wirehaired Pointer",
+                            "akc_code": "149",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "100",
+                            "color_long": "Gray",
+                            "color_short": "GR"
+                        },
+                        {
+                            "color_index": 200,
+                            "breed_name_url": "slovakian-wirehaired-pointer",
+                            "breed_name": "Slovakian Wirehaired Pointer",
+                            "akc_code": "149",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "189",
+                            "color_long": "Silver Gray",
+                            "color_short": "SLVR GR"
+                        },
+                        {
+                            "color_index": 201,
+                            "breed_name_url": "slovakian-wirehaired-pointer",
+                            "breed_name": "Slovakian Wirehaired Pointer",
+                            "akc_code": "149",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "339",
+                            "color_long": "Gray Sable",
+                            "color_short": "GR SBL"
+                        },
+                        {
+                            "color_index": 202,
+                            "breed_name_url": "slovakian-wirehaired-pointer",
+                            "breed_name": "Slovakian Wirehaired Pointer",
+                            "akc_code": "149",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "076",
+                            "color_long": "Cream",
+                            "color_short": "CR"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "slovakian-wirehaired-pointer": {
+                    "breed_name_url": "slovakian-wirehaired-pointer",
+                    "breed_name": "Slovakian Wirehaired Pointer",
+                    "breed_club_name": "Slovakian Wirehaired Pointer",
+                    "breed_club_url": null,
+                    "breed_club_pdf_url": "",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Slovakian Wirehaired Pointer",
+                    "national_breed_club_url": "",
+                    "breed_referral_contact_name": "",
+                    "breed_referral_contact_phone_number": "",
+                    "breed_referral_contact_email": "",
+                    "breed_referral_contact_address": "",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1641,
+                            "breed_id": "231",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:24",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 227,
+                            "breed_id": "231",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:12",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+                        },
+                        {
+                            "id": 1188,
+                            "breed_id": "231",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1190,
+                            "breed_id": "231",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1187,
+                            "breed_id": "231",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1189,
+                            "breed_id": "231",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "slovakian-wirehaired-pointer": {
+                    "breed_name_url": "slovakian-wirehaired-pointer",
+                    "breed_name": "Slovakian Wirehaired Pointer",
+                    "akc_org_history": "Slovakian Wirehaired Pointers (Slovensky Hrubosrsty Stavac) are a relatively new breed to the states. Dating back to the late 1950's, the SWP originated in Czechoslovakia following World War II and is believed to have been developed using the Weimaraner, German Wirehaired Pointer and Cesky Fousek.",
+                    "mp_history_job": null,
+                    "did_you_know": "From the May 2018 Board Meeting '\u00bf Three new breeds were added to the Foundation Stock Service Program '\u00bf Australian Stumpy Tail Cattle Dog, Romanian Mioritic Sheepdog and Slovakian Wirehaired Pointer ."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674541",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B57382%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -474,8 +696,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -526,8 +748,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -552,8 +774,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -578,8 +800,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -682,8 +904,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -693,7 +915,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1058,45 +1282,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": ""
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Slovakian Wirehaired Pointers (Slovensky Hrubosrsty Stavac) are a relatively new breed to the states. Dating back to the late 1950s, the SWP originated in Czechoslovakia following World War II and is believed to have been developed using the <a href=\"https://www.akc.org/dog-breeds/weimaraner/\" target=\"_blank\" rel=\"noopener\">Weimaraner</a>, <a href=\"https://www.akc.org/dog-breeds/german-wirehaired-pointer/\" target=\"_blank\" rel=\"noopener\">German Wirehaired Pointer</a>, and Cesky Fousek.</p>\n",
-            "excerpt": "Slovakian Wirehaired Pointers (Slovensky Hrubosrsty Stavac) are a relatively new breed to the states. Dating back to the late 1950s, the SWP originated in Czechoslovakia following World War II and is believed to have been developed using the Weimaraner, German&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Slovakian Wirehaired Pointer in the forest.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-in-the-forest.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-in-the-forest.jpg 500w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-in-the-forest-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-in-the-forest-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-in-the-forest-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-in-the-forest-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Slovakian Wirehaired Pointer puppies sleeping outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Slovakian Wirehaired Pointer head portrait in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-head-portrait-in-profile.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-head-portrait-in-profile.jpg 500w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-head-portrait-in-profile-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-head-portrait-in-profile-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-head-portrait-in-profile-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2018/07/Slovakian-Wirehaired-Pointer-head-portrait-in-profile-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1105,6 +1298,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Slovakian Wirehaired Pointer"
+        "breed_name_formatted": "Slovakian Wirehaired Pointer",
+        "shopCta": false
     }
 }

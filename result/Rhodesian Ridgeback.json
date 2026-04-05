@@ -15,11 +15,11 @@
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2024/12/03152823/Rhodesian-Ridgeback-Health-Statement-October-2023CAWedit.pdf",
                     "mp_health": "<p>Rhodesian Ridgebacks are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, autoimmune thyroiditis and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Rhodesian Ridgebacks are healthy dogs.</p>",
                     "akc_org_health": "<p>Rhodesian Ridgebacks are generally healthy dogs, and responsible breeders screen their dogs for hip and elbow dysplasia, thyroid function and eye anomalies. Dermoid sinus is a tube-like opening in the skin that is occasionally present at birth; an experienced breeder can palpate, or feel, for this defect.</p>",
-                    "akc_org_nutrition": "<p>The Rhodesian Ridgeback should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior).Ridgebacks are notorious 'counter surfers,' so be sure not to leave human food unattended. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
+                    "akc_org_nutrition": "<p>The Rhodesian Ridgeback should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior).Ridgebacks are notorious 'counter surfers,'\u009d so be sure not to leave human food unattended. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Rhodesian Ridgeback does shed somewhat, but overall his grooming needs are minimal. A regular weekly brushing will help to remove loose hair and keep the coat glossy, and an occasional bath will help to keep the Ridgeback clean and looking his best. The nails should be trimmed often if not worn down naturally, as overly long nails can cause the dog discomfort and problems walking and running. Many Ridgebacks resist nail clipping, and many respond more positively to a nail grinder.</p>",
                     "akc_org_exercise": "<p>Rhodesian Ridgebacks are strong, athletic dogs who require a moderate amount of exercise, and they can adapt well to various living situations when provided with daily outings such as long walks and play sessions with their owner. They love to run, and they need physical activity to help keep them healthy and happy. The breed can also exercise mind and body by participating in canine sports like tracking, agility, and other activities that dog and owner can enjoy together.</p>",
                     "akc_org_training": "<p>Because of their very strong prey drive, Rhodesian Ridgebacks should always be in a safely enclosed area when off leash. The Ridgeback is a devoted companion and needs to live indoors with his human family. They can be strong willed, independent, and sometimes domineering, and must be guided with a firm but patient hand from early puppyhood. Early socialization and puppy training classes using positive reinforcement are recommended and help to ensure that the dog grows into a well-adjusted, well-mannered companion.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Boerboel, Thai Ridgeback, Weimaraner, Great Dane, Vizsla",
                     "links": [],
+                    "popularity_2025": 41,
                     "popularity_2024": 43,
                     "popularity_2023": 41,
                     "popularity_2022": 41,
@@ -80,6 +81,7 @@
                             "life_expectancy": "9-11 years",
                             "related_breeds": "Bullmastiff, Cane Corso, Dogue de Bordeaux, Neapolitan Mastiff, Presa Canario",
                             "links": [],
+                            "popularity_2025": 112,
                             "popularity_2024": 114,
                             "popularity_2023": 123,
                             "popularity_2022": 118,
@@ -124,6 +126,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Vizsla, Pointer, Dalmatian, Braque Francais Pyrenean, German Shorthaired Pointer",
                             "links": [],
+                            "popularity_2025": 54,
                             "popularity_2024": 55,
                             "popularity_2023": 48,
                             "popularity_2022": 44,
@@ -154,6 +157,7 @@
                                 "mp_url": "marketplace.akc.org/puppies/",
                                 "akc_url": "https://akc.org/dog-breeds/golden-retrievers"
                             },
+                            "popularity_2025": 22,
                             "popularity_2024": 21,
                             "popularity_2023": 19,
                             "popularity_2022": 19,
@@ -181,6 +185,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Wirehaired Vizsla, German Shorthaired Pointer, Pointer, Weimaraner",
                             "links": [],
+                            "popularity_2025": 36,
                             "popularity_2024": 35,
                             "popularity_2023": 35,
                             "popularity_2022": 33,
@@ -196,7 +201,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -496,7 +501,7 @@
                 "rhodesian-ridgeback": {
                     "markings": [
                         {
-                            "marking_index": 256,
+                            "marking_index": 257,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -506,7 +511,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 257,
+                            "marking_index": 258,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -522,7 +527,7 @@
                 "rhodesian-ridgeback": {
                     "colors": [
                         {
-                            "color_index": 888,
+                            "color_index": 899,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -533,7 +538,7 @@
                             "color_short": "LT WHTN"
                         },
                         {
-                            "color_index": 889,
+                            "color_index": 900,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -544,7 +549,7 @@
                             "color_short": "LT WHTN BK NO"
                         },
                         {
-                            "color_index": 890,
+                            "color_index": 901,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -555,7 +560,7 @@
                             "color_short": "LT WHTN BN NO"
                         },
                         {
-                            "color_index": 891,
+                            "color_index": 902,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -566,7 +571,7 @@
                             "color_short": "RD WHTN"
                         },
                         {
-                            "color_index": 892,
+                            "color_index": 903,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -577,7 +582,7 @@
                             "color_short": "RD WHTN BK NO"
                         },
                         {
-                            "color_index": 893,
+                            "color_index": 904,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -588,7 +593,7 @@
                             "color_short": "RD WHTN BN NO"
                         },
                         {
-                            "color_index": 894,
+                            "color_index": 905,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -599,7 +604,7 @@
                             "color_short": "WHTN"
                         },
                         {
-                            "color_index": 895,
+                            "color_index": 906,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -610,7 +615,7 @@
                             "color_short": "WHTN BK NO"
                         },
                         {
-                            "color_index": 896,
+                            "color_index": 907,
                             "breed_name_url": "rhodesian-ridgeback",
                             "breed_name": "Rhodesian Ridgeback",
                             "akc_code": "416",
@@ -722,8 +727,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25476%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -771,8 +776,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -823,8 +828,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -849,8 +854,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -875,8 +880,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -979,8 +984,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -990,7 +995,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1343,32 +1350,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1957, the Rhodesian Ridgeback Club of the United States is the official AKC Parent Club for the Rhodesian Ridgeback."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p class=\"p1\"><span class=\"s1\">The Rhodesian Ridgeback is a unique creation of southern Africa, resulting from crosses between the native ridged Khoikhoi dog and European breeds brought by Dutch colonists, the Boers, including <a href=\"https://www.akc.org/dog-breeds/greyhound/\" target=\"_blank\" rel=\"noopener\">Greyhounds</a> and various Terriers. The infusion of native Khoi blood gave resulting generations a resiliency against local pests such as the tsetse fly, as well as an inborn knowledge of how to navigate their new African environs \u2013 and outwit its deadly predators.</span></p>\n<p class=\"p1\"><span class=\"s1\">In the late 19</span><span class=\"s2\"><sup>th</sup></span><span class=\"s1\"> Century, big-game hunter Cornelius van Rooyen from Rhodesia incorporated two ridged Greyhound-like females into his pack of lion dogs. He found that their ridged offspring excelled at confronting and confounding the king of beasts, giving the hunter time to sight in his rifle and dispatch his prey. These ridged dogs were also successful at fending off other dangerous animals such as leopards and baboons, trotting effortlessly alongside horse-mounted riders all day, breaking off to course quick-footed game such as antelope to provide meat for the pot, and protecting the homestead from all intruders. They were known then, as they are today, for their devotion to family, and tolerance and affection for its children.</span></p>\n<p class=\"p1\"><span class=\"s1\">In 1922, a meeting was convened to write the first Rhodesian Ridgeback standard. By then, big-game hunting had already begun to fade in South Africa, and the breed itself was on the brink of extinction. The dogs convened at this meeting ranged in size and appearance from <a href=\"https://www.akc.org/dog-breeds/bull-terrier/\" target=\"_blank\" rel=\"noopener\">Bull Terriers</a> to <a href=\"https://www.akc.org/dog-breeds/great-dane/\" target=\"_blank\" rel=\"noopener\">Great Danes</a>, and the <a href=\"https://www.akc.org/dog-breeds/dalmatian/\" target=\"_blank\" rel=\"noopener\">Dalmatian</a> standard was used as a template to arrive at the standardized vision of the breed that we know today.\u00a0</span></p>\n",
-            "excerpt": "The Rhodesian Ridgeback is a unique creation of southern Africa, resulting from crosses between the native ridged Khoikhoi dog and European breeds brought by Dutch colonists, the Boers, including Greyhounds and various Terriers. The infusion of native Khoi blood gave&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1377,6 +1366,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Rhodesian Ridgeback"
+        "breed_name_formatted": "Rhodesian Ridgeback",
+        "shopCta": false
     }
 }

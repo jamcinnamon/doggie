@@ -2,9 +2,9 @@
     "settings": {
         "current_breed": "alaskan-klee-kai",
         "current_breed_group": {
-            "name": "Foundation Stock Service",
-            "url": "https://www.akc.org/dog-breeds/foundation-stock-service/",
-            "tooltip": "<p>The AKC has grouped all of the breeds that it registers into seven categories, or groups, roughly based on function and heritage. Breeds are grouped together because they share traits of form and function or a common heritage.</p>\n"
+            "name": "Miscellaneous Class",
+            "url": "https://www.akc.org/dog-breeds/miscellaneous-class/",
+            "tooltip": "<p>The AKC has grouped all of the breeds that it registers into seven categories, or groups, roughly based on function and heritage. Breeds are grouped together because they share traits of form and function or a common heritage. </p>\n"
         },
         "api_url": "https://sbdapi.akc.org/admin-api/",
         "breed_data": {
@@ -15,11 +15,11 @@
                     "parent_club_health_statement_link": "https://akcppb.org/wp-content/uploads/2024/10/AKKCOA-Alaskan-Klee-Kai-Health-Statement3.pdf",
                     "mp_health": "<p>null</p>",
                     "akc_org_health": "<p>The Alaskan Klee Kai (AKK) is a generally healthy breed. &nbsp;Responsible breeders screen breeding stock for health conditions including patellar luxation, autoimmune thyroiditis, heart murmur, eye disorders, and Factor VII deficiency. &nbsp;Prospective AKK owners are &nbsp;encouraged to purchase from responsible/reputable breeders who are doing these &nbsp;evaluations, and confirm the health screening of the sire and dam. &nbsp;Responsible breeders use the many tools available, along with the knowledge of their dogs' pedigrees, to &nbsp;selectively choose breeding dogs in order to reduce the likelihood of temperament, &nbsp;structure and health concerns. &nbsp;&nbsp;&nbsp;</p>",
-                    "akc_org_nutrition": "<p>The Alaskan Klee Kai should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarians supervision and approval. The diet should be appropriate to the dogs age (puppy, adult, or senior). Some dogs are prone to excessive weight gain, so watch your dogs calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your veterinarian if you have any concerns about your dogs weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Alaskan Klee Kai (AKK) is a double coated breed, with a short dense undercoat and a longer outer coat of guard hairs. This coat not only helps insulate them from the cold and heat, it also helps protect the skin from the sun. While the undercoat is shed (or blown) twice a year, some owners quip that it lasts for six months at a time. Weekly brushings and/or combing help keep the coat and skin in good condition, and help reduce the hair around the house. &nbsp;AKK often need only a few baths a year as their coats tend to naturally repel dirt, and they do not have the dog odor that many breeds have. Blowing the dog with a strong cool blow-dryer is also a good way to remove loose hair and dirt. Avoid using any tools with blades. The nails should be trimmed regularly to prevent any foot problems. &nbsp;Alaskan Klee Kai competing in conformation require a bit more selective grooming or bathing for the best presentation. The breed standard is specific: \"The Alaskan Klee Kai is shown in its natural state and the only trimming permissible is around the foot area to present a clean/neat appearance. Any trimming of the whiskers, or the fur on any other part of the dog, is to be severely penalized.\"</p>",
+                    "akc_org_nutrition": "<p>The Alaskan Klee Kai should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian\u00bfs supervision and approval. The diet should be appropriate to the dog\u00bfs age (puppy, adult, or senior). Some dogs are prone to excessive weight gain, so watch your dog\u00bfs calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your veterinarian if you have any concerns about your dog\u00bfs weight or diet. Clean, fresh water should be available at all times.</p>",
+                    "akc_org_grooming": "<p>The Alaskan Klee Kai (AKK) is a double coated breed, with a short dense undercoat and a longer outer coat of guard hairs. This coat not only helps insulate them from the cold and heat, it also helps protect the skin from the sun. While the undercoat is shed (or blown) twice a year, some owners quip that it lasts for six months at a time. Weekly brushings and/or combing help keep the coat and skin in good condition, and help reduce the hair around the house. &nbsp;AKK often need only a few baths a year as their coats tend to naturally repel dirt, and they do not have the \u00bfdog odor\u00bf that many breeds have. Blowing the dog with a strong cool blow-dryer is also a good way to remove loose hair and dirt. Avoid using any tools with blades. The nails should be trimmed regularly to prevent any foot problems. &nbsp;Alaskan Klee Kai competing in conformation require a bit more selective grooming or bathing for the best presentation. The breed standard is specific: \"The Alaskan Klee Kai is shown in its natural state and the only trimming permissible is around the foot area to present a clean/neat appearance. Any trimming of the whiskers, or the fur on any other part of the dog, is to be severely penalized.\"</p>",
                     "akc_org_exercise": "<p>The Alaskan Klee Kai (AKK) is an active dog with a medium-high energy level. Regular exercise and doing activities together, both physically and mentally, strengthens the bond between dog and owner, and helps to avoid potential destructive behavior. AKK enjoy doing performance sports or exploring life with their people in many activities such as camping, hiking, climbing, swimming, boating, kayaking, and even on paddle boards! For those who live in a more urban setting, or have a more sedate lifestyle, daily walks or a game of fetch can also provide great exercise. Alaskan Klee Kai are foremost loving companion dogs who form strong bonds with their family and are as happy playfully interacting with their owners exploring the outdoors as they are relaxing lovingly on the laps of their youthful or elderly owners. Like many dog breeds, Alaskan Klee Kai are curious, clever, fast and sneaky, and may have a high prey drive, so it is important to keep the dog on a leash or in a securely fenced area at all times when outside of the home. AKK are not suitable for people who cannot spend time with their dogs</p>",
                     "akc_org_training": "<p>The Alaskan Klee Kai are a perceptive breed that enjoys being physically and mentally challenged. They love learning new things, and have an energetic eagerness to participate in a broad array of activities which make them well suited for multiple performance sports such as Agility, Racing, Obedience, Rally, Scent Work, Weight Pull, Dock Diving, and Carting. They are also used in therapy work, service work, diabetic and gluten detection, as well as emotional support dogs. AKK have a sensitive, reserved and cautious nature. A gentle hand, positive reinforcement, proper early socialization and training throughout their lives is very beneficial.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Cardiac Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -42,7 +42,7 @@
                     "breed_name_plural": "Alaskan Klee Kai",
                     "breed_nicknames": "AKK, KleeKai",
                     "origin": "United States",
-                    "breed_group": "Foundation Stock Service",
+                    "breed_group": "Miscellaneous Class",
                     "year_recognized": 0,
                     "life_expectancy": "13-16 years",
                     "related_breeds": "American Eskimo Dog, Keeshond, Finnish Lapphund, Japanese Spitz, Siberian Husky",
@@ -70,6 +70,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Samoyed, Icelandic Sheepdog, Keeshond, Yakutian Laika, German Spitz",
                             "links": [],
+                            "popularity_2025": 124,
                             "popularity_2024": 116,
                             "popularity_2023": 129,
                             "popularity_2022": 123,
@@ -97,6 +98,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Icelandic Sheepdog, American Eskimo Dog, Pomeranian, German Spitz, Schipperke",
                             "links": [],
+                            "popularity_2025": 85,
                             "popularity_2024": 90,
                             "popularity_2023": 89,
                             "popularity_2022": 90,
@@ -124,6 +126,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Icelandic Sheepdog, Norwegian Elkhound, Finnish Spitz, Yakutian Laika, Swedish Vallhund",
                             "links": [],
+                            "popularity_2025": 127,
                             "popularity_2024": 129,
                             "popularity_2023": 135,
                             "popularity_2022": 167,
@@ -168,6 +171,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Alaskan Malamute, Yakutian Laika, Akita, Chinook, Samoyed",
                             "links": [],
+                            "popularity_2025": 30,
                             "popularity_2024": 26,
                             "popularity_2023": 24,
                             "popularity_2022": 21,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -467,7 +471,7 @@
                     "weight_min": "6",
                     "weight_max": "25",
                     "size": "<p>Medium</p>",
-                    "breed_standard_PDF": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/22154424/Alaskan-Klee-Kia-Standard-9.22.22-.pdf",
+                    "breed_standard_PDF": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/06/20093946/Alaskan-Klee-Kai.pdf",
                     "height_min_f": "12",
                     "height_max_f": "17",
                     "height_min_m": "12",
@@ -484,7 +488,7 @@
                 "alaskan-klee-kai": {
                     "colors": [
                         {
-                            "color_index": 671,
+                            "color_index": 681,
                             "breed_name_url": "alaskan-klee-kai",
                             "breed_name": "Alaskan Klee Kai",
                             "akc_code": "322",
@@ -495,7 +499,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 672,
+                            "color_index": 682,
                             "breed_name_url": "alaskan-klee-kai",
                             "breed_name": "Alaskan Klee Kai",
                             "akc_code": "322",
@@ -506,7 +510,7 @@
                             "color_short": "GR & WH"
                         },
                         {
-                            "color_index": 673,
+                            "color_index": 683,
                             "breed_name_url": "alaskan-klee-kai",
                             "breed_name": "Alaskan Klee Kai",
                             "akc_code": "322",
@@ -523,16 +527,16 @@
                 "alaskan-klee-kai": {
                     "breed_name_url": "alaskan-klee-kai",
                     "breed_name": "Alaskan Klee Kai",
-                    "breed_club_name": "Alaskan Klee Kai",
-                    "breed_club_url": "WWW.AKKCOA.ORG",
+                    "breed_club_name": "Alaskan Klee Kai Club of America",
+                    "breed_club_url": "https://www.akkcoa.org/",
                     "breed_club_pdf_url": "",
                     "breed_rescue_url": null,
-                    "national_breed_club": "Alaskan Klee Kai",
-                    "national_breed_club_url": "WWW.AKKCOA.ORG",
-                    "breed_referral_contact_name": "",
-                    "breed_referral_contact_phone_number": "",
-                    "breed_referral_contact_email": "",
-                    "breed_referral_contact_address": "",
+                    "national_breed_club": "Alaskan Klee Kai Club of America",
+                    "national_breed_club_url": "https://www.akkcoa.org/",
+                    "breed_referral_contact_name": "Korine Falk",
+                    "breed_referral_contact_phone_number": "(732) 882-6634",
+                    "breed_referral_contact_email": "korinefalk@gmail.com",
+                    "breed_referral_contact_address": "686 BURKE RD\nJACKSON, NJ 08527-4823",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -618,8 +622,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010318",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775202168",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B121466%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -667,8 +671,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -719,8 +723,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -745,8 +749,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -771,8 +775,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -875,8 +879,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -886,7 +890,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1165,55 +1171,55 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151501/Alaskan-Klee-Kai-standing-in-the-snow-attached-to-a-harness1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-standing-in-the-snow-attached-to-a-harness1.jpg",
                     "alt": "Alaskan Klee Kai standing in the snow attached to a harness.",
                     "caption": "",
                     "credit": "\u00a9Elina Darling"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151213/Alaskan-Klee-Kai-head-portrait-outdoors-11.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-head-portrait-outdoors-11.jpg",
                     "alt": "Alaskan Klee Kai head portrait outdoors.",
                     "caption": "",
                     "credit": "\u00a9Jennifer Hsia"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20111226/Alaskan-Klee-Kai-running-outdoors-in-the-snow.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-running-outdoors-in-the-snow.jpg",
                     "alt": "Alaskan Klee Kai running outdoors in the snow.",
                     "caption": "",
                     "credit": "\u00a9Ingrid Knorr"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151424/Alaskan-Klee-Kai-sitting-in-a-wood-chair-outdoors1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-sitting-in-a-wood-chair-outdoors1.jpg",
                     "alt": "Alaskan Klee Kai sitting in a wood chair outdoors.",
                     "caption": "",
                     "credit": "\u00a9Theresa Garcia"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151226/Alaskan-Klee-Kai-head-portrait-outdoors1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-head-portrait-outdoors1.jpg",
                     "alt": "Alaskan Klee Kai head portrait outdoors.",
                     "caption": "",
                     "credit": "\u00a9Taylor DeMarco"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20111212/Alaskan-Klee-Kai-leaping-through-a-tire-jump-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-leaping-through-a-tire-jump-outdoors.jpg",
                     "alt": "Alaskan Klee Kai leaping through a tire jump outdoors.",
                     "caption": "",
                     "credit": "\u00a9Suzanne Sturgill"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151239/Alaskan-Klee-Kai-laying-down-in-the-snow-wearing-a-harness1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-laying-down-in-the-snow-wearing-a-harness1.jpg",
                     "alt": "Alaskan Klee Kai laying down in the snow wearing a harness.",
                     "caption": "",
                     "credit": "\u00a9Elina Darling"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151536/Alaskan-Klee-Kai-sitting-together-outdoors1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-sitting-together-outdoors1.jpg",
                     "alt": "Alaskan Klee Kai sitting together outdoors.",
                     "caption": "",
                     "credit": "\u00a9Korine Falk"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20111158/Alaskan-Klee-Kai-head-portrait-outdoors2.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-head-portrait-outdoors2.jpg",
                     "alt": "Alaskan Klee Kai head portrait outdoors.",
                     "caption": "",
                     "credit": "\u00a9Katie Sheppard"
@@ -1229,7 +1235,7 @@
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20102007/Alaskan-Klee-Kai-puppy-laying-down-in-the-grass.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2021/01/Alaskan-Klee-Kai-puppy-laying-down-in-the-grass.jpg",
                 "alt": "Alaskan Klee Kai puppy laying down in the grass."
             },
             "title": "Find Puppies",
@@ -1245,49 +1251,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 2002, the Alaskan Klee Kai Club of America was formed to preserve, protect, and promote the breed in the US."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Alaskan Klee Kai have ancient roots descending from the numerous native dogs which\u00a0have populated Alaska for thousands of years. Many of these dogs became not only loving\u00a0family pets, but in the harsh environment of Alaska, were crucial for survival for the tribal groups\u00a0and nomadic people. They excelled at pulling sleds, hiking, hunting, tracking, and were early\u00a0warning alerts for dangers such as wild animals or enemies approaching. One of the largest\u00a0groups of native dogs that make up the base of what became known as the Alaskan Husky type\u00a0of dog are the Alaskan Interior Village dogs. Husky lines from Siberia, which were imported to\u00a0Alaska in the early 1900s, were added to much of this hearty dog population as dog sled racing\u00a0started to grow. They developed an intelligent, vigorous, and hardworking dog, with a happy\u00a0nature.</p>\n<p>The Alaskan Klee Kai breed we see today was developed in Alaska from these well-bred husky\u00a0dogs by Linda Spurlin and her family starting in the early 1970s. Using a strict breeding\u00a0program to select the somewhat smaller dogs with the type/look she envisioned that also met\u00a0her high standards for health, structure and temperament, she carefully developed a\u00a0companion-sized version of the Alaska Husky with a very distinctive contrasting symmetrical\u00a0facial mask and markings. Much like their ancestors, the Alaskan Klee Kai is adaptable to\u00a0multiple lifestyles, traveling, hiking, sports, entertainment, therapy and service, and most\u00a0importantly, a loving companion dog for all ages.</p>\n",
-            "excerpt": "The Alaskan Klee Kai have ancient roots descending from the numerous native dogs which\u00a0have populated Alaska for thousands of years. Many of these dogs became not only loving\u00a0family pets, but in the harsh environment of Alaska, were crucial for survival&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Alaskan Klee Kais head portrait in profile outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20111237/Alaskan-Klee-Kais-head-portrait-in-profile-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20111237/Alaskan-Klee-Kais-head-portrait-in-profile-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20111237/Alaskan-Klee-Kais-head-portrait-in-profile-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20111237/Alaskan-Klee-Kais-head-portrait-in-profile-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/20111237/Alaskan-Klee-Kais-head-portrait-in-profile-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Kimberly Mix"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Alaskan Klee Kai standing in profile outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151440/Alaskan-Klee-Kai-standing-in-profile-outdoors1-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151440/Alaskan-Klee-Kai-standing-in-profile-outdoors1-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151440/Alaskan-Klee-Kai-standing-in-profile-outdoors1-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151440/Alaskan-Klee-Kai-standing-in-profile-outdoors1-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151440/Alaskan-Klee-Kai-standing-in-profile-outdoors1-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Sherry Holloway"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Alaskan Klee Kai playing in the snow.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151307/Alaskan-Klee-Kai-playing-in-the-snow-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151307/Alaskan-Klee-Kai-playing-in-the-snow-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151307/Alaskan-Klee-Kai-playing-in-the-snow-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151307/Alaskan-Klee-Kai-playing-in-the-snow-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18151307/Alaskan-Klee-Kai-playing-in-the-snow-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Sheila Sweet"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Alaskan Klee Kai standing in the yard in winter.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18152408/Alaskan-Klee-Kai-standing-in-the-yard-in-winter1-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18152408/Alaskan-Klee-Kai-standing-in-the-yard-in-winter1-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18152408/Alaskan-Klee-Kai-standing-in-the-yard-in-winter1-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18152408/Alaskan-Klee-Kai-standing-in-the-yard-in-winter1-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/01/18152408/Alaskan-Klee-Kai-standing-in-the-yard-in-winter1-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Theresa Garcia"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1296,6 +1267,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Alaskan Klee Kai"
+        "breed_name_formatted": "Alaskan Klee Kai",
+        "shopCta": false
     }
 }

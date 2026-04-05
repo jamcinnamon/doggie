@@ -16,10 +16,10 @@
                     "mp_health": "<p>English Cocker Spaniels are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, patellar luxation and progressive retinal atrophy (PRA). Some dogs may be faced with these health challenges in their lives, but the majority of English Cocker Spaniels are healthy dogs.</p>",
                     "akc_org_health": "<p>Although the English Cocker is overall a healthy breed, some genetic health conditions are known to occur occasionally. These include progressive retinal atrophy, hip dysplasia, familial nephropathy, and adult onset neuropathy. A responsible breeders will have their breeding stock tested for conditions that can affect the breed. The English Cocker's ears should be checked regularly for signs of infection, and the teeth should be brushed often, using a toothpaste designed for dogs.</p>",
                     "akc_org_nutrition": "<p>The English Cocker should be fed a high-quality dog food appropriate to the dog's age (puppy, adult, or senior) and activity level. Some English Cockers are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
-                    "akc_org_grooming": "<p>Most English Cockers have a fairly profuse coat that requires regular care, including a thorough brushing and combing at least once a week to keep the dog looking his best and to prevent the formation of mats and tangles. In addition the dog is usually trimmed every month or so in certain areas'around the feet, on the face, under the neck, on the underside of the ears, and under the tail. The owner can learn to use scissors, thinning shears or a stripping tool, and clippers to do an overall trim and help keep up the English Cocker's neat appearance. The ears should be checked weekly for debris and excess wax, and the nails should be trimmed at least monthly.</p>",
+                    "akc_org_grooming": "<p>Most English Cockers have a fairly profuse coat that requires regular care, including a thorough brushing and combing at least once a week to keep the dog looking his best and to prevent the formation of mats and tangles. In addition the dog is usually trimmed every month or so in certain areas'\u00bfaround the feet, on the face, under the neck, on the underside of the ears, and under the tail. The owner can learn to use scissors, thinning shears or a stripping tool, and clippers to do an overall trim and help keep up the English Cocker's neat appearance. The ears should be checked weekly for debris and excess wax, and the nails should be trimmed at least monthly.</p>",
                     "akc_org_exercise": "<p>An upbeat, active sporting dog, the English Cocker Spaniel requires daily exercise for his physical and mental well-being. He will do well with activities such as long walks or hikes with his owner or playing ball in the backyard. As his hunting instincts remain strong, he should be on a leash for walks, and a fenced yard is recommended. Merry and affectionate, the English Cocker Spaniel is an excellent family companion and easy to train. Whether he is working in the field or at home lounging on the sofa, his tail rarely stops wagging.</p>",
                     "akc_org_training": "<p>With a merry, devoted disposition, the English Cocker was developed to follow instructions in the field, and the breed is still very eager to please. He is easy to train and enjoys working with his person so long as only positive methods are used. The EC will react poorly to a harsh or negative training approach; he must love and respect his person, never fear them. Early socialization is recommended to ensure a well-adjusted companion who is adaptable to a variety of situations.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Progressive Retinal Atrophy, PRCD (PRA-prcd, PRCD) - DNA Test",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "English Springer Spaniel, Cocker Spaniel, Field Spaniel, Sussex Spaniel, Welsh Springer Spaniel",
                     "links": [],
+                    "popularity_2025": 35,
                     "popularity_2024": 36,
                     "popularity_2023": 39,
                     "popularity_2022": 40,
@@ -83,6 +84,7 @@
                                 "mp_url": null,
                                 "akc_url": null
                             },
+                            "popularity_2025": 27,
                             "popularity_2024": 28,
                             "popularity_2023": 27,
                             "popularity_2022": 26,
@@ -110,6 +112,7 @@
                             "life_expectancy": "10-14 years",
                             "related_breeds": "English Cocker Spaniel, English Springer Spaniel, Cavalier King Charles Spaniel, Welsh Springer Spaniel, Field Spaniel",
                             "links": [],
+                            "popularity_2025": 33,
                             "popularity_2024": 32,
                             "popularity_2023": 30,
                             "popularity_2022": 29,
@@ -137,6 +140,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "English Cocker Spaniel, English Springer Spaniel, Sussex Spaniel, Clumber Spaniel, Welsh Springer Spaniel",
                             "links": [],
+                            "popularity_2025": 148,
                             "popularity_2024": 160,
                             "popularity_2023": 147,
                             "popularity_2022": 157,
@@ -164,6 +168,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Clumber Spaniel, Cavalier King Charles Spaniel, English Springer Spaniel, English Cocker Spaniel, Field Spaniel",
                             "links": [],
+                            "popularity_2025": 175,
                             "popularity_2024": 175,
                             "popularity_2023": 174,
                             "popularity_2022": 192,
@@ -191,6 +196,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Brittany, English Springer Spaniel, English Cocker Spaniel, Irish Red and White Setter, Nederlandse Kooikerhondje",
                             "links": [],
+                            "popularity_2025": 141,
                             "popularity_2024": 138,
                             "popularity_2023": 132,
                             "popularity_2022": 126,
@@ -206,7 +212,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -460,7 +466,7 @@
                 "english-cocker-spaniel": {
                     "breed_name_url": "english-cocker-spaniel",
                     "breed_name": "English Cocker Spaniel",
-                    "akc_org_blurb": "<p>English Cocker Spaniel lovers often use the word 'merry' to describe their breed. Upbeat in the field and mellow at home, this compact, silky-coated bird dog is widely admired for his delightful personality and irresistible good looks.</p>",
+                    "akc_org_blurb": "<p>English Cocker Spaniel lovers often use the word 'merry'\u009d to describe their breed. Upbeat in the field and mellow at home, this compact, silky-coated bird dog is widely admired for his delightful personality and irresistible good looks.</p>",
                     "akc_org_about": "<p>The English Cocker Spaniel is a compactly built sporting dog standing between 15 to 17 inches at the shoulder. The softly contoured head, with its dark, melting eyes that convey an alert and dignified expression, is framed by lush, close-lying ears. The medium-length coat, seen in a variety of striking colors and patterns, is silky to the touch. 'Balance' is a key word in understanding the breed: The EC is balanced in temperament, construction, and movement. Beneath the EC's physical beauty beats the heart of a tireless, eager-to-please hunter's helper, famous the world over for his ability to flush and retrieve gamebirds. For those who prefer more domestic pursuits, there is no more charming and agreeable household companion.</p>",
                     "mp_description": "<p>The English Cocker Spaniel will first melt your heart with his soft, doe-eyed expression and then perform like an Olympian in the field. This energetic breed is happy and responsive, a willing companion in dog sports, daily walks or a good game of fetch. At day's end, he's ready to snuggle up with you, just hanging out. Your English Cocker Spaniel puppy is very trainable and responds best to positive, gentle training. Treat him well and you'll have an enthusiastic, even-tempered and affectionate buddy for life.</p>"
                 }
@@ -787,9 +793,9 @@
                     "national_breed_club": "English Cocker Spaniel Club of America, Inc.",
                     "national_breed_club_url": "englishcocker.org ",
                     "breed_referral_contact_name": "Deborah McClelland",
-                    "breed_referral_contact_phone_number": "(541) 536-7836",
+                    "breed_referral_contact_phone_number": "(530) 953-8926",
                     "breed_referral_contact_email": "jarde1@sbcglobal.net",
-                    "breed_referral_contact_address": "15821 SPARKS DR\nLA PINE, OR 97739-9670",
+                    "breed_referral_contact_address": "76851 BUGLE LOOP\nOAKLAND, OR 97646-3",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "website",
@@ -875,8 +881,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775369483",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24262%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -924,8 +930,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -976,8 +982,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1002,8 +1008,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1028,8 +1034,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1132,8 +1138,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1143,7 +1149,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1472,32 +1480,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The breeds of the AKC <a href=\"/dog-breeds/groups/sporting/\">Sporting Group</a> were all developed to assist hunters of feathered game. These \u201csporting dogs\u201d (also referred to as gundogs or bird dogs) are subdivided by function\u2014that is, how they hunt. They are spaniels, pointers, setters, retrievers, and the European utility breeds. Of these, spaniels are generally considered the oldest.</p>\n<p>The spaniel breeds of England were developed centuries ago from dogs of Spanish stock (the word \u201cspaniel\u201d deriving from \u201cSpanish\u201d). This was long before the invention of reliable hunting rifles, when bird hunters used dogs in tandem with nets, bows, and sometimes falcons.</p>\n<p>Early authorities divided the spaniels not by breed but by type: either water spaniels or land spaniels. The land spaniels came to be subdivided by size. The larger types were the \u201cspringing spaniel\u201d and the \u201cfield spaniel,\u201d and the smaller, which specialized on flushing woodcock, was known as a \u201ccocking spaniel.\u201d</p>\n<p>In the 19th century, the rise of dog shows, coupled with Victorian England\u2019s mania for classification, led to designating the various spaniel types as official breeds. Thus, the English Springer Spaniel, Field Spaniel, English Cocker Spaniel, and on through all of today\u2019s British spaniel breeds.</p>\n<p>American dog fanciers of the early-20th century developed a companion-bred Cocker. It was smaller, with a more profuse coat, a shorter head, and a more domed skull, than its English cousin. Those who favored the old English hunting dog formed the English Cocker Spaniel Club of America in 1935. And in 1946, the AKC officially recognized the Cocker Spaniel (the U.S. type) and English Cocker Spaniel as separate breeds.</p>\n",
-            "excerpt": "The breeds of the AKC Sporting Group were all developed to assist hunters of feathered game. These \u201csporting dogs\u201d (also referred to as gundogs or bird dogs) are subdivided by function\u2014that is, how they hunt. They are spaniels, pointers, setters,&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1506,6 +1496,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "English Cocker Spaniel"
+        "breed_name_formatted": "English Cocker Spaniel",
+        "shopCta": false
     }
 }

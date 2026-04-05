@@ -16,10 +16,10 @@
                     "mp_health": "Parson Russell Terriers are generally a healthy breed. Like all breeds there may be some health issues, like eye disease, patellar luxation and deafness. Some dogs may be faced with these health challenges in their lives, but the majority of Parson Russell Terriers are healthy dogs.",
                     "akc_org_health": "By far the majority of Parsons are very healthy dogs, and responsible breeders screen their stock for health conditions such as patellar luxation (loose kneecaps), congenital deafness, late onset ataxia, spinocerebellar ataxia, and certain eye disorders. Puppy buyers should always as for certification of screenings performed on a litter's sire and dam.",
                     "akc_org_nutrition": "The Parson Russell Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
-                    "akc_org_grooming": "The Parson Russell Terrier has two coat types: smooth and broken (rough). Both require regular brushing'the smooth with a thick brush or hound glove, and the rough with a pin or slicker brush. Rough coats will require plucking or clipping to avoid matting of the longer hairs. A monthly bath should be sufficient, unless the Parson follows his nature and ends up digging in the mud. The Parson's nails should be trimmed monthly and his ears checked weekly for debris or excess wax, and cleaned as needed.",
-                    "akc_org_exercise": "Parson Russell Terriers are playful, affectionate, fun-loving companions. They have a great zest for life and are always ready to join in activities. They are also high-energy terriers with powerful hunting instincts'with their strong prey drive, keeping them on leash during outings is recommended, rather than letting them run loose, where the urge to go off on a chase may be irresistible. An ideal day for a pet Parson would include a long walk in the woods, where he could explore every hole and sniff every tree trunk. Exercise can also consist of play sessions in the backyard. A Parson is the dog for someone who is fairly active. He will not be satisfied to lie alone in the corner for long periods of time.",
+                    "akc_org_grooming": "The Parson Russell Terrier has two coat types: smooth and broken (rough). Both require regular brushing'\u00bfthe smooth with a thick brush or hound glove, and the rough with a pin or slicker brush. Rough coats will require plucking or clipping to avoid matting of the longer hairs. A monthly bath should be sufficient, unless the Parson follows his nature and ends up digging in the mud. The Parson's nails should be trimmed monthly and his ears checked weekly for debris or excess wax, and cleaned as needed.",
+                    "akc_org_exercise": "Parson Russell Terriers are playful, affectionate, fun-loving companions. They have a great zest for life and are always ready to join in activities. They are also high-energy terriers with powerful hunting instincts'\u00bfwith their strong prey drive, keeping them on leash during outings is recommended, rather than letting them run loose, where the urge to go off on a chase may be irresistible. An ideal day for a pet Parson would include a long walk in the woods, where he could explore every hole and sniff every tree trunk. Exercise can also consist of play sessions in the backyard. A Parson is the dog for someone who is fairly active. He will not be satisfied to lie alone in the corner for long periods of time.",
                     "akc_org_training": "Training the Parson Russell Terrier requires consistency, a gentle voice, and a great sense of humor. Smart, energetic, happy-go-lucky little dogs, they get bored easily, so training sessions must be kept fun and interesting. Positive training methods focused on giving praise and rewards for desired behavior yield the best results. The Parson Russell is a great choice for canine sports that require agility, speed, and intelligence. If properly socialized, he is wonderful with children, but he will not tolerate abuse.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "BAER Testing",
@@ -47,6 +47,7 @@
                     "life_expectancy": "13-15 years",
                     "related_breeds": "Russell Terrier, Jagdterrier, Danish-Swedish Farmdog, Wire Fox Terrier, Smooth Fox Terrier",
                     "links": [],
+                    "popularity_2025": 121,
                     "popularity_2024": 112,
                     "popularity_2023": 117,
                     "popularity_2022": 121,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Parson Russell Terrier, Smooth Fox Terrier, Jagdterrier, Rat Terrier, Wire Fox Terrier",
                             "links": [],
+                            "popularity_2025": 60,
                             "popularity_2024": 66,
                             "popularity_2023": 66,
                             "popularity_2022": 73,
@@ -124,6 +126,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Beagle, Teddy Roosevelt Terrier, Rat Terrier, Parson Russell Terrier, Jagdterrier",
                             "links": [],
+                            "popularity_2025": 170,
                             "related_groups_characteristics": "Smallest Dog Breeds",
                             "temperament": "energetic / trainable / attentive"
                         },
@@ -141,6 +144,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Smooth Fox Terrier, Toy Fox Terrier, Rat Terrier, Parson Russell Terrier, Russell Terrier",
                             "links": [],
+                            "popularity_2025": 107,
                             "popularity_2024": 113,
                             "popularity_2023": 104,
                             "popularity_2022": 102,
@@ -168,6 +172,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Wire Fox Terrier, Parson Russell Terrier, Russell Terrier, Teddy Roosevelt Terrier, Toy Fox Terrier",
                             "links": [],
+                            "popularity_2025": 144,
                             "popularity_2024": 139,
                             "popularity_2023": 133,
                             "popularity_2022": 141,
@@ -183,7 +188,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -432,12 +437,228 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "parson-russell-terrier": {
+                    "breed_name_url": "parson-russell-terrier",
+                    "breed_name": "Parson Russell Terrier",
+                    "akc_org_blurb": "The Parson Russell Terrier is a bold and clever terrier, swift enough to run with horses and fearless enough to dig in and flush a fox from his lair. Independent problem solvers, PRTs can have their own ideas on how to go about things.",
+                    "akc_org_about": "PRTs stand 12'\u00bf15 inches at the shoulder, and weigh 13'\u00bf17 pounds when in peak condition. Their intelligent expression, mostly white coat, and beautifully balanced body give PRTs the adorable looks of a plush toy come to life. But don't be fooled by all that cuteness'\u00bfPRTs are tough little guys built for England's traditional sport of foxhunting. They're fast enough to follow the hounds and fearless enough to dig into the ground and flush a fox from his lair.",
+                    "mp_description": "If your ideal day includes long jaunts in the woods, lots of exercise and an adventure or two, you may be able to keep up with the Parson Russell Terrier. He's a true terrier--tenacious, brave and clever. He's also a fun-loving, affectionate and playful, although young children may be too rough for him. Parson Russell Terrier puppies need patient and consistent training. Plenty of attention and physical and mental exercise will harness all that terrier energy and make him a happy family companion."
+                }
+            },
+            "standards": {
+                "parson-russell-terrier": {
+                    "breed_name_url": "parson-russell-terrier",
+                    "breed_name": "Parson Russell Terrier",
+                    "title_1": "General Appearance",
+                    "description_1": "To function as a working terrier, he must possess certain characteristics: a ready attitude, alert and confident; balance in height and length; medium in size and bone, suggesting strength and endurance. Important to breed type is a natural appearance: harsh, weatherproof coat with a compact construction and clean silhouette. The coat is broken or smooth. He has a small, flexible chest to enable him to pursue his quarry underground and sufficient length of leg to follow the hounds.",
+                    "title_2": "Head",
+                    "description_2": "Head is strong and in good proportion to the rest of the body, so the appearance of balance is maintained. Expression - Keen, direct, full of life and intelligence. Eyes -Almond shaped, dark in color, moderate in size, not protruding. Dark rims are desirable, however where the coat surrounding the eye is white, the eye rim may be pink. Ears -Small \"V\"- shaped drop ears of moderate thickness carried forward close to the head with the tip so as to cover the orifice and pointing toward the eye. Fold is level with the top of the skull or slightly above. When alert, ear tips do not extend below the corner of the eye.",
+                    "title_3": "Neck Topline Body",
+                    "description_3": "Neck - Clean and muscular, moderately arched, of fair length, gradually widening so as to blend well into the shoulders. Topline - Strong, straight, and level in motion, the loin of moderate length. Body - In overall length to height proportion, the dog appears approximately square and balanced. The back is neither short nor long. The back gives no appearance of slackness but is laterally flexible, so that he may turn around in an earth. Tuck-up is moderate. Chest: Narrow and of moderate depth, giving an athletic rather than heavily-chested appearance; must be flexible and compressible. The ribs are fairly well sprung, oval rather than round, not extending past the level of the elbow.",
+                    "title_4": "Forequarters",
+                    "description_4": "Shoulders - Long and sloping, well laid back, cleanly cut at the withers. Point of shoulder sits in a plane behind the point of the prosternum. The shoulder blade and upper arm are of approximately the same length; forelegs are placed well under the dog. Elbows hang perpendicular to the body, working free of the sides. Legs are strong and straight with good bone. Joints turn neither in nor out. Pasterns firm and nearly straight. Feet - Round, cat-like, very compact, the pads thick and tough, the toes moderately arched pointing forward, turned neither in nor out. Fault - Hare feet.",
+                    "title_5": "Hindquarters",
+                    "description_5": "Strong and muscular, smoothly molded, with good angulation and bend of stifle. Hocks near the ground, parallel, and driving in action. Feet as in front.",
+                    "title_6": "Coat",
+                    "description_6": "Smooth and Broken: Whether smooth or broken, a double coat of good sheen, naturally harsh, close and dense, straight with no suggestion of kink. There is a clear outline with only a hint of eyebrows and beard if natural to the coat. No sculptured furnishings. The terrier is shown in his natural appearance not excessively groomed. Sculpturing is to be severely penalized. Faults - Soft, silky, woolly, or curly topcoat. Lacking undercoat. Excessive grooming and sculpturing.",
+                    "title_7": "Tail",
+                    "description_7": "Docked so the tip is approximately level to the skull. Set on not too high, but so that a level topline, with a very slight arch over the loin, is maintained. Carried gaily when in motion, but when baiting or at rest may be held level but not below the horizontal. Faults - Chest not spannable or shallow; barrel ribs. Tail set low or carried low to or over the back, i.e. squirrel tail.",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "13",
+                    "height_max": "14",
+                    "weight_min": "13",
+                    "weight_max": "17",
+                    "size": "Small",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/ParsonRussellTerrier.pdf",
+                    "height_min_f": "13",
+                    "height_max_f": "14",
+                    "height_min_m": "13",
+                    "height_max_m": "14",
+                    "height_display": "14 inches (male), 13 inches (female)",
+                    "weight_min_f": "13",
+                    "weight_max_f": "17",
+                    "weight_min_m": "13",
+                    "weight_max_m": "17",
+                    "weight_display": "13-17 pounds"
+                }
+            },
+            "markings": {
+                "parson-russell-terrier": {
+                    "markings": [
+                        {
+                            "marking_index": 104,
+                            "breed_name_url": "parson-russell-terrier",
+                            "breed_name": "Parson Russell Terrier",
+                            "akc_code": "230",
+                            "standard_alternate": "S",
+                            "cde_markings": "002",
+                            "markings_long": "Black Markings",
+                            "markings_short": "BLK MKGS"
+                        },
+                        {
+                            "marking_index": 105,
+                            "breed_name_url": "parson-russell-terrier",
+                            "breed_name": "Parson Russell Terrier",
+                            "akc_code": "230",
+                            "standard_alternate": "S",
+                            "cde_markings": "022",
+                            "markings_long": "Brown Markings",
+                            "markings_short": "BR MKGS"
+                        },
+                        {
+                            "marking_index": 106,
+                            "breed_name_url": "parson-russell-terrier",
+                            "breed_name": "Parson Russell Terrier",
+                            "akc_code": "230",
+                            "standard_alternate": "S",
+                            "cde_markings": "044",
+                            "markings_long": "Cream Markings",
+                            "markings_short": "CR MKGS"
+                        },
+                        {
+                            "marking_index": 107,
+                            "breed_name_url": "parson-russell-terrier",
+                            "breed_name": "Parson Russell Terrier",
+                            "akc_code": "230",
+                            "standard_alternate": "S",
+                            "cde_markings": "024",
+                            "markings_long": "Tri Color Markings",
+                            "markings_short": "TRI MKGS"
+                        },
+                        {
+                            "marking_index": 108,
+                            "breed_name_url": "parson-russell-terrier",
+                            "breed_name": "Parson Russell Terrier",
+                            "akc_code": "230",
+                            "standard_alternate": "S",
+                            "cde_markings": "012",
+                            "markings_long": "Tan Markings",
+                            "markings_short": "TN MKGS"
+                        }
+                    ]
+                }
+            },
+            "colors": {
+                "parson-russell-terrier": {
+                    "colors": [
+                        {
+                            "color_index": 399,
+                            "breed_name_url": "parson-russell-terrier",
+                            "breed_name": "Parson Russell Terrier",
+                            "akc_code": "230",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "199",
+                            "color_long": "White",
+                            "color_short": "WH"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "parson-russell-terrier": {
+                    "breed_name_url": "parson-russell-terrier",
+                    "breed_name": "Parson Russell Terrier",
+                    "breed_club_name": "Parson Russell Terrier Association of America",
+                    "breed_club_url": "www.prtaa.org",
+                    "breed_club_pdf_url": "http://cdn.akc.org/ParsonRussellTerrier-club-flier.pdf",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Parson Russell Terrier Association of America",
+                    "national_breed_club_url": "www.prtaa.org",
+                    "breed_referral_contact_name": "Michelle Tilley-Freshour",
+                    "breed_referral_contact_phone_number": "(678) 986-9134",
+                    "breed_referral_contact_email": "michellefreshour3@gmail.com",
+                    "breed_referral_contact_address": "187 MOUNT ZION RD NE\nRESACA, GA 30735-6481",
+                    "breed_referral_directory_title": "website",
+                    "breed_referral_directory_url": "http://www.papillonclub.org/index.php?option=com_content&view=article&id=1055:2012-breeders-list&catid=35:news&Itemid=53",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1593,
+                            "breed_id": "181",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 179,
+                            "breed_id": "181",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+                        },
+                        {
+                            "id": 996,
+                            "breed_id": "181",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 998,
+                            "breed_id": "181",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 995,
+                            "breed_id": "181",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 997,
+                            "breed_id": "181",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "parson-russell-terrier": {
+                    "breed_name_url": "parson-russell-terrier",
+                    "breed_name": "Parson Russell Terrier",
+                    "akc_org_history": "The PRT was developed in the south of England in the 1800s to pursue fox both above and below the ground. The breed was named for Reverend John 'The Sporting Parson'\u009d Russell, who had two passions in life: his ministry and his hunting dogs. His terriers were bred to work together with foxhounds in pursuit of the clever fox. Russell created them to be independent problem solvers, and to this day PRTs can have their own ideas about how to go about things.",
+                    "mp_history_job": "The PRT was developed in the south of England in the 1800s to pursue fox both above and below the ground. The breed was named for Reverend John \u00bfThe Sporting Parson\u00bf Russell, who had two passions in life: his ministry and his hunting dogs. His terriers were bred to work together with foxhounds in pursuit of the clever fox. Russell created them to be independent problem solvers, and to this day PRTs can have their own ideas about how to go about things.",
+                    "did_you_know": "The Parson Russell Terrier is AKC's 145th breed. | The breed got its name from the most renowned of British huntsman, Reverend John Russell, \"The Sporting Parson,\" whose passion for fox hunting, hounds, and working terriers is legendary. | After John Russell's death, the name \"Jack Russell\" was misused to describe all mix and manner of working and hunt terriers, many of which bore little, if any, similarity to Russell's own terriers. | The Parson Russell Terrier was first bred in the south of England in the mid-1800s to hunt European red fox, both over and underground, for the sport of kings. | Arthur Heinemann, who founded the Parson Jack Russell Terrier Club in 1914, drafted the first Jack Russell breed standard in 1904. | To date, the Parson Jack Russell has been recognized under the F.C.I. umbrella by news in Germany, Norway, Finland, Sweden, Denmark, the Netherlands, Italy, South Africa, and Australia."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674540",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25221%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -485,8 +706,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -537,8 +758,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -563,8 +784,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -589,8 +810,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -693,8 +914,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -704,7 +925,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1051,49 +1274,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Parson Russell Terrier was developed in the south of England in the 1800s to pursue fox both above and below the ground. The breed was named for Reverend John \u201cThe Sporting Parson\u201d Russell, who had two passions in life: his ministry and his hunting dogs. His terriers were bred to work together with foxhounds in pursuit of the clever fox. Russell created them to be independent problem solvers, and to this day PRTs can have their own ideas about how to go about things.</p>\n",
-            "excerpt": "The Parson Russell Terrier was developed in the south of England in the 1800s to pursue fox both above and below the ground. The breed was named for Reverend John \u201cThe Sporting Parson\u201d Russell, who had two passions in life:&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Parson Russell Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Parson Russell Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Parson Russell Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-09-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Parson Russell Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Parson-Russell-Terrier-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1102,6 +1290,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Parson Russell Terrier"
+        "breed_name_formatted": "Parson Russell Terrier",
+        "shopCta": false
     }
 }

@@ -18,8 +18,8 @@
                     "akc_org_nutrition": "<p>The Kerry Blue Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Kerries do not shed, so their coat must be thoroughly brushed and combed once a week to avoid matting. Combined with regular brushing, a full grooming every six to eight weeks will keep the coat manageable. The head, neck, ears, and abdomen are done with clippers, but the coat is trimmed with scissors. Your breeder or another Kerry owner is your best resource when trying to learn how to trim your dog. There are excellent charts and guides available on the website of the United States Kerry Blue Terrier Club , and videos on YouTube. Trim the nails at least once a week, and clean ears at least twice a month.</p>",
                     "akc_org_exercise": "<p>Kerries have two speeds: They enjoy getting exercise through outdoor play, playing fetch, or jogging alongside their owner. They also love one-on-one time sitting by their owner as the family watches TV or sits around the fireplace. Most Kerries essentially want to be with their owners, engaging in whatever the activity is at the time. The breed especially enjoys exercising mind and body by participating with their human partner in a number of canine sports, including obedience, herding, dock diving, and barn hunt.</p>",
-                    "akc_org_training": "<p>Kerries are very smart, and most enjoy participating in agility, obedience, rally, barn hunt, herding, and even dock diving. Keeping their mind and body engaged will help develop a happy and well-adjusted member of the family. Socialization is important, as is a beginning obedience class with an instructor who has worked with Terriers. It is always a good idea to take your puppy to a puppy training class and to consider earning an AKC Canine Good Citizen title. Regular outings'although not to dog parks'contribute to a well-rounded, well-socialized dog.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>Kerries are very smart, and most enjoy participating in agility, obedience, rally, barn hunt, herding, and even dock diving. Keeping their mind and body engaged will help develop a happy and well-adjusted member of the family. Socialization is important, as is a beginning obedience class with an instructor who has worked with Terriers. It is always a good idea to take your puppy to a puppy training class and to consider earning an AKC Canine Good Citizen title. Regular outings'\u00bfalthough not to dog parks'\u00bfcontribute to a well-rounded, well-socialized dog.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Irish Terrier, Airedale Terrier, Standard Schnauzer, Soft Coated Wheaten Terrier, Welsh Terrier",
                     "links": [],
+                    "popularity_2025": 155,
                     "popularity_2024": 135,
                     "popularity_2023": 160,
                     "popularity_2022": 146,
@@ -80,6 +81,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Welsh Terrier, Lakeland Terrier, Soft Coated Wheaten Terrier, Kerry Blue Terrier, Airedale Terrier",
                             "links": [],
+                            "popularity_2025": 149,
                             "popularity_2024": 136,
                             "popularity_2023": 137,
                             "popularity_2022": 131,
@@ -107,6 +109,7 @@
                             "life_expectancy": "11-14 years",
                             "related_breeds": "Welsh Terrier, Irish Terrier, Kerry Blue Terrier, Wire Fox Terrier, Lakeland Terrier",
                             "links": [],
+                            "popularity_2025": 70,
                             "popularity_2024": 64,
                             "popularity_2023": 67,
                             "popularity_2022": 65,
@@ -134,6 +137,7 @@
                             "life_expectancy": "13-16 years",
                             "related_breeds": "Miniature Schnauzer, Kerry Blue Terrier, Soft Coated Wheaten Terrier, German Pinscher, Giant Schnauzer",
                             "links": [],
+                            "popularity_2025": 93,
                             "popularity_2024": 91,
                             "popularity_2023": 96,
                             "popularity_2022": 94,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Irish Terrier, Kerry Blue Terrier, Lakeland Terrier, Airedale Terrier, Glen of Imaal Terrier",
                             "links": [],
+                            "popularity_2025": 76,
                             "popularity_2024": 75,
                             "popularity_2023": 69,
                             "popularity_2022": 66,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Irish Terrier, Airedale Terrier, Soft Coated Wheaten Terrier, Kerry Blue Terrier, Lakeland Terrier",
                             "links": [],
+                            "popularity_2025": 114,
                             "popularity_2024": 123,
                             "popularity_2023": 116,
                             "popularity_2022": 113,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,7 +463,7 @@
                     "breed_name_url": "kerry-blue-terrier",
                     "breed_name": "Kerry Blue Terrier",
                     "akc_org_blurb": "Among the largest of AKC terriers, the Kerry Blue Terrier is famous for his show-stopping blue coat. Named for the Irish county of his birth, this onetime farm dog is today an alert, adaptable, and animated watchdog and family companion.",
-                    "akc_org_about": "Of course, we begin with the show-stopping coat that turns heads wherever Kerries go. It comes in shades of blue'from a deep slate to a light blue-gray'and is so soft that it's as pleasing to the touch as it is to the eye. The dense coat covers a muscular, well-developed body standing below 20 inches at the shoulder and weighing up to 40 pounds. A sporty beard and dark, keen eyes accentuate the nobility of the long terrier head.",
+                    "akc_org_about": "Of course, we begin with the show-stopping coat that turns heads wherever Kerries go. It comes in shades of blue'\u00bffrom a deep slate to a light blue-gray'\u00bfand is so soft that it's as pleasing to the touch as it is to the eye. The dense coat covers a muscular, well-developed body standing below 20 inches at the shoulder and weighing up to 40 pounds. A sporty beard and dark, keen eyes accentuate the nobility of the long terrier head.",
                     "mp_description": "The Kerry Blue Terrier is truly an all-purpose dog. Bred to hunt and retrieve, his athleticism, agility, and smarts stand out in the show ring and in dog sports like agility, and obedience. As a family companion, his joyousness and people-oriented personality make him a great family playmate. He's also protective of his family, prey-driven and active, so start training your Kerry Blue Terrier puppy early. With lots of exercise and firm, patient training, he'll be an avid companion in family activities."
                 }
             },
@@ -503,7 +509,7 @@
                 "kerry-blue-terrier": {
                     "colors": [
                         {
-                            "color_index": 293,
+                            "color_index": 294,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -514,7 +520,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 294,
+                            "color_index": 295,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -525,7 +531,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 295,
+                            "color_index": 296,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -536,7 +542,7 @@
                             "color_short": "BL & BLK"
                         },
                         {
-                            "color_index": 296,
+                            "color_index": 297,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -547,7 +553,7 @@
                             "color_short": "BL & SLVR"
                         },
                         {
-                            "color_index": 297,
+                            "color_index": 298,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -558,7 +564,7 @@
                             "color_short": "BL & GR"
                         },
                         {
-                            "color_index": 298,
+                            "color_index": 299,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -569,7 +575,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 299,
+                            "color_index": 300,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -580,7 +586,7 @@
                             "color_short": "SLVR BL"
                         },
                         {
-                            "color_index": 300,
+                            "color_index": 301,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -591,7 +597,7 @@
                             "color_short": "SLTE BL"
                         },
                         {
-                            "color_index": 301,
+                            "color_index": 302,
                             "breed_name_url": "kerry-blue-terrier",
                             "breed_name": "Kerry Blue Terrier",
                             "akc_code": "211",
@@ -703,8 +709,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24825%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -752,8 +758,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -804,8 +810,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -830,8 +836,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -856,8 +862,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -960,8 +966,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -971,7 +977,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1330,32 +1338,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Kerry is named for its home county. The mystery of its beginnings gave rise to charming blarney about leprechauns, shipwrecks, and other fanciful origin tales. We do know that Kerries were hardworking all-around farm dogs, cherished for their versatility. The breed was a mascot for patriots in the struggle for Irish independence, and since the early 20th century they\u2019ve been top winners in the show ring. A Kerry named Mick was among the great show dogs of the 2000s.</p>\n",
-            "excerpt": "The Kerry is named for its home county. The mystery of its beginnings gave rise to charming blarney about leprechauns, shipwrecks, and other fanciful origin tales. We do know that Kerries were hardworking all-around farm dogs, cherished for their versatility.&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1364,6 +1354,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Kerry Blue Terrier"
+        "breed_name_formatted": "Kerry Blue Terrier",
+        "shopCta": false
     }
 }

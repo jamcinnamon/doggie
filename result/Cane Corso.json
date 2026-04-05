@@ -16,10 +16,10 @@
                     "mp_health": "<p>Some dogs may be faced with these health challenges in their lives, but the majority of Cane Corsi are healthy dogs. This breed may be affected by bloat, a digestive disorder of the stomach.</p>",
                     "akc_org_health": "<p>Cane Corsos are generally healthy dogs,and responsible breeders screen their stock for health conditions such as hip dysplasia, idiopathic epilepsy, demodex mange, and eyelid abnormalities.vLarge and deep-chested breeds are susceptible to bloat, a sudden, life-threatening stomach condition. Cane Corso owners should learn what signs to look out for, and what to do should they occur. As with all breeds, a Cane Corso's ears should be checked regularly for signs of infection, and the teeth should be brushed often, using a toothpaste designed for dogs.</p>",
                     "akc_org_nutrition": "<p>The Cane Corso should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Cane Corso's coat is short, but double-layered. The undercoat, which varies in length depending on the climate the dog lives in, sheds throughout the year, especially during shedding season in the spring. Weekly brushing'daily during shedding season'with a medium-bristle brush, a rubber grooming mitt or tool, or a hound glove will remove the dead hair before it can fall onto the furniture, and it helps remove dirt and promotes new hair growth as well. As with all breeds, the nails should be trimmed regularly, as overly long nails can be painful to the dog and cause problems walking and running.</p>",
-                    "akc_org_exercise": "<p>Cane Corsos need serious exercise. A brisk walk'or better yet, run'of at least a mile in the morning and again in the evening will sustain their health and muscle tone. They make great companions on long walks, hikes, or bicycle rides. The Cane Corso was bred to work and is happiest when given a job to do. He needs mental as well as physical stimulation, or undesirable behavior will result. Many Cane Corsos compete in agility, obedience, dock diving, protection sport, and tracking events.</p>",
+                    "akc_org_grooming": "<p>The Cane Corso's coat is short, but double-layered. The undercoat, which varies in length depending on the climate the dog lives in, sheds throughout the year, especially during shedding season in the spring. Weekly brushing'\u00bfdaily during shedding season'\u00bfwith a medium-bristle brush, a rubber grooming mitt or tool, or a hound glove will remove the dead hair before it can fall onto the furniture, and it helps remove dirt and promotes new hair growth as well. As with all breeds, the nails should be trimmed regularly, as overly long nails can be painful to the dog and cause problems walking and running.</p>",
+                    "akc_org_exercise": "<p>Cane Corsos need serious exercise. A brisk walk'\u00bfor better yet, run'\u00bfof at least a mile in the morning and again in the evening will sustain their health and muscle tone. They make great companions on long walks, hikes, or bicycle rides. The Cane Corso was bred to work and is happiest when given a job to do. He needs mental as well as physical stimulation, or undesirable behavior will result. Many Cane Corsos compete in agility, obedience, dock diving, protection sport, and tracking events.</p>",
                     "akc_org_training": "<p>Early socialization and puppy training classes are recommended for all dogs, but for a breed as big and strong as a Cane Corso, they are a must. Many Cane Corsos can be dominant and protective; socialization will help ensure that they grow into well-adjusted, well-mannered adults. Obedience training will keep them from becoming the boss in the household. Cane Corsos are intelligent and eager to please, so they are generally easy to train. Despite their appearance, Cane Corsos are all heart, and respond to love and rewards far better than to harsh corrections or training methods.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Elbow Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "9-12 years",
                     "related_breeds": "Presa Canario, Neapolitan Mastiff, Rottweiler, Bullmastiff, Tosa",
                     "links": [],
+                    "popularity_2025": 11,
                     "popularity_2024": 14,
                     "popularity_2023": 16,
                     "popularity_2022": 18,
@@ -97,6 +98,7 @@
                             "life_expectancy": "7-9 years",
                             "related_breeds": "Cane Corso, Mastiff, Rottweiler, Bullmastiff, Dogue de Bordeaux",
                             "links": [],
+                            "popularity_2025": 119,
                             "popularity_2024": 128,
                             "popularity_2023": 118,
                             "popularity_2022": 119,
@@ -124,6 +126,7 @@
                             "life_expectancy": "9-10 years",
                             "related_breeds": "Doberman Pinscher, Staffordshire Bull Terrier, Cane Corso, German Pinscher, German Shepherd Dog",
                             "links": [],
+                            "popularity_2025": 8,
                             "popularity_2024": 8,
                             "popularity_2023": 9,
                             "popularity_2022": 7,
@@ -151,6 +154,7 @@
                             "life_expectancy": "7-9 years",
                             "related_breeds": "Mastiff, Neapolitan Mastiff, Rottweiler, Dogue de Bordeaux, Cane Corso",
                             "links": [],
+                            "popularity_2025": 78,
                             "popularity_2024": 67,
                             "popularity_2023": 60,
                             "popularity_2022": 61,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -437,7 +441,7 @@
                     "breed_name_url": "cane-corso",
                     "breed_name": "Cane Corso",
                     "akc_org_blurb": "<p>Smart, trainable, and of noble bearing, the assertive and confident Cane Corso is a peerless protector. The Corso's lineage goes back to ancient Roman times, and the breed's name roughly translates from the Latin as 'bodyguard dog.'</p>",
-                    "akc_org_about": "<p>At nearly 28 inches at the shoulder and often weighing more than 100 pounds, with a large head, alert expression, and muscles rippling beneath their short, stiff coat, Corsi are at a glance intimidating creatures. Their imposing appearance is their first line of defense against intruders. As one writer put it, 'An understated air of cool competence, the kind of demeanor you'd expect from a professional bodyguard, is the breed's trademark.' &nbsp;&nbsp;&nbsp;&nbsp;Corsi are intelligent, loyal, eager to please, versatile, and intensely loyal to their humans, but are also assertive and willful, and can end up owning an unwitting owner. As with any other big guardian dog, responsible breeding and early socialization with people and other dogs is vital.</p>\n<p><br></p>\n<p>Pronunciation - Connie Corso</p>",
+                    "akc_org_about": "<p>At nearly 28 inches at the shoulder and often weighing more than 100 pounds, with a large head, alert expression, and muscles rippling beneath their short, stiff coat, Corsi are at a glance intimidating creatures. Their imposing appearance is their first line of defense against intruders. As one writer put it, 'An understated air of cool competence, the kind of demeanor you'd expect from a professional bodyguard, is the breed's trademark.' &nbsp;&nbsp;&nbsp;&nbsp;Corsi are intelligent, loyal, eager to please, versatile, and intensely loyal to their humans, but are also assertive and willful, and can end up owning an unwitting owner. As with any other big guardian dog, responsible breeding and early socialization with people and other dogs is vital.</p>\n<p><br>\n</p>\n<p>Pronunciation - Connie Corso</p>",
                     "mp_description": "<p>A mastiff type breed, the Cane Corso is relatively rare, better known in his native Italy. Bred to be a hunter and protector, he's large, muscular and powerful. Your Cane Corso puppy is smart and easily trained and will form close bonds with the family. As a natural athlete, he needs lots of exercise. Grooming is easy; his thick coat rarely sheds and is completely waterproof.</p>"
                 }
             },
@@ -483,7 +487,7 @@
                 "cane-corso": {
                     "markings": [
                         {
-                            "marking_index": 468,
+                            "marking_index": 470,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -493,7 +497,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 469,
+                            "marking_index": 471,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -509,7 +513,7 @@
                 "cane-corso": {
                     "colors": [
                         {
-                            "color_index": 1522,
+                            "color_index": 1538,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -520,7 +524,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1523,
+                            "color_index": 1539,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -531,7 +535,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1524,
+                            "color_index": 1540,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -542,7 +546,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1525,
+                            "color_index": 1541,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -553,7 +557,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 1526,
+                            "color_index": 1542,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -564,7 +568,7 @@
                             "color_short": "GR BRDL"
                         },
                         {
-                            "color_index": 1527,
+                            "color_index": 1543,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -575,7 +579,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1528,
+                            "color_index": 1544,
                             "breed_name_url": "cane-corso",
                             "breed_name": "Cane Corso",
                             "akc_code": "643",
@@ -687,8 +691,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23914%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -736,8 +740,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -788,8 +792,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -814,8 +818,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -840,8 +844,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -944,8 +948,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -955,7 +959,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop Cane Corso Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/cane-corso?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Cane_Corso/cane-corso",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1284,49 +1299,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Cane Corso (KAH-neh-KOR-soh; plural: Cani Corsi) belongs to a subcategory of working breeds called mollosus dogs, or mollosers, named for the Molossi, an ancient Greek people thought to have bred giant, big-boned guardian dogs of Mastiff type. At the height of the Roman Empire\u2019s power, the legions that subdued and occupied the Greek islands brought mollosers back to Italy and bred them to native Italian breeds.</p>\n<p>The offspring produced by these crosses were ancestors of the modern Corso and it\u2019s larger relative, the Neapolitan Mastiff. The original Corsi were used as dogs of conquest who earned their stripes as \u201cpireferi,\u201d fearless dogs who charged enemy lines with buckets of flaming oil strapped to their backs. It is supposed that these early Corsi were bigger, more lumbering dogs than today\u2019s sleeker version, which moves with a catlike grace.</p>\n<p>With the dissolution of the Western Empire in the fifth century, Italy\u2019s legions and their dogs were out of work. Corsi adapted to such civilian jobs as wild boar hunting, farming, livestock droving, and most famously, guarding farmsteads and henhouses. The Corso was for centuries a familiar sight on the farms and pastures dotting the Italian countryside. But the effects of constant invasions of the Italian peninsula and Sicily, economic and political upheavals, and mechanized farming conspired to reduce the Corso population to precariously low numbers. By the mid-20th century, the breed was all but extinct.</p>\n<p>Specimens did survive, however, in Italy\u2019s back country. In the 1970s, a group of Italian fanciers banded together to revive the breed of their rustic ancestors. The Society Amorati Cane Corso (Society of Cane Corso Lovers) was formed in 1983, and by the following decade Corsi were being exhibited in European dog shows. The first Corso import arrived in America in 1988, and in 2010 the breed was recognized by the AKC.</p>\n",
-            "excerpt": "The Cane Corso (KAH-neh-KOR-soh; plural: Cani Corsi) belongs to a subcategory of working breeds called mollosus dogs, or mollosers, named for the Molossi, an ancient Greek people thought to have bred giant, big-boned guardian dogs of Mastiff type. At the&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Cane Corso\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-02-2-e1514323307919.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-02-2-e1514323307919.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-02-2-e1514323307919-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-02-2-e1514323307919-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-02-2-e1514323307919-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Cane Corso\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-03-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-03-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-03-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-03-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-03-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Cane Corso\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Cane Corso\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-04-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-04-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-04-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-04-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-History-04-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1335,6 +1315,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Cane Corso"
+        "breed_name_formatted": "Cane Corso",
+        "shopCta": {
+            "title": "Shop Cane Corso Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/cane-corso?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Cane_Corso/cane-corso",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Cane-Corso-Merchandise-Collection.png"
+        }
     }
 }

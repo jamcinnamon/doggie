@@ -12,14 +12,14 @@
                 "karelian-bear-dog": {
                     "breed_name_url": "karelian-bear-dog",
                     "breed_name": "Karelian Bear Dog",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Karelian Bear Dogs are generally a healthy breed. Like all breeds there may be some health issues. Some dogs may be faced with these health challenges in their lives, but the majority of Karelian Bear Dogs are healthy dogs.</p>",
                     "akc_org_health": "<p>Working with a responsible breeder, those wishing to own a Karelian Bear Dog can gain the education they need to know about specific health concerns within the breed. Good breeders utilize health screenings and genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_nutrition": "<p>The Karelian Bear Dog should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
                     "akc_org_grooming": "<p>Beyond regular weekly grooming, the occasional bath will keep your Karelian Bear Dog clean and looking his best. Grooming can be a wonderful bonding experience for you and your pet. The strong, fast-growing nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting, and cracking. Their ears should be checked regularly to avoid a buildup of wax and debris, which can result in infection. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>Options for exercise include play time in the backyard, preferably fenced, orwalks several times a day. Exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or learning new tricks. Certain outdoor activities like swimming, hiking, and retrieving balls or flying discs can provide a good outlet for expending energy. If you live in an apartment, even short walks in the hallways can give your dog some exercise, especially during inclement weather. Training for dog sports like agility, obedience, and rally can also be a great way to give your dog exercise.</p>",
                     "akc_org_training": "<p>null</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -70,6 +70,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Norwegian Buhund, Icelandic Sheepdog, Swedish Lapphund, Finnish Lapphund, Norwegian Elkhound",
                             "links": [],
+                            "popularity_2025": 194,
                             "popularity_2024": 194,
                             "popularity_2023": 194,
                             "popularity_2022": 188,
@@ -95,8 +96,9 @@
                             "breed_group": "Hound Group",
                             "year_recognized": "1913",
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku, Karelian Bear Dog, Finnish Spitz",
+                            "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku Ken, Karelian Bear Dog, Finnish Spitz",
                             "links": [],
+                            "popularity_2025": 128,
                             "popularity_2024": 124,
                             "popularity_2023": 115,
                             "popularity_2022": 100,
@@ -158,6 +160,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Norwegian Elkhound, Swedish Lapphund, Hokkaido, Eurasier, Finnish Spitz",
                             "links": [],
+                            "popularity_2025": 173,
                             "popularity_2024": 184,
                             "popularity_2023": 175,
                             "popularity_2022": 178,
@@ -171,7 +174,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -471,7 +474,7 @@
                 "karelian-bear-dog": {
                     "markings": [
                         {
-                            "marking_index": 490,
+                            "marking_index": 488,
                             "breed_name_url": "karelian-bear-dog",
                             "breed_name": "Karelian Bear Dog",
                             "akc_code": "657",
@@ -487,7 +490,7 @@
                 "karelian-bear-dog": {
                     "colors": [
                         {
-                            "color_index": 1581,
+                            "color_index": 1592,
                             "breed_name_url": "karelian-bear-dog",
                             "breed_name": "Karelian Bear Dog",
                             "akc_code": "657",
@@ -504,12 +507,12 @@
                 "karelian-bear-dog": {
                     "breed_name_url": "karelian-bear-dog",
                     "breed_name": "Karelian Bear Dog",
-                    "breed_club_name": "American Karelian Bear Dog Alliance",
-                    "breed_club_url": "http://www.akbda.com",
+                    "breed_club_name": "Karelian Bear",
+                    "breed_club_url": null,
                     "breed_club_pdf_url": "",
                     "breed_rescue_url": null,
-                    "national_breed_club": "American Karelian Bear Dog Alliance",
-                    "national_breed_club_url": "http://www.akbda.com",
+                    "national_breed_club": "Karelian Bear",
+                    "national_breed_club_url": "",
                     "breed_referral_contact_name": "",
                     "breed_referral_contact_phone_number": "",
                     "breed_referral_contact_email": "",
@@ -599,8 +602,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24808%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -648,8 +651,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -700,8 +703,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -726,8 +729,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -752,8 +755,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -856,8 +859,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -867,7 +870,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1190,49 +1195,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Karelian Bear Dog is a Finnish breed that originated in northwestern Europe and was originally the dog of Russian and Finnish peasants, used for hunting and as a watch dog. Only the toughest survived fightings and the harsh conditions while hunting. Early dogs had red, red-gray and black and white coats. The Komi dog, also called the dog of Zyrians, is considered to be the origin of the breed, however, the basic stock dogs originated from the Lagoda\u2019s Karelia, Olonets and Russian Karelia, where they were used for all different types of game hunting. The breeding was started in 1936 with the goal to create a sturdy dog which barks at big game. In further breeding, the progeny was selected to the Karelian Bear Dog type and only black and white dogs were preferred for breeding. It was then agreed that the name of the breed was to be the Karelian Bear Dog. The first standard was established in 1945. The first Karelian Bear Dogs were registered in the Finnish Kennel Club in 1946.</p>\n<p>Today, the breed\u00a0is one of the top 10 most common breeds\u00a0in Finland.\u00a0The Karelian Bear Dog is primarily a hunting breed, but can be trained for and compete in obedience trials, search and rescue trials, and sled dog trials in its native country.</p>\n",
-            "excerpt": "The Karelian Bear Dog is a Finnish breed that originated in northwestern Europe and was originally the dog of Russian and Finnish peasants, used for hunting and as a watch dog. Only the toughest survived fightings and the harsh conditions&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Karelian Bear Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-Histoty-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-Histoty-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-Histoty-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-Histoty-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-Histoty-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Karelian Bear Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-history.1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-history.1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-history.1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-history.1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-history.1-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-history.1-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Karelian Bear Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Karelian Bear Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Karelian-Bear-Dog-History-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1241,6 +1211,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Karelian Bear Dog"
+        "breed_name_formatted": "Karelian Bear Dog",
+        "shopCta": false
     }
 }

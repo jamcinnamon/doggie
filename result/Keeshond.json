@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>Keeshonden do require regular grooming, but going through their coats once a week with a pin brush usually does the job. This will keep the undercoat brushed out, and keeps shedding to a minimum. The only trimming needed is tidying around the feet, pads, and hocks. Pet owners can brush weekly and take their dogs to the groomer for a bath and blow-dry every four to six weeks, or they do it themselves. Show dogs are bathed a few days before the show weekend.</p>",
                     "akc_org_exercise": "<p>Keeshonden will adapt to many environments. Historically they have had homes ranging from farms with lots of space to run to barges having little room to move around. They do need regular exercise and like being with their families. A free run or a nice walk daily will benefit them physically and mentally, and then they will be glad to climb up on the sofa with you while you read or watch TV. An essential thing to know about Kees is that they are happy dogs and will smile every day if you just spend time with them.</p>",
                     "akc_org_training": "<p>A well-kept secret is that Kees are very smart and highly trainable. They excel at obedience, where some of them are nationally ranked, as well as agility, where the first multiple MACH was a Keeshond named Molly. Many Kees have also distinguished themselves in therapy work. Kees learn things quickly and are motivated to please their trainers. However, the trainer has to keep up with them, as they can become bored. It is important to start with your Kees as a puppy between 10 and 14 weeks. They will learn fast and move to the next level. Early socialization and puppy training classes are recommended. Without training they will learn things, but not necessarily what you had in mind!</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Elbow Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Icelandic Sheepdog, American Eskimo Dog, Pomeranian, German Spitz, Schipperke",
                     "links": [],
+                    "popularity_2025": 85,
                     "popularity_2024": 90,
                     "popularity_2023": 89,
                     "popularity_2022": 90,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Finnish Lapphund, Norwegian Buhund, Eurasier, Keeshond, Swedish Lapphund",
                             "links": [],
+                            "popularity_2025": 138,
                             "popularity_2024": 143,
                             "popularity_2023": 146,
                             "popularity_2022": 132,
@@ -107,6 +109,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Samoyed, Icelandic Sheepdog, Keeshond, Yakutian Laika, German Spitz",
                             "links": [],
+                            "popularity_2025": 124,
                             "popularity_2024": 116,
                             "popularity_2023": 129,
                             "popularity_2022": 123,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "German Spitz, Papillon, Pekingese, Keeshond",
                             "links": [],
+                            "popularity_2025": 19,
                             "popularity_2024": 22,
                             "popularity_2023": 22,
                             "popularity_2022": 23,
@@ -178,6 +182,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "American Eskimo Dog, German Spitz, Danish-Swedish Farmdog, Brussels Griffon, Keeshond",
                             "links": [],
+                            "popularity_2025": 110,
                             "popularity_2024": 106,
                             "popularity_2023": 113,
                             "popularity_2022": 115,
@@ -193,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -447,7 +452,7 @@
                     "breed_name_url": "keeshond",
                     "breed_name": "Keeshond",
                     "akc_org_blurb": "<p>The amiable Keeshond is a medium-sized spitz dog of ample coat, famous for the distinctive \"spectacles\" on his foxy face. Once a fixture on the canal barges of his native Holland, the Kees was, and remains, a symbol of Dutch patriotism.</p>",
-                    "akc_org_about": "<p>These square, sturdy companions descend from the same ancient stock as other spitz types, such as Pomeranians and Samoyeds. Typically \"spitzy,\" Keeshonden have a foxy face, pointed ears, an abundant coat, and a plumed tail carried high over the back. A unique breed characteristic'and one of the most charming hallmarks in all dogdom is the \"spectacles.\" These shadings and markings around the eyes give the impression that a Kees is wearing designer eyewear. The specs draw attention to an alert, intelligent expression.</p>",
+                    "akc_org_about": "<p>These square, sturdy companions descend from the same ancient stock as other spitz types, such as Pomeranians and Samoyeds. Typically \"spitzy,\" Keeshonden have a foxy face, pointed ears, an abundant coat, and a plumed tail carried high over the back. A unique breed characteristic'\u00bfand one of the most charming hallmarks in all dogdom is the \"spectacles.\" These shadings and markings around the eyes give the impression that a Kees is wearing designer eyewear. The specs draw attention to an alert, intelligent expression.</p>",
                     "mp_description": "<p>The Keeshond is a Spitz type breed, just like other Northern breeds, like the Samoyed, Norwegian Elkhound and Chow Chow. He's a sturdy, handsome dog with a thick coat and alert face. Originally used as a watchdog on riverboats and barges, the Keeshond became the symbol of the Dutch Patriot Party in the 18th century and was depicted in numerous cartoons and drawings of the time. Today, they make affectionate family companions. Your Keeshond puppy is a good-natured quick learner, friendly with both people and other dogs. Give him plenty of exercise and a good brushing a few times a week to keep him at his best.</p>"
                 }
             },
@@ -493,7 +498,7 @@
                 "keeshond": {
                     "colors": [
                         {
-                            "color_index": 510,
+                            "color_index": 521,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -504,7 +509,7 @@
                             "color_short": "BLK & SLVR"
                         },
                         {
-                            "color_index": 511,
+                            "color_index": 522,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -515,7 +520,7 @@
                             "color_short": "GR & BLK"
                         },
                         {
-                            "color_index": 512,
+                            "color_index": 523,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -526,7 +531,7 @@
                             "color_short": "GR CR & BLK"
                         },
                         {
-                            "color_index": 513,
+                            "color_index": 524,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -537,7 +542,7 @@
                             "color_short": "GR SLVR & BLK"
                         },
                         {
-                            "color_index": 514,
+                            "color_index": 525,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -548,7 +553,7 @@
                             "color_short": "SLVR & BLK"
                         },
                         {
-                            "color_index": 515,
+                            "color_index": 526,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -559,7 +564,7 @@
                             "color_short": "WLFGR & BLK"
                         },
                         {
-                            "color_index": 516,
+                            "color_index": 527,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -570,7 +575,7 @@
                             "color_short": "TWNY"
                         },
                         {
-                            "color_index": 517,
+                            "color_index": 528,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -581,7 +586,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 518,
+                            "color_index": 529,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -592,7 +597,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 519,
+                            "color_index": 530,
                             "breed_name_url": "keeshond",
                             "breed_name": "Keeshond",
                             "akc_code": "306",
@@ -704,8 +709,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24810%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -753,8 +758,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -805,8 +810,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -831,8 +836,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -857,8 +862,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -961,8 +966,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -972,7 +977,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1331,32 +1338,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Founded in 1935, the Keeshond Club of America is the official AKC Parent Club for the Keeshond."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Keeshond (\u201ckayz-hawnd\u201d; Keeshonden, plural) was a hardy, nimble-footed barge dog long kept as a guard and companion on Dutch vessels that sailed the manmade waterways of the Low Countries. An unpretentious \u201cpeople\u2019s dog,\u201d the Keeshond was a symbol of the 18th-century Dutch Patriots Party in its long opposition to the royal House of Orange. There\u2019s historical disagreement over why the breed is called Keeshond: The name might refer to a Patriot mascot dog called Kees, or to two different Patriot leaders nicknamed \u201cKees.\u201d</p>\n",
-            "excerpt": "The Keeshond (\u201ckayz-hawnd\u201d; Keeshonden, plural) was a hardy, nimble-footed barge dog long kept as a guard and companion on Dutch vessels that sailed the manmade waterways of the Low Countries. An unpretentious \u201cpeople\u2019s dog,\u201d the Keeshond was a symbol of&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1365,6 +1354,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Keeshond"
+        "breed_name_formatted": "Keeshond",
+        "shopCta": false
     }
 }

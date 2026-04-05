@@ -13,13 +13,13 @@
                     "breed_name_url": "chinese-crested",
                     "breed_name": "Chinese Crested",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/23113039/Chinese-Crested_health-statement_2018.pdf",
-                    "mp_health": "<p>Chinese Cresteds are generally healthy dogs. Hairless Chinese Cresteds skin may become sunburned. It is good for them to spend time outside on a sunny day but you may need to limit their exposure to the sun by providing shady areas, protective clothing and/or sunscreen. In general, young puppies that have never been exposed to the sun will burn very quickly. If your dog is sunburned, use an after sun aloe lotion to help soothe the skin. If you are concerned about the severity of the sunburn, take the dog to a veterinarian. Hairless Chinese Cresteds may get blackheads and acne. Most products that are used to treat and prevent acne in humans can also be used on the Hairless Chinese Crested. Prevention is the key.</p>",
+                    "mp_health": "<p>Chinese Cresteds are generally healthy dogs. Hairless Chinese Crested\u00bfs skin may become sunburned. It is good for them to spend time outside on a sunny day but you may need to limit their exposure to the sun by providing shady areas, protective clothing and/or sunscreen. In general, young puppies that have never been exposed to the sun will burn very quickly. If your dog is sunburned, use an after sun aloe lotion to help soothe the skin. If you are concerned about the severity of the sunburn, take the dog to a veterinarian. Hairless Chinese Cresteds may get blackheads and acne. Most products that are used to treat and prevent acne in humans can also be used on the Hairless Chinese Crested. Prevention is the key.</p>",
                     "akc_org_health": "<p>Responsible breeders consistently screen their breeding stock for inherited eye problems that are known to occur in the Chinese Crested, including progressive retinal atrophy, glaucoma, and primary lens luxation. Epilepsy occurs in the breed occasionally. Patellar luxation (slipped stifles) affects Cresteds, as it does most small breeds. Legg-Calve-Perthes disease has no DNA test to screen parents, but it does sometimes show up on X-ray.</p>",
                     "akc_org_nutrition": "<p>A high-quality dog food appropriate to the dog's age (puppy, adult, or senior) and ideally formulated for small or toy breeds will have all the nutrients the Chinese Crested needs. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
                     "akc_org_grooming": "<p>You might think that the hairless variation of the Chinese Crested would require almost no grooming. After all, he has no hair. However, because his skin is exposed, the hairless Crested is prone to skin irritations, allergies, and sunburn. Careful grooming, including skin treatments specifically for your dog's skin type, sunscreen, and acne lotions are necessary to maintain a healthy pet. The Powderpuff version needs to be brushed daily to maintain his fluffy coat. The Powderpuff's coat is different than that of most other dogs. The undercoat is shorter than the longer overlay, which is the opposite of most haired breeds. This makes them easier to brush, but the coat can mat quickly.</p>",
                     "akc_org_exercise": "<p>The exercise needs of the Chinese Crested can usually be satisfied with daily short walks with his owner and play-sessions in his backyard. It is good for the Crested to exercise outdoors, but care must be taken to use either sunscreen or place protective clothing on him. These are tough little dogs who can be very competitive in canine sports.</p>",
                     "akc_org_training": "<p>The Chinese Crested loves to spend time with his owner. This makes him a great candidate for competitive sports such as agility, flyball, and obedience, and they make great therapy dogs. They also enjoy and do well at lure coursing. They have a very sensitive nature and must be trained with gentle patience. Harsh words and negative actions on your part can damage your relationship to the point that he will not be interested in learning further from you.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "13-18 years",
                     "related_breeds": "Xoloitzcuintli, Peruvian Inca Orchid, Chihuahua, Papillon, American Hairless Terrier",
                     "links": [],
+                    "popularity_2025": 72,
                     "popularity_2024": 68,
                     "popularity_2023": 79,
                     "popularity_2022": 80,
@@ -80,6 +81,7 @@
                             "life_expectancy": "13-18 years",
                             "related_breeds": "Peruvian Inca Orchid, Chinese Crested, Manchester Terrier (Standard), Chihuahua, American Hairless Terrier",
                             "links": [],
+                            "popularity_2025": 123,
                             "popularity_2024": 119,
                             "popularity_2023": 122,
                             "popularity_2022": 116,
@@ -124,6 +126,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Toy Fox Terrier, Japanese Chin, Russian Toy, Papillon",
                             "links": [],
+                            "popularity_2025": 24,
                             "popularity_2024": 27,
                             "popularity_2023": 32,
                             "popularity_2022": 34,
@@ -151,6 +154,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Russian Toy, Toy Fox Terrier, Chihuahua, Japanese Chin",
                             "links": [],
+                            "popularity_2025": 42,
                             "popularity_2024": 44,
                             "popularity_2023": 45,
                             "popularity_2022": 51,
@@ -178,6 +182,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Peruvian Inca Orchid, Rat Terrier, Smooth Fox Terrier, Chinese Crested, Xoloitzcuintli",
                             "links": [],
+                            "popularity_2025": 108,
                             "popularity_2024": 125,
                             "popularity_2023": 112,
                             "popularity_2022": 120,
@@ -192,7 +197,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -447,8 +452,8 @@
                 "chinese-crested": {
                     "breed_name_url": "chinese-crested",
                     "breed_name": "Chinese Crested",
-                    "akc_org_blurb": "With their spotted pink skin, spiky 'crested' hairdo, furry socks and feathery tail, you can't mistake the sweet and slender Chinese Crested for any other breed. This frolicsome, ultra-affectionate companion dog is truly a breed apart.",
-                    "akc_org_about": "The Chinese Crested, a lively and alert toy breed standing between 11 and 13 inches high, can be hairless or coated. The hairless variety has smooth, soft skin and tufts of hair on the head, tail, and ankles. The coated variety, called the 'powderpuff,' is covered by a soft, silky coat. Besides the coat, there's very little difference between the powderpuff and his undressed brother. Both varieties are characterized by fine-boned elegance and graceful movement.\n\n\n\n Cresteds are as fun as they look: playful, loving, and devoted to their humans. The hairless has its advantages: there is no doggy odor, and for obvious reasons shedding isn't much of a problem. Both varieties are attentive housemates, totally in tune with their family.",
+                    "akc_org_blurb": "With their spotted pink skin, spiky 'crested'\u009d hairdo, furry socks and feathery tail, you can't mistake the sweet and slender Chinese Crested for any other breed. This frolicsome, ultra-affectionate companion dog is truly a breed apart.",
+                    "akc_org_about": "The Chinese Crested, a lively and alert toy breed standing between 11 and 13 inches high, can be hairless or coated. The hairless variety has smooth, soft skin and tufts of hair on the head, tail, and ankles. The coated variety, called the 'powderpuff,'\u009d is covered by a soft, silky coat. Besides the coat, there's very little difference between the powderpuff and his undressed brother. Both varieties are characterized by fine-boned elegance and graceful movement.\n\n\n\n Cresteds are as fun as they look: playful, loving, and devoted to their humans. The hairless has its advantages: there is no doggy odor, and for obvious reasons shedding isn't much of a problem. Both varieties are attentive housemates, totally in tune with their family.",
                     "mp_description": "Take your Chinese Crested out for a walk and you're sure to draw curious looks and the inevitable question, \"what is that?\" The hairless variety of the breed has hair on its head, tail and feet, but is otherwise all smooth pink spotted skin. But your Chinese Crested puppy is more than a curiosity. An ancient breed, originally used as a ratter on ships, they're now loving family dogs who are happiest just being with their people. Gentle and playful, you may never have a more devoted companion. The hairless variety needs some skincare: sun screen and attention to any skin irritations or allergies."
                 }
             },
@@ -494,7 +499,7 @@
                 "chinese-crested": {
                     "markings": [
                         {
-                            "marking_index": 391,
+                            "marking_index": 393,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -504,7 +509,7 @@
                             "markings_short": "SPTD"
                         },
                         {
-                            "marking_index": 392,
+                            "marking_index": 394,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -520,7 +525,7 @@
                 "chinese-crested": {
                     "colors": [
                         {
-                            "color_index": 1279,
+                            "color_index": 1295,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -531,7 +536,7 @@
                             "color_short": "APCT"
                         },
                         {
-                            "color_index": 1280,
+                            "color_index": 1296,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -542,7 +547,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1281,
+                            "color_index": 1297,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -553,7 +558,7 @@
                             "color_short": "BLK WH & TN"
                         },
                         {
-                            "color_index": 1282,
+                            "color_index": 1298,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -564,7 +569,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1283,
+                            "color_index": 1299,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -575,7 +580,7 @@
                             "color_short": "CHLT"
                         },
                         {
-                            "color_index": 1284,
+                            "color_index": 1300,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -586,7 +591,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 1285,
+                            "color_index": 1301,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -597,7 +602,7 @@
                             "color_short": "PLMNO"
                         },
                         {
-                            "color_index": 1286,
+                            "color_index": 1302,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -608,7 +613,7 @@
                             "color_short": "PK & CHLT"
                         },
                         {
-                            "color_index": 1287,
+                            "color_index": 1303,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -619,7 +624,7 @@
                             "color_short": "PK & SLTE"
                         },
                         {
-                            "color_index": 1288,
+                            "color_index": 1304,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -630,7 +635,7 @@
                             "color_short": "SLTE"
                         },
                         {
-                            "color_index": 1289,
+                            "color_index": 1305,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -641,7 +646,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1290,
+                            "color_index": 1306,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -652,7 +657,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1291,
+                            "color_index": 1307,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -663,7 +668,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 1292,
+                            "color_index": 1308,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -674,7 +679,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1293,
+                            "color_index": 1309,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -685,7 +690,7 @@
                             "color_short": "PK"
                         },
                         {
-                            "color_index": 1294,
+                            "color_index": 1310,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -696,7 +701,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1295,
+                            "color_index": 1311,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -707,7 +712,7 @@
                             "color_short": "SBL"
                         },
                         {
-                            "color_index": 1296,
+                            "color_index": 1312,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -718,7 +723,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 1297,
+                            "color_index": 1313,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -729,7 +734,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 1298,
+                            "color_index": 1314,
                             "breed_name_url": "chinese-crested",
                             "breed_name": "Chinese Crested",
                             "akc_code": "516",
@@ -841,8 +846,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775369586",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24016%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -890,8 +895,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -942,8 +947,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -968,8 +973,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -994,8 +999,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1098,8 +1103,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1109,7 +1114,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1412,7 +1419,7 @@
                     "credit": "\u00a9zuzule - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/25093121/Chinese-Crested-running-in-profile-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-running-in-profile-outdoors.jpg",
                     "alt": "Chinese Crested running in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9Kseniya Abramova - stock.adobe.com"
@@ -1456,45 +1463,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Formed in 1979, the American Chinese Crested Club is the official AKC Parent Club for the Chinese Crested."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Chinese Crested origins go so far back in time, we can make only educated assumptions about how the breed was created. It is thought that in ancient times large hairless dogs from Africa were brought to China, where after generations of breeding they were reduced in size. (The Chinese were the master miniaturizers of the ancient world; the <a href=\"https://www.akc.org/dog-breeds/shih-tzu/\" target=\"_blank\" rel=\"noopener\">Shi Tzu</a> and <a href=\"https://www.akc.org/dog-breeds/pekingese/\" target=\"_blank\" rel=\"noopener\">Pekingese</a> are two further examples of breeds born of Chinese mini-mania.)</p>\n<p>Chinese trading vessels traveled the high seas with Cresteds onboard. The dogs became famous as shipboard exterminators, expert at catching disease-bearing rats. They were traded among sailors in seaports around the world and, along the way, acquired the name Chinese Ship Dog.</p>\n<p>Their far-flung travels brought Cresteds to exotic ports of call\u2014Egypt, Turkey, South Africa, among them\u2014where local variations of the breed were cultivated. So thoroughly was the small hairless ratter disseminated around the world that, during the Age of Discovery, European explorers recorded sightings of Crested-type dogs in port towns of Central and South America, Asia, and Africa.</p>\n<p>The Crested took root in the United States through the efforts of two women, journalist Ida Garrett and breeder Debra Woods. For several decades beginning in the 1880s, they promoted the Crested in America\u2014Garrett through her prolific writing and speaking, and Woods through her breeding program and scrupulously kept studbooks. The American Chinese Crested Club was formed in 1979, and in 1991 the breed entered the AKC Stud Book.</p>\n<p>Among the many nicknames this unusual breed has acquired over the years is the \u201cDr. Seuss Dog,\u201d a reference to the hairless Crested\u2019s resemblance to fanciful creatures who populate the books of the beloved author-illustrator.</p>\n",
-            "excerpt": "Chinese Crested origins go so far back in time, we can make only educated assumptions about how the breed was created. It is thought that in ancient times large hairless dogs from Africa were brought to China, where after generations&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Chinese Crested standing on a chair.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage head portrait of a Chinese Crested.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage portrait of a standing Chinese Crested.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chinese-Crested-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1503,6 +1479,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Chinese Crested"
+        "breed_name_formatted": "Chinese Crested",
+        "shopCta": false
     }
 }

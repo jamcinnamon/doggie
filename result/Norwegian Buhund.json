@@ -16,10 +16,10 @@
                     "mp_health": "Norwegian Buhunds are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Norwegian Buhunds are healthy dogs.",
                     "akc_org_health": "In general, Norwegian Buhunds tend to be healthy and hardy. Responsible breeders screen their breeding stock for health conditions such as hip dysplasia, von Willebrand's disease, and eye disease. Potential puppy buyers are always advised to confirm the health screening of the sire and dam.",
                     "akc_org_nutrition": "The Norwegian Buhund should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
-                    "akc_org_grooming": "Compared to other breeds, Norwegian Buhunds do not need extensive grooming. They are naturally clean and basically odorless dogs, even when wet. The Buhund has a double coat: an outer coat that is thick, rich, hard, and smooth lying, and a soft, dense, and woolly undercoat. The coat sheds most foreign substances with ease, and dries itself after a bath. Buhunds do need to be brushed two to three times a week, and more often during the shedding season'like other double-coated dogs, Buhunds blow their undercoats once or twice a year. As with all breeds, the nails should be trimmed regularly.",
+                    "akc_org_grooming": "Compared to other breeds, Norwegian Buhunds do not need extensive grooming. They are naturally clean and basically odorless dogs, even when wet. The Buhund has a double coat: an outer coat that is thick, rich, hard, and smooth lying, and a soft, dense, and woolly undercoat. The coat sheds most foreign substances with ease, and dries itself after a bath. Buhunds do need to be brushed two to three times a week, and more often during the shedding season'\u00bflike other double-coated dogs, Buhunds blow their undercoats once or twice a year. As with all breeds, the nails should be trimmed regularly.",
                     "akc_org_exercise": "Buhunds have been bred to work and herd for hours at a time. This can result in very energetic dogs who need vigorous exercise (that allows them to run fast) twice a day for optimum physical and mental health. These dogs love to run with a bicycle, retrieve balls, or go for long, all-day hikes. The breed can also exercise mind and body by participating in obedience, tracking, agility, and other activities that dog and owner can enjoy together.",
                     "akc_org_training": "Compared to other Spitz and Northern breeds, Norwegian Buhunds are easier to train, but they still retain the independent characteristics of such breeds. Buhunds do have a desire to please, but their independence is often stronger, which makes it challenging to maintain their focus and convince them to continue training. Fortunately most Buhunds are highly food-motivated, therefore positive-training techniques such as clicker training work well. At the same time, most Buhunds are extremely sensitive to their environment, which makes them challenging in the dog-show ring.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Norwegian Elkhound, Swedish Lapphund, Hokkaido, Eurasier, Finnish Spitz",
                     "links": [],
+                    "popularity_2025": 173,
                     "popularity_2024": 184,
                     "popularity_2023": 175,
                     "popularity_2022": 178,
@@ -76,8 +77,9 @@
                             "breed_group": "Hound Group",
                             "year_recognized": "1913",
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku, Karelian Bear Dog, Finnish Spitz",
+                            "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku Ken, Karelian Bear Dog, Finnish Spitz",
                             "links": [],
+                            "popularity_2025": 128,
                             "popularity_2024": 124,
                             "popularity_2023": 115,
                             "popularity_2022": 100,
@@ -120,7 +122,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Kai Ken, Shikoku, Kishu Ken, Akita, Shiba Inu",
+                            "related_breeds": "Kai Ken, Shikoku Ken, Kishu Ken, Akita, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "dignified / alert / devoted"
@@ -156,6 +158,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Norwegian Buhund, Icelandic Sheepdog, Swedish Lapphund, Finnish Lapphund, Norwegian Elkhound",
                             "links": [],
+                            "popularity_2025": 194,
                             "popularity_2024": 194,
                             "popularity_2023": 194,
                             "popularity_2022": 188,
@@ -171,7 +174,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -425,7 +428,7 @@
                     "breed_name_url": "norwegian-buhund",
                     "breed_name": "Norwegian Buhund",
                     "akc_org_blurb": "<p>The densely coated Norwegian Buhund, a Nordic spitz-type closely associated with the Vikings, is a medium-sized cold-weather worker adept at herding and guarding. As family dogs, Buhunds are smart, affectionate, and steadfastly devoted.</p>",
-                    "akc_org_about": "<p>The Buhund, a prototypical spitz, provides a good opportunity to explain the term. Spitz are cold-weather breeds characterized by a dense coat, a tail curved tightly over the back, a wedge-shaped head, and erect, pointed ears ('spitz' means 'pointed' in ancient German). They can be pint-sized like Pomeranians, mighty like Malamutes, or mid-sized like the lithe but sturdy Buhund. Males can stand 18.5 inches high and weight up to 40 pounds. Coat colors are wheaten or black.</p>",
+                    "akc_org_about": "<p>The Buhund, a prototypical spitz, provides a good opportunity to explain the term. Spitz are cold-weather breeds characterized by a dense coat, a tail curved tightly over the back, a wedge-shaped head, and erect, pointed ears ('spitz'\u009d means 'pointed'\u009d in ancient German). They can be pint-sized like Pomeranians, mighty like Malamutes, or mid-sized like the lithe but sturdy Buhund. Males can stand 18.5 inches high and weight up to 40 pounds. Coat colors are wheaten or black.</p>",
                     "mp_description": "<p>The Norwegian Buhund is a natural herder and guardian. He's a wonderful family companion, especially affectionate with children. Smart and energetic, he's as happy to join you in vigorous outdoor activities as he is to snooze with you at day's end. Your Norwegian Buhund puppy is very trainable; start early with obedience training. The breed is so perceptive and versatile they've been used as service dogs for the hearing impaired. They're delightful pets for people who prize their energy, smarts and affectionate nature.</p>"
                 }
             },
@@ -471,7 +474,7 @@
                 "norwegian-buhund": {
                     "markings": [
                         {
-                            "marking_index": 575,
+                            "marking_index": 577,
                             "breed_name_url": "norwegian-buhund",
                             "breed_name": "Norwegian Buhund",
                             "akc_code": "838",
@@ -481,7 +484,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 576,
+                            "marking_index": 578,
                             "breed_name_url": "norwegian-buhund",
                             "breed_name": "Norwegian Buhund",
                             "akc_code": "838",
@@ -497,7 +500,7 @@
                 "norwegian-buhund": {
                     "colors": [
                         {
-                            "color_index": 1849,
+                            "color_index": 1865,
                             "breed_name_url": "norwegian-buhund",
                             "breed_name": "Norwegian Buhund",
                             "akc_code": "838",
@@ -508,7 +511,7 @@
                             "color_short": "WHTN"
                         },
                         {
-                            "color_index": 1850,
+                            "color_index": 1866,
                             "breed_name_url": "norwegian-buhund",
                             "breed_name": "Norwegian Buhund",
                             "akc_code": "838",
@@ -620,8 +623,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25114%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -669,8 +672,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -721,8 +724,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -747,8 +750,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -773,8 +776,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -877,8 +880,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -888,7 +891,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1229,53 +1234,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Formed in 1983, the Norwegian Buhund Club of America is the official AKC Parent Club for the Buhund."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>There\u2019s truth to the romantic tales of Buhunds who sailed with those Nordic invaders, the Vikings, whose lightning raids tized Europe some 1,200 years ago. And though Buhunds might\u2019ve enjoyed looting and pillaging their way across the continent alongside Vikings (Buhunds enjoy any activity they can do with their owners!), they are, at heart, homebodies. In fact, their name derives from the Norwegian word \u201cbu,\u201d meaning \u201chomestead\u201d or \u201cfarm.\u201d For centuries Buhunds served as herders, guardians of flock and family, and all-purpose farmhands.</p>\n",
-            "excerpt": "There\u2019s truth to the romantic tales of Buhunds who sailed with those Nordic invaders, the Vikings, whose lightning raids tized Europe some 1,200 years ago. And though Buhunds might\u2019ve enjoyed looting and pillaging their way across the continent alongside Vikings&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Buhund\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Buhund\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-06-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Buhund\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Buhund\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Norwegian Buhund\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Norwegian-Buhund-History-07-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1284,6 +1250,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Norwegian Buhund"
+        "breed_name_formatted": "Norwegian Buhund",
+        "shopCta": false
     }
 }

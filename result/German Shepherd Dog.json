@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The German Shepherd Dog has a medium-length, double coat consisting of a dense, harsh, and close-lying outer coat with a softer undercoat. The breed is easy to maintain, usually requiring just a quick brushing every few days or so to help remove loose hairs, but they do shed more profusely once or twice a year. During these periods, more frequent brushing will help control the amount of hair that ends up around the house and on the furniture. The German Shepherd only needs an occasional bath. It is important to trim or grind his nails every month if they are not worn down naturally, as overly long nails can cause pain and structural issues.</p>",
                     "akc_org_exercise": "<p>As a very active and athletic breed, the German Shepherd requires lots of exercise for his physical and mental well-being. A dog who is not exercised enough will become frustrated and likely to develop undesirable behaviors. With a puppy, you can start with short daily walks, as well as play sessions in a safely fenced area. Remember to not let the dog off leash, as even the best-trained dog can become distracted and not follow every command. Participating in canine activities such as agility, herding, tracking, and dock diving provides excellent physical and mental exercise and is fun and rewarding for both dog and owner.</p>",
                     "akc_org_training": "<p>Early socialization and puppy training classes are vital, and continuing obedience training will help ensure that the pup will grow to be an adaptable and well-mannered adult. The German Shepherd is a highly intelligent companion and an extraordinary worker. Consistency and positive, reward-based training will yield excellent results. He is extremely bonded to his people, so he is happiest when he lives with his family. He should be raised in the household and exposed to the family's activities. The German Shepherd Dog Club of America provides detailed training advice for owners on the club's website.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Temperament Test",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Belgian Malinois, Czechoslovakian Vlciak, Belgian Sheepdog, Dutch Shepherd, Belgian Tervuren",
                     "links": [],
+                    "popularity_2025": 4,
                     "popularity_2024": 4,
                     "popularity_2023": 4,
                     "popularity_2022": 4,
@@ -80,6 +81,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Belgian Sheepdog, Belgian Tervuren, Dutch Shepherd, Schipperke, Belgian Laekenois",
                             "links": [],
+                            "popularity_2025": 32,
                             "popularity_2024": 33,
                             "popularity_2023": 33,
                             "popularity_2022": 32,
@@ -124,6 +126,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Belgian Laekenois, Belgian Tervuren, Bouvier des Flandres, Dutch Shepherd, Belgian Malinois",
                             "links": [],
+                            "popularity_2025": 120,
                             "popularity_2024": 131,
                             "popularity_2023": 124,
                             "popularity_2022": 125,
@@ -168,6 +171,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Belgian Sheepdog, Beauceron, Dutch Shepherd, Belgian Laekenois, Belgian Malinois",
                             "links": [],
+                            "popularity_2025": 115,
                             "popularity_2024": 107,
                             "popularity_2023": 102,
                             "popularity_2022": 104,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -437,7 +441,7 @@
                     "breed_name_url": "german-shepherd-dog",
                     "breed_name": "German Shepherd Dog",
                     "akc_org_blurb": "Generally considered dogkind's finest all-purpose worker, the German Shepherd Dog is a large, agile, muscular dog of noble character and high intelligence. Loyal, confident, courageous, and steady, the German Shepherd is truly a dog lover's delight.",
-                    "akc_org_about": "German Shepherd Dogs can stand as high as 26 inches at the shoulder and, when viewed in outline, presents a picture of smooth, graceful curves rather than angles. The natural gait is a free-and-easy trot, but they can turn it up a notch or two and reach great speeds.\n\n\n\n There are many reasons why German Shepherds stand in the front rank of canine royalty, but experts say their defining attribute is character: loyalty, courage, confidence, the ability to learn commands for many tasks, and the willingness to put their life on the line in defense of loved ones. German Shepherds will be gentle family pets and steadfast guardians, but, the breed standard says, there's a 'certain aloofness that does not lend itself to immediate and indiscriminate friendships.'",
+                    "akc_org_about": "German Shepherd Dogs can stand as high as 26 inches at the shoulder and, when viewed in outline, presents a picture of smooth, graceful curves rather than angles. The natural gait is a free-and-easy trot, but they can turn it up a notch or two and reach great speeds.\n\n\n\n There are many reasons why German Shepherds stand in the front rank of canine royalty, but experts say their defining attribute is character: loyalty, courage, confidence, the ability to learn commands for many tasks, and the willingness to put their life on the line in defense of loved ones. German Shepherds will be gentle family pets and steadfast guardians, but, the breed standard says, there's a 'certain aloofness that does not lend itself to immediate and indiscriminate friendships.'\u009d",
                     "mp_description": "Few dogs have such ardent fans as the German Shepherd, one of the most popular breeds in the U.S. These fearless working dogs are beloved for their loyalty, courage and intelligence. They make not only excellent police and guard dogs, but can be affectionate playful family companions. German Shepherd puppies take well to early socialization and training. They're smart dogs who can learn dozens of commands and take on numerous canine jobs. They also have a protective nature, ready to defend their family, so training is very important. This muscular, agile dog thrives on lots of exercise for both mind and body and will reward you with love and devotion."
                 }
             },
@@ -483,7 +487,7 @@
                 "german-shepherd-dog": {
                     "colors": [
                         {
-                            "color_index": 1720,
+                            "color_index": 1736,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -494,7 +498,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1721,
+                            "color_index": 1737,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -505,7 +509,7 @@
                             "color_short": "BLK & CR"
                         },
                         {
-                            "color_index": 1722,
+                            "color_index": 1738,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -516,7 +520,7 @@
                             "color_short": "BLK & RD"
                         },
                         {
-                            "color_index": 1723,
+                            "color_index": 1739,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -527,7 +531,7 @@
                             "color_short": "BLK & SLVR"
                         },
                         {
-                            "color_index": 1724,
+                            "color_index": 1740,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -538,7 +542,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1725,
+                            "color_index": 1741,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -549,7 +553,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1726,
+                            "color_index": 1742,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -560,18 +564,18 @@
                             "color_short": "SBL"
                         },
                         {
-                            "color_index": 1727,
+                            "color_index": 1743,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
-                            "standard_alternate": "A",
+                            "standard_alternate": "S",
                             "conformation_eligible": null,
                             "cde_color": "199",
                             "color_long": "White",
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1728,
+                            "color_index": 1744,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -582,7 +586,7 @@
                             "color_short": "LVR"
                         },
                         {
-                            "color_index": 1729,
+                            "color_index": 1745,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -593,7 +597,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1730,
+                            "color_index": 1746,
                             "breed_name_url": "german-shepherd-dog",
                             "breed_name": "German Shepherd Dog",
                             "akc_code": "812",
@@ -612,7 +616,7 @@
                     "breed_name": "German Shepherd Dog",
                     "breed_club_name": "German Shepherd Dog Club of America",
                     "breed_club_url": "www.gsdca.org",
-                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/12/06110236/GermanShepherd20200707.pdf",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/07/14144450/German-Shepherd-Club-Flyer-060525.pdf",
                     "breed_rescue_url": "http://www.agsra.org",
                     "national_breed_club": "German Shepherd Dog Club of America",
                     "national_breed_club_url": "www.gsdca.org",
@@ -705,8 +709,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775369586",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24451%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -754,8 +758,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -806,8 +810,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -832,8 +836,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -858,8 +862,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -962,8 +966,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -973,7 +977,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop German Shepherd Dog Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/german-shepherd-dog?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=German_Shepherd_Dog/german-shepherd-dog",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/GSD-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1326,53 +1341,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country.\r\nThe German Shepherd Dog Club of America, formed in 1913, is the AKC Parent Club representing the breed. Those interested in adopting a rescue can browse the list of affiliated rescues on the American German Shepherd Rescue Association's website."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The German Shepherd Dog (Deutshe Sch\u00e4ferhund) descends from the family of German herding dogs that, until the late 19th century, varied in type from district to district.</p>\n<p>In the waning years of the 1800s, a German cavalry officer, Captain Max von Stephanitz, made it his mission to develop the ideal German herder. Von Stephanitz and like-minded breeders crossed various strains from the northern and central districts of Germany, resulting in the ancestors of today\u2019s German Shepherd Dog (GSD).</p>\n<p>Von Stephanitz co-founded the world\u2019s first club devoted to GSDs and spent 35 years promoting and refining the breed. Today, the GSD\u2019s versatility is so thoroughly deployed in the performance of myriad tasks that it is easy to forget that the breed was originally created to herd sheep. The GSD\u2019s now-famous qualities\u2014intelligence, agility, speed, stealth, and the overall air of firm authority\u2014were forged not in the police academy but in the sheep pasture.</p>\n<p>GSDs became popular in the United States in the early 1900s, thanks in part to the adventures of canine movie stars Rin-Tin-Tin and Strongheart. The GSD is among those German breeds, the <a href=\"https://www.akc.org/dog-breeds/dachshund/\">Dachshund</a> is another, that suffered from anti-German sentiment during and after the world wars. In World War I\u2013era Britain, the breed was referred to as the Alsatian, a name many British dog lovers still prefer.</p>\n<p>With the rise of modern livestock management and the decline of herding as a canine occupation, von Stephanitz shrewdly promoted his breed as an ideal K-9 worker. The GSD is today the preferred dog for police and military units the world over.</p>\n",
-            "excerpt": "The German Shepherd Dog (Deutshe Sch\u00e4ferhund) descends from the family of German herding dogs that, until the late 19th century, varied in type from district to district. In the waning years of the 1800s, a German cavalry officer, Captain Max&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a German Shepherd Dog standing facing right.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_001.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_001.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_001-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_001-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_001-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_001-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a German Shepherd Dog standing in grass outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_003.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_003.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_003-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_003-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_003-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_003-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a black German Shepherd Dog standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_002.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_002.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_002-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_002-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_002-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/GermanShep_BreedStandards_002-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A color vintage photograph of a German Shepherd Dog standing outdoors in three-quarter view.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Dog-History-02-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Dog-History-02-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Dog-History-02-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Dog-History-02-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Dog-History-02-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Search-and-Rescue.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Search-and-Rescue.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Search-and-Rescue-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Search-and-Rescue-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Search-and-Rescue-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/German-Shepherd-Search-and-Rescue-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1381,6 +1357,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "German Shepherd Dog"
+        "breed_name_formatted": "German Shepherd Dog",
+        "shopCta": {
+            "title": "Shop German Shepherd Dog Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/german-shepherd-dog?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=German_Shepherd_Dog/german-shepherd-dog",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/GSD-Merchandise-Collection.png"
+        }
     }
 }

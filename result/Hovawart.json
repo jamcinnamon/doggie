@@ -12,14 +12,14 @@
                 "hovawart": {
                     "breed_name_url": "hovawart",
                     "breed_name": "Hovawart",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Hovawarts are quite healthy and live to a ripe old age. One can expect an average lifespan in the 10 to 14 year range and owners should be prepared to dedicate this amount of time to their care. There are no known issues of breed-specific diseases and hip dysplasia rates have been calculated at less than 5%. For a large breed dog, this is an exceptionally low rate.</p>",
                     "akc_org_health": "<p>Hovawarts are quite healthy and live to a ripe old age. One can expect an average lifespan in the 10 to 14 year range and owners should be prepared to dedicate this amount of time to their care. There are no known issues of breed-specific diseases and hip dysplasia rates have been calculated at less than 5%. For a large breed dog, this is an exceptionally low rate.</p>",
                     "akc_org_nutrition": "<p>You are going to want to feed your Hovawart a formula that will cater to their unique digestive needs throughout the various phases of their life. Many dog food companies have breed-specific formulas for small, medium, large and extra-large breeds. The Hovawart is a large breed with a lifespan of 10-14 years. &nbsp;&nbsp;&nbsp;&nbsp;What you feed your dog is an individual choice, but working with your veterinarian and/or breeder will be the best way to determine frequency of meals as a puppy and the best adult diet to increase his longevity. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Because the Hovawart does not have much of an undercoat, it does not need much grooming. Apart from the period of shedding, an occasional brushing will suffice. Beyond this, the occasional bath will keep them clean and looking their best. Their strong fast-growing nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting and cracking. Their ears should be checked regularly to avoid a buildup of wax and debris which can result in an infection. Teeth should be brushed regularly.</p>",
-                    "akc_org_exercise": "<p>Hovawarts are a large breed so the more running room they have, the happier they will be. It is preferable to have a large fenced yard, but substitute exercises such as hiking, trips to a dog park, etc. can make up for some lack in this area. It needs at least a one-hour walk, plus 3 or 4 shorter walks to do 'its business' daily. Training for dog sports like agility, obedience and rally can also be a great way to give your dog exercise. Apartments are not typically large enough, or have room enough, for the desired activities.</p>",
+                    "akc_org_exercise": "<p>Hovawarts are a large breed so the more running room they have, the happier they will be. It is preferable to have a large fenced yard, but substitute exercises such as hiking, trips to a dog park, etc. can make up for some lack in this area. It needs at least a one-hour walk, plus 3 or 4 shorter walks to do 'its business'\u009d daily. Training for dog sports like agility, obedience and rally can also be a great way to give your dog exercise. Apartments are not typically large enough, or have room enough, for the desired activities.</p>",
                     "akc_org_training": "<p>The Hovawart's guarding instincts are best controlled by socialization and exposure to different situations and stimuli. This will allow the dog to understand how each situation should be approached and utilizes the dog's intelligence to assure a measured response. Absent directions, the Hovawart will make his own decision, and it may not match what you want him to do. Training is needed so the dog understands how you want it to make decisions and not rely on its instincts. Appropriate guarding instincts are a learned process, and the dogs need to be educated by exposing them to these situations. &nbsp;&nbsp;&nbsp;&nbsp;It is up to the Hovawart owner to be more alert, intentional, directive, and consistent than his dog. The Hovawart needs a leader it can trust. He does not respond positively at all to harsh methods of training; it is much more important to create and sustain the fundamental trust that it wants to feel toward its pack leader.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -87,6 +87,7 @@
                             "life_expectancy": "7-10 years",
                             "related_breeds": "Greater Swiss Mountain Dog, Entlebucher Mountain Dog, Estrela Mountain Dog, Great Pyrenees, Appenzeller Sennenhund",
                             "links": [],
+                            "popularity_2025": 20,
                             "popularity_2024": 19,
                             "popularity_2023": 21,
                             "popularity_2022": 22,
@@ -114,6 +115,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Pyrenean Mastiff, Kuvasz, Braque Francais Pyrenean, Pyrenean Shepherd, Slovensky Cuvac",
                             "links": [],
+                            "popularity_2025": 66,
                             "popularity_2024": 74,
                             "popularity_2023": 64,
                             "popularity_2022": 69,
@@ -141,6 +143,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Tibetan Mastiff, Pyrenean Mastiff, Central Asian Shepherd Dog, Hovawart, Great Pyrenees",
                             "links": [],
+                            "popularity_2025": 179,
                             "popularity_2024": 164,
                             "popularity_2023": 173,
                             "popularity_2022": 177,
@@ -168,6 +171,7 @@
                             "life_expectancy": "7 years",
                             "related_breeds": "Estrela Mountain Dog, Saint Bernard, Bernese Mountain Dog, Hovawart, Newfoundland",
                             "links": [],
+                            "popularity_2025": 96,
                             "popularity_2024": 99,
                             "popularity_2023": 98,
                             "popularity_2022": 114,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -431,12 +435,199 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "hovawart": {
+                    "breed_name_url": "hovawart",
+                    "breed_name": "Hovawart",
+                    "akc_org_blurb": "<p>The Hovawart is a medium-temperament working dog with versatile usage and has a very good nose. He is kind, has an even disposition and protective instinct, is self-confident and has the ability to take stress. His balanced body proportions and special devotion to his family make him an outstanding companion, watch, guard, tracking and rescue-dog.</p>",
+                    "akc_org_about": "<p>Physically, Hovawarts are large, heavy-boned dogs that have been bred to be intelligent guardians of livestock and the home. They come in three colors: blonde, black and tan, and black. They are alert, faithful, trustworthy, extremely intelligent, fun-loving, and stubborn. A Hovawart likes to have a job to do, or he will use his creative nature to find one. They take approximately two years to mature. Currently, Hovawarts in North America are participating in search and rescue organizations, therapy dog activities, obedience trials, agility trials, flyball and service dog training. Owning a Hovawart can be quite a challenge, and they require significant time and attention from their owners, so they are not recommended for first-time dog owners. However, for an owner who is willing to expend the effort to teach their dog appropriate behaviors in different situations, the reward is a faithful companion. The Hovawart is a family dog. It develops a strong bond to its 'pack'\u009d and must be a part of the family life; it needs to bond closely with the owner/family. If it has been well integrated into the family, it does not mind spending the occasional hour in a kennel. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>\n<p><br></p>\n<p>Club Contact Details &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hovawart Club of North America &nbsp;&nbsp;&nbsp;info@hovawartclub.org</p>\n<p><br></p>\n<p>Pronunciation - Ho-va-wart</p>",
+                    "mp_description": "<p>Physically, Hovawarts are large, heavy-boned dogs that have been bred to be intelligent guardians of livestock and the home. They come in three colors: blonde, black and tan, and black. They are alert, faithful, trustworthy, extremely intelligent, fun-loving, and stubborn. A Hovawart likes to have a job to do, or he will use his creative nature to find one. They take approximately two years to mature. Currently, Hovawarts in North America are participating in search and rescue organizations, therapy dog activities, obedience trials, agility trials, flyball and service dog training. Owning a Hovawart can be quite a challenge, and they require significant time and attention from their owners, so they are not recommended for first-time dog owners. However, for an owner who is willing to expend the effort to teach their dog appropriate behaviors in different situations, the reward is a faithful companion. The Hovawart is a family dog. It develops a strong bond to its \u00bfpack\u00bf and must be a part of the family life; it needs to bond closely with the owner/family. &nbsp;If it has been well integrated into the family, it does not mind spending the occasional hour in a kennel.</p>"
+                }
+            },
+            "standards": {
+                "hovawart": {
+                    "breed_name_url": "hovawart",
+                    "breed_name": "Hovawart",
+                    "title_1": "",
+                    "description_1": "",
+                    "title_2": "",
+                    "description_2": "",
+                    "title_3": "",
+                    "description_3": "",
+                    "title_4": "",
+                    "description_4": "",
+                    "title_5": "",
+                    "description_5": "",
+                    "title_6": "",
+                    "description_6": "",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "23",
+                    "height_max": "28",
+                    "weight_min": "65",
+                    "weight_max": "90",
+                    "size": "Large",
+                    "breed_standard_PDF": "http://www.fci.be/Nomenclature/Standards/190g02-en.pdf",
+                    "height_min_f": "23",
+                    "height_max_f": "28",
+                    "height_min_m": "23",
+                    "height_max_m": "28",
+                    "height_display": "23-28 inches",
+                    "weight_min_f": "65",
+                    "weight_max_f": "90",
+                    "weight_min_m": "65",
+                    "weight_max_m": "90",
+                    "weight_display": "65-90 pounds"
+                }
+            },
+            "markings": {
+                "hovawart": {
+                    "markings": [
+                        {
+                            "marking_index": 495,
+                            "breed_name_url": "hovawart",
+                            "breed_name": "Hovawart",
+                            "akc_code": "661",
+                            "standard_alternate": "S",
+                            "cde_markings": "097",
+                            "markings_long": "Gold Markings",
+                            "markings_short": "GLD MKGS"
+                        }
+                    ]
+                }
+            },
+            "colors": {
+                "hovawart": {
+                    "colors": [
+                        {
+                            "color_index": 1604,
+                            "breed_name_url": "hovawart",
+                            "breed_name": "Hovawart",
+                            "akc_code": "661",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "007",
+                            "color_long": "Black",
+                            "color_short": "BLK"
+                        },
+                        {
+                            "color_index": 1605,
+                            "breed_name_url": "hovawart",
+                            "breed_name": "Hovawart",
+                            "akc_code": "661",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "460",
+                            "color_long": "Blonde",
+                            "color_short": "BLNDE"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "hovawart": {
+                    "breed_name_url": "hovawart",
+                    "breed_name": "Hovawart",
+                    "breed_club_name": "Hovawart",
+                    "breed_club_url": null,
+                    "breed_club_pdf_url": "",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Hovawart",
+                    "national_breed_club_url": "",
+                    "breed_referral_contact_name": "",
+                    "breed_referral_contact_phone_number": "",
+                    "breed_referral_contact_email": "",
+                    "breed_referral_contact_address": "",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1544,
+                            "breed_id": "131",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 130,
+                            "breed_id": "131",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+                        },
+                        {
+                            "id": 800,
+                            "breed_id": "131",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:17",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 802,
+                            "breed_id": "131",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:17",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 799,
+                            "breed_id": "131",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:17",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 801,
+                            "breed_id": "131",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:17",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "hovawart": {
+                    "breed_name_url": "hovawart",
+                    "breed_name": "Hovawart",
+                    "akc_org_history": "The Hovawart is a very old German working dog breed. The name's origin stems from Middle High German (an old form of German); Hova = Hof (= yard, farm) and wart = W\u00c3\u00a4chter (= watchman). Since 1922 the breeding of this breed, by using dogs similar in type still found on farms, has been restored. Apart from this, in the early years of breeding, crosses with German Shepherd Dogs, Newfoundlands, Leonbergers and other breeds were admitted. Due to the strict measurements taken in selecting the breeding stock, the original working type was attained again. In 1937, F\u00c3\u00a9d\u00c3\u00a9ration Cynologique Internationale (FCI) officially recognized the Hovawart.\n \n \n \n The circumstances of World War II threatened the breed again. It was difficult to keep and sustain dogs. Various groups of breeders tried to revive the breed with the reduced number of dogs that remained after the War. In 1948, the Rassezuchtverein f\u00c3\u00bcr Hovawart-Hunde e.V. (RZV) was founded from some of these groups in the Federal Republic of Germany and became a member of the Verband f\u00c3\u00bcr das deutsche Hundewesen (VDH), the German Kennel Club.",
+                    "mp_history_job": "The Hovawart is a very old German working dog breed. The name's origin stems from Middle High German (an old form of German); Hova = Hof (= yard, farm) and wart = W\u00e4chter (= watchman). Since 1922 the breeding of this breed, by using dogs similar in type still found on farms, has been restored. Apart from this, in the early years of breeding, crosses with German Shepherd Dogs, Newfoundlands, Leonbergers and other breeds were admitted. Due to the strict measurements taken in selecting the breeding stock, the original working type was attained again. In 1937, F\u00e9d\u00e9ration Cynologique Internationale (FCI) officially recognized the Hovawart.\n\nThe circumstances of World War II threatened the breed again. It was difficult to keep and sustain dogs. Various groups of breeders tried to revive the breed with the reduced number of dogs that remained after the War. In 1948, the Rassezuchtverein f\u00fcr Hovawart-Hunde e.V. (RZV) was founded from some of these groups in the Federal Republic of Germany and became a member of the Verband f\u00fcr das deutsche Hundewesen (VDH), the German Kennel Club.",
+                    "did_you_know": "The Hovawart has been assigned the Working Group designation. | The Hovawart has been recorded in the Foundation Stock Service since October 2010. | \u00bf'\u00bfHovawarts are one of the longest-lived and healthiest of the working dogs due to the stringent breeding regulations of the International Hovawart Federation. | The Hovawart as a breed is still fairly young. | The Hovawart's sensitive and discerning nature can be disposed to therapy work."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674540",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24669%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -484,8 +675,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -536,8 +727,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -562,8 +753,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -588,8 +779,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -692,8 +883,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -703,7 +894,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1062,53 +1255,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Hovawart is a very old German working dog breed.\u00a0The name&#8217;s origin stems from Middle High German (an old form of German); Hova = Hof (= yard, farm) and wart = W\u00e4chter (= watchman).\u00a0Since 1922, the breeding of this breed, by using dogs similar in type still found on farms, has been restored.\u00a0Apart from this, in the early years of breeding, crosses with <a href=\"https://www.akc.org/dog-breeds/german-shepherd-dog/\">German Shepherd Dogs</a>, <a href=\"https://www.akc.org/dog-breeds/newfoundland/\">Newfoundlands</a>, <a href=\"https://www.akc.org/dog-breeds/leonberger/\">Leonbergers</a> and other breeds were admitted.\u00a0Due to the strict measurements taken in selecting the breeding stock, the original working type was attained again. In 1937, the F\u00e9d\u00e9ration Cynologique Internationale (FCI) officially recognized the Hovawart.</p>\n<p>The circumstances of World War II threatened the breed again. It was difficult to keep and sustain dogs. Various groups of breeders tried to revive the breed with the reduced number of dogs that remained after the war. In 1948,\u00a0the Rassezuchtverein f\u00fcr Hovawart-Hunde e.V. (RZV) was founded from some of these groups in the Federal Republic of Germany and became a member of the Verband f\u00fcr das deutsche Hundewesen\u00a0(VDH), the German Kennel Club.</p>\n",
-            "excerpt": "The Hovawart is a very old German working dog breed.\u00a0The name&#8217;s origin stems from Middle High German (an old form of German); Hova = Hof (= yard, farm) and wart = W\u00e4chter (= watchman).\u00a0Since 1922, the breeding of this breed,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Three Hovawarts, each one an example of the breed&#039;s standard colors and markings.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-01-e1518540844535.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-01-e1518540844535.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-01-e1518540844535-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-01-e1518540844535-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-01-e1518540844535-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Black Hovawart standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-02-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-02-500x500.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Hovawart and puppy walking in the snow.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart.12.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart.12.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.12-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.12-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.12-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.12-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Young adult Hovawart sitting outdoors in the fall.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart.11.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart.11.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.11-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.11-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.11-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.11-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Hovawart standing on the beach.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart.13.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Hovawart.13.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.13-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.13-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.13-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Hovawart.13-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1117,6 +1271,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Hovawart"
+        "breed_name_formatted": "Hovawart",
+        "shopCta": false
     }
 }

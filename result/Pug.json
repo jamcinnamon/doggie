@@ -17,9 +17,9 @@
                     "akc_org_health": "<p>The Pug's dark, appealing eyes are one of his main attractions, but also one of his vulnerable spots. Eye problems including corneal ulcers and dry eye have been known to occur. Like all flat-faced breeds, Pugs sometimes experience breathing problems and do poorly in sunny, hot, or humid weather. The website of the breed's parent club, the Pug Dog Club of America, offers detailed information on breed health.</p>",
                     "akc_org_nutrition": "<p>The Pug should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Pugs live to eat and are prone to obesity, so watch your dog's calorie consumption and weight level. , so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Pug's short, smooth, glossy coat needs minimal maintenance, but it does shed. Weekly brushing with a medium-bristle brush, a rubber grooming mitt, or a hound glove will help to remove the loose hair and help keep him looking his best. Pugs don't need to be bathed unless they happen to get into something particularly messy or start to get a doggy odor. The Pug's nails should be trimmed regularly, as overly long nails can cause him discomfort.</p>",
-                    "akc_org_exercise": "<p>Given the opportunity, a Pug will happily spend much of the day snuggling on the sofa'which, combined with the breed's fondness for eating, makes obesity a real possibility. But the Pug is playful, sturdy, and lively, too, and owners can keep the breed fit with daily opportunities for moderate exercise, such as walks or play sessions in the yard. It's vital to remember that as a short-faced breed Pugs aren't tolerant of hot weather, and they shouldn't do strenuous exercise when it's warm or humid out'better to be in air-conditioning. Some canine sports in which Pugs participate and excel include agility, obedience, and rally.</p>",
+                    "akc_org_exercise": "<p>Given the opportunity, a Pug will happily spend much of the day snuggling on the sofa'\u00bfwhich, combined with the breed's fondness for eating, makes obesity a real possibility. But the Pug is playful, sturdy, and lively, too, and owners can keep the breed fit with daily opportunities for moderate exercise, such as walks or play sessions in the yard. It's vital to remember that as a short-faced breed Pugs aren't tolerant of hot weather, and they shouldn't do strenuous exercise when it's warm or humid out'\u00bfbetter to be in air-conditioning. Some canine sports in which Pugs participate and excel include agility, obedience, and rally.</p>",
                     "akc_org_training": "<p>The Pug has been bred to be a companion and a pleasure to his owners. He has an even and stable temperament, great charm, and an outgoing, loving disposition. Pugs live to please their people, so they are generally easy to train. Their feelings are easily hurt, and harsh training methods should never be used. A Pug wants to be with his family and will be unhappy if he is regularly left alone for long periods of time. Early socialization and puppy training classes are recommended.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Eye Examination by a board Certified ACVO Ophthalmologist",
                     "test_3": "Patellar Luxation",
@@ -80,6 +80,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Shih Tzu, Chinese Crested, English Toy Spaniel, Tibetan Spaniel, Japanese Chin",
                             "links": [],
+                            "popularity_2025": 90,
                             "popularity_2024": 87,
                             "popularity_2023": 91,
                             "popularity_2022": 96,
@@ -107,6 +108,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Pekingese, Shih Tzu, Chihuahua, Tibetan Spaniel, English Toy Spaniel",
                             "links": [],
+                            "popularity_2025": 103,
                             "popularity_2024": 103,
                             "popularity_2023": 103,
                             "popularity_2022": 105,
@@ -134,6 +136,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Boston Terrier, Bulldog, Bull Terrier, Miniature Bull Terrier, Pug",
                             "links": [],
+                            "popularity_2025": 1,
                             "popularity_2024": 1,
                             "popularity_2023": 1,
                             "popularity_2022": 1,
@@ -161,6 +164,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "French Bulldog, Affenpinscher, Pug, Rat Terrier",
                             "links": [],
+                            "popularity_2025": 23,
                             "popularity_2024": 23,
                             "popularity_2023": 23,
                             "popularity_2022": 24,
@@ -188,6 +192,7 @@
                             "life_expectancy": "10-18 years",
                             "related_breeds": "Tibetan Spaniel, Tibetan Terrier, Russian Tsvetnaya Bolonka, Lhasa Apso, Havanese",
                             "links": [],
+                            "popularity_2025": 21,
                             "popularity_2024": 20,
                             "popularity_2023": 20,
                             "popularity_2022": 20,
@@ -203,7 +208,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,7 +462,7 @@
                     "breed_name_url": "pug",
                     "breed_name": "Pug",
                     "akc_org_blurb": "Once the mischievous companion of Chinese emperors, and later the mascot of Holland's royal House of Orange, the small but solid Pug is today adored by his millions of fans around the world. Pugs live to love and to be loved in return.",
-                    "akc_org_about": "The Pug's motto is the Latin phrase 'multum in parvo' (a lot in a little)'an apt description of this small but muscular breed. They come in three colors: silver or apricot-fawn with a black face mask, or all black. The large round head, the big, sparkling eyes, and the wrinkled brow give Pugs a range of human-like expressions'surprise, happiness, curiosity'that have delighted owners for centuries.\n\n\n\n Pug owners say their breed is the ideal house dog. Pugs are happy in the city or country, with kids or old folks, as an only pet or in a pack. They enjoy their food, and care must be taken to keep them trim. They do best in moderate climates'not too hot, not too cold'but, with proper care, Pugs can be their adorable selves anywhere.",
+                    "akc_org_about": "The Pug's motto is the Latin phrase 'multum in parvo'\u009d (a lot in a little)'\u00bfan apt description of this small but muscular breed. They come in three colors: silver or apricot-fawn with a black face mask, or all black. The large round head, the big, sparkling eyes, and the wrinkled brow give Pugs a range of human-like expressions'\u00bfsurprise, happiness, curiosity'\u00bfthat have delighted owners for centuries.\n\n\n\n Pug owners say their breed is the ideal house dog. Pugs are happy in the city or country, with kids or old folks, as an only pet or in a pack. They enjoy their food, and care must be taken to keep them trim. They do best in moderate climates'\u00bfnot too hot, not too cold'\u00bfbut, with proper care, Pugs can be their adorable selves anywhere.",
                     "mp_description": "There's a lot of personality packed into the Pug's small, sturdy frame. Even-tempered, outgoing and playful, your Pug puppy will be happy to be wherever you are. He'll thrive in moderate temperatures, with lots of love and some exercise for both his muscular body and curious mind. His expressive face, charming personality and loving nature are irresistible."
                 }
             },
@@ -503,7 +508,7 @@
                 "pug": {
                     "markings": [
                         {
-                            "marking_index": 386,
+                            "marking_index": 388,
                             "breed_name_url": "pug",
                             "breed_name": "Pug",
                             "akc_code": "512",
@@ -519,7 +524,7 @@
                 "pug": {
                     "colors": [
                         {
-                            "color_index": 1248,
+                            "color_index": 1264,
                             "breed_name_url": "pug",
                             "breed_name": "Pug",
                             "akc_code": "512",
@@ -530,7 +535,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1249,
+                            "color_index": 1265,
                             "breed_name_url": "pug",
                             "breed_name": "Pug",
                             "akc_code": "512",
@@ -642,8 +647,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25390%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -691,8 +696,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -743,8 +748,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -769,8 +774,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -795,8 +800,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -899,8 +904,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -910,7 +915,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1257,32 +1264,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Pug, often called the Pug Dog, is an ancient breed that can be traced back some 2,000 years. The emperors of ancient China had a preference for flat-faced toy dogs\u2014the Pekingese, Shih Tzu, and Pug were all developed as refined pets of the emperor, his family, and members of the imperial court. Like many breeds favored by Far Eastern potentates of the ancient world, Pugs were a closely held treasure that outsiders could acquire only as a gift.</p>\n<p>The Pug\u2019s career as citizen of the world began sometime in the 1500s, when Dutch traders returned to Europe with specimens of the breed. Legend holds that the Pug became the mascot of Holland\u2019s royal House of Orange when a Pug save the life of the Prince of Orange by barking to warn the prince of an attack on his camp by Spanish troops. When William and Mary of Orange arrived in England to assume the monarchy, their Pugs accompanied them and began a craze for the breed among the British.</p>\n<p>The worldwide fascination with Pugs can be gauged by how many names the breed has had in various eras and places: Lo-sze (China), Mopsi (Finland), Doguillo (Spain) are just a few. Among the Dutch, still closely associated with Pugs, they are known as Mophonds.</p>\n<p>Theories abound as to the origin of the name Pug. One suggests that Pug is based on the Latin word \u201cpugnus,\u201d meaning \u201cfist\u201d\u2014the idea being that the dog\u2019s face resembles a clenched fist.</p>\n",
-            "excerpt": "The Pug, often called the Pug Dog, is an ancient breed that can be traced back some 2,000 years. The emperors of ancient China had a preference for flat-faced toy dogs\u2014the Pekingese, Shih Tzu, and Pug were all developed as&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1291,6 +1280,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Pug"
+        "breed_name_formatted": "Pug",
+        "shopCta": false
     }
 }

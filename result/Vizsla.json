@@ -12,14 +12,14 @@
                 "vizsla": {
                     "breed_name_url": "vizsla",
                     "breed_name": "Vizsla",
-                    "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2024/12/19122010/Vizsla-Club-of-America-Health-Statement-Nov-2024.pdf",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Vizslas are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, autoimmune thyroiditis and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Vizslas are healthy dogs.</p>",
-                    "akc_org_health": "<p>Vizslas are generally a healthy breed. A typical lifespan is about 12 to 15 years. As in all breeds'and in mixed breeds'cancers are a concern. Responsible breeders screen their stock for health conditions such as such as seasonal allergies; eye disorders, including melanosis or entropion; hip dysplasia; epilepsy; and ear infections. Careful breeders do their homework ahead of time for the best odds of producing sound, healthy pups.</p>",
+                    "akc_org_health": "<p>Vizslas are generally a healthy breed. A typical lifespan is about 12 to 15 years. As in all breeds'\u00bfand in mixed breeds'\u00bfcancers are a concern. Responsible breeders screen their stock for health conditions such as such as seasonal allergies; eye disorders, including melanosis or entropion; hip dysplasia; epilepsy; and ear infections. Careful breeders do their homework ahead of time for the best odds of producing sound, healthy pups.</p>",
                     "akc_org_nutrition": "<p>The Vizsla should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Most Vizslas are good eaters, and there is considerable variation in individual dogs' caloric needs; a young, active dog may require four or five cups each day of a high-calorie food, while older or less active dogs may need less than half that quantity. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
                     "akc_org_grooming": "<p>Vizslas have a short, sleek coat with no undercoat, so they don't require complicated grooming. They do shed, and occasional brushing with a rubber grooming brush is helpful. When they get especially dirty (or when they roll in something smelly), they will need a bath with lukewarm water, a good-quality dog soap, and thorough rinsing. It is important to keep the toenails short, either with a clipper or with a grinding tool. Ears should be checked frequently for dirt, wax build-up, or signs of irritation. Regular use of a mild ear-cleaning product will help prevent problems. To keep teeth and gums healthy, regular cleaning is recommended; use a product formulated for dogs (not human toothpaste).</p>",
-                    "akc_org_exercise": "<p>Vizslas were bred to be active hunting dogs, and they need both physical and mental exercise. Individual dogs' needs vary, but, in general, owners should plan on a minimum of 30 minutes of active exercise daily'and some dogs will need more than that. In addition to leash walks and games of fetch, most Vizslas need opportunities to run hard off-leash on a regular basis. Mental exercise is as important as physical activity, so training should be part of their routine. Vizslas can be excellent running or jogging companions, with the caveat that young dogs should not run long distances until they reach maturity at about 18 to 24 months. Older Vizslas typically remain active and playful.</p>",
-                    "akc_org_training": "<p>Vizslas need consistent, positive training, starting in puppyhood. They are highly intelligent, curious, and sometimes manipulative, so owners need to establish solid communication and teach good behavior. Untrained Vizslas are hard to live with. They can find many creative ways get into trouble if they don't have a 'job.' Fortunately, they typically love training and thrive on the attention they receive. This is a sensitive breed, so early and ongoing socialization is important to make sure the dog has the confidence to enjoy various activities. With good socialization and consistent training, there are countless ways to have fun with these versatile dogs, including field trials, hunting tests, conformation, obedience, rally, agility, dock diving, barn hunts, lure coursing, scent work, and tracking.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_exercise": "<p>Vizslas were bred to be active hunting dogs, and they need both physical and mental exercise. Individual dogs' needs vary, but, in general, owners should plan on a minimum of 30 minutes of active exercise daily'\u00bfand some dogs will need more than that. In addition to leash walks and games of fetch, most Vizslas need opportunities to run hard off-leash on a regular basis. Mental exercise is as important as physical activity, so training should be part of their routine. Vizslas can be excellent running or jogging companions, with the caveat that young dogs should not run long distances until they reach maturity at about 18 to 24 months. Older Vizslas typically remain active and playful.</p>",
+                    "akc_org_training": "<p>Vizslas need consistent, positive training, starting in puppyhood. They are highly intelligent, curious, and sometimes manipulative, so owners need to establish solid communication and teach good behavior. Untrained Vizslas are hard to live with. They can find many creative ways get into trouble if they don't have a 'job.'\u009d Fortunately, they typically love training and thrive on the attention they receive. This is a sensitive breed, so early and ongoing socialization is important to make sure the dog has the confidence to enjoy various activities. With good socialization and consistent training, there are countless ways to have fun with these versatile dogs, including field trials, hunting tests, conformation, obedience, rally, agility, dock diving, barn hunts, lure coursing, scent work, and tracking.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Thyroid Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Wirehaired Vizsla, German Shorthaired Pointer, Pointer, Weimaraner",
                     "links": [],
+                    "popularity_2025": 36,
                     "popularity_2024": 35,
                     "popularity_2023": 35,
                     "popularity_2022": 33,
@@ -79,6 +80,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Wirehaired Pointing Griffon, Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, German Wirehaired Pointer",
                             "links": [],
+                            "popularity_2025": 130,
                             "popularity_2024": 159,
                             "popularity_2023": 142,
                             "popularity_2022": 142,
@@ -106,6 +108,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "German Wirehaired Pointer, Portuguese Pointer, Slovakian Wirehaired Pointer, German Longhaired Pointer, Pointer",
                             "links": [],
+                            "popularity_2025": 9,
                             "popularity_2024": 10,
                             "popularity_2023": 10,
                             "popularity_2022": 10,
@@ -133,6 +136,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Portuguese Pointer, German Shorthaired Pointer, Slovakian Wirehaired Pointer, Pudelpointer, Braque du Bourbonnais",
                             "links": [],
+                            "popularity_2025": 111,
                             "popularity_2024": 121,
                             "popularity_2023": 125,
                             "popularity_2022": 107,
@@ -160,6 +164,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Vizsla, Pointer, Dalmatian, Braque Francais Pyrenean, German Shorthaired Pointer",
                             "links": [],
+                            "popularity_2025": 54,
                             "popularity_2024": 55,
                             "popularity_2023": 48,
                             "popularity_2022": 44,
@@ -175,7 +180,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -429,7 +434,7 @@
                     "breed_name_url": "vizsla",
                     "breed_name": "Vizsla",
                     "akc_org_blurb": "The Vizsla is a versatile, red-coated gundog built for long days in the field. For centuries these rugged but elegant athletes have been the pride of Hungarian sportsmen, and their popularity in America increases with each passing year.",
-                    "akc_org_about": "The Vizsla is easily recognized by his sleek golden-rust coat. They can stand between 21 to 24 inches at the shoulder and are the picture of a lean, light-footed hunter's companion. The long, silky ears frame a facial expression that is sensitive and loving around the house and intense when at work.\n\n\n\n As a hunter expected to work closely with humans, Vizslas form a tight bond with their owners and hate to be left alone.\n\n\n\n Athletes of many talents, Vizslas excel at various sports and activities. They are eager and graceful trotters of great stamina, making them ideal jogging or biking companions. An expert on the breed tells us, 'If you don't have the time to encourage this breed's full use of its brain, you're wasting a good dog.'",
+                    "akc_org_about": "The Vizsla is easily recognized by his sleek golden-rust coat. They can stand between 21 to 24 inches at the shoulder and are the picture of a lean, light-footed hunter's companion. The long, silky ears frame a facial expression that is sensitive and loving around the house and intense when at work.\n\n\n\n As a hunter expected to work closely with humans, Vizslas form a tight bond with their owners and hate to be left alone.\n\n\n\n Athletes of many talents, Vizslas excel at various sports and activities. They are eager and graceful trotters of great stamina, making them ideal jogging or biking companions. An expert on the breed tells us, 'If you don't have the time to encourage this breed's full use of its brain, you're wasting a good dog.'\u009d",
                     "mp_description": "People will stop you in the street when you're out walking with this gorgeous redhead. The Vizsla's strong elegant body, alert face and unusual coat color are a striking presence. But the Vizsla isn't just about good looks. This all-purpose hunting dog forms strong attachments and loves to be a part of family activities, whether a game of Frisbee or a run in the park. Your Vizsla puppy is both smart and loving. He'll be up for anything, as long as he can do it with you."
                 }
             },
@@ -581,7 +586,7 @@
                     "national_breed_club": "Vizsla Club of America, Inc.",
                     "national_breed_club_url": "www.vcaweb.org",
                     "breed_referral_contact_name": "Florence Duggan",
-                    "breed_referral_contact_phone_number": "(908) 451-1521",
+                    "breed_referral_contact_phone_number": "(908) 789-9328",
                     "breed_referral_contact_email": "flopete4@aol.com",
                     "breed_referral_contact_address": "451 Longfellow Ave\nWestfield, NJ 07090-4333",
                     "breed_referral_directory_title": "",
@@ -669,8 +674,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775202168",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25939%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -718,8 +723,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -770,8 +775,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -796,8 +801,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -822,8 +827,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -926,8 +931,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -937,7 +942,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1272,32 +1279,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Organized in the early 1950s, The Vizsla Club of America, Inc. is the official AKC Parent Club for the Vizsla in the U.S."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Magyar people bolted from the Russian steppes sometime in the mid-800s and for 50 years ravaged Western Europe. These brutal marauders rampaged across the continent on horseback, leaving in their wake a wide swath of death and destruction. They ranged as far west as Paris and as far south as the toe of Italy, before settling in what is now Hungary.</p>\n<p>The supremacy of Magyar cavalry was predicated on three qualities: speed, agility, and toughness. Accordingly, Magyar warriors carefully bred these qualities into their horses\u2014and their dogs. In this lightning-fast kingdom on horseback, it was either keep up or perish. The Magyars\u2019 nimble red dogs, ancestors of the modern Vizsla, kept up.</p>\n<p>Over centuries, Hungarian nobles and warlords refined these dogs and set the type of the modern Vizsla. The breed became famous as a swift, all-purpose hunting dog who could do just about anything asked. In modern times, that eagerness has won Vizslas generations of American fans.</p>\n<p>The first Vizsla to come to America, in 1950, was smuggled out of Communist Hungary with the help of a U.S. State Department employee. Fifty years later, a Vizsla named Chartay became the first dog in AKC history to earn championships in five different sports\u2014a quintuple champion. It\u2019s no wonder that the words \u201cversatile\u201d and \u201cVizsla\u201d so often appear in the same sentence.</p>\n",
-            "excerpt": "The Magyar people bolted from the Russian steppes sometime in the mid-800s and for 50 years ravaged Western Europe. These brutal marauders rampaged across the continent on horseback, leaving in their wake a wide swath of death and destruction. They&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1306,6 +1295,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Vizsla"
+        "breed_name_formatted": "Vizsla",
+        "shopCta": false
     }
 }

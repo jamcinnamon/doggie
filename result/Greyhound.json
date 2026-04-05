@@ -16,10 +16,10 @@
                     "mp_health": "<p>Greyhounds are generally a healthy breed. Like all breeds there may be some health issues, like cardiac disease. Some dogs may be faced with these health challenges in their lives, but the majority of Greyhounds are healthy dogs. The breed has few major health problems. Gastric torsion and bloat are life-threatening and require immediate action and treatment. Because they are athletes, Greyhounds can be subject to sports injuries such as pulled muscles, broken toes or split pads, and their fine, taut skin can be prone to tears and lacerations. The long, whip-like tails can split or break from impact.</p>",
                     "akc_org_health": "<p>Greyhounds are overall very healthy dogs, although there are a few conditions the breed can be prone to. As are most deep-chested breeds, the Greyhound is susceptible to bloat and gastric torsion, a sudden and life-threatening enlargement of the stomach that is sometimes accompanied by twisting. Owners should be aware of the symptoms of bloat and seek medical attention immediately if they occur. A condition called Greyhound neuropathy seems to be isolated in the breed. Other disorders that can occur include cardiac and eye conditions. Responsible breeders screen their stock for conditions that can affect the breed.</p>",
                     "akc_org_nutrition": "<p>Feed the Greyhound a high-quality dog food appropriate to his age (puppy, adult, or senior). The breed typically requires somewhat higher calories and protein than some dogs. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
-                    "akc_org_grooming": "<p>The Greyhound's short, smooth coat requires little grooming beyond regular baths and weekly rubdowns with a damp cloth or hound glove. His strong, fast-growing nails should be trimmed regularly if not worn down naturally, as overly long nails can cause the dog discomfort. The ears should be checked at least weekly for any buildup of wax or debris that could result in an infection, and cleaned if needed. The teeth should be brushed regularly'daily if possible'with a toothpaste formulated for dogs.</p>",
-                    "akc_org_exercise": "<p>The Greyhound is the cheetah of the dog world. While perfectly happy to lounge around the house all day, he is capable of amazing speed and energy when faced with potential prey'or the chance to chase a tennis ball or a coursing lure. Greyhounds require a regular schedule of exercise time and opportunities to (safely) run full-out. They must only be allowed off leash in a securely fenced area, as they may not be able to resist the urge to run off in pursuit of perceived prey.</p>",
+                    "akc_org_grooming": "<p>The Greyhound's short, smooth coat requires little grooming beyond regular baths and weekly rubdowns with a damp cloth or hound glove. His strong, fast-growing nails should be trimmed regularly if not worn down naturally, as overly long nails can cause the dog discomfort. The ears should be checked at least weekly for any buildup of wax or debris that could result in an infection, and cleaned if needed. The teeth should be brushed regularly'\u00bfdaily if possible'\u00bfwith a toothpaste formulated for dogs.</p>",
+                    "akc_org_exercise": "<p>The Greyhound is the cheetah of the dog world. While perfectly happy to lounge around the house all day, he is capable of amazing speed and energy when faced with potential prey'\u00bfor the chance to chase a tennis ball or a coursing lure. Greyhounds require a regular schedule of exercise time and opportunities to (safely) run full-out. They must only be allowed off leash in a securely fenced area, as they may not be able to resist the urge to run off in pursuit of perceived prey.</p>",
                     "akc_org_training": "<p>Training a Greyhound can be frustrating for anyone who does not understand the genetic origins of the Greyhound temperament. As a sighthound, or coursing breed, the Greyhound was developed to pursue game by sight rather than by scent. They course game independently of humans, making decisions on their own, unlike other types of hunting breeds that require a bit of direction. A Greyhound should be socialized from an early age with small animals and children. Keep training lessons short and sweet, as the Greyhound will become bored very easily. With his mild, sensitive personality, he needs a gentle approach in training, never harsh. Greyhounds are more interested in doing things *with* you than *for* you. They are very affectionate with their families, though they tend to be reserved with strangers.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Cardiac Exam",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Greyhound Polyneuropathy - DNA Test",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-13 years",
                     "related_breeds": "Italian Greyhound, Whippet, Saluki, Azawakh, Sloughi",
                     "links": [],
+                    "popularity_2025": 151,
                     "popularity_2024": 118,
                     "popularity_2023": 127,
                     "popularity_2022": 129,
@@ -80,6 +81,7 @@
                             "life_expectancy": "14-15 years",
                             "related_breeds": "Whippet, Greyhound, Toy Fox Terrier, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 53,
                             "popularity_2024": 56,
                             "popularity_2023": 62,
                             "popularity_2022": 63,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Greyhound, Italian Greyhound, Azawakh, Pharaoh Hound, Manchester Terrier (Standard)",
                             "links": [],
+                            "popularity_2025": 48,
                             "popularity_2024": 50,
                             "popularity_2023": 51,
                             "popularity_2022": 54,
@@ -134,6 +137,7 @@
                             "life_expectancy": "10-17 years",
                             "related_breeds": "Sloughi, Azawakh, Pharaoh Hound, Greyhound, Afghan Hound",
                             "links": [],
+                            "popularity_2025": 135,
                             "popularity_2024": 141,
                             "popularity_2023": 120,
                             "popularity_2022": 135,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Greyhound, Sloughi, Borzoi, Ibizan Hound, Saluki",
                             "links": [],
+                            "popularity_2025": 195,
                             "popularity_2024": 192,
                             "popularity_2023": 196,
                             "popularity_2022": 194,
@@ -184,6 +189,7 @@
                             "life_expectancy": "10-15 years",
                             "related_breeds": "Azawakh, Saluki, Borzoi, Greyhound, Pharaoh Hound",
                             "links": [],
+                            "popularity_2025": 201,
                             "popularity_2024": 197,
                             "popularity_2023": 200,
                             "popularity_2022": 197,
@@ -198,7 +204,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -452,7 +458,7 @@
                     "breed_name_url": "greyhound",
                     "breed_name": "Greyhound",
                     "akc_org_blurb": "The champion sprinter of dogdom, the Greyhound is a gentle, noble, and sweet-tempered companion with an independent spirit. For thousands of years these graceful hounds have been an object of fascination for artists, poets, and kings.",
-                    "akc_org_about": "Greyhounds are the essence of the dog breeder's credo 'Form follows function.' From the narrow, aerodynamic skull to the shock-absorbing pads of the feet, Greyhounds are perfectly constructed for high-speed pursuit. The lean beauty of the Greyhound 'inverted S' shape, created by the deep chest curving gently into a tightly tucked waist, has been an object of fascination for artists, poets, and kings for as long as human beings have called themselves civilized. Greyhounds are the template from which other coursing hounds have been struck.",
+                    "akc_org_about": "Greyhounds are the essence of the dog breeder's credo 'Form follows function.'\u009d From the narrow, aerodynamic skull to the shock-absorbing pads of the feet, Greyhounds are perfectly constructed for high-speed pursuit. The lean beauty of the Greyhound 'inverted S'\u009d shape, created by the deep chest curving gently into a tightly tucked waist, has been an object of fascination for artists, poets, and kings for as long as human beings have called themselves civilized. Greyhounds are the template from which other coursing hounds have been struck.",
                     "mp_description": "Your Greyhound puppy is from a long line of royalty, dating back about 5000 years, In fact, in olden times, only the aristocracy had Greyhounds. This lean and elegant sighthound is renowned for his speed and form. There is nothing quite like the sight of a Greyhound sprinting at full speed. Today, Greyhounds are sweet and affectionate family companions. They still have the independent spirit of their ancestors, so gentle and patient training is important. GIve him plenty of fenced space to run; he's got a strong prey drive and will take off after small animals if left to his own devices. With his natural need to run, he'll enjoy activities like lure coursing, too."
                 }
             },
@@ -498,7 +504,7 @@
                 "greyhound": {
                     "markings": [
                         {
-                            "marking_index": 239,
+                            "marking_index": 240,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -508,7 +514,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 240,
+                            "marking_index": 241,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -518,7 +524,7 @@
                             "markings_short": "TKD"
                         },
                         {
-                            "marking_index": 241,
+                            "marking_index": 242,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -528,7 +534,7 @@
                             "markings_short": "PRTI"
                         },
                         {
-                            "marking_index": 242,
+                            "marking_index": 243,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -544,7 +550,7 @@
                 "greyhound": {
                     "colors": [
                         {
-                            "color_index": 824,
+                            "color_index": 835,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -555,7 +561,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 825,
+                            "color_index": 836,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -566,7 +572,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 826,
+                            "color_index": 837,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -577,7 +583,7 @@
                             "color_short": "BL BRDL"
                         },
                         {
-                            "color_index": 827,
+                            "color_index": 838,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -588,7 +594,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 828,
+                            "color_index": 839,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -599,7 +605,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 829,
+                            "color_index": 840,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -610,7 +616,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 830,
+                            "color_index": 841,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -621,7 +627,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 831,
+                            "color_index": 842,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -632,7 +638,7 @@
                             "color_short": "WH & BL BRDL"
                         },
                         {
-                            "color_index": 832,
+                            "color_index": 843,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -643,7 +649,7 @@
                             "color_short": "WH & RD"
                         },
                         {
-                            "color_index": 833,
+                            "color_index": 844,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -654,7 +660,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 834,
+                            "color_index": 845,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -665,7 +671,7 @@
                             "color_short": "BL FN"
                         },
                         {
-                            "color_index": 835,
+                            "color_index": 846,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -676,7 +682,7 @@
                             "color_short": "WH & BLK BRDL"
                         },
                         {
-                            "color_index": 836,
+                            "color_index": 847,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -687,7 +693,7 @@
                             "color_short": "WH & BL"
                         },
                         {
-                            "color_index": 837,
+                            "color_index": 848,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -698,7 +704,7 @@
                             "color_short": "WH & BL FN"
                         },
                         {
-                            "color_index": 838,
+                            "color_index": 849,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -709,7 +715,7 @@
                             "color_short": "WH & RD BRDL"
                         },
                         {
-                            "color_index": 839,
+                            "color_index": 850,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -720,7 +726,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 840,
+                            "color_index": 851,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -731,7 +737,7 @@
                             "color_short": "BL BRDL & WH"
                         },
                         {
-                            "color_index": 841,
+                            "color_index": 852,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -742,7 +748,7 @@
                             "color_short": "RD & WH"
                         },
                         {
-                            "color_index": 842,
+                            "color_index": 853,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -753,7 +759,7 @@
                             "color_short": "BLK BRDL & WH"
                         },
                         {
-                            "color_index": 843,
+                            "color_index": 854,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -764,7 +770,7 @@
                             "color_short": "BL & WH"
                         },
                         {
-                            "color_index": 844,
+                            "color_index": 855,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -775,7 +781,7 @@
                             "color_short": "BL FN & WH"
                         },
                         {
-                            "color_index": 845,
+                            "color_index": 856,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -786,7 +792,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 846,
+                            "color_index": 857,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -797,7 +803,7 @@
                             "color_short": "FN & WH"
                         },
                         {
-                            "color_index": 847,
+                            "color_index": 858,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -808,7 +814,7 @@
                             "color_short": "LVR"
                         },
                         {
-                            "color_index": 848,
+                            "color_index": 859,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -819,7 +825,7 @@
                             "color_short": "LVR & WH"
                         },
                         {
-                            "color_index": 849,
+                            "color_index": 860,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -830,7 +836,7 @@
                             "color_short": "LVR BRDL"
                         },
                         {
-                            "color_index": 850,
+                            "color_index": 861,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -841,7 +847,7 @@
                             "color_short": "RD BRDL & WH"
                         },
                         {
-                            "color_index": 851,
+                            "color_index": 862,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -852,7 +858,7 @@
                             "color_short": "WH & FN"
                         },
                         {
-                            "color_index": 852,
+                            "color_index": 863,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -863,7 +869,7 @@
                             "color_short": "WH & LVR"
                         },
                         {
-                            "color_index": 853,
+                            "color_index": 864,
                             "breed_name_url": "greyhound",
                             "breed_name": "Greyhound",
                             "akc_code": "411",
@@ -975,8 +981,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24618%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -1024,8 +1030,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -1076,8 +1082,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1102,8 +1108,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1128,8 +1134,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1232,8 +1238,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1243,7 +1249,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1608,32 +1616,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 1907, the Greyhound Club of America is the official AKC Parent Club for the Greyhound."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Prehistoric art depicts doglike creatures and men chasing game, but the Greyhound story begins properly in Egypt some 5,000 years ago. The hounds of the pharaohs were designed to detect, chase, capture, and dispatch the fleet-footed wildlife of Egypt\u2019s deserts. To the pharaoh\u2019s subjects, the godlike beauty of these haughty hounds was an extension of their ruler\u2019s divine majesty. And ever after, from the Macedonia of Alexander the Great to the Moscow of the Tsars, nobles looked a bit nobler with an elegant hound by their side.</p>\n",
-            "excerpt": "Prehistoric art depicts doglike creatures and men chasing game, but the Greyhound story begins properly in Egypt some 5,000 years ago. The hounds of the pharaohs were designed to detect, chase, capture, and dispatch the fleet-footed wildlife of Egypt\u2019s deserts.&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1642,6 +1632,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Greyhound"
+        "breed_name_formatted": "Greyhound",
+        "shopCta": false
     }
 }

@@ -12,14 +12,14 @@
                 "japanese-terrier": {
                     "breed_name_url": "japanese-terrier",
                     "breed_name": "Japanese Terrier",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>null</p>",
                     "akc_org_health": "<p>Japanese Terriers are generally healthy dogs and responsible breeders test their stock for health conditions such as patellar luxation and Legg-Calve-Perthes disease. Their teeth should be brushed often, using a toothpaste designed for dogs. Regular visits to the vet for checkups and parasite control help to ensure your dog has a long, healthy life.</p>",
                     "akc_org_nutrition": "<p>The Japanese Terrier should do well on high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Japanese Terrier's short-haired, smooth coat requires minimal care. A weekly brushing with a soft brush or hound glove will keep his coat healthy and glossy, with an occasional bath only as needed. His ears should be regularly inspected for dirt or buildup of excess wax and cleaned if needed with soft gauze and an ear-cleaning solution. The nails should be trimmed often, keeping them short and neat, as overly long nails can cause the dog discomfort. Teeth should be brushed daily if possible, using a toothpaste formulated for dogs.</p>",
                     "akc_org_exercise": "<p>Japanese Terriers have moderate exercise needs. They require a couple of good walks or daily sessions in a fenced-in yard every day to maintain his mental and physical health. They enjoy activity but are also quite happy to curl up on the couch next to their owner. Due to their high trainability and versatility they can do well in a wide range of canine activities such as obedience, rally, and agility competitions.</p>",
                     "akc_org_training": "<p>The Japanese Terrier is extremely intelligent and trainable, although some can be stubborn and determined at times. Due to their high independence, training needs to be started early. Early socialization and puppy training classes with positive, reward-based training with gentle but firm corrections are highly recommended. A trainer who is terrier and primitive breed savvy are also recommended. Equally at home in the city or country, they are best kept in a fenced yard or on a lead, as they can eagerly run off. While they are one of the calmest of the terrier breeds, they are nevertheless high-energy dogs who require mental and physical exercises.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -68,6 +68,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Peruvian Inca Orchid, Rat Terrier, Smooth Fox Terrier, Chinese Crested, Xoloitzcuintli",
                             "links": [],
+                            "popularity_2025": 108,
                             "popularity_2024": 125,
                             "popularity_2023": 112,
                             "popularity_2022": 120,
@@ -94,6 +95,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Smooth Fox Terrier, Chihuahua, Manchester Terrier (Toy), Russian Toy, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 106,
                             "popularity_2024": 108,
                             "popularity_2023": 110,
                             "popularity_2022": 108,
@@ -121,6 +123,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Wire Fox Terrier, Parson Russell Terrier, Russell Terrier, Teddy Roosevelt Terrier, Toy Fox Terrier",
                             "links": [],
+                            "popularity_2025": 144,
                             "popularity_2024": 139,
                             "popularity_2023": 133,
                             "popularity_2022": 141,
@@ -136,7 +139,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -436,7 +439,7 @@
                 "japanese-terrier": {
                     "markings": [
                         {
-                            "marking_index": 135,
+                            "marking_index": 136,
                             "breed_name_url": "japanese-terrier",
                             "breed_name": "Japanese Terrier",
                             "akc_code": "251",
@@ -446,7 +449,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 136,
+                            "marking_index": 137,
                             "breed_name_url": "japanese-terrier",
                             "breed_name": "Japanese Terrier",
                             "akc_code": "251",
@@ -456,7 +459,7 @@
                             "markings_short": "TN MKGS"
                         },
                         {
-                            "marking_index": 137,
+                            "marking_index": 138,
                             "breed_name_url": "japanese-terrier",
                             "breed_name": "Japanese Terrier",
                             "akc_code": "251",
@@ -472,7 +475,7 @@
                 "japanese-terrier": {
                     "colors": [
                         {
-                            "color_index": 470,
+                            "color_index": 476,
                             "breed_name_url": "japanese-terrier",
                             "breed_name": "Japanese Terrier",
                             "akc_code": "251",
@@ -483,7 +486,7 @@
                             "color_short": "BLK TN & WH"
                         },
                         {
-                            "color_index": 471,
+                            "color_index": 477,
                             "breed_name_url": "japanese-terrier",
                             "breed_name": "Japanese Terrier",
                             "akc_code": "251",
@@ -595,8 +598,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B119969%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -644,8 +647,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -696,8 +699,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -722,8 +725,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -748,8 +751,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -852,8 +855,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -863,7 +866,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1142,7 +1147,7 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2020/12/20154701/Japanese-Terrier-standing-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2020/12/Japanese-Terrier-standing-outdoors.jpg",
                     "alt": "Japanese Terrier standing in profile outdoors.",
                     "caption": "",
                     "credit": "Katherine Winrich"
@@ -1160,7 +1165,7 @@
                     "credit": "Kisaki Nakatsukasa"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2020/12/20155100/Japanese-Terriers-together-portrait.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2020/12/Japanese-Terriers-together-portrait.jpg",
                     "alt": "Japanese Terriers together for a portrait on a white background.",
                     "caption": "",
                     "credit": "Kisaki Nakatsukasa"
@@ -1198,37 +1203,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": ""
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Around 1700, during the Edo Era, a small terrier-type dog was created in Japan. This dog was a\u00a0result of an out-cross breeding from a primitive type of English Smooth Fox Terrier and\u00a0Japanese native small breeds. The Smooth Fox Terrier was brought to the country by Dutch\u00a0sailors from the Netherlands to Nagasaki, Japan. After several generations, the offsprings of the\u00a0small terrier-type dogs were bred to some sort of Italian Greyhounds.<br />\nBy the 1900s, at the end of the Meiji Era, some of these best dogs were seen in the Kobe streets,\u00a0and were called the \u201cKobe Terriers\u201d. The appearance of these \u201cKobe Terriers\u201d was like a mix of\u00a0the modern Smooth Fox Terriers and the Japanese Terriers. These dogs were the first terrier-type\u00a0dogs to be bred in Japan. The dogs had several names like \u201cOyuki Terriers\u201d and \u201cMikado\u00a0Terriers\u201d, and were kept by the Japanese as well as some foreigners.<br />\nAround 1916, in the Nada ward near Kobe, a dog named \u201cKuro\u201d meaning \u201cblack\u201d in Japanese\u00a0was born from an out-cross breeding from English Toy Terriers and a Toy Bull Terrier both\u00a0imported from the Western countries. With careful selections of the breeding pairs out of these\u00a0offsprings and the \u201cKobe Terriers\u201d, a very short-haired, slim, small terrier type dog was born\u00a0which are today known as the Japanese Terriers.\u00a0By 1930, their work with the breed helped develop a standard and was finally recognized by the\u00a0Japan Kennel Club. The Japanese Terriers did not become widespread until 1940, when they\u00a0were seen in most major Japanese cities. The demand for this breed skyrocketed when these\u00a0cities demanded for a small, more active dog than large watch-dogs. However, the breed faced\u00a0two instances throughout its history where they faced extinction later on: first during World\u00a0War II, and then around 1948 when the Western breeds became more fashionable.</p>\n",
-            "excerpt": "Around 1700, during the Edo Era, a small terrier-type dog was created in Japan. This dog was a\u00a0result of an out-cross breeding from a primitive type of English Smooth Fox Terrier and\u00a0Japanese native small breeds. The Smooth Fox Terrier was&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Japanese Terriers on leash.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2020/12/Two-Japanese-Terriers-on-leash.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2020/12/Two-Japanese-Terriers-on-leash.jpg 500w, https://www.akc.org/wp-content/uploads/2020/12/Two-Japanese-Terriers-on-leash-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2020/12/Two-Japanese-Terriers-on-leash-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2020/12/Two-Japanese-Terriers-on-leash-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2020/12/Two-Japanese-Terriers-on-leash-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1237,6 +1219,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Japanese Terrier"
+        "breed_name_formatted": "Japanese Terrier",
+        "shopCta": false
     }
 }

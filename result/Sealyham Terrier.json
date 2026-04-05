@@ -12,14 +12,14 @@
                 "sealyham-terrier": {
                     "breed_name_url": "sealyham-terrier",
                     "breed_name": "Sealyham Terrier",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Sealyham Terriers are generally a healthy breed. Like all breeds there may be some health issues, eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Sealyham Terriers are healthy dogs.</p>",
                     "akc_org_health": "<p>Allergies are fairly common in the breed but are seldom of a really serious nature. There are several genetic eye diseases that potential sires and dams should be tested for before breeding. The American Sealyham Terrier Club provides detailed information on breed health. Non-genetic eye conditions such as tearing and infections can occur because of the breed's long eyebrows. If the dog is a pet, a shorter eyebrow fall is a good idea. Ear infections can occur due to the weight and position of the ears, but keeping the ears clean is usually all that is required for prevention and maintenance.</p>",
                     "akc_org_nutrition": "<p>The Sealyham Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). For a Sealy who competes in dog shows, avoid food containing extra dye, as the dye tends to stain beards and may also color the urine, which can leave hair yellowish. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
-                    "akc_org_grooming": "<p>The breed's weather-resistant, double 'jacket' and profuse leg and body furnishings must be combed and brushed every two or three days, as Sealy coats tend to mat easily. The coat does not shed but must be hand-stripped or clipped on a regular basis. Pet Sealyhams can be kept trimmed short with minimal furnishings, which makes their care easier. Bathing every three to four weeks is a good idea. For Sealyhams in show coat, washing at least the furnishings frequently is a must. The nails should be trimmed regularly, and the eyes and ears &nbsp;should be checked during grooming sessions.</p>",
+                    "akc_org_grooming": "<p>The breed's weather-resistant, double 'jacket'\u009d and profuse leg and body furnishings must be combed and brushed every two or three days, as Sealy coats tend to mat easily. The coat does not shed but must be hand-stripped or clipped on a regular basis. Pet Sealyhams can be kept trimmed short with minimal furnishings, which makes their care easier. Bathing every three to four weeks is a good idea. For Sealyhams in show coat, washing at least the furnishings frequently is a must. The nails should be trimmed regularly, and the eyes and ears &nbsp;should be checked during grooming sessions.</p>",
                     "akc_org_exercise": "<p>Sealys love to run in a safely enclosed area and enjoy plenty of exercise. They can overheat in hot, humid weather, so exercise is best in the early morning and in the evening. Grass stains are common, and it may be necessary to wash furnishings and condition often. Encourage Sealys to exercise so they get moderately tired, but not exhausted, and they will be calmer in the house. Sealys can be very active, and exercise helps them be better house pets.</p>",
                     "akc_org_training": "<p>As with most terriers, Sealys require a firm but not harsh training technique. The Sealy puppy should be socialized early, being gently exposed to a wide range of dogs, people, and places, and this will help to discourage any dog aggression later on. Sealys can be food guarders, and this must be corrected right away. Don't allow the dog to get away with it, ever.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Ophthalmologist Evaluation",
                     "test_2": "Primary Lens Luxation (PLL) - DNA Test",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Glen of Imaal Terrier, Norfolk Terrier, Norwich Terrier, Scottish Terrier, Dandie Dinmont Terrier",
                     "links": [],
+                    "popularity_2025": 163,
                     "popularity_2024": 168,
                     "popularity_2023": 169,
                     "popularity_2022": 164,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-15 years",
                             "related_breeds": "Skye Terrier, Dandie Dinmont Terrier, Norfolk Terrier, Sealyham Terrier, Norwich Terrier",
                             "links": [],
+                            "popularity_2025": 165,
                             "popularity_2024": 176,
                             "popularity_2023": 170,
                             "popularity_2022": 169,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Norwich Terrier, Glen of Imaal Terrier, West Highland White Terrier, Cairn Terrier, Sealyham Terrier",
                             "links": [],
+                            "popularity_2025": 126,
                             "popularity_2024": 130,
                             "popularity_2023": 134,
                             "popularity_2022": 138,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Border Terrier, Norfolk Terrier, Australian Terrier, West Highland White Terrier, Cairn Terrier",
                             "links": [],
+                            "popularity_2025": 109,
                             "popularity_2024": 104,
                             "popularity_2023": 105,
                             "popularity_2022": 109,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12 years",
                             "related_breeds": "Skye Terrier, Cairn Terrier, West Highland White Terrier, Soft Coated Wheaten Terrier, Kerry Blue Terrier",
                             "links": [],
+                            "popularity_2025": 57,
                             "popularity_2024": 54,
                             "popularity_2023": 59,
                             "popularity_2022": 60,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Glen of Imaal Terrier, Cesky Terrier, West Highland White Terrier, Skye Terrier, Sealyham Terrier",
                             "links": [],
+                            "popularity_2025": 186,
                             "popularity_2024": 180,
                             "popularity_2023": 186,
                             "popularity_2022": 186,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,7 +463,7 @@
                 "sealyham-terrier": {
                     "breed_name_url": "sealyham-terrier",
                     "breed_name": "Sealyham Terrier",
-                    "akc_org_blurb": "The Sealyham Terrier is brave and spirited, but not as spiky as smaller terriers. These sturdy, outgoing companions are recognized by their 'fall,' the mass of hair covering the forehead. Sealy fans enjoy their dog's sly sense of humor.",
+                    "akc_org_blurb": "The Sealyham Terrier is brave and spirited, but not as spiky as smaller terriers. These sturdy, outgoing companions are recognized by their 'fall,'\u009d the mass of hair covering the forehead. Sealy fans enjoy their dog's sly sense of humor.",
                     "akc_org_about": "Standing less than 11 inches at the shoulder and weighing about 24 pounds, Sealys are not big enough to be considered medium-sized dogs, but they stand among the strongest and most substantial of what we think of as small dogs.\n\n\n\n A typical Sealy is well-muscled, built low to ground, and moves easily with long, determined strides. The weatherproof coat is predominantly white, and a long, broad head is furnished with lavish facial hair. Despite their rep as the bruiser among short-legged terriers, Sealys are cute, funny, affectionate, outgoing, and trainable, if a bit stubborn. Their alertness and a big-dog bark make Sealys excellent watchdogs. Blessed with an adaptable nature, Sealys are amenable to city dwelling or country life.",
                     "mp_description": "As small as he is, the Sealyham Terrier is a strong, substantial dog, with an outgoing, charming personality. He makes an excellent companion, if you remember that he's first and foremost, all terrier. He may have a stubborn streak, tempered with a sense of humor that can't help but amuse. Your Sealyham Terrier puppy is trainable and friendly. He needs exercise, both physical and mental and lots of time with his family. The breed excels at dog sports, like agility, earthdog and rally."
                 }
@@ -504,7 +510,7 @@
                 "sealyham-terrier": {
                     "markings": [
                         {
-                            "marking_index": 93,
+                            "marking_index": 94,
                             "breed_name_url": "sealyham-terrier",
                             "breed_name": "Sealyham Terrier",
                             "akc_code": "219",
@@ -514,7 +520,7 @@
                             "markings_short": "BDGR MKGS"
                         },
                         {
-                            "marking_index": 94,
+                            "marking_index": 95,
                             "breed_name_url": "sealyham-terrier",
                             "breed_name": "Sealyham Terrier",
                             "akc_code": "219",
@@ -524,7 +530,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 95,
+                            "marking_index": 96,
                             "breed_name_url": "sealyham-terrier",
                             "breed_name": "Sealyham Terrier",
                             "akc_code": "219",
@@ -534,7 +540,7 @@
                             "markings_short": "TN MKGS"
                         },
                         {
-                            "marking_index": 96,
+                            "marking_index": 97,
                             "breed_name_url": "sealyham-terrier",
                             "breed_name": "Sealyham Terrier",
                             "akc_code": "219",
@@ -550,7 +556,7 @@
                 "sealyham-terrier": {
                     "colors": [
                         {
-                            "color_index": 335,
+                            "color_index": 341,
                             "breed_name_url": "sealyham-terrier",
                             "breed_name": "Sealyham Terrier",
                             "akc_code": "219",
@@ -576,7 +582,7 @@
                     "breed_referral_contact_name": "Barbara Shapiro",
                     "breed_referral_contact_phone_number": "(732) 915-9180",
                     "breed_referral_contact_email": "schnzrsgrl@aol.com",
-                    "breed_referral_contact_address": "12631 COPPER MOUNTAIN PASS\nBOYNTON BEACH, FL 33473-3605",
+                    "breed_referral_contact_address": "12631 Copper Mountain Pass\nBoynton Beach, FL 33473",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -662,8 +668,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775202168",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25619%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -711,8 +717,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -763,8 +769,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -789,8 +795,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -815,8 +821,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -919,8 +925,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -930,7 +936,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1283,32 +1291,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The name Sealyham Terrier honors the Sealy Ham estate on the Seal River, in southwestern Wales, where this sturdy and confident terrier was first bred. The father of the breed was an army captain named John Edwardes, who in the mid-1800s retired at age 40 and spent the rest of his life developing his dream dog.</p>\n<p>The Sealy\u2019s primary purpose was to work in support of the captain\u2019s<a href=\"/dog-breeds/otterhound/\"> Otterhound</a> pack. Otters in those days were considered pests who depleted the fish population on sprawling estates like Sealy Ham. Edwardes bred his terrier to be strong and tough enough to dig razor-clawed otters out of their lairs. Edwardes left behind no written records of his breedings, and modern authorities disagree as to the exact pedigree of the captain\u2019s original Sealys. Among the breed names bandied about in their theories are the<a href=\"/dog-breeds/bull-terrier/\"> Bull</a>, <a href=\"/dog-breeds/dandie-dinmont-terrier/\">Dandie Dinmont</a>, and <a href=\"/dog-breeds/west-highland-white-terrier/\">West Highland White</a> terriers. Whatever the exact breed mix, the captain succeeded admirably, creating a fearless, hardworking hunter who was also a delightful companion by the fireside. The years between the world wars were the breed\u2019s American heyday. Sealys won Westminster\u2019s Best in Show award three times in this era, among them was the most famous show dog of the Prohibition era, a Sealy named Bootlegger. Their high profile was further boosted by A-list Hollywood owners like Humphrey Bogart, Gary Cooper, and Cary Grant.</p>\n<p>Sealy popularity with pet owners has waned since those heady days\u2014puzzling, considering the breed\u2019s many fine qualities. \u201cThey could be one of the best-kept secrets in dogs,\u201d says one Sealy lover. The breed today is a bit larger and more affable than the feisty terriers first bred by Captain Edwardes. Their friendliness is put to good use as therapy workers in nursing homes and children\u2019s hospitals.</p>\n",
-            "excerpt": "The name Sealyham Terrier honors the Sealy Ham estate on the Seal River, in southwestern Wales, where this sturdy and confident terrier was first bred. The father of the breed was an army captain named John Edwardes, who in the&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1317,6 +1307,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Sealyham Terrier"
+        "breed_name_formatted": "Sealyham Terrier",
+        "shopCta": false
     }
 }

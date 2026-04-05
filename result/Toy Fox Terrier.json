@@ -12,14 +12,14 @@
                 "toy-fox-terrier": {
                     "breed_name_url": "toy-fox-terrier",
                     "breed_name": "Toy Fox Terrier",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "Toy Fox Terriers are generally a healthy breed. Like all breeds there may be some health issues, like patellar luxation and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Toy Fox Terriers are healthy dogs.",
                     "akc_org_health": "Obesity is a serious issue for Toy Fox Terriers. Healthy diet and exercise are a must. Responsible breeders will screen their stock for health conditions such as patellar luxation and eye disease.  The dog's anal glands must be checked often, and the teeth need to be cared for regularly.",
                     "akc_org_nutrition": "The Toy Fox Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
                     "akc_org_grooming": "The Toy Fox Terrier requires minimal grooming. Shedding is helped along by using a small shedding comb or a gentle hound glove. The breed needs only an occasional bath. The owner should start grinding or trimming the pup's toenails at a young age if possible, so that he will be accustomed to the procedure.",
-                    "akc_org_exercise": "Quick, alert, and athletic, Toy Fox Terriers like running and romping. They enjoy walking, running, and hiking outdoors when they have the chance. On 'days off,' they are happy to run laps in the living room! Kids especially are charmed by the unending energy and zeal for play throughout this dog's life, but as with all toy breeds, they are not recommended for small children. Their small size makes them ideal for an apartment, although they love to explore the outdoors.",
+                    "akc_org_exercise": "Quick, alert, and athletic, Toy Fox Terriers like running and romping. They enjoy walking, running, and hiking outdoors when they have the chance. On 'days off,'\u009d they are happy to run laps in the living room! Kids especially are charmed by the unending energy and zeal for play throughout this dog's life, but as with all toy breeds, they are not recommended for small children. Their small size makes them ideal for an apartment, although they love to explore the outdoors.",
                     "akc_org_training": "Early socialization and puppy training classes are recommended for all dogs and help to ensure that the Toy Fox Terrier grows into a well-adjusted, well-mannered companion. Housebreaking can involve just training the puppy to go outside, or it can include training him the use of a potty pad indoors, which can be very helpful for travel or during inclement weather conditions. Toy Fox Terriers are content and capable of any range of activities from hunting, to obedience, to just lounging around in the sun (or on the sofa). They are naturally extroverted and highly intelligent, which makes training, including housetraining, a breeze.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Thyroid Evaluation",
                     "test_3": "Primary Lens Luxation(PLL)",
@@ -47,6 +47,7 @@
                     "life_expectancy": "13-15 years",
                     "related_breeds": "Smooth Fox Terrier, Chihuahua, Manchester Terrier (Toy), Russian Toy, Miniature Pinscher",
                     "links": [],
+                    "popularity_2025": 106,
                     "popularity_2024": 108,
                     "popularity_2023": 110,
                     "popularity_2022": 108,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Wire Fox Terrier, Parson Russell Terrier, Russell Terrier, Teddy Roosevelt Terrier, Toy Fox Terrier",
                             "links": [],
+                            "popularity_2025": 144,
                             "popularity_2024": 139,
                             "popularity_2023": 133,
                             "popularity_2022": 141,
@@ -107,6 +109,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Toy Fox Terrier, Japanese Chin, Russian Toy, Papillon",
                             "links": [],
+                            "popularity_2025": 24,
                             "popularity_2024": 27,
                             "popularity_2023": 32,
                             "popularity_2022": 34,
@@ -134,6 +137,7 @@
                             "life_expectancy": "15-17 years",
                             "related_breeds": "Manchester Terrier (Standard), Rat Terrier, Miniature Pinscher, Toy Fox Terrier, Italian Greyhound",
                             "links": [],
+                            "popularity_2025": 131,
                             "popularity_2024": 115,
                             "popularity_2023": 126,
                             "popularity_2022": 130,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Papillon, Chinese Crested, Manchester Terrier (Toy), Miniature Pinscher, Toy Fox Terrier",
                             "links": [],
+                            "popularity_2025": 145,
                             "popularity_2024": 150,
                             "popularity_2023": 141,
                             "popularity_2022": 144,
@@ -181,6 +186,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Toy Fox Terrier, Rat Terrier, Italian Greyhound, Manchester Terrier (Toy), German Pinscher",
                             "links": [],
+                            "popularity_2025": 67,
                             "popularity_2024": 73,
                             "popularity_2023": 74,
                             "popularity_2022": 72,
@@ -196,7 +202,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -449,8 +455,8 @@
                 "toy-fox-terrier": {
                     "breed_name_url": "toy-fox-terrier",
                     "breed_name": "Toy Fox Terrier",
-                    "akc_org_blurb": "A diminutive satin-coated terrier with an amusing toy-dog personality, the Toy Fox Terrier is, as breed fanciers say, 'truly a toy and a terrier.' They began as barnyard ratters but are today beguiling companions with a big personality.",
-                    "akc_org_about": "A surefire recipe for fun: Take the lovability of a lapdog. Combine with terrier tenacity. Pour the mixture into a beautifully balanced container. Wrap in a tight-fitting satin coat. Top with large, erect ears and dark eyes that sparkle with eager intelligence. This is the Toy Fox Terrier, a lithe but sturdy little comedian standing under a foot tall but packed with enough charisma for a whole kennel of ordinary dogs. The breed's admirers like to say, 'TFTs are truly a toy and a terrier.'",
+                    "akc_org_blurb": "A diminutive satin-coated terrier with an amusing toy-dog personality, the Toy Fox Terrier is, as breed fanciers say, 'truly a toy and a terrier.'\u009d They began as barnyard ratters but are today beguiling companions with a big personality.",
+                    "akc_org_about": "A surefire recipe for fun: Take the lovability of a lapdog. Combine with terrier tenacity. Pour the mixture into a beautifully balanced container. Wrap in a tight-fitting satin coat. Top with large, erect ears and dark eyes that sparkle with eager intelligence. This is the Toy Fox Terrier, a lithe but sturdy little comedian standing under a foot tall but packed with enough charisma for a whole kennel of ordinary dogs. The breed's admirers like to say, 'TFTs are truly a toy and a terrier.'\u009d",
                     "mp_description": "The Toy Fox Terrier is a lot of terrier in a tiny toy body. The breed combines devotion and lovability with typical terrier tenacity. They're known for their fierce loyalty to their families as well as a playfulness and energy that makes them ideal family dogs, especially for families with older children. Your Toy Fox Terrier puppy is feisty and intelligent, and so adorable that he may get away with all sorts of mischief if not well-trained and socialized. He packs a lot of personality into that small frame, so teach him to be a great family member and you'll have a joyful pal for years to come."
                 }
             },
@@ -494,7 +500,7 @@
                 "toy-fox-terrier": {
                     "colors": [
                         {
-                            "color_index": 1329,
+                            "color_index": 1344,
                             "breed_name_url": "toy-fox-terrier",
                             "breed_name": "Toy Fox Terrier",
                             "akc_code": "519",
@@ -505,7 +511,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 1330,
+                            "color_index": 1345,
                             "breed_name_url": "toy-fox-terrier",
                             "breed_name": "Toy Fox Terrier",
                             "akc_code": "519",
@@ -516,7 +522,7 @@
                             "color_short": "WH & TN"
                         },
                         {
-                            "color_index": 1331,
+                            "color_index": 1346,
                             "breed_name_url": "toy-fox-terrier",
                             "breed_name": "Toy Fox Terrier",
                             "akc_code": "519",
@@ -527,7 +533,7 @@
                             "color_short": "WH BLK & TN"
                         },
                         {
-                            "color_index": 1332,
+                            "color_index": 1347,
                             "breed_name_url": "toy-fox-terrier",
                             "breed_name": "Toy Fox Terrier",
                             "akc_code": "519",
@@ -538,7 +544,7 @@
                             "color_short": "WH CHLT TN"
                         },
                         {
-                            "color_index": 1333,
+                            "color_index": 1348,
                             "breed_name_url": "toy-fox-terrier",
                             "breed_name": "Toy Fox Terrier",
                             "akc_code": "519",
@@ -650,8 +656,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25912%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -699,8 +705,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -751,8 +757,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -777,8 +783,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -803,8 +809,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -907,8 +913,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -918,7 +924,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1212,7 +1220,7 @@
                     "src": "https://www.akc.org/wp-content/uploads/2017/11/Toy-Fox-Terrier-running-outdoors.jpg",
                     "alt": "Toy Fox Terrier running outdoors.",
                     "caption": "",
-                    "credit": "\u00a9everydoghasastory - stock.adobe.com"
+                    "credit": ""
                 }
             ],
             "standard": {
@@ -1241,37 +1249,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Founded in 1994, the American Toy Fox Terrier Club is the AKC Parent Club for the Toy Fox Terrier."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>In the early 20th century, American breeders of <a href=\"https://www.akc.org/dog-breeds/smooth-fox-terrier/\">Smooth Fox Terriers</a> created the Toy Fox Terrier by crossing their litter runts with toy dogs, <a href=\"https://www.akc.org/dog-breeds/chihuahua/\">Chihuahuas</a> and <a href=\"https://www.akc.org/dog-breeds/italian-greyhound/\">Italian Greyhounds</a> among them. The result was a dog possessing the fire of a true terrier but with a beguiling toy-breed personality. They began as barnyard ratters but soon found their way to show business, where their cleverness, grace, and nifty looks served them well as circus trick dogs. Today they perform at championship levels in competitive agility.</p>\n",
-            "excerpt": "In the early 20th century, American breeders of Smooth Fox Terriers created the Toy Fox Terrier by crossing their litter runts with toy dogs, Chihuahuas and Italian Greyhounds among them. The result was a dog possessing the fire of a&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage portrait of a Toy Fox Terrier.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Toy-Fox-Terrier-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Toy-Fox-Terrier-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Toy-Fox-Terrier-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Toy-Fox-Terrier-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Toy-Fox-Terrier-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Toy-Fox-Terrier-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1280,6 +1265,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Toy Fox Terrier"
+        "breed_name_formatted": "Toy Fox Terrier",
+        "shopCta": false
     }
 }

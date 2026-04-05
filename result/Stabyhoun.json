@@ -12,14 +12,14 @@
                 "stabyhoun": {
                     "breed_name_url": "stabyhoun",
                     "breed_name": "Stabyhoun",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>The Stabyhoun is, despite its small population, fortunately a relatively healthy breed. The ASA and the NVSW do everything possible to keep it that way. Responsible breeders screen their stock for health conditions such as epilepsy, hip and elbow dysplasia, patent ductus arteriosus, and cerebral dysfunction. The ASA's breeding program is aimed to reduce these occurrences as much as possible, though it is not easy, as the causes are not always clear or strictly hereditary.</p>",
                     "akc_org_health": "<p>The Stabyhoun is, despite its small population, fortunately a relatively healthy breed. The ASA and the NVSW do everything possible to keep it that way. Responsible breeders screen their stock for health conditions such as epilepsy, hip and elbow dysplasia, patent ductus arteriosus, and cerebral dysfunction. The ASA's breeding program is aimed to reduce these occurrences as much as possible, though it is not easy, as the causes are not always clear or strictly hereditary.</p>",
                     "akc_org_nutrition": "<p>The Stabyhoun should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>A Stabyhoun's grooming needs are almost nonexistent. Unless he is neutered, any necessary hair trimming can be done yourself. A neutered dog also comes with what is called a \"castrated coat\" where the undercoat is exploding and may require a bit more grooming. &nbsp;&nbsp;&nbsp;&nbsp;Otherwise, the medium-length coat of the Stabyhoun is self-cleaning, meaning dirt falls off by itself when the coat is dry. One brush through it to remove the last remnants of sand and he is clean again. This also means that he only rarely gets a bath. Even if he really is very dirty, just a rinse or a swim in a clean pool is usually sufficient. Shampoo is only required if he has been rolling in something smelly; then, use a special, neutral dog shampoo so as not to strip his skin oils.</p>",
                     "akc_org_exercise": "<p>Daily exercise is necessary for the mental and physical health of your Staby. They do not require more than a good daily hour of exercise. Afterward, they are then content to sleep and rest quietly during the day. What is perhaps even more important is that the Staby needs a mental challenge. Stabys need to have a function in daily life, and preference should be given to something that offers variety. Agility, hunting, scent training, and lure coursing can all be productive and stimulating to your Staby. A busy dog is the perfect dog.</p>",
                     "akc_org_training": "<p>Stabys are self-motivated and quick learners. The reason for this lies mainly in the fact that the Staby had to work independently to destroy pests, so it was handy to have a real \"thinker.\" That suited the breed well at a time when there were few outside influences and hardly any traffic. &nbsp;&nbsp;&nbsp;&nbsp;With positive and gentle training, the Staby is quick to learn and wants to please. Too much pressure is never a good idea, while a good coach is important. The Staby likes a job, but his family must provide a fair and consistent approach to his training, which is very important for a peaceful, happy and diverse education. A tough approach is useless with the Staby. He will completely cease working and no longer voluntarily perform his duties.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -87,6 +87,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Nova Scotia Duck Tolling Retriever, Brittany, Chesapeake Bay Retriever, Drentsche Patrijshond, Welsh Springer Spaniel",
                             "links": [],
+                            "popularity_2025": 158,
                             "popularity_2024": 161,
                             "popularity_2023": 161,
                             "popularity_2022": 170,
@@ -150,7 +151,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -526,12 +527,12 @@
                 "stabyhoun": {
                     "breed_name_url": "stabyhoun",
                     "breed_name": "Stabyhoun",
-                    "breed_club_name": "Ameri-Can Stabyhoun Association",
-                    "breed_club_url": "http://www.stabyhouns.org/",
+                    "breed_club_name": "Stabyhoun",
+                    "breed_club_url": null,
                     "breed_club_pdf_url": "",
                     "breed_rescue_url": null,
-                    "national_breed_club": "Ameri-Can Stabyhoun Association",
-                    "national_breed_club_url": "http://www.stabyhouns.org/",
+                    "national_breed_club": "Stabyhoun",
+                    "national_breed_club_url": "",
                     "breed_referral_contact_name": "",
                     "breed_referral_contact_phone_number": "",
                     "breed_referral_contact_email": "",
@@ -621,8 +622,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25808%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -670,8 +671,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -722,8 +723,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -748,8 +749,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -774,8 +775,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -878,8 +879,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -889,7 +890,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1248,65 +1251,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Native to the Netherlands, the Stabyhoun is related to the <a href=\"https://www.akc.org/dog-breeds/drentsche-patrijshond/\">Drentsche Patrijshond</a> and Heidewachtel.\u00a0He probably owes his name to his versatility; the word Stabyhoun is derived from the words <em>sta mij bij</em> or &#8220;stand by me,&#8221; while <em>houn</em> is the Frisian word for dog and is pronounced &#8220;hoon.&#8221;</p>\n<p>The Stabyhoun that we know today shows definite similarities to dogs that were depicted in paintings from the 17th century. For example, those by the well-known Dutch artist Jan Steen. The Stabyhoun originated in the Frisian forest area of the Netherlands along with another breed, the Wetterhoun.\u00a0In the early 20th century, Stabyhoun and Wetterhoun were regularly crossbred with each other, thereby, the unique varieties of each were threatened to be lost. In 1938, a group of enthusiastic people of the Kynologenclub Friesland started purifying the two breeds again and, in 1942, both breeds were officially recognized.\u00a0Important names in this process were:\u00a0 J.\u00a0Bos, T.\u00a0van Dijk, B. de Graaf and W.\u00a0Hoeksema. The first standard was dated February 10, 1944.\u00a0In 1947, the Dutch Association for Staby and Wetterhounen (NVSW) was established with the mission to represent the interests of the Frisian breeds.</p>\n<p>The first recorded Stabyhoun litter born in the United States was in 1994. As of 2017, the population of the Stabyhoun is more than 7,000 dogs worldwide. His popularity has grown across much of Europe and North America, including\u00a0Belgium, Finland, Sweden,\u00a0Denmark, Norway, the US and the UK, in addition to his native Netherlands.</p>\n",
-            "excerpt": "Native to the Netherlands, the Stabyhoun is related to the Drentsche Patrijshond and Heidewachtel.\u00a0He probably owes his name to his versatility; the word Stabyhoun is derived from the words sta mij bij or &#8220;stand by me,&#8221; while houn is the&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Stabyhoun\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/stabyhoun1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/stabyhoun1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Stabyhoun\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist3.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist3.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist3-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist3-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist3-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Stabyhoun\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Stabyhoun\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Stabyhoun-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Stabyhoun\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist5.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist5.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist5-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist5-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist5-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Stabyhoun\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/stabyhoun6.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/stabyhoun6.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun6-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun6-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun6-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Stabyhoun\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/stabyhoun8.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/stabyhoun8.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun8-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun8-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/stabyhoun8-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Stabyhoun\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/StabyhounHist1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1315,6 +1267,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Stabyhoun"
+        "breed_name_formatted": "Stabyhoun",
+        "shopCta": false
     }
 }

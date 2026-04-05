@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>This is a shorthaired breed with a soft undercoat and a harsh outer coat. They do shed, and a good brushing about once a week will keep the dead hair on your floor to a minimum. Basically, Chessies don't require much grooming or bathing. As with all breeds, the nails should be trimmed regularly, as overly long nails can cause discomfort and problems walking and running.</p>",
                     "akc_org_exercise": "<p>This is an intelligent, high-energy breed. They really need a job and plenty of exercise. Hiking, running, hunting, and swimming are what they love to do. They excel in all the dog sports, such as obedience, tracking, and agility, although of course hunting and field work is what they were bred for.</p>",
                     "akc_org_training": "<p>Obedience training is a must for the Chesapeake. Young puppies should start out with early socialization and puppy training classes. These help to ensure that the Chesapeake will grow into a well-adjusted, well-mannered companion.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-13 years",
                     "related_breeds": "Nova Scotia Duck Tolling Retriever, Curly-Coated Retriever, Flat-Coated Retriever, Golden Retriever, Labrador Retriever",
                     "links": [],
+                    "popularity_2025": 56,
                     "popularity_2024": 52,
                     "popularity_2023": 54,
                     "popularity_2022": 52,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Nederlandse Kooikerhondje, Curly-Coated Retriever, Flat-Coated Retriever, Golden Retriever, Labrador Retriever",
                             "links": [],
+                            "popularity_2025": 69,
                             "popularity_2024": 69,
                             "popularity_2023": 83,
                             "popularity_2022": 81,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Chesapeake Bay Retriever, Flat-Coated Retriever, Labrador Retriever, Golden Retriever, Nova Scotia Duck Tolling Retriever",
                             "links": [],
+                            "popularity_2025": 168,
                             "popularity_2024": 163,
                             "popularity_2023": 167,
                             "popularity_2022": 156,
@@ -134,6 +137,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Golden Retriever, Curly-Coated Retriever, Chesapeake Bay Retriever, Nova Scotia Duck Tolling Retriever, Labrador Retriever",
                             "links": [],
+                            "popularity_2025": 98,
                             "popularity_2024": 97,
                             "popularity_2023": 100,
                             "popularity_2022": 103,
@@ -164,6 +168,7 @@
                                 "mp_url": "marketplace.akc.org/puppies/",
                                 "akc_url": "https://akc.org/dog-breeds/golden-retriever"
                             },
+                            "popularity_2025": 3,
                             "popularity_2024": 3,
                             "popularity_2023": 3,
                             "popularity_2022": 3,
@@ -191,6 +196,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Nova Scotia Duck Tolling Retriever, Chesapeake Bay Retriever, Flat-Coated Retriever, Curly-Coated Retriever, Golden Retriever",
                             "links": [],
+                            "popularity_2025": 2,
                             "popularity_2024": 2,
                             "popularity_2023": 2,
                             "popularity_2022": 2,
@@ -206,7 +212,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -712,8 +718,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775369586",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23990%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -761,8 +767,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -813,8 +819,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -839,8 +845,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -865,8 +871,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -969,8 +975,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -980,7 +986,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1333,53 +1341,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1918, The American Chesapeake Club is the official AKC Parent Club representing the Chesapeake Bay Retriever."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Wealthy owners of duck clubs that lined both shores of the Chesapeake Bay during the 19th century set the basic breed type of the Chesapeake Bay Retriever. <a href=\"https://www.akc.org/dog-breeds/newfoundland/\">Newfoundlands</a>, <a href=\"https://www.akc.org/dog-breeds/irish-water-spaniel/\">Irish Water Spaniels</a>, and hounds of undetermined origin were among the dogs thought to be in the genetic mix. By the time the AKC was founded in 1884, a definite Chessie type had been established. (Colorful regional breed names for the era\u2019s Chessie included the Red Chester and the Brown Winchester.)</p>\n<p>To understand the Chesapeake Bay Retriever, you must understand the Chesapeake Bay. For this purpose, there are two key features of this 200-mile-long estuary surrounded by Maryland and Virginia. First, because the bay is relatively shallow, it has a low capacity for storing heat; water temperatures get down around freezing in early winter and stay there until spring.</p>\n<p>Second, the Chesapeake Bay is located along what\u2019s called the Atlantic Flyway, a flight path taken by ducks and geese to their winter homes. Every year, the bay hosts a third of all migratory waterfowl wintering on the East Coast.</p>\n<p>Old-time sportsmen hoping to exploit this duck hunter\u2019s paradise built a retriever well-suited to the bay\u2019s frigid waters. The thick, oily, double coat of the Chessie is both insulating and waterproof; it repels moisture much the way a duck\u2019s feathers do. His broad chest acts as a plow against the ice floes and powerful hindquarters and large webbed feet enable him to swim tirelessly against the slashing winds that whip across the bay. Ideally equipped to perform their primary function, it has been reported that some Chessies are capable of retrieving 300 ducks in a single day. Whether this is true or simply the fireside boasting of hunters, it does convey an essential truth: The Chessie is a reliable, indefatigable retriever.</p>\n<p>Happily, the Chessie isn\u2019t a one-trick dog. These perceptive and sensitive souls make excellent therapy workers. Their sturdy build and acute scenting ability are highly valued by K-9 handlers in the fields of search-and-rescue work and drug and bomb detection. And their dashing good looks and athleticism are employed to great advantage in show rings and in a variety of dog sports.</p>\n",
-            "excerpt": "Wealthy owners of duck clubs that lined both shores of the Chesapeake Bay during the 19th century set the basic breed type of the Chesapeake Bay Retriever. Newfoundlands, Irish Water Spaniels, and hounds of undetermined origin were among the dogs&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Chesapeake Bay Retriever standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards004.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards004.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards004-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards004-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards004-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards004-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the American Kennel Club Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Chesapeake Bay Retriever standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards003.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards003.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards003-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards003-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards003-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/ChesBayRetvr_BreedStandards003-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the American Kennel Club Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Chesapeake Bay Retriever puppy head portrait outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-head-portrait.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-head-portrait.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-head-portrait-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-head-portrait-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-head-portrait-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-head-portrait-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Field Dog Imagery"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Chesapeake Bay Retriever retrieving a duck.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-holding-a-duck.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-holding-a-duck.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-holding-a-duck-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-holding-a-duck-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-holding-a-duck-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-holding-a-duck-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Field Dog Imagery"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Chesapeake Bay Retriever puppy playing in leaves outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-in-leaves.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-in-leaves.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-in-leaves-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-in-leaves-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-in-leaves-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Chesapeake-Bay-Retriever-puppy-in-leaves-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Field Dog Imagery"
-                }
-            ],
-            "tall_credits": true
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1388,6 +1357,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Chesapeake Bay Retriever"
+        "breed_name_formatted": "Chesapeake Bay Retriever",
+        "shopCta": false
     }
 }

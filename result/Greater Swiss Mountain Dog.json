@@ -16,10 +16,10 @@
                     "mp_health": "Greater Swiss Mountain Dogs are generally a healthy breed. Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease. GSMDs may be affected by bloat, a digestive disorder of the stomach. Some dogs may be faced with these health challenges in their lives, but the majority of Greater Swiss Mountain Dogs are healthy dogs. Because of the breed's characteristic large size, black color and thick undercoat, Swissies do not tolerate high temperatures well. If exercised for prolonged periods in hot, sunny conditions, a GSMD can fall prey to heat prostration or heatstroke. During the summer months, walks and other exercise should be planed for either early or late in the day, avoiding the hottest midday hours. A Swissy should have a sheltered place to escape from the heat of the day, and in some areas the only suitable daytime refuge may be inside an air-conditioned house.",
                     "akc_org_health": "The GSMD does not have any breed-specific disorders but can have health problems that affect large-breed dogs. This can include orthopedic issues, although overall the GSMD's orthopedics tend to be very good for a large breed. Splenic torsion, unrelated to gastric torsion, occurs more often in this breed than in other breeds. Owners should be aware of the possibility of bloat and know the symptoms, and what to do should it occur. Urinary incontinence is fairly common in puppies and spayed bitches. Epilepsy can occur in any pedigree; genetic markers for this have not yet been identified. Overall the GSMD tends to be a very healthy breed. More information on breed health can be found on the website of the Greater Swiss Mountain Dog Club of America.",
                     "akc_org_nutrition": "The Greater Swiss Mountain Dog can thrive on many types of diet, from kibble to raw to a combination of both. The most serious issue with feeding the GSMD is overfeeding, which leads to many digestive problems, including loose stools, and also leads to obesity, which is one of the greatest health problems in the breed.",
-                    "akc_org_grooming": "This is basically a 'wash and wear' breed, but they are double coated and do blow their undercoat, usually twice a year. When this is occurring they benefit from a good bath and blow-out, followed by a thorough brushing with a rake or shedding tool. For the rest of the year the occasional bath and brushing usually does the trick. They need regular nail-trims and ear and teeth cleaning.",
+                    "akc_org_grooming": "This is basically a 'wash and wear'\u009d breed, but they are double coated and do blow their undercoat, usually twice a year. When this is occurring they benefit from a good bath and blow-out, followed by a thorough brushing with a rake or shedding tool. For the rest of the year the occasional bath and brushing usually does the trick. They need regular nail-trims and ear and teeth cleaning.",
                     "akc_org_exercise": "The Greater Swiss Mountain Dog requires moderate exercise. A walk around the block or a romp in the woods generally will satisfy their daily exercise needs. This breed is much better suited for the person looking for a hiking companion than the person wanting a bicycling or marathon-running partner.",
                     "akc_org_training": "The GSMD is very food motivated and responds well to training using food rewards. They can also have a stubborn streak, however, so their owners must be more determined than they are. It is not recommended to use any harness-type training device on this breed. They are a draft breed, and the use of a harness (other than for draft work) just tends to make them pull that much harder. As with all dogs, early socialization and puppy training classesare recommended.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "8-11 years",
                     "related_breeds": "Bernese Mountain Dog, Appenzeller Sennenhund, Rottweiler, Saint Bernard, Entlebucher Mountain Dog",
                     "links": [],
+                    "popularity_2025": 71,
                     "popularity_2024": 82,
                     "popularity_2023": 87,
                     "popularity_2022": 83,
@@ -80,6 +81,7 @@
                             "life_expectancy": "7-10 years",
                             "related_breeds": "Greater Swiss Mountain Dog, Entlebucher Mountain Dog, Estrela Mountain Dog, Great Pyrenees, Appenzeller Sennenhund",
                             "links": [],
+                            "popularity_2025": 20,
                             "popularity_2024": 19,
                             "popularity_2023": 21,
                             "popularity_2022": 22,
@@ -124,6 +126,7 @@
                             "life_expectancy": "9-10 years",
                             "related_breeds": "Doberman Pinscher, Staffordshire Bull Terrier, Cane Corso, German Pinscher, German Shepherd Dog",
                             "links": [],
+                            "popularity_2025": 8,
                             "popularity_2024": 8,
                             "popularity_2023": 9,
                             "popularity_2022": 7,
@@ -151,6 +154,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Pyrenean Mastiff, Bernese Mountain Dog, Tibetan Mastiff, Spanish Mastiff, Caucasian Shepherd Dog",
                             "links": [],
+                            "popularity_2025": 63,
                             "popularity_2024": 62,
                             "popularity_2023": 55,
                             "popularity_2022": 56,
@@ -178,6 +182,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Bernese Mountain Dog, Appenzeller Sennenhund, Bavarian Mountain Scent Hound, Rottweiler, Greater Swiss Mountain Dog",
                             "links": [],
+                            "popularity_2025": 178,
                             "popularity_2024": 178,
                             "popularity_2023": 183,
                             "popularity_2022": 162,
@@ -193,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -493,7 +498,7 @@
                 "greater-swiss-mountain-dog": {
                     "colors": [
                         {
-                            "color_index": 1477,
+                            "color_index": 1493,
                             "breed_name_url": "greater-swiss-mountain-dog",
                             "breed_name": "Greater Swiss Mountain Dog",
                             "akc_code": "634",
@@ -504,7 +509,7 @@
                             "color_short": "BLK WH & RD"
                         },
                         {
-                            "color_index": 1478,
+                            "color_index": 1494,
                             "breed_name_url": "greater-swiss-mountain-dog",
                             "breed_name": "Greater Swiss Mountain Dog",
                             "akc_code": "634",
@@ -515,7 +520,7 @@
                             "color_short": "RD & WH"
                         },
                         {
-                            "color_index": 1479,
+                            "color_index": 1495,
                             "breed_name_url": "greater-swiss-mountain-dog",
                             "breed_name": "Greater Swiss Mountain Dog",
                             "akc_code": "634",
@@ -627,8 +632,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24603%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -676,8 +681,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -728,8 +733,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -754,8 +759,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -780,8 +785,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -884,8 +889,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -895,7 +900,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1224,49 +1231,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Swissies descend from war dogs brought over the Alps by Julius Caesar\u2019s legions. The Swiss utilized these mastiff-types when breeding their Alpine mountain dogs, or Sennenhund. Of these, Swissies are the oldest and the largest (or, the \u201cgreater\u201d).</p>\n<p>In remote mountain passes they toiled as all-around farm-and-pasture hands, specializing in hauling loads of meat and dairy to market in smartly outfitted dogcarts. The Greater Swiss is closely related to the Bernese Mountain Dog and is a component breed of the Saint Bernard and Rottweiler.</p>\n",
-            "excerpt": "Swissies descend from war dogs brought over the Alps by Julius Caesar\u2019s legions. The Swiss utilized these mastiff-types when breeding their Alpine mountain dogs, or Sennenhund. Of these, Swissies are the oldest and the largest (or, the \u201cgreater\u201d). In remote&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Greater Swiss Mountain Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-09-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"499\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Greater Swiss Mountain Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-07-500x499.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Greater Swiss Mountain Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Greater Swiss Mountain Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Greater-Swiss-Mountain-Dog-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1275,6 +1247,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Greater Swiss Mountain Dog"
+        "breed_name_formatted": "Greater Swiss Mountain Dog",
+        "shopCta": false
     }
 }

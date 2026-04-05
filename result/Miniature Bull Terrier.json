@@ -13,13 +13,13 @@
                     "breed_name_url": "miniature-bull-terrier",
                     "breed_name": "Miniature Bull Terrier",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/10/25142340/Miniature-Bull-Terrier-Health-Statement-October-2023.pdf",
-                    "mp_health": "<p>Miniature Bull Terriers are generally a healthy breed. Like all breeds there may be some health issues, like lens luxation/glaucoma, subaortic stenosis, mitral valve dysplasia, kidney failure and tail chasing (which may be a sign of neurological disorders that may/may not respond to behavioral modifications) and deafnesswhich is usually present from birth. Reputable, trustworthy breeders should be able to provide testing results (e.g., a yearly eye exam performed by a veterinary opthamologist; a Doppler EKG by a veterinary cardiologist) from the sire and dam to potential buyers. This will, at the very least, alert buyers to what kind of problems, if any, may be expected for their new puppy.</p>",
+                    "mp_health": "<p>Miniature Bull Terriers are generally a healthy breed. Like all breeds there may be some health issues, like lens luxation/glaucoma, subaortic stenosis, mitral valve dysplasia, kidney failure and tail chasing (which may be a sign of neurological disorders that may/may not respond to behavioral modifications) and deafness\u00bfwhich is usually present from birth. Reputable, trustworthy breeders should be able to provide testing results (e.g., a yearly eye exam performed by a veterinary opthamologist; a Doppler EKG by a veterinary cardiologist) from the sire and dam to potential buyers. This will, at the very least, alert buyers to what kind of problems, if any, may be expected for their new puppy.</p>",
                     "akc_org_health": "<p>Ask your dog's breeder for the results of health tests performed on both sire and dam, and results on the puppy itself for heart and kidney issues, deafness, luxating patellas, and primary lens luxation. Puppies can be susceptible to sudden lameness, so care should be exercised to limit some of their activities. The Miniature Bull Terrier Club of America requires breeder-members to test all breeding stock and puppies. Any responsible breeder should belong to the breed club and adhere to their rules.</p>",
                     "akc_org_nutrition": "<p>The Miniature Bull Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some Mini Bulls are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Miniature Bull Terrier doesn't require a lot of grooming beyond regular baths and a weekly once-over with a soft brush or hound glove. The breed's strong, fast-growing nails should be trimmed regularly using a nail clipper or grinder to avoid splitting and cracking of an overgrown nail. Their ears should be checked routinely to avoid a buildup of wax and debris, which can result in infection. Teeth should be brushed regularly and should also receive periodic cleanings from your veterinarian.</p>",
-                    "akc_org_exercise": "<p>Exercising an MBT can be tricky. They require enough exercise as puppies to stay in good condition and keep good muscle tone, yet they can be prone to 'sudden lameness.' This is from a combination of weight and density of the muscle, rapid growth rate, and the breed's very character, which keeps them in almost constant motion. Often their joints simply can't handle the excesses until the dog is fully matured. For that reason, exercise of an MBT puppy should be kept at a minimum. Never allow them to jump up and down from heights or make sudden stops at high speeds.</p>",
+                    "akc_org_exercise": "<p>Exercising an MBT can be tricky. They require enough exercise as puppies to stay in good condition and keep good muscle tone, yet they can be prone to 'sudden lameness.'\u009d This is from a combination of weight and density of the muscle, rapid growth rate, and the breed's very character, which keeps them in almost constant motion. Often their joints simply can't handle the excesses until the dog is fully matured. For that reason, exercise of an MBT puppy should be kept at a minimum. Never allow them to jump up and down from heights or make sudden stops at high speeds.</p>",
                     "akc_org_training": "<p>Typical terriers, Mini Bulls require a trainer with a firm hand and a gentle voice, as well as lots of patience and a great sense of humor. MBTs are highly intelligent, curious, and independent, although they do love to please their human once they know what you want. Many owners of Mini Bulls suggest clicker training. Whatever method you use, keep your tone positive, and be sure to keep training sessions light and fun to hold your MBT's attention. Early socialization is a must.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Cardiac Exam",
                     "test_2": "BAER Testing",
                     "test_3": "Laryngeal Paralysis (Miniature Bull Terrier Type) - DNA Test",
@@ -47,6 +47,7 @@
                     "life_expectancy": "11-13 years",
                     "related_breeds": "Bulldog, Staffordshire Bull Terrier, French Bulldog, American Staffordshire Terrier, Bull Terrier",
                     "links": [],
+                    "popularity_2025": 105,
                     "popularity_2024": 105,
                     "popularity_2023": 107,
                     "popularity_2022": 110,
@@ -80,6 +81,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Bull Terrier, French Bulldog, Bullmastiff, American Staffordshire Terrier, Staffordshire Bull Terrier",
                             "links": [],
+                            "popularity_2025": 10,
                             "popularity_2024": 9,
                             "popularity_2023": 7,
                             "popularity_2022": 6,
@@ -104,9 +106,10 @@
                             "origin": "England",
                             "breed_group": "Terrier Group",
                             "year_recognized": "1974",
-                            "life_expectancy": "12-14 years",
+                            "life_expectancy": "12-15 years",
                             "related_breeds": "American Staffordshire Terrier, Bull Terrier, Miniature Bull Terrier, Bulldog, Boxer",
                             "links": [],
+                            "popularity_2025": 61,
                             "popularity_2024": 63,
                             "popularity_2023": 72,
                             "popularity_2022": 75,
@@ -134,6 +137,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Boston Terrier, Bulldog, Bull Terrier, Miniature Bull Terrier, Pug",
                             "links": [],
+                            "popularity_2025": 1,
                             "popularity_2024": 1,
                             "popularity_2023": 1,
                             "popularity_2022": 1,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Staffordshire Bull Terrier, Bulldog, Boxer, Miniature Bull Terrier, Bull Terrier",
                             "links": [],
+                            "popularity_2025": 97,
                             "popularity_2024": 77,
                             "popularity_2023": 95,
                             "popularity_2022": 87,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Miniature Bull Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier, Bulldog",
                             "links": [],
+                            "popularity_2025": 86,
                             "popularity_2024": 72,
                             "popularity_2023": 65,
                             "popularity_2022": 64,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -503,7 +509,7 @@
                 "miniature-bull-terrier": {
                     "colors": [
                         {
-                            "color_index": 374,
+                            "color_index": 380,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -514,7 +520,7 @@
                             "color_short": "BRDL & WH"
                         },
                         {
-                            "color_index": 375,
+                            "color_index": 381,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -525,7 +531,7 @@
                             "color_short": "FN & WH"
                         },
                         {
-                            "color_index": 376,
+                            "color_index": 382,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -536,7 +542,7 @@
                             "color_short": "RD & WH"
                         },
                         {
-                            "color_index": 377,
+                            "color_index": 383,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -547,7 +553,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 378,
+                            "color_index": 384,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -558,7 +564,7 @@
                             "color_short": "WH & BRDL"
                         },
                         {
-                            "color_index": 379,
+                            "color_index": 385,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -569,7 +575,7 @@
                             "color_short": "WH & RD"
                         },
                         {
-                            "color_index": 380,
+                            "color_index": 386,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -580,7 +586,7 @@
                             "color_short": "BLK & BRDL"
                         },
                         {
-                            "color_index": 381,
+                            "color_index": 387,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -591,7 +597,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 382,
+                            "color_index": 388,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -602,7 +608,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 383,
+                            "color_index": 389,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -613,7 +619,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 384,
+                            "color_index": 390,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -624,7 +630,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 385,
+                            "color_index": 391,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -635,7 +641,7 @@
                             "color_short": "BLK BRDL & WH"
                         },
                         {
-                            "color_index": 386,
+                            "color_index": 392,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -646,7 +652,7 @@
                             "color_short": "BLK TN & WH"
                         },
                         {
-                            "color_index": 387,
+                            "color_index": 393,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -657,7 +663,7 @@
                             "color_short": "WH BLK & BRDL"
                         },
                         {
-                            "color_index": 388,
+                            "color_index": 394,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -668,7 +674,7 @@
                             "color_short": "WH BLK & TN"
                         },
                         {
-                            "color_index": 389,
+                            "color_index": 395,
                             "breed_name_url": "miniature-bull-terrier",
                             "breed_name": "Miniature Bull Terrier",
                             "akc_code": "227",
@@ -780,8 +786,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25017%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -829,8 +835,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -881,8 +887,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -907,8 +913,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -933,8 +939,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1037,8 +1043,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1048,7 +1054,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1395,45 +1403,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Bull Terrier was created as a fighting dog in the 1830s by crossing Bulldogs with now-extinct English terriers. Soon after, breeders began work on a miniaturized version to use as above-ground ratters (as opposed to \u201cgo to ground\u201d terriers, who burrow into the earth in search of quarry). The result of a very long trial-and- period was the Mini. Today\u2019s Minis are companion dogs, but the ratter instinct and a protective streak remain as souvenirs of the breed\u2019s formative years.</p>\n",
-            "excerpt": "The Bull Terrier was created as a fighting dog in the 1830s by crossing Bulldogs with now-extinct English terriers. Soon after, breeders began work on a miniaturized version to use as above-ground ratters (as opposed to \u201cgo to ground\u201d terriers,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Miniature Bull Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-08-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Miniature Bull Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-07-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Miniature Bull Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Miniature-Bull-Terrier-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1442,6 +1419,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Miniature Bull Terrier"
+        "breed_name_formatted": "Miniature Bull Terrier",
+        "shopCta": false
     }
 }

@@ -14,12 +14,12 @@
                     "breed_name": "Great Dane",
                     "parent_club_health_statement_link": "http://cdn.akc.org/Marketplace/Health-Statement/Great-Dane.pdf",
                     "mp_health": "Great Danes are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, eye disease, autoimmune thyroiditis and cardiac disease. Some dogs may be faced with these health challenges in their lives, but the majority of Great Danes are healthy dogs. Great Danes are fast growing and can have a lot of growing pains. Good nutrition, proper exercise is essential. A mild bone disorder called panosteitis is caused by inflammation of the growing long bone. It is usually self limiting, the pup will limp and the limp may go from leg to leg. A vet will prescribe an anti-inflammatory drug and the pup will grow out of it. Other more serious bone disease are usually nutritional in nature and can be dangerous to the Danes well being. Great Danes, as well as other deep-chested breeds, suffer from bloat and gastric torsion. Feeding two meals a day and limiting exercise after eating will help prevent this problem. Do not let your Dane get fat. The weight may go on easily, but it is hard getting it off. A heavy Dane will have a shorter life span. Excess weight will cause them to have mobility problems as seniors.",
-                    "akc_org_health": "Bloat, or gastric dilatation-volvulus (GDV), is the number-one killer of Danes. Owners should educate themselves to recognize the signs that bloat could be happening and what to do if so. Many breeders and owners consider a surgery called a prophylactic gastropexy ('preventative tack') that can help prevent some of the more serious aspects of GDV. Other health issues that can affect the breed include eye and cardiac diseases, hypothyroidism and autoimmune thyroiditis, and hip dysplasia. A responsible breeder will screenbreeding stock for conditions that can affect the breed.",
+                    "akc_org_health": "Bloat, or gastric dilatation-volvulus (GDV), is the number-one killer of Danes. Owners should educate themselves to recognize the signs that bloat could be happening and what to do if so. Many breeders and owners consider a surgery called a prophylactic gastropexy ('preventative tack'\u009d) that can help prevent some of the more serious aspects of GDV. Other health issues that can affect the breed include eye and cardiac diseases, hypothyroidism and autoimmune thyroiditis, and hip dysplasia. A responsible breeder will screenbreeding stock for conditions that can affect the breed.",
                     "akc_org_nutrition": "Feed the Great Dane a high-quality dog food appropriate to the dog's age (puppy, adult, or senior). Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not. Owners must be aware that the number-one killer of the breed is bloat, where the stomach distends and twists. The causes of bloat aren't fully understood, but experts agree that multiple small meals per day and preventing vigorous exercise around mealtimes can help reduce the chances of it happening.",
                     "akc_org_grooming": "For most of the year the Great Dane's short, smooth coat doesn't shed much, but given the size of the dog, this can still amount to a fair bit of hair. Weekly brushing with a medium-bristle brush, a rubber grooming mitt or tool, or a hound glove will help keep shedding to a minimum. During shedding season once or twice a year, however, hair loss will be more profuse, with a daily brushing ideal. Great Danes need a bath only occasionally, unless they get into something messy. As with all breeds, the Great Dane's nails should be trimmed regularly, because overly long nails can cause the dog pain as well as problems walking and running.",
                     "akc_org_exercise": "Great Danes may seem sedate, but they require daily exercise appropriate to their age. A brisk walk two or three times a day can be enough. They can make good companions on jogs or hikes, but you must wait until the dog is 2 years old to avoid damage to growing joints. Because of the risk of bloat, avoid rigorous exercise around mealtimes. Danes tend to follow their nose wherever a scent takes them, so they should always be kept on a leash and only allowed loose in areas secured with a tall fence. Many Great Danes enjoy participating in agility, obedience, tracking events, weight pulls, and sports such as flyball.",
-                    "akc_org_training": "Early socialization and puppy training classes are recommended. For a breed as large and powerful as the Great Dane, obedience training is a must. Socialization'gently exposing the puppy to a wide variety of people, places, and situations'will help him develop into a well-adjusted adult. Great Danes are sociable, friendly, and eager to please, and they respond well to firm, consistent training methods. They need to have human contact, affection, and socialization with other people and animals.",
-                    "text_yumove_link": "",
+                    "akc_org_training": "Early socialization and puppy training classes are recommended. For a breed as large and powerful as the Great Dane, obedience training is a must. Socialization'\u00bfgently exposing the puppy to a wide variety of people, places, and situations'\u00bfwill help him develop into a well-adjusted adult. Great Danes are sociable, friendly, and eager to please, and they respond well to firm, consistent training methods. They need to have human contact, affection, and socialization with other people and animals.",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -50,6 +50,7 @@
                         "mp_url": "marketplace.akc.org/puppies/",
                         "akc_url": "https://akc.org/dog-breeds/golden-retrievers"
                     },
+                    "popularity_2025": 22,
                     "popularity_2024": 21,
                     "popularity_2023": 19,
                     "popularity_2022": 19,
@@ -83,6 +84,7 @@
                             "life_expectancy": "6-10 years",
                             "related_breeds": "Neapolitan Mastiff, Bullmastiff, Pyrenean Mastiff, Tibetan Mastiff, Spanish Mastiff",
                             "links": [],
+                            "popularity_2025": 40,
                             "popularity_2024": 40,
                             "popularity_2023": 38,
                             "popularity_2022": 37,
@@ -110,6 +112,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Vizsla, Pointer, Dalmatian, Braque Francais Pyrenean, German Shorthaired Pointer",
                             "links": [],
+                            "popularity_2025": 54,
                             "popularity_2024": 55,
                             "popularity_2023": 48,
                             "popularity_2022": 44,
@@ -137,6 +140,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Briard, Belgian Malinois, Dutch Shepherd, Berger Picard, Border Collie",
                             "links": [],
+                            "popularity_2025": 102,
                             "popularity_2024": 100,
                             "popularity_2023": 109,
                             "popularity_2022": 111,
@@ -164,6 +168,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Doberman Pinscher, Jagdterrier, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 139,
                             "popularity_2024": 133,
                             "popularity_2023": 151,
                             "popularity_2022": 145,
@@ -191,6 +196,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Boxer, Rottweiler, Miniature Pinscher, Beauceron, German Pinscher",
                             "links": [],
+                            "popularity_2025": 15,
                             "popularity_2024": 16,
                             "popularity_2023": 15,
                             "popularity_2022": 15,
@@ -206,7 +212,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -506,7 +512,7 @@
                 "great-dane": {
                     "markings": [
                         {
-                            "marking_index": 421,
+                            "marking_index": 423,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -516,7 +522,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 422,
+                            "marking_index": 424,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -526,7 +532,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 423,
+                            "marking_index": 425,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -536,7 +542,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 424,
+                            "marking_index": 426,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -546,7 +552,7 @@
                             "markings_short": "BL MSK"
                         },
                         {
-                            "marking_index": 425,
+                            "marking_index": 427,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -556,7 +562,7 @@
                             "markings_short": "CHLT MKGS"
                         },
                         {
-                            "marking_index": 426,
+                            "marking_index": 428,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -566,7 +572,7 @@
                             "markings_short": "CHLT MSK"
                         },
                         {
-                            "marking_index": 427,
+                            "marking_index": 429,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -576,7 +582,7 @@
                             "markings_short": "FN MKGS"
                         },
                         {
-                            "marking_index": 428,
+                            "marking_index": 430,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -586,7 +592,7 @@
                             "markings_short": "MRL MKGS"
                         },
                         {
-                            "marking_index": 429,
+                            "marking_index": 431,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -596,7 +602,7 @@
                             "markings_short": "BRDL MKGS"
                         },
                         {
-                            "marking_index": 430,
+                            "marking_index": 432,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -612,7 +618,7 @@
                 "great-dane": {
                     "colors": [
                         {
-                            "color_index": 1397,
+                            "color_index": 1413,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -623,7 +629,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1398,
+                            "color_index": 1414,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -634,7 +640,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 1399,
+                            "color_index": 1415,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -645,7 +651,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1400,
+                            "color_index": 1416,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -656,7 +662,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 1401,
+                            "color_index": 1417,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -667,7 +673,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1402,
+                            "color_index": 1418,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -678,7 +684,7 @@
                             "color_short": "HLQN"
                         },
                         {
-                            "color_index": 1403,
+                            "color_index": 1419,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -689,7 +695,7 @@
                             "color_short": "MNTL"
                         },
                         {
-                            "color_index": 1404,
+                            "color_index": 1420,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -700,7 +706,7 @@
                             "color_short": "MRL"
                         },
                         {
-                            "color_index": 1405,
+                            "color_index": 1421,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -711,7 +717,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1406,
+                            "color_index": 1422,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -722,7 +728,7 @@
                             "color_short": "BL & WH"
                         },
                         {
-                            "color_index": 1407,
+                            "color_index": 1423,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -733,7 +739,7 @@
                             "color_short": "BL BRDL"
                         },
                         {
-                            "color_index": 1408,
+                            "color_index": 1424,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -744,7 +750,7 @@
                             "color_short": "CHLT"
                         },
                         {
-                            "color_index": 1409,
+                            "color_index": 1425,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -755,7 +761,7 @@
                             "color_short": "CHLT & WH"
                         },
                         {
-                            "color_index": 1410,
+                            "color_index": 1426,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -766,7 +772,7 @@
                             "color_short": "CHLT BRDL"
                         },
                         {
-                            "color_index": 1411,
+                            "color_index": 1427,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -777,7 +783,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 1412,
+                            "color_index": 1428,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -788,7 +794,7 @@
                             "color_short": "MNTL MRL"
                         },
                         {
-                            "color_index": 1413,
+                            "color_index": 1429,
                             "breed_name_url": "great-dane",
                             "breed_name": "Great Dane",
                             "akc_code": "614",
@@ -900,8 +906,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24572%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -949,8 +955,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -1001,8 +1007,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1027,8 +1033,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1053,8 +1059,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1157,8 +1163,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1168,7 +1174,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1447,7 +1455,7 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/07141952/Great-Dane-standing-in-profile-outdoors1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-standing-in-profile-outdoors1.jpg",
                     "alt": "Great Dane standing in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9slowmotiongli - stock.adobe.com"
@@ -1471,31 +1479,31 @@
                     "credit": "Photo by HOTdog"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/07140401/Great-Dane-in-an-obedience-course.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-in-an-obedience-course.jpg",
                     "alt": "Great Dane leaping over a jump in an obedience course indoors.",
                     "caption": "",
                     "credit": "Photo by Pix 'n Pages"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/07140416/Great-Dane-laying-down-in-the-garden.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-laying-down-in-the-garden.jpg",
                     "alt": "",
                     "caption": "",
                     "credit": "\u00a9Sonja Birkelbach - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/07140431/Great-Dane-moving-through-weaving-poles-in-agility.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-moving-through-weaving-poles-in-agility.jpg",
                     "alt": "Great Dane moving through weaving poles at the AKC National Agility Championship, April 1-3, 2022, Ocala, FL.",
                     "caption": "",
                     "credit": "\u00a9GreatDanePhotos"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/07140448/Great-Dane-sitting-in-obedience.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-sitting-in-obedience.jpg",
                     "alt": "Great Dane sitting and waiting in an obedience course.",
                     "caption": "",
                     "credit": "Photo by Pix 'n Pages"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/07140518/Senior-Great-Danes-laying-down-in-the-yard.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Senior-Great-Danes-laying-down-in-the-yard.jpg",
                     "alt": "Senior Great Danes laying down in the yard.",
                     "caption": "",
                     "credit": "\u00a9Dogs - stock.adobe.com"
@@ -1527,53 +1535,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 1889, the Great Dane Club of America is the official AKC Parent Club for the Great Dane."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>\u200bNo one is quite sure how or why Great Danes, a German breed, came to be associated with Denmark. (In Germany they\u2019re known as the Deutsche Dog, or \u201cGerman dog.\u201d) We do know that once upon a time, German nobles used Danes to hunt ferocious wild boars. Later, Danes became famous as protectors of their home and loved ones, a job they are still happy to perform.</p>\n",
-            "excerpt": "\u200bNo one is quite sure how or why Great Danes, a German breed, came to be associated with Denmark. (In Germany they\u2019re known as the Deutsche Dog, or \u201cGerman dog.\u201d) We do know that once upon a time, German nobles&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Great Dane standing in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Great Dane standing in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Great Dane standing in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Great Dane standing in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-10.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-10.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-10-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-10-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-10-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Great Dane standing in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-09.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Dane-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1582,6 +1551,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Great Dane"
+        "breed_name_formatted": "Great Dane",
+        "shopCta": false
     }
 }

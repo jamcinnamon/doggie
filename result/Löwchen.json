@@ -16,10 +16,10 @@
                     "mp_health": "<p>null</p>",
                     "akc_org_health": "<p>The majority of Lowchen are healthy little dogs. Responsible breeders screen their stock for health conditions such as hip dysplasia, patellar luxation (slipped stifle), cataracts, and progressive retinal atrophy. Your dog's breeder should provide copies of the parent's health-testing certifications so you can make informed decisions regarding your dog's health.</p>",
                     "akc_org_nutrition": "<p>The L\u00f6wchen should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The L\u00c3wchen's grooming requirements are surprisingly few'a good brushing every few days, followed by a nice bath every couple of weeks will keep him looking and feeling his best. Nails should be trimmed and ears cleaned regularly as well. The L\u00c3wchen can visit a professional groomer (or his breeder) every couple of months to keep the hair trimmed either into a 'puppy cut' or the traditional 'lion' trim.</p>",
+                    "akc_org_grooming": "<p>The L\u00c3\u00b6wchen's grooming requirements are surprisingly few'\u00bfa good brushing every few days, followed by a nice bath every couple of weeks will keep him looking and feeling his best. Nails should be trimmed and ears cleaned regularly as well. The L\u00c3\u00b6wchen can visit a professional groomer (or his breeder) every couple of months to keep the hair trimmed either into a 'puppy cut'\u009d or the traditional 'lion'\u009d trim.</p>",
                     "akc_org_exercise": "<p>The L\u00f6wchen is a charming, lively companion. He loves to play in his fenced yard or accompany his owner on long walks. He is very intelligent and loves having new challenges, and he's a great candidate for obedience or agility. He won't be suited to go on long-distance runs, but he is a sturdy little dog who can be happy doing just about any activity with his people.</p>",
                     "akc_org_training": "<p>With the L\u00f6wchen's history as a companion to royalty who were under constant threat, he is a very alert fellow and reacts quickly to suspicious noise or activity. He should be taught as a young puppy that barking excessively at every sound or motion is not necessary nor appreciated. He lives to please his owner, which makes training fairly easy, so long as you use positive methods. He does not respond well to harsh correction.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "13-15 years",
                     "related_breeds": "Lhasa Apso, Havanese, Biewer Terrier, Portuguese Water Dog, Tibetan Terrier",
                     "links": [],
+                    "popularity_2025": 159,
                     "popularity_2024": 154,
                     "popularity_2023": 159,
                     "popularity_2022": 165,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Shih Tzu, Havanese, Russian Tsvetnaya Bolonka, Bolognese, Coton de Tulear",
                             "links": [],
+                            "popularity_2025": 83,
                             "popularity_2024": 94,
                             "popularity_2023": 85,
                             "popularity_2022": 86,
@@ -107,6 +109,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Lhasa Apso, Bolognese, Coton de Tulear, Russian Tsvetnaya Bolonka, Silky Terrier",
                             "links": [],
+                            "popularity_2025": 25,
                             "popularity_2024": 25,
                             "popularity_2023": 25,
                             "popularity_2022": 25,
@@ -134,6 +137,7 @@
                             "life_expectancy": "16 years",
                             "related_breeds": "Yorkshire Terrier, Silky Terrier, Toy Fox Terrier, West Highland White Terrier, Sealyham Terrier",
                             "links": [],
+                            "popularity_2025": 74,
                             "popularity_2024": 70,
                             "popularity_2023": 78,
                             "popularity_2022": 77,
@@ -155,6 +159,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Irish Water Spaniel, Barbet, Spanish Water Dog, American Water Spaniel",
                             "links": [],
+                            "popularity_2025": 43,
                             "popularity_2024": 45,
                             "popularity_2023": 49,
                             "popularity_2022": 46,
@@ -182,6 +187,7 @@
                             "life_expectancy": "15-16 years",
                             "related_breeds": "Shih Tzu, Lhasa Apso, Tibetan Mastiff, Tibetan Spaniel, L\u00f6wchen",
                             "links": [],
+                            "popularity_2025": 118,
                             "popularity_2024": 117,
                             "popularity_2023": 108,
                             "popularity_2022": 106,
@@ -197,7 +203,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -450,8 +456,8 @@
                 "lowchen": {
                     "breed_name_url": "lowchen",
                     "breed_name": "L\u00f6wchen",
-                    "akc_org_blurb": "A companion dog whose name is German for 'little lion,' the L\u00f6wchen has been a popular pet among Continental Europeans for more than 500 years. The portable, non-shedding L\u00f6wchen is said to be affectionate, lively, and brave as a lion.",
-                    "akc_org_about": "Small dogs with enormous heart, L\u00c3wchen (the same singular or plural) stand a bit over a foot tall at the shoulder. The coat is traditionally kept in a 'lion clip,' in which most of the hindquarters and tail are clipped down close to the skin. The overall effect is that of a mini lion, with a full mane and plumed tail. The coat comes in several colors and color combinations. Beneath the coat is a dog that's strong and sturdy, but elegant and artfully balanced.",
+                    "akc_org_blurb": "A companion dog whose name is German for 'little lion,'\u009d the L\u00f6wchen has been a popular pet among Continental Europeans for more than 500 years. The portable, non-shedding L\u00f6wchen is said to be affectionate, lively, and brave as a lion.",
+                    "akc_org_about": "Small dogs with enormous heart, L\u00c3\u00b6wchen (the same singular or plural) stand a bit over a foot tall at the shoulder. The coat is traditionally kept in a 'lion clip,'\u009d in which most of the hindquarters and tail are clipped down close to the skin. The overall effect is that of a mini lion, with a full mane and plumed tail. The coat comes in several colors and color combinations. Beneath the coat is a dog that's strong and sturdy, but elegant and artfully balanced.",
                     "mp_description": "Along with being irresistibly adorable, the Lowchen has other qualities that make him an ideal pet. As small as he his, this 'little lion' is lively and brave, with a big personality. Your Lowchen puppy is cheerful and outgoing, whether snuggling on the sofa or playing vigorously. With his natural agility and trainability, he can excel in obedience, agility, and lure coursing. Lavishly affectionate and an eager playmate, the Lowchen packs a lot of heart into his compact body."
                 }
             },
@@ -497,7 +503,7 @@
                 "lowchen": {
                     "markings": [
                         {
-                            "marking_index": 179,
+                            "marking_index": 180,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -507,7 +513,7 @@
                             "markings_short": "SLVR MKGS"
                         },
                         {
-                            "marking_index": 180,
+                            "marking_index": 181,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -517,7 +523,7 @@
                             "markings_short": "IRSH PIED"
                         },
                         {
-                            "marking_index": 181,
+                            "marking_index": 182,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -527,7 +533,7 @@
                             "markings_short": "TN PTS"
                         },
                         {
-                            "marking_index": 182,
+                            "marking_index": 183,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -537,7 +543,7 @@
                             "markings_short": "PRTI"
                         },
                         {
-                            "marking_index": 183,
+                            "marking_index": 184,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -547,7 +553,7 @@
                             "markings_short": "CR MKGS"
                         },
                         {
-                            "marking_index": 184,
+                            "marking_index": 185,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -557,7 +563,7 @@
                             "markings_short": "SLVR PNTS"
                         },
                         {
-                            "marking_index": 185,
+                            "marking_index": 186,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -567,7 +573,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 186,
+                            "marking_index": 187,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -583,7 +589,7 @@
                 "lowchen": {
                     "colors": [
                         {
-                            "color_index": 615,
+                            "color_index": 626,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -594,7 +600,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 616,
+                            "color_index": 627,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -605,7 +611,7 @@
                             "color_short": "CHLT"
                         },
                         {
-                            "color_index": 617,
+                            "color_index": 628,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -616,7 +622,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 618,
+                            "color_index": 629,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -627,7 +633,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 619,
+                            "color_index": 630,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -638,7 +644,7 @@
                             "color_short": "BLK & SLVR"
                         },
                         {
-                            "color_index": 620,
+                            "color_index": 631,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -649,7 +655,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 621,
+                            "color_index": 632,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -660,7 +666,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 622,
+                            "color_index": 633,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -671,7 +677,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 623,
+                            "color_index": 634,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -682,7 +688,7 @@
                             "color_short": "BL BRDL"
                         },
                         {
-                            "color_index": 624,
+                            "color_index": 635,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -693,7 +699,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 625,
+                            "color_index": 636,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -704,7 +710,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 626,
+                            "color_index": 637,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -715,7 +721,7 @@
                             "color_short": "GLD"
                         },
                         {
-                            "color_index": 627,
+                            "color_index": 638,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -726,7 +732,7 @@
                             "color_short": "GLD BRDL"
                         },
                         {
-                            "color_index": 628,
+                            "color_index": 639,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -737,7 +743,7 @@
                             "color_short": "GLD SBL"
                         },
                         {
-                            "color_index": 629,
+                            "color_index": 640,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -748,7 +754,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 630,
+                            "color_index": 641,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -759,7 +765,7 @@
                             "color_short": "RD SBL"
                         },
                         {
-                            "color_index": 631,
+                            "color_index": 642,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -770,7 +776,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 632,
+                            "color_index": 643,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -781,7 +787,7 @@
                             "color_short": "SLVR BRDL"
                         },
                         {
-                            "color_index": 633,
+                            "color_index": 644,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -792,7 +798,7 @@
                             "color_short": "BLK & TN BRDL"
                         },
                         {
-                            "color_index": 634,
+                            "color_index": 645,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -803,7 +809,7 @@
                             "color_short": "CHLT SBL"
                         },
                         {
-                            "color_index": 635,
+                            "color_index": 646,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -814,7 +820,7 @@
                             "color_short": "CHLT BRDL"
                         },
                         {
-                            "color_index": 636,
+                            "color_index": 647,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -825,7 +831,7 @@
                             "color_short": "FN BRDL"
                         },
                         {
-                            "color_index": 637,
+                            "color_index": 648,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -836,7 +842,7 @@
                             "color_short": "FN SBL"
                         },
                         {
-                            "color_index": 638,
+                            "color_index": 649,
                             "breed_name_url": "lowchen",
                             "breed_name": "L\u00f6wchen",
                             "akc_code": "317",
@@ -948,8 +954,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775365901",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24956%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -997,8 +1003,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -1049,8 +1055,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1075,8 +1081,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1101,8 +1107,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1205,8 +1211,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1216,7 +1222,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1557,53 +1565,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. The L\u00f6wchen Club of America was formed in 1971 and is the official AKC Parent Club for the breed."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>L\u00f6wchen origins have long been subject to debate, and historians can\u2019t agree on the breed\u2019s birthplace. The name is German, but since the Middle Ages L\u00f6wchen were popular among noblewomen of France, Italy, Holland, Spain, and Russia, as well as Germany. L\u00f6wchen descend from the same ancient line that produced such companion breeds as the Bichon Frise and Maltese, and, thanks to sightings in the Renaissance art of several countries, we know that the L\u00f6wchen look hasn\u2019t changed for at least 500 years.</p>\n",
-            "excerpt": "L\u00f6wchen origins have long been subject to debate, and historians can\u2019t agree on the breed\u2019s birthplace. The name is German, but since the Middle Ages L\u00f6wchen were popular among noblewomen of France, Italy, Holland, Spain, and Russia, as well as&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lowchen\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-05-e1514394844478.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-05-e1514394844478.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-05-e1514394844478-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-05-e1514394844478-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-05-e1514394844478-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lowchen\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lowchen\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lowchen\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lowchen\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-02-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-02-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-02-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-02-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Lowchen-History-02-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1612,6 +1581,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Lowchen"
+        "breed_name_formatted": "Lowchen",
+        "shopCta": false
     }
 }

@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The Pumi's coat consists of 50 percent soft hair and 50 percent harsher hair, all the same length. He needs combing every three to six weeks, followed by a good wetting-down to let the coat curl back up. Once curled, the coat can be trimmed to keep it looking tidy. The Pumi doesn't shed, but hair will come out during grooming. Using a blow-dryer on the Pumi's coat is not recommended, as this will remove the characteristic curls.</p>",
                     "akc_org_exercise": "<p>The Pumi is very intelligent and energetic, needing regular exercise and mental stimulation. They're also quite agile and will climb over and under things, and they love to be in high places to see what's going on. Their favorite toys are often tennis balls and flying discs, and a Pumi is likely to demand a good chase-and-fetch game with these. The breed's qualities make the Pumi increasingly popular in agility, obedience, and numerous other dog sports and companion events.</p>",
                     "akc_org_training": "<p>The Pumi is a thinking dog who must assess each new situation, so it is vital for the breed to have early socialization as puppies. A Pumi will learn quickly and has a boundless willingness to work without being obsessive about it. He is an active dog, and if provided with daily exercise and mental activity he makes a wonderful housedog. Because Pumik enjoy using their voices, barking should not be reinforced.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Primary Lens Luxation (PLL) - DNA Test",
@@ -78,6 +78,8 @@
                             "life_expectancy": "10-15 years",
                             "related_breeds": "Komondor, Pumi, Croatian Sheepdog, Bergamasco Sheepdog, Polish Lowland Sheepdog",
                             "links": [],
+                            "popularity_2025": 177,
+                            "popularity_2024": 172,
                             "popularity_2023": 164,
                             "popularity_2022": 161,
                             "popularity_2021": 164,
@@ -104,6 +106,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Croatian Sheepdog, Pumi, Pyrenean Shepherd, Border Collie, Puli",
                             "links": [],
+                            "popularity_2025": 125,
                             "popularity_2024": 122,
                             "popularity_2023": 130,
                             "popularity_2022": 150,
@@ -139,7 +142,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "13-14 years",
-                            "related_breeds": "Mudi, Puli, Pumi, Dutch Shepherd, Romanian Mioritic Shepherd Dog",
+                            "related_breeds": "Pumi, Dutch Shepherd, Romanian Mioritic Shepherd Dog, Mudi, Puli",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "loyal / active / alert and intelligent"
@@ -158,6 +161,7 @@
                             "life_expectancy": "17-19 years",
                             "related_breeds": "Berger Picard, Dutch Shepherd, Croatian Sheepdog, Romanian Mioritic Shepherd Dog, Mudi",
                             "links": [],
+                            "popularity_2025": 191,
                             "popularity_2024": 188,
                             "popularity_2023": 187,
                             "popularity_2022": 190,
@@ -173,7 +177,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -422,12 +426,264 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "pumi": {
+                    "breed_name_url": "pumi",
+                    "breed_name": "Pumi",
+                    "akc_org_blurb": "A compact, nimble-footed herder of Hungarian origin, the Pumi is easily recognized by a corkscrew-curled coat, two-thirds erect ears, and distinctive whimsical expression. The breed is famed for its intelligence, agility, and boldness.",
+                    "akc_org_about": "The Pumi (POO-mee; plural Pumik) was conceived as a compact, quick, and fearless sheepherder capable of moving flocks on the narrow roads connecting the pastures of western Hungary. At a glance, it might be hard to believe that this cuddly charmer was born to do such tough work. With his coat of corkscrew curls, circular tail, expressive ears, and distinctively whimsical look, the Pumi is all kinds of cute. But beneath the curls is a lean, deep-chested herder with a seemingly endless capacity for work and play.",
+                    "mp_description": "With his whimsical expression and cocked ears, the Pumi looks like he's waiting for his next task. This intelligent, alert breed needs daily stimulation to be happy. He excels at herding livestock and dog sports like flyball, agility and obedience, or just a good game of fetch. Pumi puppies should be socialized by exposing them to many different experiences and environments. They're fast learners, ready for the next challenge. With plenty of exercise, they're wonderful companions, although they may single out one person for special affection."
+                }
+            },
+            "standards": {
+                "pumi": {
+                    "breed_name_url": "pumi",
+                    "breed_name": "Pumi",
+                    "title_1": "General Appearance",
+                    "description_1": "The Pumi is a medium-sized alert, intelligent, energetic, and agile Hungarian herding breed, originating in the seventeenth or eighteenth centuries from the\nancestral Puli, and used to herd cattle, sheep, and swine. He is characterized by his square outline, curly coat, circular tail, and long head with semi-erect ears, and whimsical expression. The Pumi originated in Hungary where pastures were small and the livestock were driven to local fields for grazing. He is a versatile stock dog, equally adept at gathering, driving and keeping the stock within boundaries as directed by the shepherd, working very close to the livestock, and using his voice and quick movement to keep the stock under control.",
+                    "title_2": "Head",
+                    "description_2": "Long, with the muzzle 40 to 50 percent of the length of the head. The planes are parallel with a slight stop.\nExpression is lively and intelligent.\nEyes are medium sized, dark brown, deep set, and oval, set moderately wide apart and slightly oblique. The pigment is dark and complete with tightly-fitting eye rims.\nEars are set on high, of medium size, and carried two-thirds erect with the tips pointing somewhat towards the sides. The ears are covered with hair, enhancing their whimsical expression. The ears are mobile and alert, moving quickly in reaction to any stimulation.\nDisqualifications - Ears prick or hanging",
+                    "title_3": "Body",
+                    "description_3": "The body is smooth and tight with hard, but not bulging muscles, and particularly lean. The back is short, straight, and taut. The loin is short, straight, and firmly coupled. The croup is not too long, slightly sloped, and of medium breadth. The chest is deep, fairly narrow, and extends well back to a moderate tuck-up. The ribs are slightly sprung with a deep brisket reaching to the elbows. The forechest is not pronounced. The depth of the chest is slightly less than 50 percent of the height at the withers.",
+                    "title_4": "Forequarters",
+                    "description_4": "The shoulders are moderately angulated, with long, well-knit shoulder blades and an upper arm matching in length. The angle formed between the shoulder blade and upper arm should be 100 to 110 degrees. The elbows are tucked firmly against the brisket. The legs are long and straight, with medium bone. The pastern is very slightly sloped. The feet are tight and round with well-knit toes - a cat foot, with well-cushioned pads. The nails are strong and preferably black or nearly black.",
+                    "title_5": "Hindquarters",
+                    "description_5": "The hindquarters are well-developed and muscular, and in balance with the\nforequarters having moderate angulation. The upper thigh is thick and strong, with a long, strong second thigh. The hocks are short, vertical, and parallel to each other. A vertical line can be drawn from the ischium down to the ground just in front of the rear toes when viewed from the side. Rear dewclaws, if any, may be removed. Hind feet same as the forefeet",
+                    "title_6": "Coat",
+                    "description_6": "The coat is a combination of wavy and curly hair, forming corkscrews or curls all over the body, and is never smooth or corded. The coat consists of an even mixture of harsh hair and softer undercoat. The coat stands out from the body approximately 1_ to 3 inches and is prepared using a combination of stripping and trimming. The eyes and the foreface are free of long hair. The hair on the underside of the tail ranges from _ inch at its shortest to 3 to 5 inches\nand has little undercoat. In order to achieve the characteristic corkscrews and curls in the coat, the hair is allowed to dry naturally. The coat must never appear fluffed and blown dry, obscuring the characteristic curls.",
+                    "title_7": "Tail",
+                    "description_7": "Tail - set high, it arches over the back forming a full circle from base to tip, sitting just on top of the topline. In re-pose it may hang down. Docking is not permitted nor is a naturally short tail (stump).",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "15",
+                    "height_max": "18.5",
+                    "weight_min": "22",
+                    "weight_max": "29",
+                    "size": "Small",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/Pumi.pdf",
+                    "height_min_f": "15",
+                    "height_max_f": "18.5",
+                    "height_min_m": "15",
+                    "height_max_m": "18.5",
+                    "height_display": "16-18.5 inches (male), 15-17.5 inches (female)",
+                    "weight_min_f": "22",
+                    "weight_max_f": "29",
+                    "weight_min_m": "22",
+                    "weight_max_m": "29",
+                    "weight_display": "27-29 pounds (male), 22-24 pounds (female)"
+                }
+            },
+            "markings": {
+                "pumi": {
+                    "markings": [
+                        {
+                            "marking_index": 606,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "cde_markings": "039",
+                            "markings_long": "Black & Tan Markings",
+                            "markings_short": "BLK&TN MKGS"
+                        },
+                        {
+                            "marking_index": 607,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "cde_markings": "007",
+                            "markings_long": "Brindle Markings",
+                            "markings_short": "BRDL MKGS"
+                        }
+                    ]
+                }
+            },
+            "colors": {
+                "pumi": {
+                    "colors": [
+                        {
+                            "color_index": 1921,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "199",
+                            "color_long": "White",
+                            "color_short": "WH"
+                        },
+                        {
+                            "color_index": 1922,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "189",
+                            "color_long": "Silver Gray",
+                            "color_short": "SLVR GR"
+                        },
+                        {
+                            "color_index": 1923,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "100",
+                            "color_long": "Gray",
+                            "color_short": "GR"
+                        },
+                        {
+                            "color_index": 1924,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "007",
+                            "color_long": "Black",
+                            "color_short": "BLK"
+                        },
+                        {
+                            "color_index": 1925,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "082",
+                            "color_long": "Fawn",
+                            "color_short": "FN"
+                        },
+                        {
+                            "color_index": 1926,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "537",
+                            "color_long": "Born Gray",
+                            "color_short": "BGY"
+                        },
+                        {
+                            "color_index": 1927,
+                            "breed_name_url": "pumi",
+                            "breed_name": "Pumi",
+                            "akc_code": "852",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "538",
+                            "color_long": "Born Brown",
+                            "color_short": "BBRN"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "pumi": {
+                    "breed_name_url": "pumi",
+                    "breed_name": "Pumi",
+                    "breed_club_name": "Hungarian Pumi Club of America ",
+                    "breed_club_url": "www.pumiclub.org",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2022/02/09121408/Pumi20190125.pdf",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Hungarian Pumi Club of America ",
+                    "national_breed_club_url": "www.pumiclub.org",
+                    "breed_referral_contact_name": "Nancy Nelson",
+                    "breed_referral_contact_phone_number": "(917) 703-6321",
+                    "breed_referral_contact_email": "nanelsoncpa@gmail.com",
+                    "breed_referral_contact_address": "37 PRINCES PINE RD\nNORWALK, CT 06850-2210",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1612,
+                            "breed_id": "202",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 198,
+                            "breed_id": "202",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+                        },
+                        {
+                            "id": 1072,
+                            "breed_id": "202",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1074,
+                            "breed_id": "202",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1071,
+                            "breed_id": "202",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1073,
+                            "breed_id": "202",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "pumi": {
+                    "breed_name_url": "pumi",
+                    "breed_name": "Pumi",
+                    "akc_org_history": "Authorities recognize three sheepdogs indigenous to Hungary: the Mudi, Puli, and Pumi. The Puli is thought to be the oldest, established in what is now Hungary around a.d. 800. Between 300 and 400 years ago, the Puli was interbred with Western European herding dogs and and terriers to produce the Pumi. For years the Pumi was considered a regional variant of the Puli. This began to change in the early 20th century, when the standardization of the two breeds began.",
+                    "mp_history_job": "Authorities recognize three sheepdogs indigenous to Hungary: the Mudi, Puli, and Pumi. The Puli is thought to be the oldest, established in what is now Hungary around a.d. 800. Between 300 and 400 years ago, the Puli was interbred with Western European herding dogs and and terriers to produce the Pumi. For years the Pumi was considered a regional variant of the Puli. This began to change in the early 20th century, when the standardization of the two breeds began.",
+                    "did_you_know": "The Pumi has been assigned the Herding Group designation. | Today the Pumi is the most popular of the Hungarian herding dogs in Finland. The first Pumis were imported to Finland in 1972. | The name \"Pumi\" is first mentioned in 1815, describing a kind of sheep dog. | The Pumi originated in Hungary. There were over 2000 registrations in Hungary in the 1990s. | As of the September 2015 board meeting, the Pumi Club of America is the official parent club for the Pumi and to accept the Pumi into the AKC stud book on June 29, 2016. The breed will be eligible to compete in the Herding Group beginning July 1, 2016. The studbook will close on June 29, 2016. | As of the July 2007 board meeting, the Pumi was approved to compete in AKC Herding events for suffix titles effective January 1, 2008."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674539",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25420%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -475,8 +731,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -527,8 +783,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -553,8 +809,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -579,8 +835,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -683,8 +939,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -694,7 +950,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1023,32 +1281,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Authorities recognize three sheepdogs indigenous to Hungary: the Mudi, Puli, and Pumi. The Puli is thought to be the oldest, established in what is now Hungary around a.d. 800. Between 300 and 400 years ago, the Puli was interbred with Western European herding dogs and and terriers to produce the Pumi. For years the Pumi was considered a regional variant of the Puli. This began to change in the early 20th century, when the standardization of the two breeds began.</p>\n",
-            "excerpt": "Authorities recognize three sheepdogs indigenous to Hungary: the Mudi, Puli, and Pumi. The Puli is thought to be the oldest, established in what is now Hungary around a.d. 800. Between 300 and 400 years ago, the Puli was interbred with&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1057,6 +1297,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Pumi"
+        "breed_name_formatted": "Pumi",
+        "shopCta": false
     }
 }

@@ -16,10 +16,10 @@
                     "mp_health": "<p>Wirehaired Viszlas are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Wirehaired Viszlas are healthy dogs.</p>",
                     "akc_org_health": "<p>The Wirehaired Vizsla is a generally healthy breed, and responsible breeders screen their breeding stock for health conditions such as hyperuricosuria (susceptibility to kidney and bladder stones), elbow and hip dysplasia, subaortic stenosis, glaucoma, progressive retinal atrophy, and cataracts.</p>",
                     "akc_org_nutrition": "<p>The Wirehaired Vizsla should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior).All high-energy sporting breeds require a nutrient-dense diet when they are working. This food is very different from the food they will need as a puppy, or as a sedentary pet, or at various other stages of life. WVs are very food oriented, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Wirehaired Vizsla is something of a 'wash and wear' dog, requiring only minimal grooming to maintain them in good condition. Wiping them down with a damp cloth is usually sufficient in between baths. Using a grooming mitt or shedding knife on their coat during shedding season can help keep down the amount of hair they shed in your home. Toenails should be trimmed every four weeks. Most people find it easiest to do this while the dog is in a tub for his monthly bath. A dental care regimen should be begun at an early age to avoid issues later in life.</p>",
-                    "akc_org_exercise": "<p>The Wirehaired Vizsla is a high-energy dog who needs a lot of exercise. They love being around their people and are happiest doing things together. This makes the breed a great candidate as a canine partner for owners who love to hike, bicycle, or jog. It is imperative that they have opportunities to run freely'preferably in a securely fenced area, as their hunting instinct is very strong, and the dog will not be able to resist the urge to pursue prey.</p>",
+                    "akc_org_grooming": "<p>The Wirehaired Vizsla is something of a 'wash and wear'\u009d dog, requiring only minimal grooming to maintain them in good condition. Wiping them down with a damp cloth is usually sufficient in between baths. Using a grooming mitt or shedding knife on their coat during shedding season can help keep down the amount of hair they shed in your home. Toenails should be trimmed every four weeks. Most people find it easiest to do this while the dog is in a tub for his monthly bath. A dental care regimen should be begun at an early age to avoid issues later in life.</p>",
+                    "akc_org_exercise": "<p>The Wirehaired Vizsla is a high-energy dog who needs a lot of exercise. They love being around their people and are happiest doing things together. This makes the breed a great candidate as a canine partner for owners who love to hike, bicycle, or jog. It is imperative that they have opportunities to run freely'\u00bfpreferably in a securely fenced area, as their hunting instinct is very strong, and the dog will not be able to resist the urge to pursue prey.</p>",
                     "akc_org_training": "<p>The Wirehaired Vizsla is lively, happy, and eager to please. They have a lot of energy and are very smart but get bored easily. This can sometimes make training a bit difficult, and you must work to keep training sessions fun, interesting, and not too long. They need a light but firm and consistent hand in discipline; a Wirehaired Vizsla needs structure and boundaries. He has a soft temperament, however, and harsh words or physical punishment should be avoided. They have a strong bond with their families, and can develop separation anxiety without proper conditioning.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Wirehaired Pointing Griffon, Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, German Wirehaired Pointer",
                     "links": [],
+                    "popularity_2025": 130,
                     "popularity_2024": 159,
                     "popularity_2023": 142,
                     "popularity_2022": 142,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Spinone Italiano, German Wirehaired Pointer, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Vizsla",
                             "links": [],
+                            "popularity_2025": 51,
                             "popularity_2024": 51,
                             "popularity_2023": 57,
                             "popularity_2022": 57,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Wirehaired Vizsla, German Shorthaired Pointer, Pointer, Weimaraner",
                             "links": [],
+                            "popularity_2025": 36,
                             "popularity_2024": 35,
                             "popularity_2023": 35,
                             "popularity_2022": 33,
@@ -168,6 +171,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "German Shorthaired Pointer, Wirehaired Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Pointing Griffon",
                             "links": [],
+                            "popularity_2025": 58,
                             "popularity_2024": 61,
                             "popularity_2023": 61,
                             "popularity_2022": 59,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -431,12 +435,254 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "wirehaired-vizsla": {
+                    "breed_name_url": "wirehaired-vizsla",
+                    "breed_name": "Wirehaired Vizsla",
+                    "akc_org_blurb": "The Wirehaired Vizsla is an exuberant hunter on land or lake, whose dense, wiry coat distinguishes him from his close cousin, the Vizsla. Calm and gentle around the house, these upbeat Hungarians like running, swimming, and upbeat play.",
+                    "akc_org_about": "WVs are close relatives of Vizslas but a distinctly separate breed. The key distinguishing feature is coat type. Unlike the sleek Vizsla, WVs have a dense wiry coat, with a shaggy beard and eyebrows setting off a bright, lively expression.\n\n\n\n Both Vizsla breeds are classified as medium-sized, but an ideal WV will stand a shade taller and be a bit heavier than his smooth-coat cousin. The two breeds share the same striking red coloring (golden-rust), with a nose and eyes that smartly complement the coat.",
+                    "mp_description": "The Wirehaired Vizsla is both a talented hunter and gentle family companion. He's hard-working, athletic and trainable, excelling in the field and at dog sports, like obedience and agility. At home he's affectionate and loyal, eager to join in family activities. Your Wirehaired Vizsla puppy responds well to positive, gentle training, especially if it includes some fun. He's a born athlete and worker, and thrives on lots of mental stimulation and exercise. He'll be a lovable addition to an active, outdoorsy family."
+                }
+            },
+            "standards": {
+                "wirehaired-vizsla": {
+                    "breed_name_url": "wirehaired-vizsla",
+                    "breed_name": "Wirehaired Vizsla",
+                    "title_1": "General Appearance",
+                    "description_1": "The Wirehaired Vizsla is a distinguished, versatile hunting dog of medium size, bred for substance and a dense wire coat. Balanced in size and proportion, the Wirehaired Vizsla is robust and lean. Movement is powerful yet graceful with far reaching drive enabling the breed to hunt in all elements and cover any terrain encountered by the walking hunter. The breed possesses an excellent nose for hunting and tracking feather and fur on land and in water, as well as a natural point and retrieve. The breed's most distinguishing features are its weather resistant dense wire coat and its facial furnishings, specifically its beard and eyebrows. Natural appearance is essential to breed type, therefore the Wirehaired Vizsla is to be shown with limited stripping and should not be penalized for being shown in working condition:\nsinewy,\nwell muscled\nwith honorable scars.",
+                    "title_2": "Head",
+                    "description_2": "The Wirehaired Vizsla's head is in proportion to the body, moderate and well muscled.\nThe expression should be lively, clever, and is enhanced by the eyebrows and beard.\nEyes are slightly oval, of medium size with well fitting eyelids, giving the Wirehaired Vizsla an intelligent and lively expression. Iris color is as dark as possible and blends harmoniously with the coat color. Yellow eyes are a serious fault. Eye rim color should blend with the coat color, but freckles from sun or age are not to be faulted. Lower eye rims should neither turn in nor out.\nEars are set at a medium height, moderate in length, hanging close to the cheeks and ending in a rounded V shape.",
+                    "title_3": "Body",
+                    "description_3": "The neck is in balance with the body and head, medium in length, muscular and slightly arched. Skin on the neck and body is tight fitting, there is no dewlap. The shoulders are strong and muscular.\nThe topline is straight, well muscled and solid, falling into a slightly rounded, well muscled croup, which is moderate in length. The chest is deep, moderately broad, and well muscled. The depth of the chest is slightly less than half the height at the shoulders and sets at the elbow when seen from the side. The forechest is well developed. The ribs are moderately sprung and carried well back. The underline is graceful with a moderate tuck-up. The loin is tight, well muscled and straight or slightly arched.\nThe tail is set just below the level of the croup. The tail is thick at its base then tapers and carries a dense coat. The preferred tail is docked by one-quarter of its length; natural tails will not be penalized. A natural tail reaches down to the hock joint and is carried straight or slightly saber-like. When moving, the tail is carried near the horizontal, not curled over the back or carried between the legs.",
+                    "title_4": "Forequarters",
+                    "description_4": "The forequarters are well muscled with strong, sufficient bone and balance. From the front, legs are straight, from the side they are placed well under the body. Shoulders are well laid back, showing fluidity when moving. The upper arm is well muscled, about equal to the shoulder in length and well angulated at its attachment to the shoulder, in order to allow for good extension. The elbows lie close to the body; pasterns are short, sinewy and only very slightly sloping. Preferably, dewclaws are removed from the front legs to avoid injury in the field, but a dog with natural dewclaws is not to be penalized. The feet are cat-like, but slightly oval and always parallel. Pads are thick and tough; nails are self colored and short.",
+                    "title_5": "Coat",
+                    "description_5": "The Wirehaired Vizsla's coat makes this breed unique. Close lying, a length of approximately 1 inch, the dense wiry coat should not hide the outline of the body. Functionally the coat should protect against weather and injury with a dense undercoat and wiry outer coat. The lower legs and underside of the chest and belly are covered with shorter, softer, thinner coat. Coat on the head and ears is close fitting and shorter. Pronounced eyebrows highlight the stop. Expression is enhanced not only by eyebrows, but also by a strong, harsh beard, approximately 1 inch in length, formed from both sides of the muzzle. On both sides of the neck the coat forms V shaped brushes. Lacking undercoat or coat brushes on the back of the front legs should be penalized, as is any deviation in coat texture or excessive length of the coat. The Wirehaired Vizsla should be exhibited almost in his natural state, nothing more in the way of stripping being needed than a tidying up. A clipped coat is faulty.",
+                    "title_6": "Hindquarters",
+                    "description_6": "The hindquarters are straight and parallel with well developed thighs when viewed from behind. The angulation of the hindquarters is in balance with the forequarters. The legs have strong, sufficient bone and balance, with thighs that are well muscled and long. The stifle is well angulated. The hocks are strong, well let down, short and straight as viewed from behind. Rear dewclaws are a disqualification. Feet are as in the Forequarters section.",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "21.5",
+                    "height_max": "25",
+                    "weight_min": "45",
+                    "weight_max": "65",
+                    "size": "Medium",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/WirehairedViszla.pdf",
+                    "height_min_f": "21.5",
+                    "height_max_f": "25",
+                    "height_min_m": "21.5",
+                    "height_max_m": "25",
+                    "height_display": "23-25 inches (male), 21.5-23 inches (female)",
+                    "weight_min_f": "45",
+                    "weight_max_f": "65",
+                    "weight_min_m": "45",
+                    "weight_max_m": "65",
+                    "weight_display": "55-65 pounds (male), 45-55 pounds (female)"
+                }
+            },
+            "markings": {
+                "wirehaired-vizsla": {
+                    "markings": [
+                        {
+                            "marking_index": 56,
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "standard_alternate": "A",
+                            "cde_markings": "014",
+                            "markings_long": "White Markings",
+                            "markings_short": "WH MKGS"
+                        }
+                    ]
+                }
+            },
+            "colors": {
+                "wirehaired-vizsla": {
+                    "colors": [
+                        {
+                            "color_index": 180,
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "098",
+                            "color_long": "Golden Rust",
+                            "color_short": "GLDN RST"
+                        },
+                        {
+                            "color_index": 181,
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "093",
+                            "color_long": "Golden",
+                            "color_short": "GLDN"
+                        },
+                        {
+                            "color_index": 182,
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "140",
+                            "color_long": "Red",
+                            "color_short": "RD"
+                        },
+                        {
+                            "color_index": 183,
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "153",
+                            "color_long": "Red Golden",
+                            "color_short": "RD GLDN"
+                        },
+                        {
+                            "color_index": 184,
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "161",
+                            "color_long": "Rust",
+                            "color_short": "RST"
+                        },
+                        {
+                            "color_index": 185,
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "163",
+                            "color_long": "Rust Golden",
+                            "color_short": "RST GLDN"
+                        },
+                        {
+                            "color_index": 186,
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "169",
+                            "color_long": "Sandy Yellow",
+                            "color_short": "SNDY YLW"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "wirehaired-vizsla": {
+                    "breed_name_url": "wirehaired-vizsla",
+                    "breed_name": "Wirehaired Vizsla",
+                    "breed_club_name": "Wirehaired Vizsla Club of America",
+                    "breed_club_url": "www.WVCA.club",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/08/26102938/Wiredhaired-Vizsla-Club-Flyer.pdf",
+                    "breed_rescue_url": "https://www.wvca.club/rescue",
+                    "national_breed_club": "Wirehaired Vizsla Club of America",
+                    "national_breed_club_url": "www.WVCA.club",
+                    "breed_referral_contact_name": "Eric Wallendal",
+                    "breed_referral_contact_phone_number": "(608) 547-8854",
+                    "breed_referral_contact_email": "whv@pivotkennels.com",
+                    "breed_referral_contact_address": "497 Dyke Avenue\nGrand Marsh, WI 53936",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "https://www.wvca.club/rescue",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1675,
+                            "breed_id": "266",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:24",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 261,
+                            "breed_id": "266",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:12",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 2003, the Wirehaired Vizsla Club of America is the official AKC Parent Club for the Wirehaired Vizsla."
+                        },
+                        {
+                            "id": 1324,
+                            "breed_id": "266",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:20",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1326,
+                            "breed_id": "266",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:20",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1323,
+                            "breed_id": "266",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:20",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1325,
+                            "breed_id": "266",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:20",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "wirehaired-vizsla": {
+                    "breed_name_url": "wirehaired-vizsla",
+                    "breed_name": "Wirehaired Vizsla",
+                    "akc_org_history": "The origins of dogs developed in the 20th century are much better documented than older breeds, so we know in detail of how WVs were created in the 1930s. But here's the short version: Hungarian hunters and falconers wanted a dog with the same drive and versatility of their beloved Vizslas, but with a sturdier frame and a denser coat, the better to work on punishing terrain and in cold weather. They achieved this by judicious crosses of Vizslas and German Wirehaired Pointers.",
+                    "mp_history_job": "The origins of dogs developed in the 20th century are much better documented than older breeds, so we know in detail of how WVs were created in the 1930s. But here\u00bfs the short version: Hungarian hunters and falconers wanted a dog with the same drive and versatility of their beloved Vizslas, but with a sturdier frame and a denser coat, the better to work on punishing terrain and in cold weather. They achieved this by judicious crosses of Vizslas and German Wirehaired Pointers.",
+                    "did_you_know": "The Wirehaired Vizsla is AKC's 180th breed. | The Hungarian Vizsla Klub held the first field tests exclusively for Wirehaired Vizslas in 1976 and a total of 26 dogs were entered. | At the January 2008 Board Meeting three new breeds were added to the Foundation Stock Service Program - the Eurasier, Jindo and Wirehaired Vizsla. | The Wiredhaired Vizsla has been assigned the Sporting Group designation. | The first three-generation Wirehaired Vizsla ever to be shown was Dia de Selle, on June 6, 1943 in Hungary. | The first Wirehaired Vizsla registered in Navhda #wv-000001 was Palotasmenti Jutka (female), owned by Sandor Arany who also got the first UT prize, a prize 2 in 1986."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674541",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B26058%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -484,8 +730,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -536,8 +782,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -562,8 +808,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -588,8 +834,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -692,8 +938,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -703,7 +949,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1050,53 +1298,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 2003, the Wirehaired Vizsla Club of America is the official AKC Parent Club for the Wirehaired Vizsla."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The origins of dogs developed in the 20th century are much better documented than older breeds, so we know in detail of how Wirehaired Vizslas were created in the 1930s. But here\u2019s the short version: Hungarian hunters and falconers wanted a dog with the same drive and versatility of their beloved Vizslas, but with a sturdier frame and a denser coat, the better to work on punishing terrain and in the cold weather of northern Hungary. They achieved this by judicious crosses of Vizslas and <a href=\"https://www.akc.org/dog-breeds/german-wirehaired-pointer/\">German Wirehaired Pointers</a>.</p>\n",
-            "excerpt": "The origins of dogs developed in the 20th century are much better documented than older breeds, so we know in detail of how Wirehaired Vizslas were created in the 1930s. But here\u2019s the short version: Hungarian hunters and falconers wanted&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Wirehaired Vizsla\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-02-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-02-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-02-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-02-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-02-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Wirehaired Vizsla\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-03-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-03-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-03-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-03-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-03-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Wirehaired Vizsla\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-04-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-04-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-04-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-04-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-04-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Wirehaired Vizsla\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-05-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-05-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-05-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-05-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-05-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Wirehaired Vizsla\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-01-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-01-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-01-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-01-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Wirehaired-Vizsla-History-01-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1105,6 +1314,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Wirehaired Vizsla"
+        "breed_name_formatted": "Wirehaired Vizsla",
+        "shopCta": false
     }
 }

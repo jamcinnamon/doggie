@@ -12,14 +12,14 @@
                 "portuguese-sheepdog": {
                     "breed_name_url": "portuguese-sheepdog",
                     "breed_name": "Portuguese Sheepdog",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "Portuguese Sheepdogs are generally a healthy breed. Like all breeds there may be some health issues. Some dogs may be faced with these health challenges in their lives, but the majority of Portuguese Sheepdogs are healthy dogs.",
                     "akc_org_health": "Some dogs may be faced with health challenges in their lives, but the majority of Portuguese Sheepdogs are healthy dogs. Working with aresponsible breeder, prospective owners can gain the education they need to learn about specific health concerns within the breed.",
                     "akc_org_nutrition": "The Portuguese Sheepdog should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
                     "akc_org_grooming": "Beyond regular weekly grooming, the occasional bath will keep your Portuguese Sheepdog clean and looking his best. Grooming can be a wonderful bonding experience for you and your dog. The strong, fast-growing nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting, and cracking. The ears should be checked regularly to avoid a buildup of wax and debris, which can result in an infection. Teeth should be brushed regularly.",
                     "akc_org_exercise": "Options for exercise include play time in the backyard, preferably fenced, or being taken for walks several times a day. Exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or learning new tricks. Certain outdoor activities like swimming, hiking, and retrieving balls or flying discs can provide a good outlet for expending energy. Training for dog sports like agility, obedience, and rally can also be a great way to give your dog exercise.",
-                    "akc_org_training": "",
-                    "text_yumove_link": "",
+                    "akc_org_training": null,
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -85,7 +85,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Polish Lowland Sheepdog, Bearded Collie, Portuguese Sheepdog, Romanian Mioritic Shepherd Dog, Bergamasco Sheepdog",
+                            "related_breeds": "Romanian Mioritic Shepherd Dog, Bergamasco Sheepdog, Polish Lowland Sheepdog, Bearded Collie, Portuguese Sheepdog",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "friendly / watchful / lively"
@@ -104,6 +104,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Bearded Collie, Schapendoes, Portuguese Sheepdog, Romanian Mioritic Shepherd Dog, Old English Sheepdog",
                             "links": [],
+                            "popularity_2025": 192,
                             "popularity_2024": 181,
                             "popularity_2023": 193,
                             "popularity_2022": 181,
@@ -131,6 +132,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Komondor, Polish Lowland Sheepdog, Schapendoes, Old English Sheepdog, Portuguese Sheepdog",
                             "links": [],
+                            "popularity_2025": 183,
                             "popularity_2024": 200,
                             "popularity_2023": 188,
                             "popularity_2022": 179,
@@ -158,6 +160,7 @@
                             "life_expectancy": "17-19 years",
                             "related_breeds": "Berger Picard, Dutch Shepherd, Croatian Sheepdog, Romanian Mioritic Shepherd Dog, Mudi",
                             "links": [],
+                            "popularity_2025": 191,
                             "popularity_2024": 188,
                             "popularity_2023": 187,
                             "popularity_2022": 190,
@@ -173,7 +176,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -473,7 +476,7 @@
                 "portuguese-sheepdog": {
                     "markings": [
                         {
-                            "marking_index": 621,
+                            "marking_index": 623,
                             "breed_name_url": "portuguese-sheepdog",
                             "breed_name": "Portuguese Sheepdog",
                             "akc_code": "864",
@@ -489,7 +492,7 @@
                 "portuguese-sheepdog": {
                     "colors": [
                         {
-                            "color_index": 1983,
+                            "color_index": 1999,
                             "breed_name_url": "portuguese-sheepdog",
                             "breed_name": "Portuguese Sheepdog",
                             "akc_code": "864",
@@ -500,7 +503,7 @@
                             "color_short": "YLW"
                         },
                         {
-                            "color_index": 1984,
+                            "color_index": 2000,
                             "breed_name_url": "portuguese-sheepdog",
                             "breed_name": "Portuguese Sheepdog",
                             "akc_code": "864",
@@ -511,7 +514,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1985,
+                            "color_index": 2001,
                             "breed_name_url": "portuguese-sheepdog",
                             "breed_name": "Portuguese Sheepdog",
                             "akc_code": "864",
@@ -522,7 +525,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1986,
+                            "color_index": 2002,
                             "breed_name_url": "portuguese-sheepdog",
                             "breed_name": "Portuguese Sheepdog",
                             "akc_code": "864",
@@ -533,7 +536,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1987,
+                            "color_index": 2003,
                             "breed_name_url": "portuguese-sheepdog",
                             "breed_name": "Portuguese Sheepdog",
                             "akc_code": "864",
@@ -544,7 +547,7 @@
                             "color_short": "WLFGR"
                         },
                         {
-                            "color_index": 1988,
+                            "color_index": 2004,
                             "breed_name_url": "portuguese-sheepdog",
                             "breed_name": "Portuguese Sheepdog",
                             "akc_code": "864",
@@ -656,8 +659,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775365901",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25377%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -705,8 +708,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -757,8 +760,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -783,8 +786,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -809,8 +812,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -913,8 +916,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -924,7 +927,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1265,53 +1270,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": ""
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Thought to be a relatively recently developed breed, the\u00a0Portuguese Sheepdog&#8217;s history is shrouded in mystery. Though there are a number of theories, what is definitely known is that the breed developed in Portugal, most likely in the central and southern areas, and has been found in the mountainous region of the\u00a0Serra de Aires since the early 20th century. This region has been known as the native lands of other herding breeds as well, such as the Pyrenean Shepherd and Catalan Sheepdog, and one theory is that the\u00a0Portuguese Sheepdog originated from the crossing of these breeds that came before it, though there is no solid evidence.</p>\n<p>The most widely accepted theory is that the first Conde de Castro Guimaraes, Manuel In\u00e1cio de Castro Guimar\u00e3es, in no earlier than 1909, imported a number of <a href=\"https://www.akc.org/dog-breeds/briard/\">Briards</a> from France to herd his flocks of sheep. (At the time, Briards were a well-regarded herding dog and famous throughout Europe for successfully aiding France in WWI.) Though the breed were excellent herders, they were ill-equipped to handle the local Portuguese climate and terrain. The Conde&#8217;s solution was to cross his Briards with local herding breeds, possibly the previously mentioned Catalan Sheepdog and <a href=\"https://www.akc.org/dog-breeds/pyrenean-shepherd/\">Pyrenean Shepherd</a>. This theory is based on circumstantial evidence, though it very likely may be true due to the traits and appearance of the Portuguese Sheepdog. By the end of the 1920s, this new sheepherding breed became very well known in its native mountainous home as well as the adjacent region of Alentejo.</p>\n<p>With Portugal&#8217;s limited involvement in WWI and its complete absence from WWII, the Portuguese Sheepdog was saved from the sharp population declines prevalent in other European breeds at the time.\u00a0In 1932, the Portuguese Kennel Club granted the breed full recognition, using a standard written by Dr. Antonio Cabral and Dr. Felipe Morgado Romeiros.\u00a0However, due to modern technologies, the urbanization of its homelands, and a lack of international recognition, by the 1970s, the breed had become very rare and was thought to be on the verge of extinction.</p>\n<p>Beginning in the late &#8217;70s, a group of breeders and owners banded together to bring back the breed. With the helpful push of a new group of fanciers during the &#8217;80s, the Portuguese Sheepdog was bred to be more of a companion dog and was thus discovered by middle class Portuguese suburbanites.</p>\n<p>The FCI finally formally recognized the breed in 1996 as a member of the Herding Group. The breed is still rare outside Portugal and, within the country&#8217;s borders, it is almost always seen as a companion, with only a very few dogs still herding in its native mountain region.</p>\n",
-            "excerpt": "Thought to be a relatively recently developed breed, the\u00a0Portuguese Sheepdog&#8217;s history is shrouded in mystery. Though there are a number of theories, what is definitely known is that the breed developed in Portugal, most likely in the central and southern&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Portuguese Sheepdog standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Portuguese Sheepdogs together outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdogs-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdogs-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdogs-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdogs-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdogs-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdogs-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Portuguese Sheepdog face close up.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-face-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-face-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-face-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-face-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-face-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-face-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Three Portuguese Sheepdogs laying side by side.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Sheepdog-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Portuguese Sheepdogs together outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Two-Portuguese-Sheepdogs-outdoors-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Two-Portuguese-Sheepdogs-outdoors-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Two-Portuguese-Sheepdogs-outdoors-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Two-Portuguese-Sheepdogs-outdoors-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Two-Portuguese-Sheepdogs-outdoors-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Two-Portuguese-Sheepdogs-outdoors-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1320,6 +1286,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Portuguese Sheepdog"
+        "breed_name_formatted": "Portuguese Sheepdog",
+        "shopCta": false
     }
 }

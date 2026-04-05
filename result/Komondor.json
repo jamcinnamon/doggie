@@ -15,11 +15,11 @@
                     "parent_club_health_statement_link": "http://cdn.akc.org/Marketplace/Health-Statement/Komondor.pdf",
                     "mp_health": "<p>Komondorok are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of F Komondorok are healthy dogs.</p>",
                     "akc_org_health": "<p>There are no known health problems specific to Komondors. Responsible breeders have breeding stock certified by the Orthopedic Foundation for Animals (OFA) as being free of hip dysplasia. The breed's parent club, the Komondor Club of America, also asks breeders for eye health certifications. As with many large dogs, the Komondor can develop bloat, a sudden, life-threatening enlargement of the stomach sometimes accompanied by twisting. Owners need to be aware of the signs of bloat and take quick action if those signs appear.</p>",
-                    "akc_org_nutrition": "<p>Komondors don't eat a lot for their size and will do well on a high-quality dog food appropriate to the dog's age (puppy, adult, or senior). Some owners note that too high a protein content can lead to scratching, hotspots, or other skin reactions. 'Komondors don't require much volume and will sometimes skip a meal if not hungry,' says one breeder. 'In their traditional job they probably shared what the shepherd was eating.' Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not.</p>",
-                    "akc_org_grooming": "<p>A beautiful corded coat is the result of special care. An experienced breeder reports, 'We never brush, but do wash the dogs regularly. When the coat starts to clump or 'plate up' at 9 or 10 months, we start to split the clumps or plates into areas that grow out of an area on the skin about the size of a quarter. Those grow out into the cords. There is no reason for a corded coat to smell bad or be dirty. Bathing with dilute shampoo gets the job done. To finish the bath, make sure to rinse out every hint of the shampoo, and then dry by squeezing, using towels, and then in front of a strong fan overnight. If the coat doesn't get dry or has residual shampoo, it might smell badly.'</p>",
+                    "akc_org_nutrition": "<p>Komondors don't eat a lot for their size and will do well on a high-quality dog food appropriate to the dog's age (puppy, adult, or senior). Some owners note that too high a protein content can lead to scratching, hotspots, or other skin reactions. 'Komondors don't require much volume and will sometimes skip a meal if not hungry,'\u009d says one breeder. 'In their traditional job they probably shared what the shepherd was eating.'\u009d Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not.</p>",
+                    "akc_org_grooming": "<p>A beautiful corded coat is the result of special care. An experienced breeder reports, 'We never brush, but do wash the dogs regularly. When the coat starts to clump or '\u00bfplate up' at 9 or 10 months, we start to split the clumps or plates into areas that grow out of an area on the skin about the size of a quarter. Those grow out into the cords. There is no reason for a corded coat to smell bad or be dirty. Bathing with dilute shampoo gets the job done. To finish the bath, make sure to rinse out every hint of the shampoo, and then dry by squeezing, using towels, and then in front of a strong fan overnight. If the coat doesn't get dry or has residual shampoo, it might smell badly.'\u009d</p>",
                     "akc_org_exercise": "<p>Komondors are agile and athletic for their size, and sufficient exercise is important to keep them healthy and happy. Free-running time in a large, securely fenced yard, going for walks, and playing with their housemate dogs all help a Komondor stay in shape. Dog parks are often a bad idea for Komondors. Developed as a livestock guardian breed, their guarding instincts can cause them to react badly to loose stranger dogs, or to the perception that a group of dogs might be a threatening pack.</p>",
                     "akc_org_training": "<p>Early socialization and puppy training classes are important for the Komondor, as are obedience training and a clear understanding that the \"person\" is in charge. They are independent thinkers and can be overly protective if not trained. Because of the dog should have learned to consistently follow commands by the time it is one year of age. Working toward an AKC CD obedience title is a perfect way for the Komondor to achieve this.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Dentition Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Bergamasco Sheepdog, Polish Lowland Sheepdog, Old English Sheepdog, Portuguese Sheepdog, Puli",
                     "links": [],
+                    "popularity_2025": 185,
                     "popularity_2024": 186,
                     "popularity_2023": 180,
                     "popularity_2022": 175,
@@ -80,6 +81,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Komondor, Polish Lowland Sheepdog, Schapendoes, Old English Sheepdog, Portuguese Sheepdog",
                             "links": [],
+                            "popularity_2025": 183,
                             "popularity_2024": 200,
                             "popularity_2023": 188,
                             "popularity_2022": 179,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Bearded Collie, Schapendoes, Portuguese Sheepdog, Romanian Mioritic Shepherd Dog, Old English Sheepdog",
                             "links": [],
+                            "popularity_2025": 192,
                             "popularity_2024": 181,
                             "popularity_2023": 193,
                             "popularity_2022": 181,
@@ -134,6 +137,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Briard, Polish Lowland Sheepdog, Schapendoes, Bergamasco Sheepdog, Bearded Collie",
                             "links": [],
+                            "popularity_2025": 87,
                             "popularity_2024": 89,
                             "popularity_2023": 77,
                             "popularity_2022": 74,
@@ -178,6 +182,8 @@
                             "life_expectancy": "10-15 years",
                             "related_breeds": "Komondor, Pumi, Croatian Sheepdog, Bergamasco Sheepdog, Polish Lowland Sheepdog",
                             "links": [],
+                            "popularity_2025": 177,
+                            "popularity_2024": 172,
                             "popularity_2023": 164,
                             "popularity_2022": 161,
                             "popularity_2021": 164,
@@ -192,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -492,7 +498,7 @@
                 "komondor": {
                     "colors": [
                         {
-                            "color_index": 1415,
+                            "color_index": 1431,
                             "breed_name_url": "komondor",
                             "breed_name": "Komondor",
                             "akc_code": "616",
@@ -604,8 +610,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24841%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -653,8 +659,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -705,8 +711,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -731,8 +737,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -757,8 +763,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -861,8 +867,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -872,7 +878,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1207,32 +1215,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>\u200bFor many centuries the Komondor has been the king of Hungarian flock dogs. Koms guard sheep at pasture. They\u2019re confident and tough enough to run off wolves and other ferocious beasts of prey. The dreadlocks give the dog a cool, funky look, but they aren\u2019t for show. They provide protection from extreme weather and sharp-toothed predators. The cords also let Koms blend in with the sheep, giving them the element of surprise.</p>\n",
-            "excerpt": "\u200bFor many centuries the Komondor has been the king of Hungarian flock dogs. Koms guard sheep at pasture. They\u2019re confident and tough enough to run off wolves and other ferocious beasts of prey. The dreadlocks give the dog a cool,&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1241,6 +1231,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Komondor"
+        "breed_name_formatted": "Komondor",
+        "shopCta": false
     }
 }

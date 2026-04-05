@@ -18,8 +18,8 @@
                     "akc_org_nutrition": "<p>A high-quality dog food appropriate to the dog's age (puppy, adult, or senior) will have all the nutrients the breed needs. Some Chihuahuas are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
                     "akc_org_grooming": "<p>The two coat varieties of the Chihuahua have slightly different grooming needs. The smooth-coat Chihuahua will need only occasional brushing and regular baths to look dapper, while the longhaired variety should have his coat brushed at least once a week to avoid any tangles or mats. Both varieties should have their nails trimmed regularly. Good dental care is necessary and should include brushing your dog's teeth, and the vet might also recommend treats designed as part of a tooth-care program. Check the Chihuahua's ears regularly, and remove any excess wax or debris to avoid ear infections.</p>",
                     "akc_org_exercise": "<p>The Chihuahua loves to run and play and can usually get enough exercise in a very small space. Simply trotting around following their people is usually enough exercise for this happy breed. Short, slow walks will keep your dog in good weight and condition. Avoid overexerting the Chihuahua. If your dog is panting and working hard to keep up, it's time to pick him up and carry him home.</p>",
-                    "akc_org_training": "<p>The Chihuahua is a very alert little dog of high intelligence. He is eager to please his humans and responds well to positive training practices. Chihuahuas seem well aware of how cute they are and learn how to get their way. From the very beginning you must enforce the fact that you are in charge. Never allow your Chihuahua puppy to do anything that will be unacceptable in an adult. They can have a bit of a 'terrier' temperament, so a firm but gentle hand is necessary when training. They can excel in obedience training and other canine sports.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>The Chihuahua is a very alert little dog of high intelligence. He is eager to please his humans and responds well to positive training practices. Chihuahuas seem well aware of how cute they are and learn how to get their way. From the very beginning you must enforce the fact that you are in charge. Never allow your Chihuahua puppy to do anything that will be unacceptable in an adult. They can have a bit of a 'terrier'\u009d temperament, so a firm but gentle hand is necessary when training. They can excel in obedience training and other canine sports.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "14-16 years",
                     "related_breeds": "Toy Fox Terrier, Japanese Chin, Russian Toy, Papillon",
                     "links": [],
+                    "popularity_2025": 24,
                     "popularity_2024": 27,
                     "popularity_2023": 32,
                     "popularity_2022": 34,
@@ -79,6 +80,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Smooth Fox Terrier, Chihuahua, Manchester Terrier (Toy), Russian Toy, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 106,
                             "popularity_2024": 108,
                             "popularity_2023": 110,
                             "popularity_2022": 108,
@@ -106,6 +108,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Pekingese, Shih Tzu, Chihuahua, Tibetan Spaniel, English Toy Spaniel",
                             "links": [],
+                            "popularity_2025": 103,
                             "popularity_2024": 103,
                             "popularity_2023": 103,
                             "popularity_2022": 105,
@@ -133,6 +136,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Papillon, Chinese Crested, Manchester Terrier (Toy), Miniature Pinscher, Toy Fox Terrier",
                             "links": [],
+                            "popularity_2025": 145,
                             "popularity_2024": 150,
                             "popularity_2023": 141,
                             "popularity_2022": 144,
@@ -153,6 +157,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Russian Toy, Toy Fox Terrier, Chihuahua, Japanese Chin",
                             "links": [],
+                            "popularity_2025": 42,
                             "popularity_2024": 44,
                             "popularity_2023": 45,
                             "popularity_2022": 51,
@@ -168,7 +173,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -423,7 +428,7 @@
                     "breed_name_url": "chihuahua",
                     "breed_name": "Chihuahua",
                     "akc_org_blurb": "The Chihuahua is a tiny dog with a huge personality. A national symbol of Mexico, these alert and amusing \"purse dogs\" stand among the oldest breeds of the Americas, with a lineage going back to the ancient kingdoms of pre-Columbian times.",
-                    "akc_org_about": "The Chihuahua is a balanced, graceful dog of terrier-like demeanor, weighing no more than 6 pounds. The rounded \"apple\" head is a breed hallmark. The erect ears and full, luminous eyes are acutely expressive. Coats come in many colors and patterns, and can be long or short. The varieties are identical except for coat.\n\n\n\n Chihuahuas possess loyalty, charm, and big-dog attitude. Even tiny dogs require training, and without it this clever scamp will rule your household like a little Napoleon. Compact and confident, Chihuahuas are ideal city pets. They are too small for roughhousing with kids, and special care must be taken in cold weather, but Chihuahuas are adaptable'as long as they get lots of quality time in their preferred lap.",
+                    "akc_org_about": "The Chihuahua is a balanced, graceful dog of terrier-like demeanor, weighing no more than 6 pounds. The rounded \"apple\" head is a breed hallmark. The erect ears and full, luminous eyes are acutely expressive. Coats come in many colors and patterns, and can be long or short. The varieties are identical except for coat.\n\n\n\n Chihuahuas possess loyalty, charm, and big-dog attitude. Even tiny dogs require training, and without it this clever scamp will rule your household like a little Napoleon. Compact and confident, Chihuahuas are ideal city pets. They are too small for roughhousing with kids, and special care must be taken in cold weather, but Chihuahuas are adaptable'\u00bfas long as they get lots of quality time in their preferred lap.",
                     "mp_description": "Your tiny Chihuahua puppy will grow up to be 5-6 pounds of sassy, outsize personality. Chihuahuas are primarily indoor dogs, well-suited to small living spaces. There's an alert intelligence behind those shining eyes and your Chihuahua is a quick and enthusiastic learner. He could happily spend hours on your lap or snuggled under the blankets, where it's warm and cozy. He's a delicate little guy who will return kindness and care with love and loyalty."
                 }
             },
@@ -469,7 +474,7 @@
                 "chihuahua": {
                     "markings": [
                         {
-                            "marking_index": 344,
+                            "marking_index": 346,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -479,7 +484,7 @@
                             "markings_short": "BLK BRDLG"
                         },
                         {
-                            "marking_index": 345,
+                            "marking_index": 347,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -489,7 +494,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 346,
+                            "marking_index": 348,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -499,7 +504,7 @@
                             "markings_short": "BLK SBLG"
                         },
                         {
-                            "marking_index": 347,
+                            "marking_index": 349,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -509,7 +514,7 @@
                             "markings_short": "SPTD ON WH"
                         },
                         {
-                            "marking_index": 348,
+                            "marking_index": 350,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -519,7 +524,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 349,
+                            "marking_index": 351,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -529,7 +534,7 @@
                             "markings_short": "BLK MSK WH MKGS"
                         },
                         {
-                            "marking_index": 350,
+                            "marking_index": 352,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -539,7 +544,7 @@
                             "markings_short": "BL MSK"
                         },
                         {
-                            "marking_index": 351,
+                            "marking_index": 353,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -549,7 +554,7 @@
                             "markings_short": "CR MKGS"
                         },
                         {
-                            "marking_index": 352,
+                            "marking_index": 354,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -559,7 +564,7 @@
                             "markings_short": "FN MKGS"
                         },
                         {
-                            "marking_index": 353,
+                            "marking_index": 355,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -569,7 +574,7 @@
                             "markings_short": "RD MKGS"
                         },
                         {
-                            "marking_index": 354,
+                            "marking_index": 356,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -585,7 +590,7 @@
                 "chihuahua": {
                     "colors": [
                         {
-                            "color_index": 1120,
+                            "color_index": 1136,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -596,7 +601,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1121,
+                            "color_index": 1137,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -607,7 +612,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1122,
+                            "color_index": 1138,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -618,7 +623,7 @@
                             "color_short": "BL & TN"
                         },
                         {
-                            "color_index": 1123,
+                            "color_index": 1139,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -629,7 +634,7 @@
                             "color_short": "CHLT"
                         },
                         {
-                            "color_index": 1124,
+                            "color_index": 1140,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -640,7 +645,7 @@
                             "color_short": "CHLT & TN"
                         },
                         {
-                            "color_index": 1125,
+                            "color_index": 1141,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -651,7 +656,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 1126,
+                            "color_index": 1142,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -662,7 +667,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1127,
+                            "color_index": 1143,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -673,7 +678,7 @@
                             "color_short": "FN & WH"
                         },
                         {
-                            "color_index": 1128,
+                            "color_index": 1144,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -684,7 +689,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1129,
+                            "color_index": 1145,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -695,7 +700,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 1130,
+                            "color_index": 1146,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -706,7 +711,7 @@
                             "color_short": "BLK SBL FN"
                         },
                         {
-                            "color_index": 1131,
+                            "color_index": 1147,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -717,7 +722,7 @@
                             "color_short": "BLK SBL SLVR"
                         },
                         {
-                            "color_index": 1132,
+                            "color_index": 1148,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -728,7 +733,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1133,
+                            "color_index": 1149,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -739,7 +744,7 @@
                             "color_short": "BL & WH"
                         },
                         {
-                            "color_index": 1134,
+                            "color_index": 1150,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -750,7 +755,7 @@
                             "color_short": "BL BRDLD FN"
                         },
                         {
-                            "color_index": 1135,
+                            "color_index": 1151,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -761,7 +766,7 @@
                             "color_short": "CHLT & WH"
                         },
                         {
-                            "color_index": 1136,
+                            "color_index": 1152,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -772,7 +777,7 @@
                             "color_short": "CHLT BL"
                         },
                         {
-                            "color_index": 1137,
+                            "color_index": 1153,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -783,7 +788,7 @@
                             "color_short": "CHLT BRDLD FN"
                         },
                         {
-                            "color_index": 1138,
+                            "color_index": 1154,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -794,7 +799,7 @@
                             "color_short": "CHLT SBLD FN"
                         },
                         {
-                            "color_index": 1139,
+                            "color_index": 1155,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -805,7 +810,7 @@
                             "color_short": "CR & WH"
                         },
                         {
-                            "color_index": 1140,
+                            "color_index": 1156,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -816,7 +821,7 @@
                             "color_short": "FN BRDLD BLK"
                         },
                         {
-                            "color_index": 1141,
+                            "color_index": 1157,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -827,7 +832,7 @@
                             "color_short": "GLD"
                         },
                         {
-                            "color_index": 1142,
+                            "color_index": 1158,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -838,7 +843,7 @@
                             "color_short": "GLD & WH"
                         },
                         {
-                            "color_index": 1143,
+                            "color_index": 1159,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -849,7 +854,7 @@
                             "color_short": "RD & WH"
                         },
                         {
-                            "color_index": 1144,
+                            "color_index": 1160,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -860,7 +865,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 1145,
+                            "color_index": 1161,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -871,7 +876,7 @@
                             "color_short": "SLVR & WH"
                         },
                         {
-                            "color_index": 1146,
+                            "color_index": 1162,
                             "breed_name_url": "chihuahua",
                             "breed_name": "Chihuahua",
                             "akc_code": "503",
@@ -894,10 +899,10 @@
                     "breed_rescue_url": "http://www.chihuahuaclubofamerica.org/breed-rescue/",
                     "national_breed_club": "Chihuahua Club of America, Inc.",
                     "national_breed_club_url": "www.chihuahuaclubofamerica.org",
-                    "breed_referral_contact_name": "Lynnie Bunten",
-                    "breed_referral_contact_phone_number": "(210) 889-0780",
-                    "breed_referral_contact_email": "lynnie@texaskachina.com",
-                    "breed_referral_contact_address": "6410 FALLS CHURCH ST\nSAN ANTONIO, TX 78247-1028",
+                    "breed_referral_contact_name": "Tracy Potts",
+                    "breed_referral_contact_phone_number": "(210) 365-3248",
+                    "breed_referral_contact_email": "tracypotts1@aol.com",
+                    "breed_referral_contact_address": "16619 FORT OSWEGO ST\nSAN ANTONIO, TX 78247-1033",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -983,8 +988,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775351598",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24001%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -1032,8 +1037,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -1084,8 +1089,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1110,8 +1115,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1136,8 +1141,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1240,8 +1245,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1251,7 +1256,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop Chihuahua Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/chihuahua?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Chihuahua/chihuahua",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Chihuahua-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1616,32 +1632,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1923, the Chihuahua Club of America is the official AKC Parent Club for the Chihuahua."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Likenesses of Chihuahua-like dogs decorate the artifacts of lost civilizations around the world. Trading among ancient cultures was more widespread than commonly assumed, so it is no surprise that similar dog types took root in far-flung places. How the Chihuahua type first came to the peoples of Mexico, however, is a secret of prehistory. We do know that when the Toltecs held sway in Mexico about a thousand years ago, their breed of choice was the Techichi, a larger, heavier ancestor of today&#8217;s Chi.</p>\n<p>The Aztecs conquered the Toltecs in the 12th century. Historians credit the Aztecs with refining the Techichi into a smaller, lighter dog. By the time Spanish conquistadors toppled Aztec civilization in the 1500s, the Techichi was so integral to Aztec culture it was considered one of Montezuma&#8217;s fabled treasures, once presumed lost forever after the conquest of Cortez.</p>\n<p>But the hardy little dogs lived on in remote villages and, in the mid-1800s, when Americans began to take an interest in the breed, they found many specimens in the State of Chihuahua. So it was that this survivor of two lost civilizations gained worldwide fame as the Chihuahua. The first AKC-registered Chihuahua, a little guy named Beppie, was recorded in 1908.</p>\n<p>The famous bandleader Xavier Cugat did much to popularize Chihuahuas in the 1940s and 50s. More recently, these natural performers stole the show in &#8220;Beverly Hills Chihuahua,&#8221; &#8220;Legally Blonde,&#8221; and &#8220;Sex and the City.&#8221; The minor-league baseball team of El Paso, Texas, is named the Chihuahuas.</p>\n",
-            "excerpt": "Likenesses of Chihuahua-like dogs decorate the artifacts of lost civilizations around the world. Trading among ancient cultures was more widespread than commonly assumed, so it is no surprise that similar dog types took root in far-flung places. How the Chihuahua&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1650,6 +1648,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Chihuahua"
+        "breed_name_formatted": "Chihuahua",
+        "shopCta": {
+            "title": "Shop Chihuahua Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/chihuahua?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Chihuahua/chihuahua",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Chihuahua-Merchandise-Collection.png"
+        }
     }
 }

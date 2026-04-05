@@ -16,10 +16,10 @@
                     "mp_health": "<p>Afghan Hounds may be affected by bloat, a digestive disorder of the stomach. Make sure to educate yourself about this potentially fatal condition by educating yourself on the symptoms of bloat. Call your veterinarian immediately if you see any symptoms.</p>",
                     "akc_org_health": "<p>Sighthounds such as Afghans have naturally low stores of body fat, so they tend to be sensitive to anesthesia; breed experts recommend seeking out a sighthound-savvy veterinarian for surgical procedures. Like other deep-chested types of dogs, Afghan Hounds can experience bloat, a sudden and life-threatening swelling of the abdomen, and owners should educate themselves about its symptoms and what to do should bloat occur.</p>",
                     "akc_org_nutrition": "<p>The Afghan Hound should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). As sight hounds, Afghan Hounds have naturally svelte physiques, and their protruding hipbones are a unique breed characteristic, not a sign of being underweight. That said, Afghan Hounds are athletic, active dogs, so be mindful that your dog is getting enough good nutrition to meet his needs. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>Afghan puppies have short, fuzzy coats (including adorable facial hair called 'monkey whiskers') that require little maintenance. They don't stay that way for long, however. As is to be expected, the long, silky coat of an adolescent or adult Afghan requires regular grooming. Several hours per week of brushing are needed to keep the hair free of tangles and mats, as well as to remove any debris. Keeping the hair clean and mat-free is the key to keeping the Afghan's glorious coat looking its best. Regular bathing, with shampoo and conditioner, is also required. Like all breeds, Afghans should have their nails trimmed and their teeth brushed regularly.</p>",
+                    "akc_org_grooming": "<p>Afghan puppies have short, fuzzy coats (including adorable facial hair called 'monkey whiskers'\u009d) that require little maintenance. They don't stay that way for long, however. As is to be expected, the long, silky coat of an adolescent or adult Afghan requires regular grooming. Several hours per week of brushing are needed to keep the hair free of tangles and mats, as well as to remove any debris. Keeping the hair clean and mat-free is the key to keeping the Afghan's glorious coat looking its best. Regular bathing, with shampoo and conditioner, is also required. Like all breeds, Afghans should have their nails trimmed and their teeth brushed regularly.</p>",
                     "akc_org_exercise": "<p>Because Afghans are sighthounds, bred to hunt and chase prey by sight, they will have a strong instinct to run off in pursuit of perceived prey; walking off leash is not advisable. Short walks do not provide enough exercise for this athletic breed, and some owners take their leashed Afghans on long runs once they reach maturity. Ideally, an Afghan should have the opportunity to run full out several times a week in a large, enclosed area. Afghans are tall, lean, and strong, which makes them excellent jumpers, so their exercise area must have a high, secure fence.</p>",
                     "akc_org_training": "<p>Afghans are independent, dignified, and aloof in general, but they are affectionate and extremely loyal to humans they have bonded with. This loyalty can make it difficult for an adult Afghan to adjust to a new home. On the other hand, it can make them fairly easy to housetrain, because they want to please their owners. Unless obedience or agility competition is a goal, teaching basic commands such as come, sit, and stay is generally sufficient. Afghan Hound owners are often quick to point out that no amount of training will overcome the breed's hunting instinct to break off on a high-speed chase.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Thyroid Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-18 years",
                     "related_breeds": "Borzoi, Saluki, Scottish Deerhound, Greyhound, Azawakh",
                     "links": [],
+                    "popularity_2025": 117,
                     "popularity_2024": 110,
                     "popularity_2023": 111,
                     "popularity_2022": 117,
@@ -80,6 +81,7 @@
                             "life_expectancy": "9-14 years",
                             "related_breeds": "Irish Wolfhound, Saluki, Scottish Deerhound, Azawakh, Greyhound",
                             "links": [],
+                            "popularity_2025": 99,
                             "popularity_2024": 102,
                             "popularity_2023": 101,
                             "popularity_2022": 101,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-17 years",
                             "related_breeds": "Sloughi, Azawakh, Pharaoh Hound, Greyhound, Afghan Hound",
                             "links": [],
+                            "popularity_2025": 135,
                             "popularity_2024": 141,
                             "popularity_2023": 120,
                             "popularity_2022": 135,
@@ -134,6 +137,7 @@
                             "life_expectancy": "8-11 years",
                             "related_breeds": "Greyhound, Irish Wolfhound, Otterhound, Afghan Hound, Borzoi",
                             "links": [],
+                            "popularity_2025": 156,
                             "popularity_2024": 165,
                             "popularity_2023": 171,
                             "popularity_2022": 155,
@@ -161,6 +165,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Italian Greyhound, Whippet, Saluki, Azawakh, Sloughi",
                             "links": [],
+                            "popularity_2025": 151,
                             "popularity_2024": 118,
                             "popularity_2023": 127,
                             "popularity_2022": 129,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Greyhound, Sloughi, Borzoi, Ibizan Hound, Saluki",
                             "links": [],
+                            "popularity_2025": 195,
                             "popularity_2024": 192,
                             "popularity_2023": 196,
                             "popularity_2022": 194,
@@ -199,7 +205,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -453,7 +459,7 @@
                     "breed_name_url": "afghan-hound",
                     "breed_name": "Afghan Hound",
                     "akc_org_blurb": "<p>Among the most eye-catching of all dog breeds, the Afghan Hound is an aloof and dignified aristocrat of sublime beauty. Despite his regal appearance, the Afghan can exhibit an endearing streak of silliness and a profound loyalty.</p>",
-                    "akc_org_about": "<p>Since ancient times, Afghan Hounds have been famous for their elegant beauty. But the thick, silky, flowing coat that is the breed's crowning glory isn't just for show ' it served as protection from the harsh climate in mountainous regions where Afghans originally earned their keep. Beneath the Afghan's glamorous exterior is a powerful, agile hound ' standing as high as 27 inches at the shoulder ' built for a long day's hunt. Their huge paw-pads acted as shock absorbers on their homeland's punishing terrain. &nbsp;The Afghan Hound is a special breed for special people. A breed expert writes, 'It's not the breed for all would-be dog owners, but where the dog and owner combination is right, no animal can equal the Afghan Hound as a pet.'</p>",
+                    "akc_org_about": "<p>Since ancient times, Afghan Hounds have been famous for their elegant beauty. But the thick, silky, flowing coat that is the breed's crowning glory isn't just for show ' it served as protection from the harsh climate in mountainous regions where Afghans originally earned their keep. Beneath the Afghan's glamorous exterior is a powerful, agile hound ' standing as high as 27 inches at the shoulder ' built for a long day's hunt. Their huge paw-pads acted as shock absorbers on their homeland's punishing terrain. &nbsp;The Afghan Hound is a special breed for special people. A breed expert writes, 'It's not the breed for all would-be dog owners, but where the dog and owner combination is right, no animal can equal the Afghan Hound as a pet.'\u009d</p>",
                     "mp_description": "<p>There is not a more beautiful sight than an Afghan Hound at full gallop. Under that long flowing coat is a strong, agile sighthound who loves the chase. This elegant dog is sure to turn heads, especially when properly groomed. In fact, grooming is of particular importance with the breed. Your Afghan Hound puppy will grow up to be an endearing, sweet and devoted companion. He's a hound at heart and needs plenty of room to run. With his strong prey drive, grooming needs and independent mind, he takes some effort, but this faithful, aristocratic dog is worth it.</p>"
                 }
             },
@@ -555,7 +561,7 @@
                 "afghan-hound": {
                     "colors": [
                         {
-                            "color_index": 703,
+                            "color_index": 713,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -566,7 +572,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 704,
+                            "color_index": 714,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -577,7 +583,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 705,
+                            "color_index": 715,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -588,7 +594,7 @@
                             "color_short": "BLK & SLVR"
                         },
                         {
-                            "color_index": 706,
+                            "color_index": 716,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -599,7 +605,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 707,
+                            "color_index": 717,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -610,7 +616,7 @@
                             "color_short": "BL & CR"
                         },
                         {
-                            "color_index": 708,
+                            "color_index": 718,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -621,7 +627,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 709,
+                            "color_index": 719,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -632,7 +638,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 710,
+                            "color_index": 720,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -643,7 +649,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 711,
+                            "color_index": 721,
                             "breed_name_url": "afghan-hound",
                             "breed_name": "Afghan Hound",
                             "akc_code": "401",
@@ -666,10 +672,10 @@
                     "breed_rescue_url": "http://www.afghanhound.net/",
                     "national_breed_club": "Afghan Hound Club of America, Inc.",
                     "national_breed_club_url": "https://afghanhoundclubofamerica.org",
-                    "breed_referral_contact_name": "Helen Stein",
-                    "breed_referral_contact_phone_number": "(702) 592-1062",
-                    "breed_referral_contact_email": "beaniesue@aol.com",
-                    "breed_referral_contact_address": "13360 CAMPANILE CT\nVENICE, FL 34293-1960",
+                    "breed_referral_contact_name": "Christine Pinkston",
+                    "breed_referral_contact_phone_number": "(757) 721-5642",
+                    "breed_referral_contact_email": "criston@aol.com",
+                    "breed_referral_contact_address": "1428 Princess Anne Rd\nVirginia Bch, VA 23456-3804",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "See Parent Club website - Regional Clubs",
@@ -755,8 +761,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010319",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23209%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -804,8 +810,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -856,8 +862,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -882,8 +888,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -908,8 +914,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1012,8 +1018,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1023,7 +1029,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1302,7 +1310,7 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02151216/Afghan-Hound-standing-in-a-garden.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Afghan-Hound-standing-in-a-garden.jpg",
                     "alt": "Afghan Hound standing in profile in the garden.",
                     "caption": "",
                     "credit": "SubertT/Shutterstock"
@@ -1320,37 +1328,37 @@
                     "credit": "\u00a9Lois Stanfield"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02151325/Aghan-Hound-at-the-National-Championship.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Aghan-Hound-at-the-National-Championship.jpg",
                     "alt": "Afghan Hound at the 2016 AKC National Championship.",
                     "caption": "",
                     "credit": "David Woo \u00a9American Kennel Club"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02153234/Afghan-Hound-running-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Afghan-Hound-running-outdoors.jpg",
                     "alt": "",
                     "caption": "",
                     "credit": "\u00a9Lois Stanfield"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02151411/Afghan-Hound-standing-outdoors-in-the-fall.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Afghan-Hound-standing-outdoors-in-the-fall.jpg",
                     "alt": "Afghan Hound standing outdoors in the fall.",
                     "caption": "",
                     "credit": "David Raihelgauz/Shutterstock"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02151250/Afghan-Hound-running-in-the-snow.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Afghan-Hound-running-in-the-snow.jpg",
                     "alt": "Afghan Hound running in profile in the snow.",
                     "caption": "",
                     "credit": "Maria Ivanushkina/Shutterstock"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02153159/Young-Afghan-Hounds-head-portrait-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Young-Afghan-Hounds-head-portrait-outdoors.jpg",
                     "alt": "Young Afghan Hounds head portrait outdoors.",
                     "caption": "",
                     "credit": "\u00a9Lois Stanfield"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02151143/Afghan-Hound-standing-in-profile-outdoors-at-sunset.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Afghan-Hound-standing-in-profile-outdoors-at-sunset.jpg",
                     "alt": "Afghan Hound standing in profile outdoors.",
                     "caption": "",
                     "credit": "SubertT/Shutterstock"
@@ -1388,53 +1396,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. The Afghan Hound Club of America is the official AKC Parent Club for the Afghan Hound."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>This is a very old breed. In fact, some authorities maintain that the Afghan Hound is the oldest breed of purebred dogs. (An ancient myth says that a brace of Afghan Hounds represented the canine species on Noah\u2019s Ark.) Because the breed predates written history by a few thousand years, and because it was developed in some of the world\u2019s most remote locales, its exact time and place of origin within the vast area that is now Afghanistan, India, and Pakistan will never be known. What we do know is that for centuries Afghans were rugged, fleet-footed hunting companions and status symbols of royals, tribal chieftains, and aristocrats in Asia\u2019s mountain kingdoms. Afghan Hounds belong to the subcategory of hound breeds known as sighthounds, dogs who rely on their panoramic vision and explosive speed to spot and pursue their prey.</p>\n<p>A fixture of Eastern culture since the dawn of civilization, the Afghan hound didn\u2019t make its entrance on the stage of Western history until the late 1800s. It was then that English officers returning from the British Empire\u2019s farthest corners introduced the breed to Europe. By the early 1900s, the Afghan was a preferred breed of the British gentry.</p>\n<p>The AKC registered its first of the breed in 1927, but not until the early \u201930s did the breed really catch on with U.S. breeders and owners. Among the most important dogs of those early years in America were a breeding pair imported from England by Zeppo Marx, the youngest of the wacky Marx Brothers. Since then, the Afghan\u2019s fame in America has been built on his sterling qualities as a pet and his show-stopping presence in the ring. The giant sculpture by Pablo Picasso in Chicago\u2019s Daley Plaza depicts Kabul, the artist\u2019s much-loved Afghan Hound.</p>\n",
-            "excerpt": "This is a very old breed. In fact, some authorities maintain that the Afghan Hound is the oldest breed of purebred dogs. (An ancient myth says that a brace of Afghan Hounds represented the canine species on Noah\u2019s Ark.) Because&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Afghan Hound standing in profile outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154919/Afghan-Hound-standing-in-profile-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154919/Afghan-Hound-standing-in-profile-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154919/Afghan-Hound-standing-in-profile-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154919/Afghan-Hound-standing-in-profile-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154919/Afghan-Hound-standing-in-profile-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a woman holding the leashes of numerous young Afghan Hounds.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155014/Afghan-Hounds-on-leashes-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155014/Afghan-Hounds-on-leashes-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155014/Afghan-Hounds-on-leashes-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155014/Afghan-Hounds-on-leashes-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155014/Afghan-Hounds-on-leashes-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Afghan Hound laying down for a portrait.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154804/Afghan-Hound-laying-down-for-a-portrait-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154804/Afghan-Hound-laying-down-for-a-portrait-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154804/Afghan-Hound-laying-down-for-a-portrait-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154804/Afghan-Hound-laying-down-for-a-portrait-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154804/Afghan-Hound-laying-down-for-a-portrait-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Afghan Hound head portrait outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154841/Afghan-Hound-head-portrait-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154841/Afghan-Hound-head-portrait-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154841/Afghan-Hound-head-portrait-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154841/Afghan-Hound-head-portrait-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02154841/Afghan-Hound-head-portrait-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Afghan Hound standing on a table in the yard.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155051/Afghan-Hound-standing-on-a-table-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155051/Afghan-Hound-standing-on-a-table-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155051/Afghan-Hound-standing-on-a-table-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155051/Afghan-Hound-standing-on-a-table-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02155051/Afghan-Hound-standing-on-a-table-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1443,6 +1412,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Afghan Hound"
+        "breed_name_formatted": "Afghan Hound",
+        "shopCta": false
     }
 }

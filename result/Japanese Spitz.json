@@ -12,14 +12,14 @@
                 "japanese-spitz": {
                     "breed_name_url": "japanese-spitz",
                     "breed_name": "Japanese Spitz",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Japanese Spitz, in general, are a healthy, active breed that can live a happy life of up to 12 to 14 years of age. Some cases of Patella Luxation have been found within the breed and this can be tested for by your veterinarian. Puppies should be bought only from responsible breeders as working with a reputable breeder, prospective owners can gain the education they need to learn about specific health concerns within the breed.</p>",
                     "akc_org_health": "<p>Japanese Spitz, in general, are a healthy, active breed that can live a happy life of up to 12 to 14 years of age. Some cases of Patella Luxation have been found within the breed and this can be tested for by your veterinarian. Puppies should be bought only from responsible breeders as working with a reputable breeder, prospective owners can gain the education they need to learn about specific health concerns within the breed.</p>",
-                    "akc_org_nutrition": "<p>The Japanese Spitz needs a well-balanced diet. A good quality food either store bought or homemade is fine. &nbsp;&nbsp;&nbsp;Feeding twice daily is the most commonly suggested feeding. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dogs weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Japanese Spitz has a profuse, white, double coat. The undercoat, which they shed twice per year, is thick and generous, with an outer coat that is longer. When they blow their coat (aka shedding), the entire undercoat is shed in the span of about 2 to 3 weeks. Daily brushing will be required to remove the fur, but the hair will inevitably be on your clothes, furniture, and floor. For most of the year though, this breed is low maintenance and only requires a weekly brushing with infrequent baths unless the dog gets into something messy. Bathing too often can cause them to lose their natural oils and can irritate their skin, so once per season is sufficient. Luckily, the Japanese Spitz has a teflon-like coat  that is to say, mud and dirt dont stick to their fur. If they do get muddy, you simply wait for it to dry and then brush it out. As with all breeds, the Spitzs nails should be trimmed regularly.</p>",
+                    "akc_org_nutrition": "<p>The Japanese Spitz needs a well-balanced diet. A good quality food either store bought or homemade is fine. &nbsp;&nbsp;&nbsp;Feeding twice daily is the most commonly suggested feeding. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog\u00bfs weight or diet. Clean, fresh water should be available at all times.</p>",
+                    "akc_org_grooming": "<p>The Japanese Spitz has a profuse, white, double coat. The undercoat, which they shed twice per year, is thick and generous, with an outer coat that is longer. When they \u00bfblow\u00bf their coat (aka shedding), the entire undercoat is shed in the span of about 2 to 3 weeks. Daily brushing will be required to remove the fur, but the hair will inevitably be on your clothes, furniture, and floor. For most of the year though, this breed is low maintenance and only requires a weekly brushing with infrequent baths unless the dog gets into something messy. Bathing too often can cause them to lose their natural oils and can irritate their skin, so once per season is sufficient. Luckily, the Japanese Spitz has a teflon-like coat \u00bf that is to say, mud and dirt don\u00bft stick to their fur. If they do get muddy, you simply wait for it to dry and then brush it out. As with all breeds, the Spitz\u00bfs nails should be trimmed regularly.</p>",
                     "akc_org_exercise": "<p>The Japanese Spitz adapts to many environments. They do well with lots of room to run like on farms and ranches, but also fare well in little spaces like apartments. Either way, they do need regular exercise and enjoy being with their families. A free, interactive run outside or a nice daily walk will benefit them physically and mentally. Afterwards, they will be glad to climb up on the sofa with you while you read or watch TV. An essential thing to remember about Japanese Spitz is that they are companion dogs; they just want you to spend time with them and they will make you laugh and smile in return.</p>",
                     "akc_org_training": "<p>The Japanese Spitz is an intelligent breed and their eagerness to please make them highly trainable. They crave companionship and interaction with owners so, if left alone for long periods of time, they may develop problem behaviors. Early socialization and puppy training classes are recommended. Without training they will learn things, but not necessarily what you had in mind.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -67,6 +67,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Samoyed, Icelandic Sheepdog, Keeshond, Yakutian Laika, German Spitz",
                             "links": [],
+                            "popularity_2025": 124,
                             "popularity_2024": 116,
                             "popularity_2023": 129,
                             "popularity_2022": 123,
@@ -99,7 +100,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -399,7 +400,7 @@
                 "japanese-spitz": {
                     "colors": [
                         {
-                            "color_index": 694,
+                            "color_index": 705,
                             "breed_name_url": "japanese-spitz",
                             "breed_name": "Japanese Spitz",
                             "akc_code": "355",
@@ -511,8 +512,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775351598",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B81150%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -560,8 +561,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -612,8 +613,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -638,8 +639,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -664,8 +665,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -768,8 +769,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -779,7 +780,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1132,53 +1135,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. For interest in the Japanese Spitz, contact the Japanese Spitz Club of USA for more information."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Japanese Spitz are believed to be descended from white German Spitz that were brought over to Japan around 1920 via Siberia and China. The full history of the breed is unknown as the records were destroyed in WWII. However, it is known that the first exhibit of the Japanese Spitz was in 1921 at a Tokyo show, and in 1925, two white spitz were imported from Canada. Additional imports of white spitz included the white Klein Wolfsspitz (<a href=\"https://www.akc.org/dog-breeds/keeshond/\">Keeshond</a>) from Canada, the US, Australia, and China between the mid-1920s and mid-1930s. The offspring of these crossbreedings created the breed standard for the Japanese Spitz that the Japan Kennel Club established in 1948.</p>\n",
-            "excerpt": "The Japanese Spitz are believed to be descended from white German Spitz that were brought over to Japan around 1920 via Siberia and China. The full history of the breed is unknown as the records were destroyed in WWII. However,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Japanese Spitz with puppies standing outdoors in a field.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.jpg 500w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Japanese Spitz standing in the forest.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.1.jpg 500w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.1-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.1-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Japanese Spitz standing side by side outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.2.jpg 500w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.2-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.2-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Japanese Spitz on a lead for a walk outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.3.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.3.jpg 500w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.3-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.3-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.3-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.3-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Japanese Spitz head portrait outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.4.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.4.jpg 500w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.4-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.4-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.4-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2019/06/Japanese-Spitz-history.4-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1187,6 +1151,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Japanese Spitz"
+        "breed_name_formatted": "Japanese Spitz",
+        "shopCta": false
     }
 }

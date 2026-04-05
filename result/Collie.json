@@ -13,13 +13,13 @@
                     "breed_name_url": "collie",
                     "breed_name": "Collie",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/06/20123237/Collie-Club-of-America-Health-Statement-October-2022.pdf",
-                    "mp_health": "<p>The Collie is a healthy, sturdy breed with an average life expectancy of 12 years. Quality food, regular exercise, routine grooming and an annual health exam will help keep your Collie in peak health. Your Collies annual health check-up should include parasite control, dental exam, heartworm screening, and every third year a distemper/parvo vaccine. Rabies vaccine needs to be administered every one to three years depending on state laws. All Collies should have a preliminary eye check by a registered canine ophthalmologist to test for Collie Eye Anomaly. Examined dogs have a certificate from the eye specialist describing that dogs vision. While PRA, progressive retinal atrophy, is quite uncommon today; genetic testing clears parents. Speak with you breeder for more information. Some Collies are sensitive to certain drugs, such as Ivermectin, found in some heartworm preventatives, and also some over-the-counter drugs like Imodium.</p>",
+                    "mp_health": "<p>The Collie is a healthy, sturdy breed with an average life expectancy of 12 years. Quality food, regular exercise, routine grooming and an annual health exam will help keep your Collie in peak health. Your Collie\u00bfs annual health check-up should include parasite control, dental exam, heartworm screening, and every third year a distemper/parvo vaccine. Rabies vaccine needs to be administered every one to three years depending on state laws. All Collies should have a preliminary eye check by a registered canine ophthalmologist to test for Collie Eye Anomaly. Examined dogs have a certificate from the eye specialist describing that dog\u00bfs vision. While PRA, progressive retinal atrophy, is quite uncommon today; genetic testing clears parents. Speak with you breeder for more information. Some Collies are sensitive to certain drugs, such as Ivermectin, found in some heartworm preventatives, and also some over-the-counter drugs like Imodium.</p>",
                     "akc_org_health": "<p>The Collie Health Foundation has invested lots of research dollars to identify and solve health issues, and their website offers great information on health issues in the breed. The minimum requirement is for puppies between 6-8 weeks old to have an eye check by a board-certified veterinary ophthalmologist for Collie eye anomaly, an inherited eye disease. Some Collies may also have a sensitivity to certain drugs, known as the MDR1 mutation. More information can be found on this at http://vcpl.vetmed.wsu.edu. Collies typically live from 12 to 14 years and are as a rule healthy, but after doing their research prospective buyers should ask questions of breeders and have an understanding of what health guarantees can be provided.</p>",
                     "akc_org_nutrition": "<p>Good nutrition is the very first thing the owner can do for their Collie to ensure healthy skin and coat and general well being. Collies do well on a good-quality dog food that is primarily meat-based, with fewer grains as ingredients. Many breed experts feel that Collies should not be fed foods with corn or soy in the ingredients. Collies have a risk of bloat, so two feedings/multiple feedings per day as opposed to once a day is recommended, and some meat added to the food has been shown to reduce risk.</p>",
                     "akc_org_grooming": "<p>Smooth Collies, while they won't mat, require regular grooming, as they have a double coat, and the undercoat needs brushing out during shedding periods. Rough Collies need attention to avoid matting, especially in certain areas such as behind the ears and elbows, and to remove loose undercoat. A weekly brushing down to the skin eliminates that problem and keeps the coat and skin healthy. If females are spayed, they do a big shed once a year; if intact, females shed about three months after their heat cycle, and males around their birthday, so those times require a little extra grooming.</p>",
                     "akc_org_exercise": "<p>While there are variations among individuals and families, Collies generally are quite active and require regular exercise. They need aerobic exercise and the chance to be able to run and play. Teaching them to fetch can provide good exercise, and having a fenced yard where they can run and going on daily walks help too. They should not be relegated to the backyard for long periods of time, as with boredom comes barking. Collies are people dogs and want to be with their owners first and foremost. Ideally a Collie will be ready to go when it's time to go, and able to chill when it's time to chill.</p>",
                     "akc_org_training": "<p>While Collies are very smart and easy to train, puppy classes are recommended for general socialization and training. But it shouldn't end there. Collies love training and learning, and both make for a better companion and build a good relationship with the owner and family. Collies thrive on positive teaching methods. They excel in obedience, agility, and herding, and even barn hunt and lure coursing, and owners will discover something fun to do with their dog!</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Progressive Retinal Atrophy, Rod-Cone Dysplasia 2 (PRA-rcd2) - DNA Test",
                     "test_2": "Multidrug Resistance 1 (MDR1) - DNA Test",
                     "test_3": "Dermatomyositis (DMS) - DNA Test",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Shetland Sheepdog, Border Collie, Belgian Sheepdog, Dutch Shepherd, Bearded Collie",
                     "links": [],
+                    "popularity_2025": 39,
                     "popularity_2024": 39,
                     "popularity_2023": 40,
                     "popularity_2022": 39,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Collie, Border Collie, Icelandic Sheepdog, Miniature American Shepherd, Australian Shepherd",
                             "links": [],
+                            "popularity_2025": 29,
                             "popularity_2024": 29,
                             "popularity_2023": 26,
                             "popularity_2022": 27,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Australian Shepherd, Collie, Pyrenean Shepherd, Miniature American Shepherd, Icelandic Sheepdog",
                             "links": [],
+                            "popularity_2025": 26,
                             "popularity_2024": 30,
                             "popularity_2023": 31,
                             "popularity_2022": 30,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Belgian Laekenois, Belgian Tervuren, Bouvier des Flandres, Dutch Shepherd, Belgian Malinois",
                             "links": [],
+                            "popularity_2025": 120,
                             "popularity_2024": 131,
                             "popularity_2023": 124,
                             "popularity_2022": 125,
@@ -178,6 +182,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Collie, Portuguese Sheepdog, Pyrenean Shepherd, Schapendoes, Bergamasco Sheepdog",
                             "links": [],
+                            "popularity_2025": 140,
                             "popularity_2024": 140,
                             "popularity_2023": 154,
                             "popularity_2022": 124,
@@ -193,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -448,7 +453,7 @@
                 "collie": {
                     "breed_name_url": "collie",
                     "breed_name": "Collie",
-                    "akc_org_blurb": "The majestic Collie, thanks to a hundred years as a pop-culture star, is among the world's most recognizable and beloved dog breeds. The full-coated 'rough' Collie is the more familiar variety, but there is also a sleek 'smooth' Collie.",
+                    "akc_org_blurb": "The majestic Collie, thanks to a hundred years as a pop-culture star, is among the world's most recognizable and beloved dog breeds. The full-coated 'rough'\u009d Collie is the more familiar variety, but there is also a sleek 'smooth'\u009d Collie.",
                     "akc_org_about": "The Collie is a large but lithe herder standing anywhere from 22 to 26 inches tall. The rough variety boasts one of the canine kingdom's most impressively showy coats; the smooth coat's charms are subtler but no less satisfying. Coat colors in both varieties are sable and white, tricolor, blue merle, or white. Collie fanciers take pride in their breed's elegant wedge-shaped head, whose mobile ears and almond eyes convey a wide variety of expressions.\n\n\n\n Collies are famously fond of children and make wonderful family pets. These swift, athletic dogs thrive on companionship and regular exercise. With gentle training, they learn happily and rapidly. The Collie's loyalty, intelligence, and sterling character are the stuff of legend.",
                     "mp_description": "Like Lassie, perhaps the most famous canine television star of all time, Collies are known for their intelligence and connection to humans. The breed has been used for centuries as drovers and herders and are fast, strong working dogs. Most of all, this graceful dog is a loyal and affectionate family companion. Collie puppies thrive on daily exercise and activities and respond well to gentle training. You'll be rewarded with a loving dog who is as happy to play outside with you as he is to hang out with the family."
                 }
@@ -495,7 +500,7 @@
                 "collie": {
                     "markings": [
                         {
-                            "marking_index": 538,
+                            "marking_index": 540,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -505,7 +510,7 @@
                             "markings_short": "BLK&TN MKGS"
                         },
                         {
-                            "marking_index": 539,
+                            "marking_index": 541,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -515,7 +520,7 @@
                             "markings_short": "BL MRL MKGS"
                         },
                         {
-                            "marking_index": 540,
+                            "marking_index": 542,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -525,7 +530,7 @@
                             "markings_short": "SBL"
                         },
                         {
-                            "marking_index": 541,
+                            "marking_index": 543,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -541,7 +546,7 @@
                 "collie": {
                     "colors": [
                         {
-                            "color_index": 1710,
+                            "color_index": 1726,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -552,7 +557,7 @@
                             "color_short": "BLK WH & TN"
                         },
                         {
-                            "color_index": 1711,
+                            "color_index": 1727,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -563,7 +568,7 @@
                             "color_short": "BL MRL"
                         },
                         {
-                            "color_index": 1712,
+                            "color_index": 1728,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -574,7 +579,7 @@
                             "color_short": "BL MRL & WH"
                         },
                         {
-                            "color_index": 1713,
+                            "color_index": 1729,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -585,7 +590,7 @@
                             "color_short": "BL MRL WH & TN"
                         },
                         {
-                            "color_index": 1714,
+                            "color_index": 1730,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -596,7 +601,7 @@
                             "color_short": "SBL"
                         },
                         {
-                            "color_index": 1715,
+                            "color_index": 1731,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -607,7 +612,7 @@
                             "color_short": "SBL & WH"
                         },
                         {
-                            "color_index": 1716,
+                            "color_index": 1732,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -618,7 +623,7 @@
                             "color_short": "SBL MRL"
                         },
                         {
-                            "color_index": 1717,
+                            "color_index": 1733,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -629,7 +634,7 @@
                             "color_short": "SBL MRL & WH"
                         },
                         {
-                            "color_index": 1718,
+                            "color_index": 1734,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -640,7 +645,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1719,
+                            "color_index": 1735,
                             "breed_name_url": "collie",
                             "breed_name": "Collie",
                             "akc_code": "810",
@@ -663,10 +668,10 @@
                     "breed_rescue_url": "http://www.collieclubofamerica.org/17/collie-rescue-groups.pdf",
                     "national_breed_club": "Collie Club of America, Inc.",
                     "national_breed_club_url": "www.collieclubofamerica.org",
-                    "breed_referral_contact_name": "John Buddie",
-                    "breed_referral_contact_phone_number": "(484) 410-9180",
-                    "breed_referral_contact_email": "tartcollie@aol.com",
-                    "breed_referral_contact_address": "1206 miller road\nPottstown, PA 19465",
+                    "breed_referral_contact_name": "Isabel Ososki",
+                    "breed_referral_contact_phone_number": "(618) 667-8034",
+                    "breed_referral_contact_email": "silverthreadcollies@prodigy.net",
+                    "breed_referral_contact_address": "5 STARWAY CT\nTROY, IL 62294-2071",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "website",
@@ -752,8 +757,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24112%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -801,8 +806,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -853,8 +858,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -879,8 +884,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -905,8 +910,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1009,8 +1014,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1020,7 +1025,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1379,32 +1386,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Queen Victoria\u2019s deep and abiding love for the Scotland made a lasting impact on the Collie\u2019s history. It was the dog-loving Victoria, during her many extended stays at Balmoral Castle on the Scottish Highlands, who popularized the local herding breed among her courtiers and subjects during the second half of the 19th century. Her enthusiasm for Collies began the breed\u2019s ascent from humble shepherd dog to worldwide canine superstar.</p>\n<p>It is supposed that the Collie\u2019s ancestors reached Scotland nearly 2,000 years before Victoria did, brought by the Romans during their conquest of Britain in the first century of the Common Era. Over several centuries, the Roman herding stock was interbred with local dogs. Sometime during this long unwritten history, we can surmise that a stouthearted sheepherding dog recognizable as the Collie came into focus. (A prevalent theory holds that the name Collie derives from the name of a particular strain of black-faced sheep called colleys.)</p>\n<p>The Collie enters the written record around 1800, and by the time Victoria \u201cdiscovered\u201d the Collie later in the century, the breed\u2019s now familiar characteristics were set. In 20th-century America, author and dog breeder Albert Payson Terhune popularized the breed for generations of eager young readers, who thrilled at adventures of the <em>Sunnybank Collies</em>. In 1940, British author Eric Knight launched one of the great pop-culture franchises of all time with his novel <em>Lassie Come-Home</em>. Thanks to Knight\u2019s books, spin-off movies, and a long-running TV show, Lassie made Collies the ideal canine companion of every child\u2019s fantasy.</p>\n",
-            "excerpt": "Queen Victoria\u2019s deep and abiding love for the Scotland made a lasting impact on the Collie\u2019s history. It was the dog-loving Victoria, during her many extended stays at Balmoral Castle on the Scottish Highlands, who popularized the local herding breed&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1413,6 +1402,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Collie"
+        "breed_name_formatted": "Collie",
+        "shopCta": false
     }
 }

@@ -12,14 +12,14 @@
                 "volpino-italiano": {
                     "breed_name_url": "volpino-italiano",
                     "breed_name": "Volpino Italiano",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Volpini born in America have parents tested for PLL CLEAR (Primary Lens Luxation) through OFA.org. Dogs are not tested in Italy. Keep anal glands expelled.</p>",
                     "akc_org_health": "<p>Volpini born in America have parents tested for PLL CLEAR (Primary Lens Luxation) through OFA.org. Dogs are not tested in Italy. Keep anal glands expelled.</p>",
-                    "akc_org_nutrition": "<p>The Volpino Italiano should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarians supervision and approval. Any diet should be appropriate to the dogs age (puppy, adult, or senior). Some dogs are prone to becoming overweight, so watch your dogs calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dogs weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Volpino Italianos fluffy, white, double coat  a short, dense undercoat below the longer outer coat  is surprisingly easy to keep clean. A thorough brushing two or three times a week will remove dead hairs before they can be shed, as well as help to prevent matting. It is OK to bathe a Volpino occasionally, but doing so more than once every few months can make his skin dry and irritated. As with all breeds, the Volpinos nails should be trimmed regularly.</p>",
-                    "akc_org_exercise": "<p>An active dog with lots of energy, the Volpino is also quick and curious, requiring lots of exercise and mental challenges. A Volpino who is left alone or who doesnt get enough exercise can quickly become destructive. A securely fenced yard and an assortment of toys will help provide good exercise and stimulation to keep a Volpino out of trouble. They shouldnt just be left out in the yard by themselves all day, however. Despite their warm coat, the Volpino is an indoor dog. They form strong bonds with their people and are happiest interacting with them.</p>",
+                    "akc_org_nutrition": "<p>The Volpino Italiano should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian\u00bfs supervision and approval. Any diet should be appropriate to the dog\u00bfs age (puppy, adult, or senior). Some dogs are prone to becoming overweight, so watch your dog\u00bfs calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog\u00bfs weight or diet. Clean, fresh water should be available at all times.</p>",
+                    "akc_org_grooming": "<p>The Volpino Italiano\u00bfs fluffy, white, double coat \u00bf a short, dense undercoat below the longer outer coat \u00bf is surprisingly easy to keep clean. A thorough brushing two or three times a week will remove dead hairs before they can be shed, as well as help to prevent matting. It is OK to bathe a Volpino occasionally, but doing so more than once every few months can make his skin dry and irritated. As with all breeds, the Volpino\u00bfs nails should be trimmed regularly.</p>",
+                    "akc_org_exercise": "<p>An active dog with lots of energy, the Volpino is also quick and curious, requiring lots of exercise and mental challenges. A Volpino who is left alone or who doesn\u00bft get enough exercise can quickly become destructive. A securely fenced yard and an assortment of toys will help provide good exercise and stimulation to keep a Volpino out of trouble. They shouldn\u00bft just be left out in the yard by themselves all day, however. Despite their warm coat, the Volpino is an indoor dog. They form strong bonds with their people and are happiest interacting with them.</p>",
                     "akc_org_training": "<p>Volpini will do anything for a treat and will stay focused for 10 to 15 minutes. Training early is always good, but even the older dogs learn new tricks.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -70,6 +70,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Samoyed, Icelandic Sheepdog, Keeshond, Yakutian Laika, German Spitz",
                             "links": [],
+                            "popularity_2025": 124,
                             "popularity_2024": 116,
                             "popularity_2023": 129,
                             "popularity_2022": 123,
@@ -114,6 +115,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Icelandic Sheepdog, American Eskimo Dog, Pomeranian, German Spitz, Schipperke",
                             "links": [],
+                            "popularity_2025": 85,
                             "popularity_2024": 90,
                             "popularity_2023": 89,
                             "popularity_2022": 90,
@@ -141,6 +143,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "German Spitz, Papillon, Pekingese, Keeshond",
                             "links": [],
+                            "popularity_2025": 19,
                             "popularity_2024": 22,
                             "popularity_2023": 22,
                             "popularity_2022": 23,
@@ -173,7 +176,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -471,7 +474,7 @@
                 "volpino-italiano": {
                     "colors": [
                         {
-                            "color_index": 1363,
+                            "color_index": 1379,
                             "breed_name_url": "volpino-italiano",
                             "breed_name": "Volpino Italiano",
                             "akc_code": "550",
@@ -482,7 +485,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1364,
+                            "color_index": 1380,
                             "breed_name_url": "volpino-italiano",
                             "breed_name": "Volpino Italiano",
                             "akc_code": "550",
@@ -500,11 +503,11 @@
                     "breed_name_url": "volpino-italiano",
                     "breed_name": "Volpino Italiano",
                     "breed_club_name": "Volpino Italiano",
-                    "breed_club_url": "https://www.volpinoclubofamerica.com/",
+                    "breed_club_url": null,
                     "breed_club_pdf_url": "",
                     "breed_rescue_url": null,
                     "national_breed_club": "Volpino Italiano",
-                    "national_breed_club_url": "https://www.volpinoclubofamerica.com/",
+                    "national_breed_club_url": "",
                     "breed_referral_contact_name": "",
                     "breed_referral_contact_phone_number": "",
                     "breed_referral_contact_email": "",
@@ -594,8 +597,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B125262%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -643,8 +646,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -695,8 +698,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -721,8 +724,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -747,8 +750,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -851,8 +854,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -862,7 +865,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1185,53 +1190,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Volpino Italiano goes back to the same ancestors as the <a href=\"https://www.akc.org/dog-breeds/german-spitz/\" target=\"_blank\" rel=\"noopener\">German Spitz</a>, of which he is not a\u00a0descendant, but a relative. They have been bred in Italy since time immemorial and have been idolized in the palaces of noblemen as well as in the hovels of the common people, where they were especially appreciated for their vigilance and instinct to guard.\u00a0They were depicted by Italian master painters such as Michelangelo in the 1400-1500s, Andrea Landini\u00a0in the 1800s, Andrea Verrocchio in the 1400s, Vittore Carpaccio in the 1500s, and H. Enrico Coleman\u00a0Roma.\u00a0In the 18th century, Volpini were the tireless companions of the carters of Tuscany and Latium and were always\u00a0ready to announce noisily any strange persons met on the roads.</p>\n",
-            "excerpt": "The Volpino Italiano goes back to the same ancestors as the German Spitz, of which he is not a\u00a0descendant, but a relative. They have been bred in Italy since time immemorial and have been idolized in the palaces of noblemen&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Vittore Carpaccio painting detail of a small white dog.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2021/03/Vittore-Carpaccio-painting.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2021/03/Vittore-Carpaccio-painting.jpg 500w, https://www.akc.org/wp-content/uploads/2021/03/Vittore-Carpaccio-painting-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2021/03/Vittore-Carpaccio-painting-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2021/03/Vittore-Carpaccio-painting-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2021/03/Vittore-Carpaccio-painting-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Volpino Italiano standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-standing-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-standing-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-standing-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-standing-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-standing-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-standing-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Volpino Italiano puppies outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-puppies-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-puppies-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-puppies-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-puppies-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-puppies-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-puppies-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Volpino Italiano running outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-running-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-running-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-running-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-running-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-running-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2021/03/Volpino-Italiano-running-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Volpini together indoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2021/03/Volpini-together-indoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2021/03/Volpini-together-indoors.jpg 500w, https://www.akc.org/wp-content/uploads/2021/03/Volpini-together-indoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2021/03/Volpini-together-indoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2021/03/Volpini-together-indoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2021/03/Volpini-together-indoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1240,6 +1206,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Volpino Italiano"
+        "breed_name_formatted": "Volpino Italiano",
+        "shopCta": false
     }
 }

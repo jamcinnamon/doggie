@@ -17,9 +17,9 @@
                     "akc_org_health": "<p>English Toy Spaniels are generally healthy dogs, but there are several health and genetic screening considerations specific to the breed, including eye conditions, cardiac disease, and luxating patellas. Dedicated breeders test their breeding stock and communicate with each other regularly to work together for breed health and preservation of the breed's unique qualities. The English Toy Spaniel's ears should be checked regularly for signs of infection, and the teeth should be brushed often, using a toothpaste designed for dogs. Regular visits to the vet for checkups and parasite control help to ensure the dog a long, healthy life.</p>",
                     "akc_org_nutrition": "<p>The English Toy Spaniel should be fed a high-quality dog food appropriate to the dog's age (puppy, adult, or senior) and ideally formulated for small or toy breeds. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with overly high fat content. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
                     "akc_org_grooming": "<p>The English Toy Spaniel's long, wavy, silky, and profuse coat should be brushed at least twice a week with a pin brush or soft bristle brush. A long-toothed metal dog comb can also come in handy for gently working through areas where tangles may be beginning to form. Left unattended, tangles and mats are uncomfortable for your dog and can cause skin problems to develop. Regular trimming around the face, feet, and other areas can keep your English Toy Spaniel looking neat. The nails should be trimmed once a month, and a bath every four to six weeks with a gentle shampoo meant for dogs will help to keep the English Toy's coat and skin clean and healthy. Grooming sessions are a good time to check the dog all over for any new lumps or skin problems, and to check that the eyes and ears are healthy and trouble free.</p>",
-                    "akc_org_exercise": "<p>English Toy Spaniels are moderately active'when outdoors exercising they are alert, playful, and energetic, while at home they are sedate and dignified. They are easygoing dogs who make excellent companions for city dwellers in small apartments who can provide the dogs with daily walks on lead. As a short-faced breed, the ETS is not tolerant of hot weather and should not be left outdoors on warm or humid days.</p>",
-                    "akc_org_training": "<p>The 'Charlie,' as the breed is sometimes known, is quiet, happy, and devoted to his owners. He is forgiving in nature and physically fastidious. Although primarily a companion to owners desiring a merry, affectionate pet, the breed has retained traits of his sporting ancestors and is said to be a fine small hunting spaniel. They are smart but can be stubborn during training; patience, consistency, and a positive, gentle approach are keys to success. Harsh methods are never appropriate for this sensitive, trusting breed. Early socialization and puppy training classes are recommended and help to ensure that the Charlie grows into a well-adjusted, well-mannered companion.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_exercise": "<p>English Toy Spaniels are moderately active'\u00bfwhen outdoors exercising they are alert, playful, and energetic, while at home they are sedate and dignified. They are easygoing dogs who make excellent companions for city dwellers in small apartments who can provide the dogs with daily walks on lead. As a short-faced breed, the ETS is not tolerant of hot weather and should not be left outdoors on warm or humid days.</p>",
+                    "akc_org_training": "<p>The 'Charlie,'\u009d as the breed is sometimes known, is quiet, happy, and devoted to his owners. He is forgiving in nature and physically fastidious. Although primarily a companion to owners desiring a merry, affectionate pet, the breed has retained traits of his sporting ancestors and is said to be a fine small hunting spaniel. They are smart but can be stubborn during training; patience, consistency, and a positive, gentle approach are keys to success. Harsh methods are never appropriate for this sensitive, trusting breed. Early socialization and puppy training classes are recommended and help to ensure that the Charlie grows into a well-adjusted, well-mannered companion.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Cardiac Exam",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Cavalier King Charles Spaniel, Japanese Chin, Chihuahua, Pekingese, Affenpinscher",
                     "links": [],
+                    "popularity_2025": 134,
                     "popularity_2024": 146,
                     "popularity_2023": 145,
                     "popularity_2022": 134,
@@ -79,6 +80,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Japanese Chin, Pug, Tibetan Spaniel, Cocker Spaniel, English Toy Spaniel",
                             "links": [],
+                            "popularity_2025": 12,
                             "popularity_2024": 13,
                             "popularity_2023": 14,
                             "popularity_2022": 14,
@@ -106,6 +108,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Pekingese, Shih Tzu, Chihuahua, Tibetan Spaniel, English Toy Spaniel",
                             "links": [],
+                            "popularity_2025": 103,
                             "popularity_2024": 103,
                             "popularity_2023": 103,
                             "popularity_2022": 105,
@@ -133,6 +136,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Toy Fox Terrier, Japanese Chin, Russian Toy, Papillon",
                             "links": [],
+                            "popularity_2025": 24,
                             "popularity_2024": 27,
                             "popularity_2023": 32,
                             "popularity_2022": 34,
@@ -160,6 +164,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Shih Tzu, Chinese Crested, English Toy Spaniel, Tibetan Spaniel, Japanese Chin",
                             "links": [],
+                            "popularity_2025": 90,
                             "popularity_2024": 87,
                             "popularity_2023": 91,
                             "popularity_2022": 96,
@@ -175,7 +180,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -476,7 +481,7 @@
                 "english-toy-spaniel": {
                     "colors": [
                         {
-                            "color_index": 1147,
+                            "color_index": 1163,
                             "breed_name_url": "english-toy-spaniel",
                             "breed_name": "English Toy Spaniel",
                             "akc_code": "504",
@@ -487,7 +492,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1148,
+                            "color_index": 1164,
                             "breed_name_url": "english-toy-spaniel",
                             "breed_name": "English Toy Spaniel",
                             "akc_code": "504",
@@ -498,7 +503,7 @@
                             "color_short": "BLK WH & TN"
                         },
                         {
-                            "color_index": 1149,
+                            "color_index": 1165,
                             "breed_name_url": "english-toy-spaniel",
                             "breed_name": "English Toy Spaniel",
                             "akc_code": "504",
@@ -509,7 +514,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1150,
+                            "color_index": 1166,
                             "breed_name_url": "english-toy-spaniel",
                             "breed_name": "English Toy Spaniel",
                             "akc_code": "504",
@@ -621,8 +626,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24321%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -670,8 +675,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -722,8 +727,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -748,8 +753,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -774,8 +779,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -878,8 +883,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -889,7 +894,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1230,32 +1237,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Toy spaniels are famously associated with Britain\u2019s Charles I and II, the \u201cMerry Monarchs\u201d of the 1600s, whose sporty little dogs became symbols of the House of Stuart. In the time of Charles II, perhaps Britain\u2019s most dog-happy monarch before the reign of Victoria, it was decreed that toy spaniels be the only dogs allowed in the House of Parliament.</p>\n<p>The origins of Europe and Britain\u2019s toy spaniels are a matter of conjecture. Some authorities maintain that miniature spaniels were brought to Europe from Japan or China in ancient times. Others say that toy spaniels were imported to Asia from Spain, thought to be the birthplace of the spaniel breeds, and that Asian breeders refined the dogs and exported their handiwork to England, Italy, and France.</p>\n<p>The fad dogs among the nobles of Renaissance England were toy-sized versions of their favorite sporting-spaniel types. In Shakespeare\u2019s time, toy spaniels were known as \u201cthe \u201cSpaniel Gentle,\u201d or \u201cthe Comforter.\u201d A toy spaniel accompanied Mary Queen of Scots to her beheading in 1587. By the time Charles II assumed the throne in 1665, toy spaniels were the mascots of several aristocratic houses of Britain.</p>\n<p>During the Victorian Era, British toys spaniels were crossed with Asian toys, probably Pugs and Japanese Chin, and became what is known in America as the English Toy Spaniel (or, in the United Kingdom, the King Charles Spaniel). This new-style toy spaniel had a domed skull and a flatter face than those of Charles\u2019s time. Before long, the new type, the EST, came to dominate, and the traditional toy spaniel of the Restoration times was rendered nearly extinct. The old-style toy was revived in the 1920s and is today known by U.S. fanciers as the Cavalier King Charles Spaniel.</p>\n",
-            "excerpt": "Toy spaniels are famously associated with Britain\u2019s Charles I and II, the \u201cMerry Monarchs\u201d of the 1600s, whose sporty little dogs became symbols of the House of Stuart. In the time of Charles II, perhaps Britain\u2019s most dog-happy monarch before&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1264,6 +1253,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "English Toy Spaniel"
+        "breed_name_formatted": "English Toy Spaniel",
+        "shopCta": false
     }
 }

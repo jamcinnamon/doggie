@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>Seasonal shedding is to be expected, though unusual hair loss should be noted as a possible problem. A balanced diet and a healthy environment are most important for coat health. Frequent grooming ensures that shedding can be managed, and dogs should be bathed as needed. The skin and coat should be monitored in order to ensure that dryness or oiliness are not issues. These can be related to diet, and sometimes to allergies.</p>",
                     "akc_org_exercise": "<p>Bullmastiffs enjoy daily exercise. Some are more sedentary, while others are very active by nature, but moderate exercise should be encouraged. Brisk walks and outdoor play are favorites of the breed, although secure fencing is a must for outdoor areas. Fencing is critical to ensure that the dog is safely contained and so strangers and unfamiliar animals do not intrude on the Bullmastiff's territory. Puppies should not be overexercised, especially during periods of rapid growth. Bullmastiffs are not the ideal breed for people who want a canine running partner, but they are great walking companions.</p>",
                     "akc_org_training": "<p>Early training and socialization are critical for Bullmastiff puppies. The breed can be quite strong willed, and dogs and owners will both benefit from training regimens instilled in puppyhood. Rules and routines should be put in place early and adhered to as dogs grow up. Many breeders will encourage new owners to enroll in local puppy classes in order to ensure that puppies are exposed to other dogs and that owners have access to training assistance and information. Bullmastiffs can excel in agility, obedience, rally, even scent work and tracking, so training should begin immediately and be a part of the lifelong bond between dog and owner.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "7-9 years",
                     "related_breeds": "Mastiff, Neapolitan Mastiff, Rottweiler, Dogue de Bordeaux, Cane Corso",
                     "links": [],
+                    "popularity_2025": 78,
                     "popularity_2024": 67,
                     "popularity_2023": 60,
                     "popularity_2022": 61,
@@ -80,6 +81,7 @@
                             "life_expectancy": "6-10 years",
                             "related_breeds": "Neapolitan Mastiff, Bullmastiff, Pyrenean Mastiff, Tibetan Mastiff, Spanish Mastiff",
                             "links": [],
+                            "popularity_2025": 40,
                             "popularity_2024": 40,
                             "popularity_2023": 38,
                             "popularity_2022": 37,
@@ -107,6 +109,7 @@
                             "life_expectancy": "7-9 years",
                             "related_breeds": "Cane Corso, Mastiff, Rottweiler, Bullmastiff, Dogue de Bordeaux",
                             "links": [],
+                            "popularity_2025": 119,
                             "popularity_2024": 128,
                             "popularity_2023": 118,
                             "popularity_2022": 119,
@@ -134,6 +137,7 @@
                             "life_expectancy": "9-10 years",
                             "related_breeds": "Doberman Pinscher, Staffordshire Bull Terrier, Cane Corso, German Pinscher, German Shepherd Dog",
                             "links": [],
+                            "popularity_2025": 8,
                             "popularity_2024": 8,
                             "popularity_2023": 9,
                             "popularity_2022": 7,
@@ -161,6 +165,7 @@
                             "life_expectancy": "5-8 years",
                             "related_breeds": "Neapolitan Mastiff, Cane Corso, Broholmer, Rottweiler, Bullmastiff",
                             "links": [],
+                            "popularity_2025": 95,
                             "popularity_2024": 96,
                             "popularity_2023": 84,
                             "popularity_2022": 78,
@@ -188,6 +193,7 @@
                             "life_expectancy": "9-12 years",
                             "related_breeds": "Presa Canario, Neapolitan Mastiff, Rottweiler, Bullmastiff, Tosa",
                             "links": [],
+                            "popularity_2025": 11,
                             "popularity_2024": 14,
                             "popularity_2023": 16,
                             "popularity_2022": 18,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -456,7 +462,7 @@
                 "bullmastiff": {
                     "breed_name_url": "bullmastiff",
                     "breed_name": "Bullmastiff",
-                    "akc_org_blurb": "Fearless at work, docile at home, the Bullmastiff is a large, muscular guarder who pursued and held poachers in Merry Old England'merry, we suppose, for everyone but poachers. Bullmastiffs are the result of Bulldog and Mastiff crosses.",
+                    "akc_org_blurb": "Fearless at work, docile at home, the Bullmastiff is a large, muscular guarder who pursued and held poachers in Merry Old England'\u00bfmerry, we suppose, for everyone but poachers. Bullmastiffs are the result of Bulldog and Mastiff crosses.",
                     "akc_org_about": "The Bullmastiff isn't quite as large as his close cousin the Mastiff. Still, standing as high as 27 inches at the shoulder and weighing between 100 and 130 pounds, this is still a whole lot of dog. After the first impression made by the Bullmastiff's size, it is the large, broad head that conveys the breed's essence: the dark eyes, high-set V-shaped ears, and broad, deep muzzle all combine to present the intelligence, alertness, and confidence that make the Bullmastiff a world-class protector and family companion. Coats come in fawn, red, or brindle.\n\n\n\n These are biddable and reliable creatures, but as with any large guarding dog, owners must begin training and socialization early, while the puppy is still small enough to control.",
                     "mp_description": "Poachers on English estates were right to be wary of the Bullmastiff. Bred to track and hold an intruder at bay, his powerful build belies an affectionate, docile temperament. As fearless and confident as he is, you'll not find a more sweet-natured family companion. Your Bullmastiff puppy will be protective of his family, so lots of early socialization with people and other dogs will help him be a happy family member. Beneath that tough-guy exterior is a sensitive, loving heart of gold."
                 }
@@ -503,7 +509,7 @@
                 "bullmastiff": {
                     "markings": [
                         {
-                            "marking_index": 418,
+                            "marking_index": 419,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -513,7 +519,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 419,
+                            "marking_index": 420,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -523,7 +529,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 420,
+                            "marking_index": 421,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -533,7 +539,7 @@
                             "markings_short": "BLK MSK WH MKGS"
                         },
                         {
-                            "marking_index": 421,
+                            "marking_index": 422,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -549,7 +555,7 @@
                 "bullmastiff": {
                     "colors": [
                         {
-                            "color_index": 1383,
+                            "color_index": 1398,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -560,7 +566,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1384,
+                            "color_index": 1399,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -571,7 +577,7 @@
                             "color_short": "FN BRDL"
                         },
                         {
-                            "color_index": 1385,
+                            "color_index": 1400,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -582,7 +588,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1386,
+                            "color_index": 1401,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -593,7 +599,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 1387,
+                            "color_index": 1402,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -604,7 +610,7 @@
                             "color_short": "RD FN"
                         },
                         {
-                            "color_index": 1388,
+                            "color_index": 1403,
                             "breed_name_url": "bullmastiff",
                             "breed_name": "Bullmastiff",
                             "akc_code": "609",
@@ -716,8 +722,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23875%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -765,8 +771,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -817,8 +823,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -843,8 +849,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -869,8 +875,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -973,8 +979,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -984,7 +990,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1313,37 +1321,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Bullmastiff\u2019s nickname is \u201cThe Gamekeeper\u2019s Night Dog,\u201d and this pretty much sums up the breed\u2019s early history.</p>\n<p>During the mid- to late 19th century, the vast country estates and game preserves of the English aristocracy were the irresistible targets of poachers. \u201cPenalties were severe,\u201d wrote a breed historian, \u201cyet poaching seemed impossible to eradicate by mere laws.\u201d Because a poacher might face the death penalty if captured, they had nothing to lose when encountering an estate\u2019s gamekeeper. They might choose to shoot it out with the gamekeeper when cornered, rather than face the gallows.</p>\n<p>Gamekeepers responded by breeding dogs big, swift, and brave enough to pursue and pin a man prowling the grounds in the dead of night. Eventually they hit upon just the right combination of breeding stock by crossing Mastiffs to Bulldogs at a ratio of 60 percent Mastiff and 40 percent Bulldog. The new breed was smart enough to work on command, tractable enough to hold but not maul a poacher, a big enough to scare the bejesus out of any intruder.</p>\n<p>Inevitably, rivalries developed among Britain\u2019s gamekeepers over who had the best-quality Bullmastiffs. Competitions and exhibitions of the best specimens were staged, and from there it was but a short leap for the Bullmastiff into the show ring. Dog shows in England were gaining in popularity just as Bullmastiff fanciers were standardizing their breed. By 1924, the Bullmastiff as we now know it was ready to join the ranks of the Kennel Club (England). The AKC granted the breed full recognition in 1933.</p>\n",
-            "excerpt": "The Bullmastiff\u2019s nickname is \u201cThe Gamekeeper\u2019s Night Dog,\u201d and this pretty much sums up the breed\u2019s early history. During the mid- to late 19th century, the vast country estates and game preserves of the English aristocracy were the irresistible targets&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage portrait of a Bullmastiff standing outdoors circa 1963.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Bullmastiff-standing-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Bullmastiff-standing-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Bullmastiff-standing-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Bullmastiff-standing-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Bullmastiff-standing-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Bullmastiff-standing-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1352,6 +1337,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Bullmastiff"
+        "breed_name_formatted": "Bullmastiff",
+        "shopCta": false
     }
 }

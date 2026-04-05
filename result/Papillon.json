@@ -16,10 +16,10 @@
                     "mp_health": "Papillons are generally a healthy breed. Like all breeds there may be some health issues, like eye disease, patellar luxation and cardiac disease. Some dogs may be faced with these health challenges in their lives, but the majority of Papillons are healthy dogs.",
                     "akc_org_health": "Papillons are tough and gutsy, but they are very small. Owners need to be careful with them, especially when they are puppies, around stairs, furniture, and other, larger animals. A small child can accidentally hurt his puppy friend very easily. Responsible breeders screen their stock for health conditions such as a fontanel in the top of the skull, similar to a human baby's soft spot; and patellar luxation, or kneecaps that can \"slip\" or dislocate, sometimes briefly, sometimes completely.",
                     "akc_org_nutrition": "The Papillon should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
-                    "akc_org_grooming": "For a breed with long, silky hair, Papillons needs surprisingly little grooming, mostly because they do not have an undercoat. Grooming every month or so is fine. Between full grooming sessions, you might want to spend a few minutes running a comb or soft slicker brush through the hair inside the hind legs, behind the ears, and on the \"culottes,\" or thigh hair, as mats tend to form there. A Papillon will need a bath every few months, or when he or she gets especially muddy or dirty. The Papillon's nails grow quickly and should be trimmed regularly'especially the dewclaw, which can curl around and pierce the leg. Finally, regular tooth brushing is vital for dental health.",
-                    "akc_org_exercise": "Thanks to their small size, Papillons make wonderful indoor pets, but that doesn't mean they don't need exercise. They are active, smart dogs, and they will want their people to play with them. Indoors, they enjoy retrieving a small ball or toy'a Papillon will quickly learn to bring it back so you can throw it again. Outdoors, true to their spaniel heritage, Papillons will happily run in the yard to chase after squirrels, chipmunks, and even insects. Papillons tend not to realize how small they actually are, so owners need to watch carefully if they set out after a larger dog, or even a cat.",
-                    "akc_org_training": "Papillons are intelligent and eager to please the humans they have bonded with. Generally speaking, some small breeds can take a little longer to housetrain than large breeds do, but Papillons make the process easier. Early socializationis very important, and obedience classes are a good idea'your Papillon will learn to do what you tell him to, and you will learn not to overindulge your adorable companion. And remember that the Papillon is a companion dog at heart; they may be unhappy and develop undesirable behaviors if left left alone for long periods of time. Fortunately, a Papillon can bond with other pets as well as humans.",
-                    "text_yumove_link": "",
+                    "akc_org_grooming": "For a breed with long, silky hair, Papillons needs surprisingly little grooming, mostly because they do not have an undercoat. Grooming every month or so is fine. Between full grooming sessions, you might want to spend a few minutes running a comb or soft slicker brush through the hair inside the hind legs, behind the ears, and on the \"culottes,\" or thigh hair, as mats tend to form there. A Papillon will need a bath every few months, or when he or she gets especially muddy or dirty. The Papillon's nails grow quickly and should be trimmed regularly'\u00bfespecially the dewclaw, which can curl around and pierce the leg. Finally, regular tooth brushing is vital for dental health.",
+                    "akc_org_exercise": "Thanks to their small size, Papillons make wonderful indoor pets, but that doesn't mean they don't need exercise. They are active, smart dogs, and they will want their people to play with them. Indoors, they enjoy retrieving a small ball or toy'\u00bfa Papillon will quickly learn to bring it back so you can throw it again. Outdoors, true to their spaniel heritage, Papillons will happily run in the yard to chase after squirrels, chipmunks, and even insects. Papillons tend not to realize how small they actually are, so owners need to watch carefully if they set out after a larger dog, or even a cat.",
+                    "akc_org_training": "Papillons are intelligent and eager to please the humans they have bonded with. Generally speaking, some small breeds can take a little longer to housetrain than large breeds do, but Papillons make the process easier. Early socializationis very important, and obedience classes are a good idea'\u00bfyour Papillon will learn to do what you tell him to, and you will learn not to overindulge your adorable companion. And remember that the Papillon is a companion dog at heart; they may be unhappy and develop undesirable behaviors if left left alone for long periods of time. Fortunately, a Papillon can bond with other pets as well as humans.",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "14-16 years",
                     "related_breeds": "Russian Toy, Toy Fox Terrier, Chihuahua, Japanese Chin",
                     "links": [],
+                    "popularity_2025": 42,
                     "popularity_2024": 44,
                     "popularity_2023": 45,
                     "popularity_2022": 51,
@@ -79,6 +80,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Papillon, Chinese Crested, Manchester Terrier (Toy), Miniature Pinscher, Toy Fox Terrier",
                             "links": [],
+                            "popularity_2025": 145,
                             "popularity_2024": 150,
                             "popularity_2023": 141,
                             "popularity_2022": 144,
@@ -99,6 +101,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Smooth Fox Terrier, Chihuahua, Manchester Terrier (Toy), Russian Toy, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 106,
                             "popularity_2024": 108,
                             "popularity_2023": 110,
                             "popularity_2022": 108,
@@ -126,6 +129,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Toy Fox Terrier, Japanese Chin, Russian Toy, Papillon",
                             "links": [],
+                            "popularity_2025": 24,
                             "popularity_2024": 27,
                             "popularity_2023": 32,
                             "popularity_2022": 34,
@@ -153,6 +157,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Pekingese, Shih Tzu, Chihuahua, Tibetan Spaniel, English Toy Spaniel",
                             "links": [],
+                            "popularity_2025": 103,
                             "popularity_2024": 103,
                             "popularity_2023": 103,
                             "popularity_2022": 105,
@@ -168,7 +173,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -421,8 +426,8 @@
                 "papillon": {
                     "breed_name_url": "papillon",
                     "breed_name": "Papillon",
-                    "akc_org_blurb": "The quick, curious Papillon is a toy dog of singular beauty and upbeat athleticism. Despite his refined appearance, the Pap is truly a 'doggy dog' blessed with a hardy constitution. Papillon fanciers describe their breed as happy, alert, and friendly.",
-                    "akc_org_about": "A tiny dog, measuring 8 to 11 inches at the shoulder, you can still spot a Papillon a block away thanks to the large, wing-shaped ears that give the breed its name ('papillon' is French for 'butterfly'). Some Paps have erect ears; in others, known as the Phalene type, the ears are down. Paps are dainty and elegant, with a plumed tail, and a long, silky coat of several color combinations, the base color being white. More robust than they look, Paps are little dogs for all seasons and reasons. They thrive in warm or cool climates, in town or country, and are eager to join family fun. They are excellent agility dogs and are consistent winners at the sport's highest levels; less ambitious owners can train them to do all kinds of tricks.",
+                    "akc_org_blurb": "The quick, curious Papillon is a toy dog of singular beauty and upbeat athleticism. Despite his refined appearance, the Pap is truly a 'doggy dog'\u009d blessed with a hardy constitution. Papillon fanciers describe their breed as happy, alert, and friendly.",
+                    "akc_org_about": "A tiny dog, measuring 8 to 11 inches at the shoulder, you can still spot a Papillon a block away thanks to the large, wing-shaped ears that give the breed its name ('papillon'\u009d is French for 'butterfly'\u009d). Some Paps have erect ears; in others, known as the Phalene type, the ears are down. Paps are dainty and elegant, with a plumed tail, and a long, silky coat of several color combinations, the base color being white. More robust than they look, Paps are little dogs for all seasons and reasons. They thrive in warm or cool climates, in town or country, and are eager to join family fun. They are excellent agility dogs and are consistent winners at the sport's highest levels; less ambitious owners can train them to do all kinds of tricks.",
                     "mp_description": "This toy breed has it all: elegance, intelligence, friendliness and versatility. The Papillon, with his distinctive butterfly-shaped ears, looks dainty, but he has some sporting-dog genes in him and has an athletic, playful spirit. The breed excels in agility trials and can be easily trained for competitions or almost any doggie tricks. Your Papillon puppy lives happily anywhere, from a city apartment to a house in the country. He's curious and active, ready to play indoors and out."
                 }
             },
@@ -468,7 +473,7 @@
                 "papillon": {
                     "markings": [
                         {
-                            "marking_index": 365,
+                            "marking_index": 366,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -478,7 +483,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 366,
+                            "marking_index": 367,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -488,7 +493,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 367,
+                            "marking_index": 368,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -498,7 +503,7 @@
                             "markings_short": "RD MKGS"
                         },
                         {
-                            "marking_index": 368,
+                            "marking_index": 369,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -508,7 +513,7 @@
                             "markings_short": "SBL"
                         },
                         {
-                            "marking_index": 369,
+                            "marking_index": 370,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -524,7 +529,7 @@
                 "papillon": {
                     "colors": [
                         {
-                            "color_index": 1196,
+                            "color_index": 1211,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -535,7 +540,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 1197,
+                            "color_index": 1212,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -546,7 +551,7 @@
                             "color_short": "WH & LMN"
                         },
                         {
-                            "color_index": 1198,
+                            "color_index": 1213,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -557,7 +562,7 @@
                             "color_short": "WH & RD"
                         },
                         {
-                            "color_index": 1199,
+                            "color_index": 1214,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -568,7 +573,7 @@
                             "color_short": "WH & SBL"
                         },
                         {
-                            "color_index": 1200,
+                            "color_index": 1215,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -579,7 +584,7 @@
                             "color_short": "WH BLK & TN"
                         },
                         {
-                            "color_index": 1201,
+                            "color_index": 1216,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -590,7 +595,7 @@
                             "color_short": "BLK BR & WH"
                         },
                         {
-                            "color_index": 1202,
+                            "color_index": 1217,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -601,7 +606,7 @@
                             "color_short": "BLK RD & WH"
                         },
                         {
-                            "color_index": 1203,
+                            "color_index": 1218,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -612,7 +617,7 @@
                             "color_short": "BR & WH"
                         },
                         {
-                            "color_index": 1204,
+                            "color_index": 1219,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -623,7 +628,7 @@
                             "color_short": "FN & WH"
                         },
                         {
-                            "color_index": 1205,
+                            "color_index": 1220,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -634,7 +639,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1206,
+                            "color_index": 1221,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -645,7 +650,7 @@
                             "color_short": "RD WH & SBL"
                         },
                         {
-                            "color_index": 1207,
+                            "color_index": 1222,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -656,7 +661,7 @@
                             "color_short": "SBL"
                         },
                         {
-                            "color_index": 1208,
+                            "color_index": 1223,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -667,7 +672,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1209,
+                            "color_index": 1224,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -678,7 +683,7 @@
                             "color_short": "WH & LVR"
                         },
                         {
-                            "color_index": 1210,
+                            "color_index": 1225,
                             "breed_name_url": "papillon",
                             "breed_name": "Papillon",
                             "akc_code": "509",
@@ -790,8 +795,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775369483",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25210%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -839,8 +844,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -891,8 +896,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -917,8 +922,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -943,8 +948,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1047,8 +1052,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1058,7 +1063,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1411,49 +1418,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Papillons were originally bred as charming and attentive companions for noblewomen, and for hundreds of years these enchanting lap warmers were great favorites in the royal courts of Europe. They appear in many portraits of long-ago queens and princesses painted by Europe\u2019s most renowned artists. Rubens, Rembrandt, Goya, and Toulouse-Lautrec are among the masters who included Papillons in their paintings. Paps were developed in Renaissance times by crossing existing toy breeds with spaniels (the breed\u2019s early ancestors were known as \u201cdwarf spaniels\u201d) in keeping with the era\u2019s mania among nobles for miniaturized versions of their favorite breeds. The sporting-spaniel blood in the Pap\u2019s background might explain why these dainty dynamos are among the more athletic and biddable toy dogs in the canine kingdom. With admirers like Madame de Pompadour, Louis XIV, and Marie Antoinette (whose Pap, named Thisbe, stood faithfully outside the prison where the hapless queen awaited beheading), the breed\u2019s French connection is strong. But it was in the early breeding centers of Italy and Spain that Paps were refined and popularized. The AKC registered its first Papillon in 1915.</p>\n",
-            "excerpt": "Papillons were originally bred as charming and attentive companions for noblewomen, and for hundreds of years these enchanting lap warmers were great favorites in the royal courts of Europe. They appear in many portraits of long-ago queens and princesses painted&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Papillon\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Papillon-Historical-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Papillon-Historical-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-Historical-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-Historical-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-Historical-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Papillon\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Papillon\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Papillon\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Papillon-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1462,6 +1434,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Papillon"
+        "breed_name_formatted": "Papillon",
+        "shopCta": false
     }
 }

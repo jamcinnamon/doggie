@@ -18,8 +18,8 @@
                     "akc_org_nutrition": "<p>The Border Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Border Terrier has a double coat: a hard, wiry outer coat over a soft, fluffy undercoat. Like most double-coated breeds, the Border sheds seasonally. Most of the time, a quick brushing every week or two is enough to keep the coat in good shape. During shedding season, owners can expect to spend a half-hour or so every day stripping out the dead hair, either with their hands or with a rake or stripping tool. The outer coat repels dirt, but bathing compromises this ability. Usually a dirty Border Terrier can be cleaned up with a towel and a brush. As with all breeds, the BT's nails should be trimmed regularly.</p>",
                     "akc_org_exercise": "<p>Borders are active dogs and need plenty of exercise daily. A brisk half-hour walk or play session with his owner and a ball or flying disc should be enough to keep a Border healthy and happy. Because of their instinct to chase small animals, a Border Terrier must always be walked on a leash, and play sessions must take place inside a fenced-in yard or other secure area. Terriers are diggers, so ideally any backyard fencing will extend underground for at least 18 inches. BTs enjoy participating in tracking, lure coursing, agility, and earthdog, as well as canine sports such as flyball.</p>",
-                    "akc_org_training": "<p>Early socialization and puppy training classes are a must for Border Terriers. The breed's parent club notes: 'A Border was bred to think for himself, which can be both his most endearing and most frustrating quality. Told to stay, he will oblige for what he considers enough time, then slip off about his own business. Confronted, he will act sorry, since he really likes to please. Punish him harshly, and you will break his spirit. If you want a dog that is unfailingly obedient, don't get a Border Terrier.' Remember that Borders cannot resist a chase and should only be off leash in securely fenced areas.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>Early socialization and puppy training classes are a must for Border Terriers. The breed's parent club notes: 'A Border was bred to think for himself, which can be both his most endearing and most frustrating quality. Told to stay, he will oblige for what he considers enough time, then slip off about his own business. Confronted, he will act sorry, since he really likes to please. Punish him harshly, and you will break his spirit. If you want a dog that is unfailingly obedient, don't get a Border Terrier.'\u009d Remember that Borders cannot resist a chase and should only be off leash in securely fenced areas.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Norwich Terrier, Russell Terrier, Norfolk Terrier, Jagdterrier, Cairn Terrier",
                     "links": [],
+                    "popularity_2025": 91,
                     "popularity_2024": 98,
                     "popularity_2023": 94,
                     "popularity_2022": 95,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Border Terrier, Norfolk Terrier, Australian Terrier, West Highland White Terrier, Cairn Terrier",
                             "links": [],
+                            "popularity_2025": 109,
                             "popularity_2024": 104,
                             "popularity_2023": 105,
                             "popularity_2022": 109,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Parson Russell Terrier, Smooth Fox Terrier, Jagdterrier, Rat Terrier, Wire Fox Terrier",
                             "links": [],
+                            "popularity_2025": 60,
                             "popularity_2024": 66,
                             "popularity_2023": 66,
                             "popularity_2022": 73,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Norwich Terrier, Glen of Imaal Terrier, West Highland White Terrier, Cairn Terrier, Sealyham Terrier",
                             "links": [],
+                            "popularity_2025": 126,
                             "popularity_2024": 130,
                             "popularity_2023": 134,
                             "popularity_2022": 138,
@@ -178,6 +182,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Skye Terrier, West Highland White Terrier, Norwich Terrier, Border Terrier, Scottish Terrier",
                             "links": [],
+                            "popularity_2025": 68,
                             "popularity_2024": 71,
                             "popularity_2023": 68,
                             "popularity_2022": 70,
@@ -193,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -447,7 +452,7 @@
                     "breed_name_url": "border-terrier",
                     "breed_name": "Border Terrier",
                     "akc_org_blurb": "Admirers of the upbeat and agile Border Terrier cherish their breed's reputation as a tough, no-frills working terrier. These plucky, happy, and affectionate dogs are popular pets in town and country. The wiry coat is an easy keeper.",
-                    "akc_org_about": "Border Terriers, standing from 11 to 16 inches at the shoulder, are easy to recognize among other small terriers by their unique head shape'the breed has an 'otter head,' as fanciers say. Another distinguishing trait is that they are longer in leg than other small terriers. The wire coat can be grizzle and tan, blue and tan, wheaten, or red.\n\n\n\n Borders are described as 'hard as nails' when working, but at home they're good-tempered, affectionate, and trainable. Borders love exploring outdoors and make fine childhood playmates. Bred to be country dogs, Borders adapt well to city life'as long as they get plenty of exercise. Borders tend to get along with other dogs, but their hunting instincts can be aroused when cats or squirrels cross their path.",
+                    "akc_org_about": "Border Terriers, standing from 11 to 16 inches at the shoulder, are easy to recognize among other small terriers by their unique head shape'\u00bfthe breed has an 'otter head,'\u009d as fanciers say. Another distinguishing trait is that they are longer in leg than other small terriers. The wire coat can be grizzle and tan, blue and tan, wheaten, or red.\n\n\n\n Borders are described as 'hard as nails'\u009d when working, but at home they're good-tempered, affectionate, and trainable. Borders love exploring outdoors and make fine childhood playmates. Bred to be country dogs, Borders adapt well to city life'\u00bfas long as they get plenty of exercise. Borders tend to get along with other dogs, but their hunting instincts can be aroused when cats or squirrels cross their path.",
                     "mp_description": "Your Border Terrier puppy is born to work, with a natural instinct to chase down vermin. These small dogs aren't just great hunters, they're happy and affectionate family dogs, too. They are quick learners and do well at obedience training and dog sports like agility. Give your Border Terrier lots of exercise and stimulation and you'll be rewarded with an active, playful companion."
                 }
             },
@@ -509,7 +514,7 @@
                 "border-terrier": {
                     "colors": [
                         {
-                            "color_index": 240,
+                            "color_index": 241,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -520,7 +525,7 @@
                             "color_short": "BL & TN"
                         },
                         {
-                            "color_index": 241,
+                            "color_index": 242,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -531,7 +536,7 @@
                             "color_short": "GRZL & TN"
                         },
                         {
-                            "color_index": 242,
+                            "color_index": 243,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -542,7 +547,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 243,
+                            "color_index": 244,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -553,7 +558,7 @@
                             "color_short": "WHTN"
                         },
                         {
-                            "color_index": 244,
+                            "color_index": 245,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -564,7 +569,7 @@
                             "color_short": "GRZL"
                         },
                         {
-                            "color_index": 245,
+                            "color_index": 246,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -575,7 +580,7 @@
                             "color_short": "RD GRZL"
                         },
                         {
-                            "color_index": 246,
+                            "color_index": 247,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -586,7 +591,7 @@
                             "color_short": "BLK GRZL"
                         },
                         {
-                            "color_index": 247,
+                            "color_index": 248,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -597,7 +602,7 @@
                             "color_short": "BL GRZL"
                         },
                         {
-                            "color_index": 248,
+                            "color_index": 249,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -608,7 +613,7 @@
                             "color_short": "RD WHTN"
                         },
                         {
-                            "color_index": 249,
+                            "color_index": 250,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -619,7 +624,7 @@
                             "color_short": "RD GRZL & TN"
                         },
                         {
-                            "color_index": 250,
+                            "color_index": 251,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -630,7 +635,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 251,
+                            "color_index": 252,
                             "breed_name_url": "border-terrier",
                             "breed_name": "Border Terrier",
                             "akc_code": "205",
@@ -742,8 +747,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23699%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -791,8 +796,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -843,8 +848,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -869,8 +874,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -895,8 +900,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -999,8 +1004,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1010,7 +1015,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1363,41 +1370,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>In the hilly countryside near the Scottish-English border, old-time farmers and shepherds developed quick, agile terriers to help pursue and dispatch a clever, sheep-stealing predator: the large, powerful hill fox. This required game terriers with legs long enough to run with foxhounds and huntsmen on horseback. But they also had to be small enough to dig into the fox\u2019s lair and force it into the open.</p>\n<p>These dogs, the ancestors of today\u2019s Border Terrier, were energetic, strong, and tireless, with a wiry, weatherproof coat to protect them from the rain, mist, and notoriously tough terrain of the borderland. Here, a breed historian describes the Border\u2019s working ability: \u201cThere is no wall he cannot get over or wire entanglement he cannot scramble through. Should the fox run to earth, he will bolt him every time, or stay the night in the earth until the matter is settled.\u201d</p>\n<p>Early breed names included the Reedwater Terrier, Ullswater Terrier, and Coquetdale Terrier, all derived from place names in the north of England where these rugged little dogs plied their trade. It was, however, in Northumberland, England\u2019s northernmost county, where the breed earned its enduring reputation as a foxhunter adept at working in tandem with hounds. (And to this day, the Border is known as a terrier who gets on well with his fellow canines.)<br />\nFoxhunting with Border Terriers in the north country was distinctly different from the pageantry of traditional British foxhunts staged on lavish country estates, where well-heeled horsemen in red coats and high hats rode with huge packs of foxhounds just for the sport of it.</p>\n<p>Borderland foxhunts were working-class affairs with a practical purpose: to protect shepherds\u2019 flocks from predators. And to this day, the Border Terrier remains a popular option for just plain folks in the United Kingdom looking for a spirited, low-maintenance companion.</p>\n<p>The Kennel Club (England) recognized the Border Terrier in 1920, and the AKC followed suit 10 years later.</p>\n",
-            "excerpt": "In the hilly countryside near the Scottish-English border, old-time farmers and shepherds developed quick, agile terriers to help pursue and dispatch a clever, sheep-stealing predator: the large, powerful hill fox. This required game terriers with legs long enough to run&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Border Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-09.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Border Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Border-Terrier-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1406,6 +1386,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Border Terrier"
+        "breed_name_formatted": "Border Terrier",
+        "shopCta": false
     }
 }

@@ -14,12 +14,12 @@
                     "breed_name": "Gordon Setter",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/23150304/Gordon-Setter-Health-Statement-March-2015.pdf",
                     "mp_health": "<p>Gordon Setters are generally a healthy breed. Like all breeds there may be some health issues, like hip and elbow dysplasia and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Gordon Setters are healthy dogs.</p>",
-                    "akc_org_health": "<p>Gordons are generally healthy dogs, but there are a few concerns to be aware of bloat, a sudden, life-threatening stomach condition, can occur in the breed. Gordon owners should learn the signs of bloat and what to do should they occur. Cancer is the most common cause of death for elderly dogs'in all breeds. There is not one specific type of cancer more prevalent in Gordons; young dogs dying of cancer is unusual. Responsible breeders will test their stock for conditions the breed can be prone to, including screening for elbow and hip dysplasia and eye conditions, and DNA testing for a number of health-related issues.</p>",
-                    "akc_org_nutrition": "<p>Feeding the Gordon Setter a diet high in protein (over 26 percent) is not recommended, as health issues can result by forcing rapid growth. Fiber content of at least four percent is best to ensure firm stool. Feed high-quality dry dog food, wet food, and, if desired, small amounts of healthy additives such as chicken and salmon, fruits, and cooked, fresh vegetables, provided they are listed as safe foods on the AKC website. Sodium can be dangerous'always feed 'no salt.' Gordons should be lean, not overweight, so that a clearly defined 'waist' can be seen. Bloat can be a risk in the breed, and owners should never exercise the dog one-half hour before or after feeding.</p>",
+                    "akc_org_health": "<p>Gordons are generally healthy dogs, but there are a few concerns to be aware of bloat, a sudden, life-threatening stomach condition, can occur in the breed. Gordon owners should learn the signs of bloat and what to do should they occur. Cancer is the most common cause of death for elderly dogs'\u00bfin all breeds. There is not one specific type of cancer more prevalent in Gordons; young dogs dying of cancer is unusual. Responsible breeders will test their stock for conditions the breed can be prone to, including screening for elbow and hip dysplasia and eye conditions, and DNA testing for a number of health-related issues.</p>",
+                    "akc_org_nutrition": "<p>Feeding the Gordon Setter a diet high in protein (over 26 percent) is not recommended, as health issues can result by forcing rapid growth. Fiber content of at least four percent is best to ensure firm stool. Feed high-quality dry dog food, wet food, and, if desired, small amounts of healthy additives such as chicken and salmon, fruits, and cooked, fresh vegetables, provided they are listed as safe foods on the AKC website. Sodium can be dangerous'\u00bfalways feed 'no salt.'\u009d Gordons should be lean, not overweight, so that a clearly defined 'waist'\u009d can be seen. Bloat can be a risk in the breed, and owners should never exercise the dog one-half hour before or after feeding.</p>",
                     "akc_org_grooming": "<p>Brushing at least weekly is essential to prevent matting. Shedding is minimal if the dog is brushed regularly. Monthly grooming recommended for health includes trimming the hair on the feet, trimming the nails, trimming inside and around the ears, trimming around the vent/tail area, and checking the teeth for plaque. Bathing monthly is recommended. Dry skin and dandruff can be prevented with bathing and conditioning.</p>",
                     "akc_org_exercise": "<p>Gordons were bred to be personal hunting dogs, and they also served as nannies. They live to cuddling by your side or at your feet, as well as running in a field. Their genetic makeup calls for them to have a drive to run, so they do need exercise. They can live in an apartment but if so, they need daily exercise, which can be met by walking, jogging, or biking with the dog. If they have a yard in which to run, they will self-exercise, though a Gordon will always be happiest doing something with their bonded owner. Being with their owner is what they live to do. Caution: To prevent bloat, never exercise the dog one-half hour before or one-half hour after feeding.</p>",
-                    "akc_org_training": "<p>A few, simple lifesaving training commands are mandatory. A puppy or dog must be trained to know the command 'come,' and to come when called; to know his name and respond; and to obey the word 'no.' Gordons are stubborn yet very soft and loving, and they live to please their owner. They are very smart and learn quickly. The best training is for them to have a job to do, and the best job they can have is spending time with their owner'whether being trained or having fun. They are closely bonded to their family and live to be with them, but they are fine being alone when family is away. Early socialization and puppy training classes are recommended for Gordon puppies and help to ensure they grow into well-adjusted, well-mannered companions.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>A few, simple lifesaving training commands are mandatory. A puppy or dog must be trained to know the command 'come,'\u009d and to come when called; to know his name and respond; and to obey the word 'no.'\u009d Gordons are stubborn yet very soft and loving, and they live to please their owner. They are very smart and learn quickly. The best training is for them to have a job to do, and the best job they can have is spending time with their owner'\u00bfwhether being trained or having fun. They are closely bonded to their family and live to be with them, but they are fine being alone when family is away. Early socialization and puppy training classes are recommended for Gordon puppies and help to ensure they grow into well-adjusted, well-mannered companions.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -50,6 +50,7 @@
                         "mp_url": "marketplace.akc.org/puppies/",
                         "akc_url": "https://akc.org/dog-breeds/gordon-setter"
                     },
+                    "popularity_2025": 104,
                     "popularity_2024": 109,
                     "popularity_2023": 106,
                     "popularity_2022": 99,
@@ -83,6 +84,7 @@
                             "life_expectancy": "12 years",
                             "related_breeds": "Irish Red and White Setter, Irish Setter, Pudelpointer, German Longhaired Pointer, Gordon Setter",
                             "links": [],
+                            "popularity_2025": 89,
                             "popularity_2024": 93,
                             "popularity_2023": 97,
                             "popularity_2022": 93,
@@ -110,6 +112,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Shetland Sheepdog, Border Collie, Belgian Sheepdog, Dutch Shepherd, Bearded Collie",
                             "links": [],
+                            "popularity_2025": 39,
                             "popularity_2024": 39,
                             "popularity_2023": 40,
                             "popularity_2022": 39,
@@ -137,6 +140,7 @@
                             "life_expectancy": "11-15 years",
                             "related_breeds": "English Setter, Irish Setter, English Springer Spaniel, Welsh Springer Spaniel, Gordon Setter",
                             "links": [],
+                            "popularity_2025": 162,
                             "popularity_2024": 170,
                             "popularity_2023": 165,
                             "popularity_2022": 168,
@@ -164,6 +168,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Australian Shepherd, Collie, Pyrenean Shepherd, Miniature American Shepherd, Icelandic Sheepdog",
                             "links": [],
+                            "popularity_2025": 26,
                             "popularity_2024": 30,
                             "popularity_2023": 31,
                             "popularity_2022": 30,
@@ -191,6 +196,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "English Setter, Irish Red and White Setter, English Springer Spaniel, Brittany, Gordon Setter",
                             "links": [],
+                            "popularity_2025": 73,
                             "popularity_2024": 85,
                             "popularity_2023": 76,
                             "popularity_2022": 71,
@@ -206,7 +212,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -640,8 +646,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775181365",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24555%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -689,8 +695,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -741,8 +747,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -767,8 +773,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -793,8 +799,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -897,8 +903,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -908,7 +914,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1261,41 +1269,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country.\r\nFormed in 1891, the Gordon Setter Club of America is the official AKC Parent Club representing the Gordon Setter in the US."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Gordon Setters first started to hunt game birds almost 200 years ago. The setter was developed to\u00a0lay down quietly, or \u201cset,\u201d when they located birds. This style of hunting at the time would then require the hunter to cast a net in the area, sometimes covering the dog as well, and flush and harvest the birds that were ensnared there.\u00a0The 19th century saw a divergence of Setters into different breeds, evolving based on their location and the terrain in which they hunted. The Gordon Setter&#8217;s heavy bone and square frame suggests its usefulness in the difficult, craggy landscape of Scotland.</p>\n<p>An important figure in this breed&#8217;s development was Alexander Gordon, the Fourth Duke of Gordon and a setter fancier (d. 1827), who founded a kennel of &#8220;Black and Tan Setters&#8221; at Gordon Castle. Though his early dogs looked more like the <a href=\"https://www.akc.org/dog-breeds/english-setter/\">English Setter</a>, crosses with the flat-coated black and tan collie, <a href=\"https://www.akc.org/dog-breeds/bloodhound/\">Bloodhounds</a>, black <a href=\"https://www.akc.org/dog-breeds/pointer/\">Pointers</a>, and solid-black setters helped mold the Gordon Setter breed into what it is today.</p>\n<p>The United States saw its first import of Gordon Setters in 1842 when George Blunt of New York brought a male and female named Rake and Rachael.</p>\n<p>In 1872, the British Kennel Club declared the Black and Tan Setter an official breed. In 1878, the breed was registered in America as well and recognized by the AKC in 1884. Eight years after that, the AKC changed the breed&#8217;s name from the Gordon Castle Setter to the Gordon Setter. It was not until January 1, 1924 that the Kennel Club accepted the Gordon Setter name as well.</p>\n",
-            "excerpt": "Gordon Setters first started to hunt game birds almost 200 years ago. The setter was developed to\u00a0lay down quietly, or \u201cset,\u201d when they located birds. This style of hunting at the time would then require the hunter to cast a&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Gordon Setter standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Gordon Setter standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Gordon-Setter-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1304,6 +1285,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Gordon Setter"
+        "breed_name_formatted": "Gordon Setter",
+        "shopCta": false
     }
 }

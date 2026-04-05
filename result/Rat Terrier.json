@@ -12,24 +12,24 @@
                 "rat-terrier": {
                     "breed_name_url": "rat-terrier",
                     "breed_name": "Rat Terrier",
-                    "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/08/02080504/Rat-Terrier-Health-Statement.pdf",
+                    "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/09/24155713/Rat-Terrier-Health-Statement.pdf",
                     "mp_health": "<p>Rat Terriers are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, patellar luxation, Legg-Calve-Perthes, cardiac and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Rat Terriers are healthy dogs.</p>",
                     "akc_org_health": "<p>Rat Terriers are generally very healthy dogs, and responsible breeders screen their stock for health conditions such as hip dysplasia, patellar luxation (loose kneecaps), Legg-Calve-Perthes disease, and cardiac and eye disorders. A conscientious breeder does genetic testing of all breeding stock with the aim of reducing the incidence of and ultimately eliminating health problems.</p>",
                     "akc_org_nutrition": "<p>The Rat Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Rat Terrier's short, dense coat requires very little care to remain in good condition. A weekly once-over with a soft brush or hound glove will keep his coat healthy and glossy. A bath every month or so will likely be enough, depending on the dog's lifestyle. Rat Terriers shed seasonally, during which time a shedding tool or rubber curry brush will help remove loose hair. The nails should be trimmed at least monthly, keeping them short and neat, as overly long nails can be painful to the dog. Check his ears weekly, and remove any excess wax and debris, which can cause ear infections. Teeth should be brushed daily if possible, using a toothpaste formulated for dogs.</p>",
                     "akc_org_exercise": "<p>Some Rat Terriers can get sufficient exercise for their needs through indoor playtime, but most will thrive with daily walks and a bit of tennis-ball-chasing and other play in a fenced enclosure. They tend to do well with other dogs their size or larger. Early socialization is a must, and puppy training classes are recommended. The Rat Terrier has a strong prey drive, and they should never be allowed off lead, as most will not be able to resist the urge to chase when faced with a strange cat or squirrel.</p>",
-                    "akc_org_training": "<p>The Rat Terrier is extremely intelligent and trainable, although some can be stubborn and determined at times. They can excel in agility, obedience, rally, and other canine sports. They are unusually sensitive and intuitive, and they love to please their owner'they thrive on praise and respond quickly to positive training methods. Most are patient and tolerant of children but may be reserved with strangers. While they are one of the calmest of the terrier breeds, they are nevertheless high-energy dogs who require exercise, daily walks, and lots of companionship. They are at their best as members of a human family.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>The Rat Terrier is extremely intelligent and trainable, although some can be stubborn and determined at times. They can excel in agility, obedience, rally, and other canine sports. They are unusually sensitive and intuitive, and they love to please their owner'\u00bfthey thrive on praise and respond quickly to positive training methods. Most are patient and tolerant of children but may be reserved with strangers. While they are one of the calmest of the terrier breeds, they are nevertheless high-energy dogs who require exercise, daily walks, and lots of companionship. They are at their best as members of a human family.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Cardiac Exam",
-                    "test_4": "Ophthalmologist Evaluation",
-                    "test_5": "Primary Lens Luxation (PLL) - DNA Test",
+                    "test_4": "Primary Lens Luxation (PLL) - DNA Test",
+                    "test_5": "",
                     "test_6": "",
                     "test_7": "",
                     "test_8": "",
                     "test_9": "",
-                    "tests_pipe_delimited_list": "Patella Evaluation | Hip Evaluation | Cardiac Exam | Ophthalmologist Evaluation | Primary Lens Luxation (PLL) - DNA Test"
+                    "tests_pipe_delimited_list": "Patella Evaluation | Hip Evaluation | Cardiac Exam | Primary Lens Luxation (PLL) - DNA Test"
                 }
             },
             "basics": {
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-18 years",
                     "related_breeds": "Toy Fox Terrier, Smooth Fox Terrier, American Hairless Terrier, Teddy Roosevelt Terrier, Parson Russell Terrier",
                     "links": [],
+                    "popularity_2025": 84,
                     "popularity_2024": 81,
                     "popularity_2023": 86,
                     "popularity_2022": 85,
@@ -80,6 +81,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Smooth Fox Terrier, Chihuahua, Manchester Terrier (Toy), Russian Toy, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 106,
                             "popularity_2024": 108,
                             "popularity_2023": 110,
                             "popularity_2022": 108,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Wire Fox Terrier, Parson Russell Terrier, Russell Terrier, Teddy Roosevelt Terrier, Toy Fox Terrier",
                             "links": [],
+                            "popularity_2025": 144,
                             "popularity_2024": 139,
                             "popularity_2023": 133,
                             "popularity_2022": 141,
@@ -134,6 +137,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Peruvian Inca Orchid, Rat Terrier, Smooth Fox Terrier, Chinese Crested, Xoloitzcuintli",
                             "links": [],
+                            "popularity_2025": 108,
                             "popularity_2024": 125,
                             "popularity_2023": 112,
                             "popularity_2022": 120,
@@ -155,7 +159,7 @@
                             "breed_name_plural": "Teddy Roosevelt Terriers",
                             "breed_nicknames": "Teddy",
                             "origin": "United States",
-                            "breed_group": "Miscellaneous Class",
+                            "breed_group": "Terrier Group",
                             "year_recognized": 0,
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Smooth Fox Terrier, Rat Terrier, Miniature Bull Terrier, Dachshund, Manchester Terrier (Standard)",
@@ -177,6 +181,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Russell Terrier, Jagdterrier, Danish-Swedish Farmdog, Wire Fox Terrier, Smooth Fox Terrier",
                             "links": [],
+                            "popularity_2025": 121,
                             "popularity_2024": 112,
                             "popularity_2023": 117,
                             "popularity_2022": 121,
@@ -192,7 +197,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -446,7 +451,7 @@
                     "breed_name_url": "rat-terrier",
                     "breed_name": "Rat Terrier",
                     "akc_org_blurb": "An American original, with a breed name said to be coined by Teddy Roosevelt, the Rat Terrier is a compact, tough, smooth-coated exterminator dog. RTs come in two size varieties and are happy-go-lucky, playful, and portable companions.",
-                    "akc_org_about": "Balanced, compactly built Rat Terriers are tough but elegant-looking. There are two size divisions: Miniatures stand 10 to 13 inches at the shoulder; standards are over 13 inches and as high as 18 inches. The smooth, shiny coat comes in varieties of pied patterns. (Pied, a word borrowed from the horseman's lexicon, means 'comparatively large patches of one or more colors in combination with white.') These smoothly muscled exterminators are constructed for the efficient movement required for a long day's work.",
+                    "akc_org_about": "Balanced, compactly built Rat Terriers are tough but elegant-looking. There are two size divisions: Miniatures stand 10 to 13 inches at the shoulder; standards are over 13 inches and as high as 18 inches. The smooth, shiny coat comes in varieties of pied patterns. (Pied, a word borrowed from the horseman's lexicon, means 'comparatively large patches of one or more colors in combination with white.'\u009d) These smoothly muscled exterminators are constructed for the efficient movement required for a long day's work.",
                     "mp_description": "The name is as plain-spoken as the 19th century Americans who developed the breed. Rat Terriers were bred to kill rats and other vermin around the farm. And after a long day of farm work, they'd still have the energy to be a robust playmate. Your Rat Terrier puppy will be a bundle of curiosity and energy. Easily trainable, he excels at sports like lure coursing and agility. He's loving and loyal to his family, but may be reserved with strangers. He's at his best with lots of socialization, exercise and time with his family."
                 }
             },
@@ -588,7 +593,7 @@
                 "rat-terrier": {
                     "colors": [
                         {
-                            "color_index": 430,
+                            "color_index": 435,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -599,7 +604,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 431,
+                            "color_index": 436,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -610,7 +615,7 @@
                             "color_short": "BLK WH & TN"
                         },
                         {
-                            "color_index": 432,
+                            "color_index": 437,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -621,7 +626,7 @@
                             "color_short": "BLK TN & WH"
                         },
                         {
-                            "color_index": 433,
+                            "color_index": 438,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -632,7 +637,7 @@
                             "color_short": "BL WH & TN"
                         },
                         {
-                            "color_index": 434,
+                            "color_index": 439,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -643,7 +648,7 @@
                             "color_short": "RD WH & SBL"
                         },
                         {
-                            "color_index": 435,
+                            "color_index": 440,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -654,7 +659,7 @@
                             "color_short": "WH & APCT"
                         },
                         {
-                            "color_index": 436,
+                            "color_index": 441,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -665,7 +670,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 437,
+                            "color_index": 442,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -676,7 +681,7 @@
                             "color_short": "WH BLK & TN"
                         },
                         {
-                            "color_index": 438,
+                            "color_index": 443,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -687,7 +692,7 @@
                             "color_short": "WH & BL FN"
                         },
                         {
-                            "color_index": 439,
+                            "color_index": 444,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -698,7 +703,7 @@
                             "color_short": "WH & BL"
                         },
                         {
-                            "color_index": 440,
+                            "color_index": 445,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -709,7 +714,7 @@
                             "color_short": "WH & CHLT"
                         },
                         {
-                            "color_index": 441,
+                            "color_index": 446,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -720,7 +725,7 @@
                             "color_short": "WH CHLT TN"
                         },
                         {
-                            "color_index": 442,
+                            "color_index": 447,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -731,7 +736,7 @@
                             "color_short": "WH & FN"
                         },
                         {
-                            "color_index": 443,
+                            "color_index": 448,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -742,7 +747,7 @@
                             "color_short": "WH & LMN"
                         },
                         {
-                            "color_index": 444,
+                            "color_index": 449,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -753,7 +758,7 @@
                             "color_short": "WH & RD"
                         },
                         {
-                            "color_index": 445,
+                            "color_index": 450,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -764,7 +769,7 @@
                             "color_short": "WH & SLVR"
                         },
                         {
-                            "color_index": 446,
+                            "color_index": 451,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -775,7 +780,7 @@
                             "color_short": "WH & TN"
                         },
                         {
-                            "color_index": 447,
+                            "color_index": 452,
                             "breed_name_url": "rat-terrier",
                             "breed_name": "Rat Terrier",
                             "akc_code": "247",
@@ -887,8 +892,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25453%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -936,8 +941,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -988,8 +993,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1014,8 +1019,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1040,8 +1045,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1144,8 +1149,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1155,7 +1160,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1472,32 +1479,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>\u200bHere\u2019s a breed that says up front what they\u2019re all about: Rat Terriers are terriers bred to kill rats. A good ratter was standard equipment on old-time farms, where a rodent infestation could mean the difference between having enough grain to last the winter and going hungry. But practical-minded farmers expected their dogs to be more than specialists, so RTs also earned their keep as all-purpose hunting partners, watchdogs, henhouse guardians, and sturdy childhood playmates.</p>\n",
-            "excerpt": "\u200bHere\u2019s a breed that says up front what they\u2019re all about: Rat Terriers are terriers bred to kill rats. A good ratter was standard equipment on old-time farms, where a rodent infestation could mean the difference between having enough grain&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1506,6 +1495,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Rat Terrier"
+        "breed_name_formatted": "Rat Terrier",
+        "shopCta": false
     }
 }

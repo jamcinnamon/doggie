@@ -47,6 +47,7 @@
                     "life_expectancy": "11-13 years",
                     "related_breeds": "Nova Scotia Duck Tolling Retriever, Chesapeake Bay Retriever, Flat-Coated Retriever, Curly-Coated Retriever, Golden Retriever",
                     "links": [],
+                    "popularity_2025": 2,
                     "popularity_2024": 2,
                     "popularity_2023": 2,
                     "popularity_2022": 2,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Nederlandse Kooikerhondje, Curly-Coated Retriever, Flat-Coated Retriever, Golden Retriever, Labrador Retriever",
                             "links": [],
+                            "popularity_2025": 69,
                             "popularity_2024": 69,
                             "popularity_2023": 83,
                             "popularity_2022": 81,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Nova Scotia Duck Tolling Retriever, Curly-Coated Retriever, Flat-Coated Retriever, Golden Retriever, Labrador Retriever",
                             "links": [],
+                            "popularity_2025": 56,
                             "popularity_2024": 52,
                             "popularity_2023": 54,
                             "popularity_2022": 52,
@@ -134,6 +137,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Golden Retriever, Curly-Coated Retriever, Chesapeake Bay Retriever, Nova Scotia Duck Tolling Retriever, Labrador Retriever",
                             "links": [],
+                            "popularity_2025": 98,
                             "popularity_2024": 97,
                             "popularity_2023": 100,
                             "popularity_2022": 103,
@@ -161,6 +165,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Chesapeake Bay Retriever, Flat-Coated Retriever, Labrador Retriever, Golden Retriever, Nova Scotia Duck Tolling Retriever",
                             "links": [],
+                            "popularity_2025": 168,
                             "popularity_2024": 163,
                             "popularity_2023": 167,
                             "popularity_2022": 156,
@@ -191,6 +196,7 @@
                                 "mp_url": "marketplace.akc.org/puppies/",
                                 "akc_url": "https://akc.org/dog-breeds/golden-retriever"
                             },
+                            "popularity_2025": 3,
                             "popularity_2024": 3,
                             "popularity_2023": 3,
                             "popularity_2022": 3,
@@ -206,7 +212,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -460,7 +466,7 @@
                     "breed_name_url": "labrador-retriever",
                     "breed_name": "Labrador Retriever",
                     "akc_org_blurb": "<p>The sweet-faced, lovable Labrador Retriever is one of America's most popular dog breeds, year after year. Labs are friendly, outgoing, and high-spirited companions who have more than enough affection to go around for a family looking for a medium-to-large dog.</p>",
-                    "akc_org_about": "<p>The sturdy, well-balanced Labrador Retriever can, depending on the sex, stand from 21.5 to 24.5 inches at the shoulder and weigh between 55 to 80 pounds. The dense, hard coat comes in yellow, black, and a luscious chocolate. The head is wide, the eyes glimmer with kindliness, and the thick, tapering 'otter tail' seems to be forever signaling the breed's innate eagerness. Labs are famously friendly. They are companionable housemates who bond with the whole family, and they socialize well with neighbor dogs and humans alike. But don't mistake his easygoing personality for low energy: The Lab is an enthusiastic athlete that requires lots of exercise, like swimming and marathon games of fetch, to keep physically and mentally fit.</p>",
+                    "akc_org_about": "<p>The sturdy, well-balanced Labrador Retriever can, depending on the sex, stand from 21.5 to 24.5 inches at the shoulder and weigh between 55 to 80 pounds. The dense, hard coat comes in yellow, black, and a luscious chocolate. The head is wide, the eyes glimmer with kindliness, and the thick, tapering 'otter tail'\u009d seems to be forever signaling the breed's innate eagerness. Labs are famously friendly. They are companionable housemates who bond with the whole family, and they socialize well with neighbor dogs and humans alike. But don't mistake his easygoing personality for low energy: The Lab is an enthusiastic athlete that requires lots of exercise, like swimming and marathon games of fetch, to keep physically and mentally fit.</p>",
                     "mp_description": "<p>A Labrador Retriever puppy makes a lively and lovable addition to the family. The high-spirited and active pup has a big, generous heart and a desire to please, which makes him a trainable and willing companion. He'll be thrilled to join in family activities, especially if that includes lots of active play time, from swimming, hunting or fishing to a rousing game of catch in the backyard. A gentle temperament combined with friendliness and intelligence make Labs one of the most popular breeds in America.</p>"
                 }
             },
@@ -567,10 +573,10 @@
                     "breed_rescue_url": "http://www.thelabradorclub.com/subpages/searchrescue.php",
                     "national_breed_club": "Labrador Retriever Club, Inc.",
                     "national_breed_club_url": "www.thelabradorclub.com",
-                    "breed_referral_contact_name": "Barbara Gilchrist",
-                    "breed_referral_contact_phone_number": "(253) 761-2818",
-                    "breed_referral_contact_email": "blackthorn@q.com",
-                    "breed_referral_contact_address": "1840 N WINNIFRED ST\nTACOMA, WA 98406-2832",
+                    "breed_referral_contact_name": "Kara Hite",
+                    "breed_referral_contact_phone_number": "(434) 770-2802",
+                    "breed_referral_contact_email": "cedarkeybeagles@gmail.com",
+                    "breed_referral_contact_address": "PO BOX 457\nBRONSON, FL 32621-0457",
                     "breed_referral_directory_title": "website",
                     "breed_referral_directory_url": "http://www.thelabradorclub.com/subpages/find_breeder.php",
                     "breed_referral_regional_club_title": "website",
@@ -656,8 +662,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24873%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -705,8 +711,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -757,8 +763,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -783,8 +789,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -809,8 +815,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -913,8 +919,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -924,7 +930,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop Labrador Retriever Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/labrador-retriever?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Labrador_Retriever/labrador-retriever",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Lab-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1289,32 +1306,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 1931, The Labrador Retriever Club, Inc. is the official AKC Parent Club for the Lab."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Labrador Retriever is the traditional waterdog of Newfoundland, long employed as a duck retriever and fisherman\u2019s mate. The breed began its steady climb to supreme popularity in the early 1800s, when Labs were spotted by English nobles visiting Canada. These sporting earls and lords returned to England with fine specimens of \u201cLabrador dogs.\u201d (Exactly how these dogs of Newfoundland became associated with Labrador is unclear, but the name stuck.) During the latter half of the 19th century, British breeders refined and standardized the breed.</p>\n<p>The physical and temperamental breed traits, so familiar today to millions of devotees around the world, recall the Lab\u2019s original purpose. A short, dense, weather-resistant coat was preferred because during a Canadian winter longhaired retrievers would be encrusted with ice when coming out of the water. In its ancestral homeland, a Lab would be assigned to a fishing boat to retrieve the fish that came off the trawl. Accordingly, in addition to having natural instincts as a retriever, the dog required a coat suited to the icy waters of the North Atlantic.</p>\n<p>The Lab\u2019s thick, tapering tail\u2014an \u201cotter tail,\u201d it\u2019s called\u2014 serves as a powerful rudder, constantly moving back and forth as the dog swims and aids the dog in turning. As for the breed\u2019s characteristic temperament, it is as much a hallmark of the breed as the otter tail. \u201cThe ideal disposition is one of a kindly, outgoing, tractable nature; eager to please and nonagressive towards man or animal,\u201d the breed standard says. \u201cThe Labrador has much that appeals to people; his gentle ways, intelligence and adaptability make him an ideal dog.\u201d When defining a Lab\u2019s primary attributes, the most important might be temperament since his utility depends on his disposition. \u201cIf a dog does not possess true breed temperament,\u201d wrote a noted dog judge, \u201che is not a Labrador.\u201d</p>\n<p>The Kennel Club (England) recognized the Lab in 1903, and the AKC registered its first dog of the breed in 1917. Labs topped AKC registrations for the first time in 1991 and has reigned as America\u2019s favorite breed ever since.</p>\n",
-            "excerpt": "The Labrador Retriever is the traditional waterdog of Newfoundland, long employed as a duck retriever and fisherman\u2019s mate. The breed began its steady climb to supreme popularity in the early 1800s, when Labs were spotted by English nobles visiting Canada.&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "<p>Learn more about joint care for Labrador Retrievers from {{YuMOVE}}, the official joint supplement of the AKC.</p>\n",
@@ -1324,7 +1323,7 @@
                 "title": "YuMOVE Logo",
                 "filename": "YuMove_Logo_NoTagLIne-002.png",
                 "filesize": 30216,
-                "url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002.png",
+                "url": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002.png",
                 "link": "https://www.akc.org/dog-breeds/labrador-retriever/yumove_logo_notagline-002/",
                 "alt": "",
                 "author": "1311682",
@@ -1343,61 +1342,61 @@
                 "width": 3259,
                 "height": 545,
                 "sizes": {
-                    "thumbnail": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-150x150.png",
+                    "thumbnail": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-150x150.png",
                     "thumbnail-width": 150,
                     "thumbnail-height": 150,
-                    "medium": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-300x50.png",
+                    "medium": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-300x50.png",
                     "medium-width": 300,
                     "medium-height": 50,
-                    "medium_large": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-768x128.png",
+                    "medium_large": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-768x128.png",
                     "medium_large-width": 768,
                     "medium_large-height": 128,
-                    "large": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-1024x171.png",
+                    "large": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-1024x171.png",
                     "large-width": 1024,
                     "large-height": 171,
-                    "1536x1536": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-1536x257.png",
+                    "1536x1536": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-1536x257.png",
                     "1536x1536-width": 1536,
                     "1536x1536-height": 257,
-                    "2048x2048": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-2048x342.png",
+                    "2048x2048": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-2048x342.png",
                     "2048x2048-width": 2048,
                     "2048x2048-height": 342,
-                    "large_landscape": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-800x545.png",
+                    "large_landscape": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-800x545.png",
                     "large_landscape-width": 800,
                     "large_landscape-height": 545,
-                    "large_16x9": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-1024x545.png",
+                    "large_16x9": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-1024x545.png",
                     "large_16x9-width": 1024,
                     "large_16x9-height": 545,
-                    "mobile_landscape": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-768x128.png",
+                    "mobile_landscape": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-768x128.png",
                     "mobile_landscape-width": 768,
                     "mobile_landscape-height": 128,
-                    "rectangle_thumbnail": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-400x267.png",
+                    "rectangle_thumbnail": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-400x267.png",
                     "rectangle_thumbnail-width": 400,
                     "rectangle_thumbnail-height": 267,
-                    "large_square": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-500x500.png",
+                    "large_square": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-500x500.png",
                     "large_square-width": 500,
                     "large_square-height": 500,
-                    "square_thumbnail": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-400x400.png",
+                    "square_thumbnail": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-400x400.png",
                     "square_thumbnail-width": 400,
                     "square_thumbnail-height": 400,
-                    "large_portrait": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-500x545.png",
+                    "large_portrait": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-500x545.png",
                     "large_portrait-width": 500,
                     "large_portrait-height": 545,
-                    "mobile_portrait": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-424x545.png",
+                    "mobile_portrait": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-424x545.png",
                     "mobile_portrait-width": 424,
                     "mobile_portrait-height": 545,
-                    "odd_landscape": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-720x540.png",
+                    "odd_landscape": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-720x540.png",
                     "odd_landscape-width": 720,
                     "odd_landscape-height": 540,
-                    "odd_mobile_landscape": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-424x318.png",
+                    "odd_mobile_landscape": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-424x318.png",
                     "odd_mobile_landscape-width": 424,
                     "odd_mobile_landscape-height": 318,
-                    "full_screen_gallery": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-1200x201.png",
+                    "full_screen_gallery": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-1200x201.png",
                     "full_screen_gallery-width": 1200,
                     "full_screen_gallery-height": 201,
-                    "full_screen_hero": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-1440x545.png",
+                    "full_screen_hero": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-1440x545.png",
                     "full_screen_hero-width": 1440,
                     "full_screen_hero-height": 545,
-                    "ad_portrait": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165718/YuMove_Logo_NoTagLIne-002-300x545.png",
+                    "ad_portrait": "https://www.akc.org/wp-content/uploads/2017/11/YuMove_Logo_NoTagLIne-002-300x545.png",
                     "ad_portrait-width": 300,
                     "ad_portrait-height": 545
                 }
@@ -1406,6 +1405,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Labrador Retriever"
+        "breed_name_formatted": "Labrador Retriever",
+        "shopCta": {
+            "title": "Shop Labrador Retriever Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/labrador-retriever?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Labrador_Retriever/labrador-retriever",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Lab-Merchandise-Collection.png"
+        }
     }
 }

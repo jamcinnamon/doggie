@@ -16,10 +16,10 @@
                     "mp_health": "<p>Black Russian Terriers are generally a healthy breed. Like all breeds there may be some health issues. Some dogs may be faced with these health challenges in their lives.</p>",
                     "akc_org_health": "<p>The Black Russian Terrier is typically a healthy breed, and a responsible breeder will screen breeding stock for health conditions such as allergies, urinary tract stones, hip and elbow dysplasia, and progressive retinal atrophy, which can cause vision loss and blindness. As with all breeds, a Black Russian Terrier's ears should be checked regularly, and the teeth should be brushed regularly.</p>",
                     "akc_org_nutrition": "<p>The Black Russian Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Black Russian Terrier's tousled double coat'a thick, soft undercoat covered by a coarse, protective outer coat'needs regular maintenance to prevent mats from forming, with a thorough brushing once or twice a week. The owner will need to learn to scissor around the face, especially his beard and mustache, to keep him looking his best, or rely on a professional groomer to do the job. A trim with clippers every few months can be done by a groomer, but many owners learn how to do it themselves. As with all breeds, the BRT's nails should be trimmed regularly.</p>",
+                    "akc_org_grooming": "<p>The Black Russian Terrier's tousled double coat'\u00bfa thick, soft undercoat covered by a coarse, protective outer coat'\u00bfneeds regular maintenance to prevent mats from forming, with a thorough brushing once or twice a week. The owner will need to learn to scissor around the face, especially his beard and mustache, to keep him looking his best, or rely on a professional groomer to do the job. A trim with clippers every few months can be done by a groomer, but many owners learn how to do it themselves. As with all breeds, the BRT's nails should be trimmed regularly.</p>",
                     "akc_org_exercise": "<p>The Black Russian Terrier needs at least 30 or 40 minutes of exercise every day. He is eager to take part in brisk walks, long runs, bike rides, swims, and hikes with his owner. In the backyard, he and his owner can play with a ball or a flying disc. A BRT who doesn't get enough exercise will become unhappy and destructive, and one who doesn't spend enough time with his human family can develop aggressive tendencies. Many BRTs excel at canine sports such as obedience, agility, rally, and Schutzhund (protection) competitions.</p>",
                     "akc_org_training": "<p>An owner who is not willing or able to train a powerful, willful animal should not get a Black Russian Terrier. Socialization needs to start in puppyhood and continue throughout the dog's lifetime in order to prevent aggressive behavior. &nbsp;Obedience training also needs to start as early as possible and should continue well into adulthood. BRTs are dominating and will become pushy with anyone they can intimidate. Training must be firm and consistent, but always reward based, never punishment based. The BRT is intelligent and learns quickly, but only if he is treated with kindness and respect.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Giant Schnauzer, Bouvier des Flandres, Newfoundland, Soft Coated Wheaten Terrier, Airedale Terrier",
                     "links": [],
+                    "popularity_2025": 154,
                     "popularity_2024": 127,
                     "popularity_2023": 128,
                     "popularity_2022": 128,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Standard Schnauzer, Black Russian Terrier, Great Dane, Bouvier des Flandres, Miniature Schnauzer",
                             "links": [],
+                            "popularity_2025": 52,
                             "popularity_2024": 57,
                             "popularity_2023": 56,
                             "popularity_2022": 58,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Belgian Tervuren, Briard, Black Russian Terrier, Giant Schnauzer, Dutch Shepherd",
                             "links": [],
+                            "popularity_2025": 100,
                             "popularity_2024": 101,
                             "popularity_2023": 99,
                             "popularity_2022": 98,
@@ -134,6 +137,7 @@
                             "life_expectancy": "9-10 years",
                             "related_breeds": "Bernese Mountain Dog, Leonberger, Tornjak, Estrela Mountain Dog, Saint Bernard",
                             "links": [],
+                            "popularity_2025": 46,
                             "popularity_2024": 47,
                             "popularity_2023": 42,
                             "popularity_2022": 42,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Irish Terrier, Kerry Blue Terrier, Lakeland Terrier, Airedale Terrier, Glen of Imaal Terrier",
                             "links": [],
+                            "popularity_2025": 76,
                             "popularity_2024": 75,
                             "popularity_2023": 69,
                             "popularity_2022": 66,
@@ -188,6 +193,7 @@
                             "life_expectancy": "11-14 years",
                             "related_breeds": "Welsh Terrier, Irish Terrier, Kerry Blue Terrier, Wire Fox Terrier, Lakeland Terrier",
                             "links": [],
+                            "popularity_2025": 70,
                             "popularity_2024": 64,
                             "popularity_2023": 67,
                             "popularity_2022": 65,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -453,12 +459,232 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "black-russian-terrier": {
+                    "breed_name_url": "black-russian-terrier",
+                    "breed_name": "Black Russian Terrier",
+                    "akc_org_blurb": "The Black Russian Terrier is a large, immensely powerful worker of heavy bone and coarse all-black coat. BRTs are known for their courage, confidence, and intelligence. Bred to guard and protect, they are naturally aloof with strangers.",
+                    "akc_org_about": "What's the word we're looking for? Imposing? Massive? Majestic? How about just plain 'big.'\u009d This brawny guard dog of the Siberian steppes can tip the scales at 140 pounds and stand as high as 30 inches at the shoulder. They're much taller when the huge, brick-shaped head is considered. The tousled, all-black coat is warm enough to allow BRTs to patrol some of the coldest habitable places on earth. The old expression 'He moves well for a big guy'\u009d applies to this nimble-footed giant.",
+                    "mp_description": "Developed by the Russian military from the Rottweiler, Giant Schnauzer and Airedale, the Black Russian Terrier is a large--extremely large-- and powerful dog. With experienced training, socialization and plenty of exercise he can be calm and loving with his family, but he may be a challenge to novice owners. Bred as guard dogs, Black Russian Terrier puppies develop their protective instincts at a very young age, so early training and socialization is important to manage his considerable size, strength and protective traits."
+                }
+            },
+            "standards": {
+                "black-russian-terrier": {
+                    "breed_name_url": "black-russian-terrier",
+                    "breed_name": "Black Russian Terrier",
+                    "title_1": "General Appearance",
+                    "description_1": "The Black Russian Terrier is a robust, large, balanced, agile and powerful dog.\nHe has large bone and well-developed muscles, and a great strength and endurance. The Black Russian Terrier must have a stable and reliable temperament, possessing self-assurance and courage.",
+                    "title_2": "Head",
+                    "description_2": "The head must be in proportion to the body and give the appearance of power and strength. It is approximately equal to the length of neck and not less than 40 percent of the height of the dog at the withers. The eyes are oval, of medium size, dark, and set relatively wide apart. Eye rims are black without sagging or prominent haw. Light eyes are a serious fault. The ears are medium in size, triangularly shaped, set high, but not above the level of the skull. The ear leather is dense, rounded at the bottom, hanging with the front edge lying against the head and terminating at approximately mid-cheek. Cropped ears are not acceptable. The skull is moderately wide with round, but not too pronounced cheekbones. The supraorbital arches and occiput bones are moderately expressed. The back skull is flat. The stop is moderate. The back skull is slightly longer than the muzzle measured from the stop to the occiput and stop to end of the nose, an approximate ratio of 5:4. The muzzle is broad with a slight tapering towards the nose. A mustache and beard emphasize volume and give the muzzle a square shape. Viewed in profile, the topline of the muzzle is parallel to the topline of the back-skull. The nose is large and black. Nose color other than black is a disqualification. Lips are thick, fleshy, black, tight and without flaws. The gums have dark pigmentation. The teeth are large and white with full dentition. Any missing tooth is a severe fault. The incisors form a straight line at the base. A correct bite is a scissors bite. Two or more missing teeth or bite other than a scissors bite is a disqualification.",
+                    "title_3": "Body",
+                    "description_3": "The whole structure of the body should give the impression of strength. The chest is oval shaped, deep and wide with well-sprung ribs. The bottom line of the chest extends to the elbows or below and is not less than 50 percent of the dog's height measured from the withers. The fore chest is pronounced. The withers are high, well developed and more pronounced in the male than in the female. There is a slight slope from the top of the withers into a straight, firm back. The back is approximately half of the distance between the top of the withers to the base of the tail. The last half of the backline is comprised of two equal parts, the loin and the croup measured to the base of the tail. (The ratio of back to loin to croup measured to the base of the tail is 2:1:1.) The loin is short, wide, muscular, slightly arched and elastic. The croup is wide, muscular, and slopes slightly (5 to 10 degrees). The tail is thick, set moderately high, and is carried at an approximate 45-degree angle from the horizontal. When the tail is docked, there are 3 to 5 vertebrae remaining. An undocked tail is not to be penalized. The preferred shape of an undocked tail resembles a sickle or saber. The abdomen is moderately tucked up and firm.",
+                    "title_4": "Tail",
+                    "description_4": "The tail is thick, set moderately high, and is carried at an approximate 45-degree angle from the horizontal. When the tail is docked, there are 3 to 5 vertebrae remaining. An undocked tail is not to be penalized. The preferred shape of an undocked tail resembles a sickle or saber.",
+                    "title_5": "Legs",
+                    "description_5": "The forelegs are straight, thick, of medium length, and parallel when viewed from the front. Length of the foreleg to the elbow is approximately 50 percent of dog's height at the withers. Pasterns are short, thick, and almost vertical. Front dewclaws should be removed. Feet are large, compact, and round in shape. Nails are black.",
+                    "title_6": "Coat",
+                    "description_6": "The coat is a double coat. The natural untrimmed coat length varies from 1_ to 6 inches. While the outer guard hair is coarser than the softer undercoat, it is not wiry or curly. The body coat has a slight to moderate wave. The furnishings on the head form a fall over the eyes and a mustache and beard on the muzzle. The legs are covered and protected by long, dense coat. Trimming of the natural coat is needed for suitable shape and upkeep.",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "26",
+                    "height_max": "30",
+                    "weight_min": "80",
+                    "weight_max": "130",
+                    "size": "Large",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/BlackRussianTerrier.pdf",
+                    "height_min_f": "26",
+                    "height_max_f": "30",
+                    "height_min_m": "26",
+                    "height_max_m": "30",
+                    "height_display": "27-30 inches (male), 26-29 inches (female)",
+                    "weight_min_f": "80",
+                    "weight_max_f": "130",
+                    "weight_min_m": "80",
+                    "weight_max_m": "130",
+                    "weight_display": "80-130 pounds"
+                }
+            },
+            "markings": {
+                "black-russian-terrier": {
+                    "markings": [
+                        {
+                            "marking_index": 461,
+                            "breed_name_url": "black-russian-terrier",
+                            "breed_name": "Black Russian Terrier",
+                            "akc_code": "637",
+                            "standard_alternate": "S",
+                            "cde_markings": "131",
+                            "markings_long": "Saddle Pattern",
+                            "markings_short": "SDL PTRN"
+                        }
+                    ]
+                }
+            },
+            "colors": {
+                "black-russian-terrier": {
+                    "colors": [
+                        {
+                            "color_index": 1508,
+                            "breed_name_url": "black-russian-terrier",
+                            "breed_name": "Black Russian Terrier",
+                            "akc_code": "637",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "007",
+                            "color_long": "Black",
+                            "color_short": "BLK"
+                        },
+                        {
+                            "color_index": 1509,
+                            "breed_name_url": "black-russian-terrier",
+                            "breed_name": "Black Russian Terrier",
+                            "akc_code": "637",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "167",
+                            "color_long": "Salt & Pepper",
+                            "color_short": "SLT & PPR"
+                        },
+                        {
+                            "color_index": 1510,
+                            "breed_name_url": "black-russian-terrier",
+                            "breed_name": "Black Russian Terrier",
+                            "akc_code": "637",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "018",
+                            "color_long": "Black & Tan",
+                            "color_short": "BLK & TN"
+                        },
+                        {
+                            "color_index": 1511,
+                            "breed_name_url": "black-russian-terrier",
+                            "breed_name": "Black Russian Terrier",
+                            "akc_code": "637",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "164",
+                            "color_long": "Sable",
+                            "color_short": "SBL"
+                        },
+                        {
+                            "color_index": 1512,
+                            "breed_name_url": "black-russian-terrier",
+                            "breed_name": "Black Russian Terrier",
+                            "akc_code": "637",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "037",
+                            "color_long": "Blue",
+                            "color_short": "BL"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "black-russian-terrier": {
+                    "breed_name_url": "black-russian-terrier",
+                    "breed_name": "Black Russian Terrier",
+                    "breed_club_name": "Black Russian Terrier Club of America",
+                    "breed_club_url": "www.thebrtca.org",
+                    "breed_club_pdf_url": "http://www.brtrescue.org/BRTRescue/Welcome.html",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Black Russian Terrier Club of America",
+                    "national_breed_club_url": "www.thebrtca.org",
+                    "breed_referral_contact_name": "Susan Sholar",
+                    "breed_referral_contact_phone_number": "(760) 445-0557",
+                    "breed_referral_contact_email": "shojudge@yahoo.com",
+                    "breed_referral_contact_address": "20 CALIFORNIA AVE\nSENECA FALLS, NY 13148-9708",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1454,
+                            "breed_id": "40",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 40,
+                            "breed_id": "40",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1997, the Black Russian Terrier Club of America is the official AKC Parent Club for the Black Russian Terrier."
+                        },
+                        {
+                            "id": 440,
+                            "breed_id": "40",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 442,
+                            "breed_id": "40",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 439,
+                            "breed_id": "40",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 441,
+                            "breed_id": "40",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:16",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "black-russian-terrier": {
+                    "breed_name_url": "black-russian-terrier",
+                    "breed_name": "Black Russian Terrier",
+                    "akc_org_history": "At a secret location near Moscow, the Red Star Kennel was established in the 1930s by the Soviet government. There, a team of scientists and breeders worked to create a superdog for the Russian army. The project was fraught with steep challenges. The indiscriminate slaughter of purebred dogs during the Russian Revolution was followed by a world war, economic disasters, and another world war. These upheavals decimated Russia's best stock, painstakingly maintained over centuries. Importing quality dogs to Russia was near impossible'\u00bfwar and economic depression had ravaged kennels everywhere in Europe. Essentially, the Red Star team was starting from scratch.\n \n \n \n Some 17 breeds'\u00bfGiant Schnauzers, Airedale Terriers, and Rottweilers among them, with a dash of Newfoundland to mellow the temperament'\u00bfwere incorporated into the genetic jigsaw puzzle. The program was invigorated after World War II, when quality breeding stock was among the spoils of war brought to Russia from vanquished Germany.\n \n \n \n The result was the BRT: a tireless fence dog who could patrol Russia's endless borders, swift and powerful enough to down and hold a prisoner at Stalin's notorious prison camps, with sufficient coat to work a Siberian night shift. (The English breed name is, by the way, a misnomer. The Black Russian Terrier is no more than 15 to 30 percent terrier in its makeup.)\n \n \n \n The dogs were deployed successfully at border crossings, remote prisons, and military installations. By the mid-1950s, when closings of Stalin-era gulags reduced the number of dogs needed, the army began selling excess litters to hobby breeders and exhibitors. Retired officers bringing their K-9 partners home to civilian life in the late '50s further acquainted the Russian people with this endearingly steadfast guardian, which they would nickname the Black Pearl of Russia, or Blackie for short.\n \n \n \n Today, BRTs are more likely to be guarding suburban lawns than political prisoners. In 1981 the BRT was officially declared a breed by the Soviet Ministry of Agriculture, and it was admitted to the AKC Stud Book in 2004.",
+                    "mp_history_job": "Many wars had depleted the country\u00bfs working dogs. During the late 1940's, the then Soviet Russian military kennel (\u00bfRed Star Kennel\u00bf) began a new breeding program to develop a multi-purpose military dog.  As a result, more than 17 breeds and cross-breeds were used in the program, including Giant Schnauzer, Airedale Terrier, Rottweiler, Newfoundland, and Russian Ovcharka. In 1958 the first standard for the \u00bfBlack Terrier\u00bf was published and recognized as a separate breed in Russian in 1981. Because of the many breeds used in its development, dogs other than black may be produced; however, it was determined that the non-black dogs exhibited undesirable traits, including temperament, so only black dogs were desirable. Black is the only acceptable color for the BRT in all reputable standards around the world.",
+                    "did_you_know": "The Black Russian Terrier is AKC's 151st breed. | The Black Russian was created in part due to Red Star Kennels, an army-controlled Soviet kennel dedicated to developing special-duty breeds. | The Black Russian was developed through selective interbreeding of many breeds including Rottweilers, Giant Schnauzers, and Airedales by the Russian military. | As insinuated by the name, the only acceptable color in the Black Russian Terrier is black. | Despite its name, the Black Russian is a member of the Working Group and not the Terrier Group."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674539",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775202168",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23622%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -506,8 +732,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -558,8 +784,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -584,8 +810,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -610,8 +836,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -714,8 +940,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -725,7 +951,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1078,32 +1306,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1997, the Black Russian Terrier Club of America is the official AKC Parent Club for the Black Russian Terrier."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>At a secret location near Moscow, the Red Star Kennel was established in the 1930s by the Soviet government. There, a team of scientists and breeders worked to create a superdog for the Russian army. The project was fraught with steep challenges. The indiscriminate slaughter of purebred dogs during the Russian Revolution was followed by a world war, economic disasters, and another world war. These upheavals decimated Russia\u2019s best stock, painstakingly maintained over centuries. Importing quality dogs to Russia was near impossible\u2014war and economic depression had ravaged kennels everywhere in Europe. Essentially, the Red Star team was starting from scratch.</p>\n<p>Some 17 breeds\u2014<a href=\"https://www.akc.org/dog-breeds/giant-schnauzer/\">Giant Schnauzers</a>, <a href=\"https://www.akc.org/dog-breeds/Airedale-terrier/\">Airedale Terriers</a>, and <a href=\"https://www.akc.org/dog-breeds/rottweiler/\">Rottweilers</a> among them, with a dash of <a href=\"https://www.akc.org/dog-breeds/newfoundland/\">Newfoundland</a> to mellow the temperament\u2014were incorporated into the genetic jigsaw puzzle. The program was invigorated after World War II, when quality breeding stock was among the spoils of war brought to Russia from vanquished Germany.</p>\n<p>The result was the Black Russian Terrier: a tireless fence dog who could patrol Russia\u2019s endless borders, swift and powerful enough to down and hold a prisoner at Stalin\u2019s notorious prison camps, with sufficient coat to work a Siberian night shift. (The English breed name is, by the way, a misnomer. The Black Russian Terrier is no more than 15 to 30 percent terrier in its makeup.)</p>\n<p>The dogs were deployed successfully at border crossings, remote prisons, and military installations. By the mid-1950s, when closings of Stalin-era gulags reduced the number of dogs needed, the army began selling excess litters to hobby breeders and exhibitors. Retired officers bringing their K-9 partners home to civilian life in the late \u201950s further acquainted the Russian people with this endearingly steadfast guardian, which they would nickname the Black Pearl of Russia, or Blackie for short.</p>\n<p>Today, BRTs are more likely to be guarding suburban lawns than political prisoners. In 1981 the BRT was officially declared a breed by the Soviet Ministry of Agriculture, and it was admitted to the AKC Stud Book in 2004.</p>\n",
-            "excerpt": "At a secret location near Moscow, the Red Star Kennel was established in the 1930s by the Soviet government. There, a team of scientists and breeders worked to create a superdog for the Russian army. The project was fraught with&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1112,6 +1322,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Black Russian Terrier"
+        "breed_name_formatted": "Black Russian Terrier",
+        "shopCta": false
     }
 }

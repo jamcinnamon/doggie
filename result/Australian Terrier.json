@@ -16,10 +16,10 @@
                     "mp_health": "<p>Australian Terriers are generally quite healthy and should require a minimum of medical care. As with some of the small breeds of dogs, luxating patellas (or kneecaps) can occur, as can Legg-Perthes Disease, a malformation of the hip joint which manifests itself in a youngster as limping and pain. Other health problems that have been found to occur in this breed include diabetes, immune deficiency problems, skin and digestive allergies and malignancies. These are not common problems and this is generally a very sturdy breed.</p>",
                     "akc_org_health": "<p>In general, the Australian Terrier is a sturdy breed with few health problems. A responsible breeder will test breeding stock for health conditions such as luxating patella (a dislocated kneecap called a 'trick knee' in humans) and Legg-Calve-Perthes disease, a malformation of the hip joint that manifests early and can be corrected with surgery. Some dogs can develop itchy skin conditions, and flea control is essential. As with all breeds, the ears should be checked regularly, and the teeth should be brushed often.</p>",
                     "akc_org_nutrition": "<p>The Australian Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Australian Terrier's harsh, weatherproof, double coat does a good job of repelling dirt and mud, and is very easy to maintain. A quick brushing once a week is usually enough to keep it in fine shape. The long hairs that grow in front of and between the eyes can irritate the eyes if left unchecked; fortunately, they are easily plucked out with tweezers or fingers. An Aussie should have a bath only when needed. Shampooing softens the harsh coat, rendering its dirt-shedding capability ineffective, and too much bathing can also make the Aussie's skin dry and flaky. As with all breeds, the Aussie's nails should be trimmed regularly.</p>",
-                    "akc_org_exercise": "<p>Terriers in general have a high energy level, and the Aussie is no exception. The breed is very active and requires regular exercise to keep from becoming bored and unhappy. Boredom leads to undesirable behavior. Daily play sessions, indoors or out, will keep an Aussie happy and well adjusted. However, these sessions must take place is a securely fenced yard, and when on walks or hikes, an Aussie must be on a leash. Aussies should never run loose'their instinct to hunt is very strong, and they might not be able to resist running off to chase a cat or squirrel, and might pursue their prey so far from home that they can't find their way back.</p>",
+                    "akc_org_grooming": "<p>The Australian Terrier's harsh, weatherproof, double coat does a good job of repelling dirt and mud, and is very easy to maintain. A quick brushing once a week is usually enough to keep it in fine shape. The long hairs that grow in front of and between the eyes can irritate the eyes if left unchecked; fortunately, they are easily plucked out with tweezers or fingers. An Aussie should have a bath only when needed. Shampooing softens the harsh coat, rendering its dirt-shedding capability ineffective, and too much bathing can also make the Aussie's skin dry and flaky. As with all breeds, the Aussie'\u00bfs nails should be trimmed regularly.</p>",
+                    "akc_org_exercise": "<p>Terriers in general have a high energy level, and the Aussie is no exception. The breed is very active and requires regular exercise to keep from becoming bored and unhappy. Boredom leads to undesirable behavior. Daily play sessions, indoors or out, will keep an Aussie happy and well adjusted. However, these sessions must take place is a securely fenced yard, and when on walks or hikes, an Aussie must be on a leash. Aussies should never run loose'\u00bftheir instinct to hunt is very strong, and they might not be able to resist running off to chase a cat or squirrel, and might pursue their prey so far from home that they can't find their way back.</p>",
                     "akc_org_training": "<p>Aussies, like many terriers, benefit greatly from &nbsp;puppy training classes and introductory obedience with treats, toys, or praise. Aussies are easily bored with routine, so training sessions will be short, whether the owner wants them to be or not. They are independent thinkers, so a firm, consistent approach is necessary. Consideration should be taken when introducing another dog into the household.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Thyroid Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "11-15 years",
                     "related_breeds": "Norwich Terrier, Dandie Dinmont Terrier, Yorkshire Terrier, Cairn Terrier, Silky Terrier",
                     "links": [],
+                    "popularity_2025": 150,
                     "popularity_2024": 158,
                     "popularity_2023": 156,
                     "popularity_2022": 136,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Border Terrier, Norfolk Terrier, Australian Terrier, West Highland White Terrier, Cairn Terrier",
                             "links": [],
+                            "popularity_2025": 109,
                             "popularity_2024": 104,
                             "popularity_2023": 105,
                             "popularity_2022": 109,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Glen of Imaal Terrier, Cesky Terrier, West Highland White Terrier, Skye Terrier, Sealyham Terrier",
                             "links": [],
+                            "popularity_2025": 186,
                             "popularity_2024": 180,
                             "popularity_2023": 186,
                             "popularity_2022": 186,
@@ -134,6 +137,7 @@
                             "life_expectancy": "11-15 years",
                             "related_breeds": "Silky Terrier, Biewer Terrier, Scottish Terrier, Australian Terrier, Maltese",
                             "links": [],
+                            "popularity_2025": 13,
                             "popularity_2024": 11,
                             "popularity_2023": 13,
                             "popularity_2022": 13,
@@ -161,6 +165,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Skye Terrier, West Highland White Terrier, Norwich Terrier, Border Terrier, Scottish Terrier",
                             "links": [],
+                            "popularity_2025": 68,
                             "popularity_2024": 71,
                             "popularity_2023": 68,
                             "popularity_2022": 70,
@@ -188,6 +193,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Maltese, Biewer Terrier, Skye Terrier, Australian Terrier, Yorkshire Terrier",
                             "links": [],
+                            "popularity_2025": 116,
                             "popularity_2024": 111,
                             "popularity_2023": 114,
                             "popularity_2022": 122,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -504,7 +510,7 @@
                 "australian-terrier": {
                     "colors": [
                         {
-                            "color_index": 231,
+                            "color_index": 232,
                             "breed_name_url": "australian-terrier",
                             "breed_name": "Australian Terrier",
                             "akc_code": "203",
@@ -515,7 +521,7 @@
                             "color_short": "BL & TN"
                         },
                         {
-                            "color_index": 232,
+                            "color_index": 233,
                             "breed_name_url": "australian-terrier",
                             "breed_name": "Australian Terrier",
                             "akc_code": "203",
@@ -526,7 +532,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 233,
+                            "color_index": 234,
                             "breed_name_url": "australian-terrier",
                             "breed_name": "Australian Terrier",
                             "akc_code": "203",
@@ -638,8 +644,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010318",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23399%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -687,8 +693,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -739,8 +745,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -765,8 +771,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -791,8 +797,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -895,8 +901,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -906,7 +912,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1241,37 +1249,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Among the touches of home that 19th century British settlers brought to Australia were several breeds of working terrier. The Aussie is said to be the result of interbreeding such British mainstays as the <a href=\"https://www.akc.org/dog-breeds/cairn-terrier/\">Cairn</a>, <a href=\"/dog-breeds/dandie-dinmont-terrier/\">Dandie Dinmont</a>, <a href=\"/dog-breeds/norwich-terrier/\">Norwich</a>, <a href=\"/dog-breeds/scottish-terrier/\">Scottie</a>, <a href=\"/dog-breeds/skye-terrier/\">Skye</a>, and <a href=\"/dog-breeds/yorkshire-terrier/\">Yorkshire</a> terriers\u2014and a practiced eye can spot aspects of these and other terriers in the Aussie makeup. Aussies were bred to be fearless, all-purpose exterminators, working on small mammals and snakes. (A breed historian says that the Aussie employed a \u201cleap-twist-and-pounce\u201d approach to snake killing.)</p>\n<p>Life in the remote regions of Australia with little company forged a tight bond between Aussies and their people. These tough little frontier dogs, among the smallest of the working terriers, proved to be cuddly, eternally devoted pets when the day\u2019s work was done.</p>\n<p>To this day, outgoing Aussies are people-oriented companions who don\u2019t do well when neglected\u2014they practically demand to be part of the family.</p>\n<p>The Australian Terrier can make a fair claim to being \u201cAustralia\u2019s Dog.\u201d It was the first native breed to be officially recognized in its homeland, and the first Australian breed to be recognized in other countries. The first club devoted to the breed was founded in Melbourne in 1887, a breed standard was devised, and imports to America and Britain began soon after. The Kennel Club (England) granted the Aussie breed status in 1933, and the AKC recognized the breed in 1960.</p>\n",
-            "excerpt": "Among the touches of home that 19th century British settlers brought to Australia were several breeds of working terrier. The Aussie is said to be the result of interbreeding such British mainstays as the Cairn, Dandie Dinmont, Norwich, Scottie, Skye,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"An Australian Terrier lying in the grass outdoors in the sunshine.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Australian-Terrier-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Australian-Terrier-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Australian-Terrier-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Australian-Terrier-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Australian-Terrier-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1280,6 +1265,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Australian Terrier"
+        "breed_name_formatted": "Australian Terrier",
+        "shopCta": false
     }
 }

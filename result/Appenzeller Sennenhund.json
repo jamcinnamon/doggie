@@ -12,14 +12,14 @@
                 "appenzeller-sennenhund": {
                     "breed_name_url": "appenzeller-sennenhund",
                     "breed_name": "Appenzeller Sennenhund",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>null</p>",
                     "akc_org_health": "<p>The Appenzeller is a healthy breed with few health issues. Life expectancy is 13 to 15 years, but it is not unheard of for them to live well beyond that.</p>",
                     "akc_org_nutrition": "<p>The Appenzeller Sennenhund should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Appenzellers have a firm double coat. The topcoat is thick and shiny, and the undercoat is a thick black, brown or gray. Weekly brushing is recommended with a firm brush to remove loose and dead hair. Check frequently for buildup of dirt and foreign bodies in the ears, and if you reside in tick-prone areas, always be sure to check your dog's ears and coat after coming in from walks.</p>",
                     "akc_org_exercise": "<p>The Appenzeller is a herding/working breed with boundless energy. They are highly intelligent and need a job to do. Early socialization is necessary, and training at an early age is crucial. They are a strong powerful breed with incredible speed and need plenty of room to run. This is not a breed that thrives in a busy urban environment or in the suburbs unless he has lots of activity, nor is it a breed for kenneling. He prefers to be outside, where his strong herding and guarding instincts and his bond with his territory and his 'people's keep him from running off.</p>",
                     "akc_org_training": "<p>The Appenzeller is a high-spirited dog that is very capable and reliable. Early socialization and puppy obedience are absolutely crucial. They are highly intelligent and need a fair but firm 'leader.' The Appenzeller does not react well to harsh or hard handling, but the owner/trainer must be firm, respectful, and most of all, consistent in their training. This breed is watchful and protective of his territory, home and people. It is very important to socialize the Appenzeller with people, dogs, and other animals early on, and expose him to a variety of surroundings and situations. While not a breed for everyone, particularly the first-time or inexperienced dog owner, a well-trained Appenzeller is a loyal and loving companion. Give him a job and provide good leadership, and he will be loyal and content.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -68,6 +68,7 @@
                             "life_expectancy": "8-11 years",
                             "related_breeds": "Bernese Mountain Dog, Appenzeller Sennenhund, Rottweiler, Saint Bernard, Entlebucher Mountain Dog",
                             "links": [],
+                            "popularity_2025": 71,
                             "popularity_2024": 82,
                             "popularity_2023": 87,
                             "popularity_2022": 83,
@@ -95,6 +96,7 @@
                             "life_expectancy": "7-10 years",
                             "related_breeds": "Greater Swiss Mountain Dog, Entlebucher Mountain Dog, Estrela Mountain Dog, Great Pyrenees, Appenzeller Sennenhund",
                             "links": [],
+                            "popularity_2025": 20,
                             "popularity_2024": 19,
                             "popularity_2023": 21,
                             "popularity_2022": 22,
@@ -122,6 +124,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Bernese Mountain Dog, Appenzeller Sennenhund, Bavarian Mountain Scent Hound, Rottweiler, Greater Swiss Mountain Dog",
                             "links": [],
+                            "popularity_2025": 178,
                             "popularity_2024": 178,
                             "popularity_2023": 183,
                             "popularity_2022": 162,
@@ -137,7 +140,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -435,7 +438,7 @@
                 "appenzeller-sennenhund": {
                     "colors": [
                         {
-                            "color_index": 1958,
+                            "color_index": 1973,
                             "breed_name_url": "appenzeller-sennenhund",
                             "breed_name": "Appenzeller Sennenhund",
                             "akc_code": "858",
@@ -547,8 +550,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23363%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -596,8 +599,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -648,8 +651,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -674,8 +677,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -700,8 +703,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -804,8 +807,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -815,7 +818,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1162,53 +1167,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. For more information about the Appenzeller Sennenhund, visit the website of the Appenzell Mountain Dog Club of America, the official national registry for Appenzellers in the United States and Canada."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>As early as 1853, the Appenzell Cattle Dog was first described as a high-pitch barking, short-haired, multi-colored cattle dog of a Sptiz type, and used to guard the homestead and to herd cattle in his native region of Appenzell, Switzerland. Pushed by breed promoter, Max Siber, the Appenzeller was designated a breed of its own by the Swiss Cynological Society\u00a0in 1898.</p>\n<p>Initiated by Professor Dr. Albert Heim, a committed fancier of Swiss Cattle Dogs, the Appenzeller Sennenhund Club was established in 1906 to promote and preserve the breed. Dr. Heim set up the first valid breed standard in 1914 and with that the compulsory registration of puppies in the Appenzeller Dog Stud Book.</p>\n<p>Today, the breed can be seen all over Switzerland and in other parts of Europe. Though considered rare, numbers of Appenzellers are slowly increasing in North America as well. The breeding stock is still very small, and it is only by careful and responsible breeding that it will be possible to establish and consolidate its natural and outstanding hereditary qualities.</p>\n",
-            "excerpt": "As early as 1853, the Appenzell Cattle Dog was first described as a high-pitch barking, short-haired, multi-colored cattle dog of a Sptiz type, and used to guard the homestead and to herd cattle in his native region of Appenzell, Switzerland.&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Appenzeller Sennenhund standing on the bank of a small waterway.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Appenzeller-Sennenhund-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Appenzeller Sennenhunde laying down outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_191288579-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Appenzeller Sennenhunds laying side by side outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_11176137-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Close-up of an Appenzeller Sennenhunde face outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_68280984-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Appenzeller Sennenhunde standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_69036322-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1217,6 +1183,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Appenzeller Sennenhund"
+        "breed_name_formatted": "Appenzeller Sennenhund",
+        "shopCta": false
     }
 }

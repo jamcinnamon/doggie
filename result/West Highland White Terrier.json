@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>To keep the Westie looking his best, regular grooming is a must. Stripping (or plucking) the old, dead hair is the traditional way of taking care of the terrier coat, and it is the grooming method that must be used if you're interested in showing your dog. Pet owners often have their dogs' coats clipped for neatness. Most people find a professional groomer who will help keep that beautiful Westie look. Usually a visit to the groomer every 4 to 6 weeks will work just fine. Daily brushing and combing are important. Because the Westie has a hard coat, bathing too often can do more harm than good.</p>",
                     "akc_org_exercise": "<p>Westies love to romp and play, and they enjoy a nice walk. Since by nature they will run after anything that moves, the breed does best in a fenced area or on a leash. With their intelligence, energy, and can-do attitude, Westies excel in a variety of canine sports and activities, including obedience, rally, and agility. True to the breed's original purpose, they have the instinct to go to ground and are superstars at earthdog events.</p>",
                     "akc_org_training": "<p>Smart, confident, adaptable, and endlessly entertaining at play, the adorable Westie has charmed owners for more than 300 years. Like all terriers, Westies were bred to work alone. This terrier independence can make training a challenge, but thanks to their keen intelligence Westies take to patient, consistent lessons that are kept upbeat and interesting. Despite their size, Westies are sturdy, no-nonsense dogs who require little pampering.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "13-15 years",
                     "related_breeds": "Cairn Terrier, Norfolk Terrier, Norwich Terrier, Scottish Terrier, Australian Terrier",
                     "links": [],
+                    "popularity_2025": 45,
                     "popularity_2024": 41,
                     "popularity_2023": 43,
                     "popularity_2022": 45,
@@ -80,6 +81,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Skye Terrier, West Highland White Terrier, Norwich Terrier, Border Terrier, Scottish Terrier",
                             "links": [],
+                            "popularity_2025": 68,
                             "popularity_2024": 71,
                             "popularity_2023": 68,
                             "popularity_2022": 70,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Norwich Terrier, Glen of Imaal Terrier, West Highland White Terrier, Cairn Terrier, Sealyham Terrier",
                             "links": [],
+                            "popularity_2025": 126,
                             "popularity_2024": 130,
                             "popularity_2023": 134,
                             "popularity_2022": 138,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Border Terrier, Norfolk Terrier, Australian Terrier, West Highland White Terrier, Cairn Terrier",
                             "links": [],
+                            "popularity_2025": 109,
                             "popularity_2024": 104,
                             "popularity_2023": 105,
                             "popularity_2022": 109,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12 years",
                             "related_breeds": "Skye Terrier, Cairn Terrier, West Highland White Terrier, Soft Coated Wheaten Terrier, Kerry Blue Terrier",
                             "links": [],
+                            "popularity_2025": 57,
                             "popularity_2024": 54,
                             "popularity_2023": 59,
                             "popularity_2022": 60,
@@ -188,6 +193,7 @@
                             "life_expectancy": "11-15 years",
                             "related_breeds": "Norwich Terrier, Dandie Dinmont Terrier, Yorkshire Terrier, Cairn Terrier, Silky Terrier",
                             "links": [],
+                            "popularity_2025": 150,
                             "popularity_2024": 158,
                             "popularity_2023": 156,
                             "popularity_2022": 136,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -503,7 +509,7 @@
                 "west-highland-white-terrier": {
                     "colors": [
                         {
-                            "color_index": 347,
+                            "color_index": 352,
                             "breed_name_url": "west-highland-white-terrier",
                             "breed_name": "West Highland White Terrier",
                             "akc_code": "222",
@@ -615,8 +621,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25991%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -664,8 +670,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -716,8 +722,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -742,8 +748,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -768,8 +774,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -872,8 +878,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -883,7 +889,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1248,57 +1256,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1909, the West Highland White Terrier Club of America is the official AKC Parent Club for the Westie."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The nobles, landed gentry, and poor farmers of the long-ago British Isles all faced the same problem: infestations of rodents that pillaged grain stores and carried disease. The solution was the development of a vast array of terriers called earthdogs, adept at finding and dispatching rats.<br />\nIt is thought that the terriers of Scotland\u2014including the Westie, <a href=\"https://www.akc.org/dog-breeds/cairn-terrier/\">Cairn</a>, <a href=\"https://www.akc.org/dog-breeds/skye-terrier/\">Skye</a>, <a href=\"https://www.akc.org/dog-breeds/scottish-terrier/\">Scottish</a>, and <a href=\"https://www.akc.org/dog-breeds/dandie-dinmont-terrier/\">Dandie Dinmont</a> terriers\u2014are all branches of the same family tree. The exact beginnings of the Westie\u2019s forerunners are, in the poetic words of one historian, \u201ccloaked within the mists of the Scottish hills.\u201d<br />\nThe breed we know today as the West Highland White Terrier comes into historical focus in the 1700s, when the Malcolm clan began breeding the little white exterminators on their estate, called Poltalloch. They were bred and maintained there for more than 100 years prior to their appearance at dog shows.\u00a0It is probable that the lineage of the Malcolm dogs goes back to the time of King James I, who asked for some &#8220;earth-doggies&#8221; out of Argyleshire. The breed was sometimes known as the Poltalloch Terrier; an alternate name was the Roseneath Terrier, named for another Scottish estate where early breedings were done.<br />\nBy 1896, when the breed was first shown at Scottish dog shows, it was known as the West Highland White Terrier, referring to the northwest part of Scotland where Westies earned their fame. Westies were first shown at AKC shows in 1906. Amusing, spunky, and portable, the Westie has been a popular companion dog in America for well over a hundred years. Juicy Couture and Black &amp; White Scotch whiskey are two of the brands that have used the Westie\u2019s delightful image to attract customers.</p>\n",
-            "excerpt": "The nobles, landed gentry, and poor farmers of the long-ago British Isles all faced the same problem: infestations of rodents that pillaged grain stores and carried disease. The solution was the development of a vast array of terriers called earthdogs,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"West Highland White Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/WestHighland_BreedStandards_001.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/WestHighland_BreedStandards_001.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/WestHighland_BreedStandards_001-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/WestHighland_BreedStandards_001-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/WestHighland_BreedStandards_001-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/WestHighland_BreedStandards_001-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"West Highland Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"West Highland Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"West Highland Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"West Highland Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-05.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-05.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-05-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-05-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/West-Highland-Terrier-History-05-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"West Highland White Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/WestHighlandWhite_03252009-25.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/WestHighlandWhite_03252009-25.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/WestHighlandWhite_03252009-25-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/WestHighlandWhite_03252009-25-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/WestHighlandWhite_03252009-25-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/WestHighlandWhite_03252009-25-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1307,6 +1272,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "West Highland White Terrier"
+        "breed_name_formatted": "West Highland White Terrier",
+        "shopCta": false
     }
 }

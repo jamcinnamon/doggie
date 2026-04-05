@@ -12,14 +12,14 @@
                 "american-leopard-hound": {
                     "breed_name_url": "american-leopard-hound",
                     "breed_name": "American Leopard Hound",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Most American Leopard Hounds are healthy dogs. Prospective American Leopard Hound owners should work with a responsible breeder, who can educate them about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies. &nbsp;The mating of two merle-colored American Leopards creates the possibility of puppies called double merles. These pups carry a much higher risk of being blind, deaf, or sight or hearing-impaired.</p>",
                     "akc_org_health": "<p>Most American Leopard Hounds are healthy dogs. Prospective American Leopard Hound owners should work with a responsible breeder, who can educate them about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies. The mating of two merle-colored American Leopards creates the possibility of puppies called double merles. These pups carry a much higher risk of being blind, deaf, or sight or hearing-impaired.</p>",
                     "akc_org_nutrition": "<p>The American Leopard Hound should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Grooming can be a wonderful bonding experience for you and your dog. American Leopard Hounds have a smooth, dense, double coat; the outer coat is rough and the undercoat is fine and wooly. Beyond regular weekly brushing, the occasional bath will keep them clean and looking their best. Their strong, fast-growing nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting and cracking. Their ears should be checked regularly to avoid a buildup of wax and debris which can result in an infection. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>American Leopard Hounds are an energetic breed. Options for exercise include play time in the backyard, preferably fenced, or walks several times a day. Exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or teaching them new tricks. Training for dog sports like agility, obedience and rally can also be a great way to give your dog exercise. As a hunting breed with energy to spare, American Leopards would do best as part of an active, rural family.</p>",
                     "akc_org_training": "<p>American Leopard Hounds are eager to please and, therefore, easy to train. Bred to be a hunting dog, they are known for their stamina, focus, and agility. As a scenthound, they also tend to follow their nose and wander off, so it is important for them to be trained to listen and react to commands.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -97,13 +97,14 @@
                             "matches_oracle": "Treeing Walker Coonhound",
                             "akc_code": "426",
                             "breed_name_plural": "Treeing Walker Coonhounds",
-                            "breed_nicknames": "The People\u00bfs Choice",
+                            "breed_nicknames": "The People's Choice",
                             "origin": "United States",
                             "breed_group": "Hound Group",
                             "year_recognized": "2012",
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Bluetick Coonhound, Treeing Tennessee Brindle, Plott Hound, Redbone Coonhound, Mountain Cur",
                             "links": [],
+                            "popularity_2025": 143,
                             "popularity_2024": 152,
                             "popularity_2023": 155,
                             "popularity_2022": 159,
@@ -131,6 +132,7 @@
                             "life_expectancy": "11-12 years",
                             "related_breeds": "Black and Tan Coonhound, American English Coonhound, Plott Hound, Redbone Coonhound, Treeing Walker Coonhound",
                             "links": [],
+                            "popularity_2025": 132,
                             "popularity_2024": 137,
                             "popularity_2023": 139,
                             "popularity_2022": 133,
@@ -163,7 +165,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -508,7 +510,7 @@
                 "american-leopard-hound": {
                     "colors": [
                         {
-                            "color_index": 1063,
+                            "color_index": 1073,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -519,7 +521,7 @@
                             "color_short": "YLW"
                         },
                         {
-                            "color_index": 1064,
+                            "color_index": 1074,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -530,7 +532,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1065,
+                            "color_index": 1075,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -541,7 +543,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1066,
+                            "color_index": 1076,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -552,7 +554,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1067,
+                            "color_index": 1077,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -563,7 +565,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1068,
+                            "color_index": 1078,
                             "breed_name_url": "american-leopard-hound",
                             "breed_name": "American Leopard Hound",
                             "akc_code": "445",
@@ -675,8 +677,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010318",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23322%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -724,8 +726,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -776,8 +778,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -802,8 +804,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -828,8 +830,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -932,8 +934,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -943,7 +945,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1238,7 +1242,7 @@
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/11101939/American-Leopard-Hound-puppy-outdoors-with-its-littermates.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/American-Leopard-Hound-puppy-outdoors-with-its-littermates.jpg",
                 "alt": "American Leopard Hound puppy outdoors with its littermates."
             },
             "title": "Find Puppies",
@@ -1254,37 +1258,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>American Leopard Hounds are one of the oldest of the tree dog breeds in the Americas. The exact origins of the American Leopard are unknown. Those who have researched the history of the breed maintain that dogs brought to the New World by Spanish conquistadors played a role in their evolution.</p>\n<p>Opinions vary as to what other dogs were involved in the breed\u2019s development. Some researchers suggest that the conquistadors&#8217; dogs were mixed with dogs native to Mexico and were later brought to the United States by settlers, where they continued to develop into the breed known today. Others contend that the breed&#8217;s entire development took place within the southern United States from a mixture of Spanish, French, English, Irish, and Scottish hound and herding breeds.</p>\n<p>By the early 18th century, American Leopard Hounds had become established in eastern North Carolina. From there, it made its way west into Tennessee and Kentucky and, later, south into Texas and Oklahoma.</p>\n<p>During the early 20th century, the breed began to decline and was allowed to cross with other breeds, so much so that by the 1950s, few purebred examples could be found. Realizing this, three individuals, J. Richard McDuffie, Leroy E. Smith, and A.W. Carter, began to independently search for any examples of the breed. Meeting in 1960, these three men established the American Leopard Cur Breeders Association (ALCBA) to establish and promote the breed.</p>\n<p>The American Leopard Hound has been bred as an all-purpose tree dog. They are unique in the tree dog world because of their intense desire to please their master; no breed is more easily trained. They are also unsurpassed in their ability to fight and hold game at bay without getting hurt. They stay in close on the quarry, but have the unique ability to &#8220;duck and dodge&#8221; to avoid injury. In the home, they are extremely affectionate and protective with children.</p>\n",
-            "excerpt": "American Leopard Hounds are one of the oldest of the tree dog breeds in the Americas. The exact origins of the American Leopard are unknown. Those who have researched the history of the breed maintain that dogs brought to the&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Three American Leopard Hounds barking up the same tree.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/American-Leopard-Hound-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/American-Leopard-Hound-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/American-Leopard-Hound-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/American-Leopard-Hound-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/American-Leopard-Hound-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1293,6 +1274,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "American Leopard Hound"
+        "breed_name_formatted": "American Leopard Hound",
+        "shopCta": false
     }
 }

@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The Lagotto's rough-looking, waterproof coat forms thick, tight curls that cover the entire body except for the head. They have a double coat of hair rather than fur and shed only minimally, although they may leave little tufts of hair once in a while. The coat needs to be trimmed on a regular basis. Some Lagotto coats mat more than others, and it is important to groom regularly to prevent this. The ears should be checked weekly for buildup of wax or debris, or any signs of infection.</p>",
                     "akc_org_exercise": "<p>As with most sporting breeds, the Lagotto requires an active, engaged lifestyle to keep him happy. They are not hyper and do not require a great amount of exercise, but they do need both mental stimulation and physical activity. While a Lagotto will enjoy and benefit from time outside, the breed will not do well if left to live outdoors without family interaction. The Lagotto needs to spend time with his family in order to be well adjusted and content.</p>",
                     "akc_org_training": "<p>Lagottos are alert, intelligent, and lively. They love to learn and please their owners and excel in canine events such as agility and obedience, as well as other pursuits like dock diving (they naturally love water). With their excellent nose, they are perfect candidates for scent work, search-and-rescue, and detection of medical conditions. Early socialization and training are vital and help to ensure that the Lagotto grows into a well-adjusted, well-mannered companion.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Ophthalmologist Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "15-17 years",
                     "related_breeds": "Spanish Water Dog, Portuguese Water Dog",
                     "links": [],
+                    "popularity_2025": 77,
                     "popularity_2024": 78,
                     "popularity_2023": 80,
                     "popularity_2022": 76,
@@ -73,6 +74,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Portuguese Water Dog, American Water Spaniel, Irish Water Spaniel, Barbet",
                             "links": [],
+                            "popularity_2025": 167,
                             "popularity_2024": 147,
                             "popularity_2023": 144,
                             "popularity_2022": 163,
@@ -100,6 +102,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Irish Water Spaniel, Barbet, Spanish Water Dog, American Water Spaniel",
                             "links": [],
+                            "popularity_2025": 43,
                             "popularity_2024": 45,
                             "popularity_2023": 49,
                             "popularity_2022": 46,
@@ -115,7 +118,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -369,8 +372,8 @@
                 "lagotto-romagnolo": {
                     "breed_name_url": "lagotto-romagnolo",
                     "breed_name": "Lagotto Romagnolo",
-                    "akc_org_blurb": "<p>The Lagotto Romagnolo, Italy's adorable 'truffle dog,' sports a curly coat and lavish facial furnishings. Despite their plush-toy looks, Lagotti are durable workers of excellent nose who root out truffles, a dainty and pricey delicacy.</p>",
-                    "akc_org_about": "<p>Italians have a word for it: 'carino.' In English, we say 'cute.' In any language, this breed is totally endearing. The Lagotto Romagnolo (plural: Lagotti Romagnoli) is known for wooly curls that cover the body head to tail, crowned by a lavish beard, eyebrows, and whiskers. Lagotti stand under 20 inches and weigh no more than 35 pounds. But don't be fooled by their teddy-bear looks, these are rugged workers of true strength and endurance. The breed's trademark curls feel and behave more like human hair than fur.</p>\n<p><br></p>\n<p>Pronunciation - Low-got-tow Ro-man-yow-low</p>",
+                    "akc_org_blurb": "<p>The Lagotto Romagnolo, Italy's adorable 'truffle dog,' sports a curly coat and lavish facial furnishings. Despite their plush-toy looks, Lagotto are durable workers of excellent nose who root out truffles, a dainty and pricey delicacy.</p>",
+                    "akc_org_about": "<p>Italians have a word for it: 'carino.' In English, we say 'cute.' In any language, this breed is totally endearing. The Lagotto Romagnolo is known for wooly curls that cover the body head to tail, crowned by a lavish beard, eyebrows, and whiskers. Lagottio stand under 20 inches and weigh no more than 35 pounds. But don't be fooled by their teddy-bear looks, these are rugged workers of true strength and endurance. The breed's trademark curls feel and behave more like human hair than fur.</p>\n<p><br>\n</p>\n<p>Pronunciation - Low-got-tow Ro-man-yow-low</p>",
                     "mp_description": "<p>This ancient Italian breed may be the original water dog and is the only breed recognized as a specialized truffle finder. If you're not planning to search for truffles, the Lagotto Romagnolo can be an intelligent, affectionate companion. He doesn't ask for much, but does need lots of exercise, like a game of fetch or a swim. Your Lagotto Romagnolo puppy should be socialized early as he can be reserved with strangers. He's adaptable and rugged--a great match for an active family.</p>"
                 }
             },
@@ -563,7 +566,7 @@
                     "national_breed_club_url": "https://www.lagottous.com/",
                     "breed_referral_contact_name": "James Talbert",
                     "breed_referral_contact_phone_number": "(757) 858-3354",
-                    "breed_referral_contact_email": "akclagotto@yahoo.com",
+                    "breed_referral_contact_email": "delegate@lagottous.com",
                     "breed_referral_contact_address": "PO BOX 12185\nNEWPORT NEWS, VA 23612-2185",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
@@ -650,8 +653,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24894%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -699,8 +702,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -751,8 +754,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -777,8 +780,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -803,8 +806,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -907,8 +910,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -918,7 +921,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1283,41 +1288,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 2007, the Lagotto Romagnolo Club of America is the official AKC Parent Club for the Lagotto Romagnolo."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Lagotti go back to at least Renaissance Italy, where they were bred as waterfowl retrievers working the marshlands of Ravenna. (\u201cLago\u201d is Italian for \u201clake.\u201d) For many years, though, Lagotti, blessed with an exceptional nose, have been used in the Italian countryside to sniff out truffles, a tasty and expensive delicacy. Though many breeds can be trained on truffles, the Lagatto is generally considered the world\u2019s finest truffle dog.</p>\n",
-            "excerpt": "Lagotti go back to at least Renaissance Italy, where they were bred as waterfowl retrievers working the marshlands of Ravenna. (\u201cLago\u201d is Italian for \u201clake.\u201d) For many years, though, Lagotti, blessed with an exceptional nose, have been used in the&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lagotto Romagnolo\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagnolo-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagnolo-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagnolo-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagnolo-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagnolo-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lagotto Romagnolo\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagno-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagno-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagno-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagno-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Lagotto-Romagno-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1326,6 +1304,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Lagotto Romagnolo"
+        "breed_name_formatted": "Lagotto Romagnolo",
+        "shopCta": false
     }
 }

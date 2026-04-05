@@ -12,14 +12,14 @@
                 "american-english-coonhound": {
                     "breed_name_url": "american-english-coonhound",
                     "breed_name": "American English Coonhound",
-                    "parent_club_health_statement_link": "",
-                    "mp_health": "<p>Following through with proper early socialization of your American English Coonhound is paramount or your puppy may become possessive over food or toys in your home. The key to a well-adjusted, mentally healthy dog is to bring your puppy to a variety of places and situations and meet a diversity of people to ensure that hes off to a good start in the world.</p>",
+                    "parent_club_health_statement_link": null,
+                    "mp_health": "<p>Following through with proper early socialization of your American English Coonhound is paramount or your puppy may become possessive over food or toys in your home. The key to a well-adjusted, mentally healthy dog is to bring your puppy to a variety of places and situations and meet a diversity of people to ensure that he\u00bfs off to a good start in the world.</p>",
                     "akc_org_health": "<p>Still bred primarily as a hard-working dog, which must have an efficient physical condition, the American English Coonhound is generally a healthy breed. Responsible breeders will screen their stock for health conditions such as hip and elbow dysplasia as well as eye disorders such as progressive retinal atrophy and cataracts. His ears should be checked regularly to remove excess wax and debris. Like other large and deep-chested breeds, he can experience bloat, a sudden, life-threatening stomach condition. Owners should learn the signs of bloat and what to do should it occur.</p>",
                     "akc_org_nutrition": "<p>The American English Foxhound should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Remember that a working dog requires a very different food than one who lives a more sedentary life. Coonhounds are prone to getting overweight as they age, so be mindful of your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Good nutrition influences the shine and texture of your American English Coonhound's coat from the inside, but he will still need regular grooming to be at his best. His short, hard, protective coat requires a minimum of care. Using a shedding tool or a grooming mitt with rubber nubs at least weekly will help to keep his shedding to a minimum. This also distributes skin oils down the hair shaft, giving his coat a natural shine. His nails should be trimmed once a month, and a bath every four to six weeks will keep the coat and skin clean and healthy, and reduce doggy odor. His ears should be checked weekly and gently cleaned of any excess wax or debris.</p>",
                     "akc_org_exercise": "<p>With his high energy level and innate desire to be part of a pack, whether human or canine, the American English is an ideal candidate as a companion for someone who is an active runner, biker, or hiker. He needs a lot of exercise to stay healthy and happy. The breed has a very strong prey drive, so should never be allowed off leash in an uncontrolled situation, as he will not be able to resist the instinct to follow an interesting scent he detects with his sensitive nose. He requires a fenced area where he can run freely. Chasing a ball in his backyard can be an excellent source of exercise.</p>",
                     "akc_org_training": "<p>Following through with proper early socialization of your American English Coonhound is paramount, or your puppy may become possessive over food or toys in your home. The key to a well-adjusted, mentally healthy dog is to have him experience positive interactions with many different kinds of people in a variety of places and situations. Like many hounds, English dogs have a split personality: tenacious, tireless, and stubborn on the trail, but at home these spirited hunters are sweetly amiable companions. Still, the breed's limitless prey drive and energy, the patience it takes to train them for anything other than coon hunting, and their tendency to bark in a loud, ringing voice make them most appropriate for experienced dog owners.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "No recommended health tests",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "11-12 years",
                     "related_breeds": "American Foxhound, Redbone Coonhound, Black and Tan Coonhound, Bluetick Coonhound, Treeing Walker Coonhound",
                     "links": [],
+                    "popularity_2025": 182,
                     "popularity_2024": 171,
                     "popularity_2023": 178,
                     "popularity_2022": 182,
@@ -80,6 +81,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "American English Coonhound, English Foxhound, Beagle, Treeing Walker Coonhound, Harrier",
                             "links": [],
+                            "popularity_2025": 188,
                             "popularity_2024": 193,
                             "popularity_2023": 182,
                             "popularity_2022": 196,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "American English Coonhound, Bluetick Coonhound, Plott Hound, Black and Tan Coonhound, Treeing Walker Coonhound",
                             "links": [],
+                            "popularity_2025": 146,
                             "popularity_2024": 144,
                             "popularity_2023": 140,
                             "popularity_2022": 158,
@@ -134,6 +137,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Bluetick Coonhound, Redbone Coonhound, American Foxhound, English Foxhound, Treeing Walker Coonhound",
                             "links": [],
+                            "popularity_2025": 137,
                             "popularity_2024": 151,
                             "popularity_2023": 131,
                             "popularity_2022": 149,
@@ -161,6 +165,7 @@
                             "life_expectancy": "11-12 years",
                             "related_breeds": "Black and Tan Coonhound, American English Coonhound, Plott Hound, Redbone Coonhound, Treeing Walker Coonhound",
                             "links": [],
+                            "popularity_2025": 132,
                             "popularity_2024": 137,
                             "popularity_2023": 139,
                             "popularity_2022": 133,
@@ -181,13 +186,14 @@
                             "matches_oracle": "Treeing Walker Coonhound",
                             "akc_code": "426",
                             "breed_name_plural": "Treeing Walker Coonhounds",
-                            "breed_nicknames": "The People\u00bfs Choice",
+                            "breed_nicknames": "The People's Choice",
                             "origin": "United States",
                             "breed_group": "Hound Group",
                             "year_recognized": "2012",
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Bluetick Coonhound, Treeing Tennessee Brindle, Plott Hound, Redbone Coonhound, Mountain Cur",
                             "links": [],
+                            "popularity_2025": 143,
                             "popularity_2024": 152,
                             "popularity_2023": 155,
                             "popularity_2022": 159,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -519,7 +525,7 @@
                 "american-english-coonhound": {
                     "colors": [
                         {
-                            "color_index": 971,
+                            "color_index": 981,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -530,7 +536,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 972,
+                            "color_index": 982,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -541,7 +547,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 973,
+                            "color_index": 983,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -552,7 +558,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 974,
+                            "color_index": 984,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -563,7 +569,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 975,
+                            "color_index": 985,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -574,7 +580,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 976,
+                            "color_index": 986,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -585,7 +591,7 @@
                             "color_short": "TRI"
                         },
                         {
-                            "color_index": 977,
+                            "color_index": 987,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -596,7 +602,7 @@
                             "color_short": "WH & TN"
                         },
                         {
-                            "color_index": 978,
+                            "color_index": 988,
                             "breed_name_url": "american-english-coonhound",
                             "breed_name": "American English Coonhound",
                             "akc_code": "425",
@@ -708,8 +714,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23264%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -757,8 +763,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -809,8 +815,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -835,8 +841,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -861,8 +867,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -965,8 +971,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -976,7 +982,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1255,47 +1263,47 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12133501/American-English-Coonhound-howling-in-a-field1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/American-English-Coonhound-howling-in-a-field1.jpg",
                     "alt": "American English Coonhound howling in a field.",
                     "caption": "",
                     "credit": "dageldog/Getty Images Plus"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12133546/American-English-Coonhound-at-the-AKC-National-Championship.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/American-English-Coonhound-at-the-AKC-National-Championship.jpg",
                     "alt": "American English Coonhound at the AKC National Championship.",
                     "caption": "",
                     "credit": "David Woo \u00a9American Kennel Club"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/14145650/American-English-Coonhound-running-in-FastCAT.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/American-English-Coonhound-running-in-FastCAT.jpg",
                     "alt": "American English Coonhound running in the 2023 FastCAT Invitational.",
                     "caption": "",
                     "credit": "Mark L. Baer/MLBaer Photography"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12133448/American-English-Coonhound-sitting-in-three-quarter-view.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/American-English-Coonhound-sitting-in-three-quarter-view.jpg",
                     "alt": "American English Coonhound sitting in three-quarter view on a white background.",
                     "caption": "",
                     "credit": "Angie Kerins \u00a9American Kennel Club"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12133434/American-English-Coonhound-standing-in-profile-on-a-white-background.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/American-English-Coonhound-standing-in-profile-on-a-white-background.jpg",
                     "alt": "American English Coonhound standing in profile on a white background.",
                     "caption": "",
                     "credit": "Angie Kerins \u00a9American Kennel Club"
                 }
             ],
             "standard": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12133614/American-English-Coonhound-illustration.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/American-English-Coonhound-illustration.jpg",
                 "alt": "American English Coonhound illustration."
             }
         },
         "standard": {
-            "image": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12133614/American-English-Coonhound-illustration.jpg"
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/American-English-Coonhound-illustration.jpg"
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12133559/American-English-Coonhound-head-portrait-outdoors.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/American-English-Coonhound-head-portrait-outdoors.jpg",
                 "alt": "American English Coonhound head portrait outdoors."
             },
             "title": "Find Puppies",
@@ -1311,45 +1319,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The American English Coonhound is American by birth, English by ancestry. They\u2019re one of six AKC coonhound breeds that frontiersmen devised to specialize on trailing and treeing North America\u2019s perfect source of food, fat, and fur: the raccoon. It\u2019s said that the American English Coonhound are descended from <a href=\"https://www.akc.org/dog-breeds/english-foxhound/\">English Foxhounds</a> brought to America in the early 1800s. Foxhunting had been a popular pastime in Great Britain\u2019s southern colonies in America since the late 1600s. George Washington maintained an avid interest in English-style horse-and-hound foxhunts even as he commanded the army that would deprive England of its American colonies. Importations of English Foxhounds during America\u2019s formative years refreshed the gene pool used by Colonial breeders to create America\u2019s coonhound breeds.</p>\n<p>Backwoods breeders crossed foxhounds with other breeds to create the American English, once known as the English Fox and Coonhound, as it could hunt foxes by day and raccoons by night. As the breed came to specialize on nocturnal raccoon hunts, it acquired its current name. (The breed was also known for a time as the Redtick Coonhound and, simply, the English Coonhound.) Since Colonial times, the American English has been immensely popular among the tight fraternity of coon hunters. \u201cIf I couldn\u2019t have an English hound,\u201d a veteran raccooner tells says, \u201cI\u2019d give up hunting.\u201d Today\u2019s American English is considered by some experts as the fastest of the coonhound breeds.</p>\n",
-            "excerpt": "The American English Coonhound is American by birth, English by ancestry. They\u2019re one of six AKC coonhound breeds that frontiersmen devised to specialize on trailing and treeing North America\u2019s perfect source of food, fat, and fur: the raccoon. It\u2019s said&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of American English Coonhound puppies outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12134948/American-English-Coonhound-puppies-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12134948/American-English-Coonhound-puppies-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12134948/American-English-Coonhound-puppies-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12134948/American-English-Coonhound-puppies-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12134948/American-English-Coonhound-puppies-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of Roy Rogers, Williams County, Ohio, and his coonhound &quot;Spot.&quot;\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135008/American-English-Coonhound-standing-with-a-man-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135008/American-English-Coonhound-standing-with-a-man-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135008/American-English-Coonhound-standing-with-a-man-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135008/American-English-Coonhound-standing-with-a-man-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135008/American-English-Coonhound-standing-with-a-man-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of John Dixon, Sunbury, Ohio, with two coonhounds.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135028/American-English-Coonhounds-standing-with-a-man-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135028/American-English-Coonhounds-standing-with-a-man-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135028/American-English-Coonhounds-standing-with-a-man-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135028/American-English-Coonhounds-standing-with-a-man-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/12135028/American-English-Coonhounds-standing-with-a-man-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1358,6 +1335,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "American English Coonhound"
+        "breed_name_formatted": "American English Coonhound",
+        "shopCta": false
     }
 }

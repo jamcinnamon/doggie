@@ -12,14 +12,14 @@
                 "korean-jindo-dog": {
                     "breed_name_url": "korean-jindo-dog",
                     "breed_name": "Korean Jindo Dog",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Jindos are generally a healthy and long-lived breed with few known health issues. The lifespan for Jindos is often 14 years or more, and most live long, healthy lives. There are very few reported health issues within the breed, with hypothyroidism and discoid lupus being issues to be aware of. <br>\n <br>\n &nbsp;Systematic health testing has not been the norm until recently, so the true orthopedic and eye status of the breed has yet to be fully explored.</p>",
                     "akc_org_health": "<p>Jindos are generally a healthy and long-lived breed with few known health issues. The lifespan for Jindos is often 14 years or more, and most live long, healthy lives. There are very few reported health issues within the breed, with hypothyroidism and discoid lupus being issues to be aware of. <br>\n <br>\n &nbsp;Systematic health testing has not been the norm until recently, so the true orthopedic and eye status of the breed has yet to be fully explored.</p>",
                     "akc_org_nutrition": "<p>The Jindo should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Jindos are light eaters, and their lean appearance often prompts owners to worry about their diet. It is extremely easy to turn Jindos into picky eaters by leaving their food down for them to eat whenever they would like or by adding treats to their food to entice them to eat. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
-                    "akc_org_grooming": "<p>The Jindo is a fastidious breed whose double coat requires weekly brushing with a slicker or pin brush. They are known for being extremely meticulous and clean. Their double coat repels dirt and water, and they do not normally produce an odor. Throughout most of the year, their coat requires little more than weekly brushing to keep shedding at a minimum and the occasional bath for them to look their best. As with all double-coated breeds, twice a year the Jindo 'blows' its coat. During this time, the entire undercoat is shed over the course of a month or more, and both regular brushing of the dog and vacuuming of the home are required.</p>",
+                    "akc_org_grooming": "<p>The Jindo is a fastidious breed whose double coat requires weekly brushing with a slicker or pin brush. They are known for being extremely meticulous and clean. Their double coat repels dirt and water, and they do not normally produce an odor. Throughout most of the year, their coat requires little more than weekly brushing to keep shedding at a minimum and the occasional bath for them to look their best. As with all double-coated breeds, twice a year the Jindo 'blows'\u009d its coat. During this time, the entire undercoat is shed over the course of a month or more, and both regular brushing of the dog and vacuuming of the home are required.</p>",
                     "akc_org_exercise": "<p>The Jindo is a high-energy hunting and guard dog with impeccable house manners. They were developed as a serious hunting dog capable of traveling many miles and taking down small and large game. This very athletic breed requires a reasonable amount of physical and mental stimulation. Be it guarding acreage or performing tricks for the neighbors' kids, Jindos love having a job to do and their needs are fairly easily met in an active household. They enjoy sports like lure coursing and agility, have run on sled dog teams, and are happy to turn their athleticism to any active task, even if that task is simply a nice long walk. &nbsp;&nbsp;Inside the home, Jindos are polite and attentive. They will often follow their owner from room to room, not being clingy but happy to curl up in a corner where they can simply be near and watch over their person or family. If given an active outlet, they seldom bother anything in the home that is not theirs, and they are not a destructive breed.</p>",
                     "akc_org_training": "<p>The Jindo is a very serious hunting dog renowned for his loyalty to his owner and family. He is an extremely intelligent and independent dog with great problem-solving skills and the ability to think for himself. Jindos have a calm, confident, thoughtful nature, never fearful or aggressive without reason. Jindos are one-person dogs, very loyal to their owner and family and often reserved with strangers. The breed is keenly protective of their owner and property and is prized as an intelligent watch dog who does not react unless necessary. It is a breed characteristic for the Jindo to be extremely uncomfortable being forcibly restrained by a stranger. High prey drive is the norm for this extremely athletic hunting breed. The Jindo does not have much tolerance for rude behavior of other dogs and generally is not interested in interacting with strange dogs outside his home. Within the home, same-sex dog aggression is often the norm and opposite-sex pairs are highly recommended. Early socialization and puppy training classes are extremely important in order to expose the Jindo to the many things in his environment and give him the basic skills to become a good canine citizen. Jindos are extremely clean and are naturally housebroken at a very young age.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -45,12 +45,12 @@
                     "breed_group": "Foundation Stock Service",
                     "year_recognized": 0,
                     "life_expectancy": "14-15 years",
-                    "related_breeds": "Kishu Ken, Shikoku, Akita, Kai Ken, Hokkaido, Shiba Inu",
+                    "related_breeds": "Kishu Ken, Shikoku Ken, Akita, Kai Ken, Hokkaido, Shiba Inu",
                     "links": [],
                     "related_groups_characteristics": "Smartest Breeds of Dogs, Medium Dog Breeds",
                     "related_breeds_items_url": [
                         "kishu-ken",
-                        "shikoku",
+                        "shikoku-ken",
                         "akita",
                         "kai-ken",
                         "hokkaido",
@@ -69,24 +69,24 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Hokkaido, Shikoku, Shiba Inu, Korean Jindo Dog, Kai Ken",
+                            "related_breeds": "Hokkaido, Shikoku Ken, Shiba Inu, Korean Jindo Dog, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "alert / good-natured / confident"
                         },
-                        "shikoku": {
-                            "breed_name_url": "shikoku",
-                            "breed_name": "Shikoku",
-                            "breed_name_oracle": "Shikoku",
-                            "matches_oracle": "Shikoku",
-                            "akc_code": "9999",
-                            "breed_name_plural": "Shikokus",
+                        "shikoku-ken": {
+                            "breed_name_url": "shikoku-ken",
+                            "breed_name": "Shikoku Ken",
+                            "breed_name_oracle": "Shikoku Ken",
+                            "matches_oracle": "Shikoku Ken",
+                            "akc_code": "458",
+                            "breed_name_plural": "Shikoku Kens",
                             "breed_nicknames": "",
                             "origin": "Japan",
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "10-12 years",
-                            "related_breeds": "Kishu Ken, Kai Ken, Shiba Inu, Chow Chow, Hokkaido",
+                            "related_breeds": "Hokkaido, Kishu Ken, Chow Chow, Shiba Inu, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "alert / energetic / enthusiastic"
@@ -103,11 +103,12 @@
                             "breed_group": "Working Group",
                             "year_recognized": "1972",
                             "life_expectancy": "10-14 years",
-                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku",
+                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku Ken",
                             "links": {
                                 "mp_url": "https://marketplace.akc.org/puppies/akita",
                                 "akc_url": "https://akc.org/dog-breeds/akita/"
                             },
+                            "popularity_2025": 62,
                             "popularity_2024": 59,
                             "popularity_2023": 58,
                             "popularity_2022": 55,
@@ -133,7 +134,7 @@
                             "breed_group": "Miscellaneous Class",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Shikoku, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
+                            "related_breeds": "Shikoku Ken, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "loyal / intelligent / agile"
@@ -150,7 +151,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Kai Ken, Shikoku, Kishu Ken, Akita, Shiba Inu",
+                            "related_breeds": "Kai Ken, Shikoku Ken, Kishu Ken, Akita, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "dignified / alert / devoted"
@@ -167,8 +168,9 @@
                             "breed_group": "Non-Sporting Group",
                             "year_recognized": "1992",
                             "life_expectancy": "13-16 years",
-                            "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku, Hokkaido",
+                            "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku Ken, Hokkaido",
                             "links": [],
+                            "popularity_2025": 44,
                             "popularity_2024": 42,
                             "popularity_2023": 46,
                             "popularity_2022": 43,
@@ -184,7 +186,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -484,7 +486,7 @@
                 "korean-jindo-dog": {
                     "colors": [
                         {
-                            "color_index": 679,
+                            "color_index": 689,
                             "breed_name_url": "korean-jindo-dog",
                             "breed_name": "Korean Jindo Dog",
                             "akc_code": "352",
@@ -495,7 +497,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 680,
+                            "color_index": 690,
                             "breed_name_url": "korean-jindo-dog",
                             "breed_name": "Korean Jindo Dog",
                             "akc_code": "352",
@@ -506,7 +508,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 681,
+                            "color_index": 691,
                             "breed_name_url": "korean-jindo-dog",
                             "breed_name": "Korean Jindo Dog",
                             "akc_code": "352",
@@ -517,7 +519,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 682,
+                            "color_index": 692,
                             "breed_name_url": "korean-jindo-dog",
                             "breed_name": "Korean Jindo Dog",
                             "akc_code": "352",
@@ -528,7 +530,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 683,
+                            "color_index": 693,
                             "breed_name_url": "korean-jindo-dog",
                             "breed_name": "Korean Jindo Dog",
                             "akc_code": "352",
@@ -539,7 +541,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 684,
+                            "color_index": 694,
                             "breed_name_url": "korean-jindo-dog",
                             "breed_name": "Korean Jindo Dog",
                             "akc_code": "352",
@@ -556,12 +558,12 @@
                 "korean-jindo-dog": {
                     "breed_name_url": "korean-jindo-dog",
                     "breed_name": "Korean Jindo Dog",
-                    "breed_club_name": "Korean Jindo Association of America",
-                    "breed_club_url": "http://www.jindos.org/",
+                    "breed_club_name": "Korean Jindo",
+                    "breed_club_url": null,
                     "breed_club_pdf_url": "",
                     "breed_rescue_url": null,
-                    "national_breed_club": "Korean Jindo Association of America",
-                    "national_breed_club_url": "http://www.jindos.org/",
+                    "national_breed_club": "Korean Jindo",
+                    "national_breed_club_url": "",
                     "breed_referral_contact_name": "",
                     "breed_referral_contact_phone_number": "",
                     "breed_referral_contact_email": "",
@@ -651,8 +653,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775369586",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24804%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -700,8 +702,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -752,8 +754,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -778,8 +780,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -804,8 +806,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -908,8 +910,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -919,7 +921,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1254,37 +1258,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Jindo breed originates from an island located off the southwest coast of South Korea. The breed name is taken from the name of the island, Jindo. The dogs lived unrestrained on the island alongside their owners for thousands of years to develop into a natural breed with reputable hunting abilities. The Jindo was designated as Republic of Korea Preservation of Cultural Assets Act No. 53 in 1962. In short, the dog is\u00a0simply called Korea Natural Treasure #53.\u00a0In its native country, Jindos are called Jindo-kae or Jindo-kyon. Kae or Kyon are Korean words for dog.\u00a0Internationally, they are the Federation of Cynologique Internationale Standard No. 334.\u00a0In the United States, they have been entered into the American Kennel Club &#8211; Foundation Stock Service since 2008.</p>\n",
-            "excerpt": "The Jindo breed originates from an island located off the southwest coast of South Korea. The breed name is taken from the name of the island, Jindo. The dogs lived unrestrained on the island alongside their owners for thousands of&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Jindo standing on a felled tree on the beach.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/01225636/Jindo-standing-on-a-felled-tree-on-the-beach-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/01225636/Jindo-standing-on-a-felled-tree-on-the-beach-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/01225636/Jindo-standing-on-a-felled-tree-on-the-beach-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/01225636/Jindo-standing-on-a-felled-tree-on-the-beach-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/01225636/Jindo-standing-on-a-felled-tree-on-the-beach-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Natasha Brown"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1293,6 +1274,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Korean Jindo Dog"
+        "breed_name_formatted": "Korean Jindo Dog",
+        "shopCta": false
     }
 }

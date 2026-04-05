@@ -15,11 +15,11 @@
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/23152706/Great-Pyrenees-Health-Statement-February-2022.pdf",
                     "mp_health": "<p>Great Pyrenees are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia and patellar luxation. Some dogs may be faced with these health challenges in their lives, but the majority of Great Pyrenees are healthy dogs.</p>",
                     "akc_org_health": "<p>Ethical Pyr breeders have excelled in their commitment to health issues. The Great Pyrenees Club of America has stressed having all dogs tested for a variety of conditions that can affect the breed, including elbow and hip dysplasia, eye disorders, luxating patellas, and neurological and immune-mediated disorders. Some cancers occur in the breed, as well as bloat, a life-threatening condition where the stomach suddenly distends and sometimes twists. All Pyr owners should educate themselves to know the signs of bloat, and what to do should it happen.</p>",
-                    "akc_org_nutrition": "<p>Some owners note that Great Pyrenees seem to eat a relatively small amount for a dog of their size. 'Of course, if another dog wants what's in their bowl, they will snarf down the food like they hadn't eaten in months,' says one breed devotee. A high-quality dry dog food that is low-protein and specially formulated for large breeds is a good idea. The breed is susceptible to bloat, or gastric dilatation-volvulus (GDV), where the stomach distends and twists. The causes of bloat aren't fully understood, but experts agree that multiple, small meals per day and preventing vigorous exercise around mealtimes may help reduce the chances of it happening.</p>",
-                    "akc_org_grooming": "<p>For all their abundant fur, Pyrs don't require a lot of grooming, as their coat is dirt- and tangle-resistant. They have a double coat, with a long outer coat and a soft undercoat. They will shed this undercoat with great enthusiasm''leading to a snowstorm,' one owner says. She laughs, 'They shed in the spring, after whelping, in honor of certain Druid festivals, and after you enter them in a show!' A thorough brushing with a pin brush or slicker brush at least once a week will help to reduce the shed hair that ends up all over the house. The Pyr's nails should be trimmed regularly, as overly long nails can cause the dog discomfort. The teeth should be brushed often, using a toothpaste designed for dogs.</p>",
+                    "akc_org_nutrition": "<p>Some owners note that Great Pyrenees seem to eat a relatively small amount for a dog of their size. 'Of course, if another dog wants what's in their bowl, they will snarf down the food like they hadn't eaten in months,'\u009d says one breed devotee. A high-quality dry dog food that is low-protein and specially formulated for large breeds is a good idea. The breed is susceptible to bloat, or gastric dilatation-volvulus (GDV), where the stomach distends and twists. The causes of bloat aren't fully understood, but experts agree that multiple, small meals per day and preventing vigorous exercise around mealtimes may help reduce the chances of it happening.</p>",
+                    "akc_org_grooming": "<p>For all their abundant fur, Pyrs don't require a lot of grooming, as their coat is dirt- and tangle-resistant. They have a double coat, with a long outer coat and a soft undercoat. They will shed this undercoat with great enthusiasm'\u00bf'leading to a snowstorm,'\u009d one owner says. She laughs, 'They shed in the spring, after whelping, in honor of certain Druid festivals, and after you enter them in a show!'\u009d A thorough brushing with a pin brush or slicker brush at least once a week will help to reduce the shed hair that ends up all over the house. The Pyr's nails should be trimmed regularly, as overly long nails can cause the dog discomfort. The teeth should be brushed often, using a toothpaste designed for dogs.</p>",
                     "akc_org_exercise": "<p>Pyrs are not a highly active breed. The breed was developed to be a livestock guardian and has been used since ancient times to protect flocks from wolves, bears, and human foes. When working, they will patrol their territory but tend to conserve their energy for fending off whatever may threaten their flock. Moderate exercise such as walks with their owner will help keep them healthy and happy. The breed also exercises mind and body by participating in canine activities such as obedience trials and cart-pulling.</p>",
                     "akc_org_training": "<p>Pyrs were bred to be independent thinkers, to work without guidance watching and protecting their flock. Although they are intelligent, standard obedience training will be met with great indifference. They don't see the point of all that sitting, heeling, and staying. They will let their boredom show by performing any task you deem important with extremely slow responses. Nonetheless, early socialization and puppy training classes are recommended to help give the Pyr a good start in becoming a well-adjusted, well-mannered companion.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Pyrenean Mastiff, Kuvasz, Braque Francais Pyrenean, Pyrenean Shepherd, Slovensky Cuvac",
                     "links": [],
+                    "popularity_2025": 66,
                     "popularity_2024": 74,
                     "popularity_2023": 64,
                     "popularity_2022": 69,
@@ -97,6 +98,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Tibetan Mastiff, Pyrenean Mastiff, Central Asian Shepherd Dog, Hovawart, Great Pyrenees",
                             "links": [],
+                            "popularity_2025": 179,
                             "popularity_2024": 164,
                             "popularity_2023": 173,
                             "popularity_2022": 177,
@@ -141,6 +143,7 @@
                             "life_expectancy": "17-19 years",
                             "related_breeds": "Berger Picard, Dutch Shepherd, Croatian Sheepdog, Romanian Mioritic Shepherd Dog, Mudi",
                             "links": [],
+                            "popularity_2025": 191,
                             "popularity_2024": 188,
                             "popularity_2023": 187,
                             "popularity_2022": 190,
@@ -173,7 +176,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -427,7 +430,7 @@
                     "breed_name_url": "great-pyrenees",
                     "breed_name": "Great Pyrenees",
                     "akc_org_blurb": "The Great Pyrenees is a large, thickly coated, and immensely powerful working dog bred to deter sheep-stealing wolves and other predators on snowy mountaintops. Pyrs today are mellow companions and vigilant guardians of home and family.",
-                    "akc_org_about": "Frequently described as 'majestic,' Pyrs are big, immensely strong mountain dogs standing as high as 32 inches at the shoulder and often tipping the scales at more than 100 pounds. These steadfast guardians usually exhibit a Zen-like calm, but they can quickly spring into action and move with grace and speed to meet a threat. The lush weatherproof coat is all white, or white with markings of beautiful shades of gray, tan, reddish-brown, or badger.",
+                    "akc_org_about": "Frequently described as 'majestic,'\u009d Pyrs are big, immensely strong mountain dogs standing as high as 32 inches at the shoulder and often tipping the scales at more than 100 pounds. These steadfast guardians usually exhibit a Zen-like calm, but they can quickly spring into action and move with grace and speed to meet a threat. The lush weatherproof coat is all white, or white with markings of beautiful shades of gray, tan, reddish-brown, or badger.",
                     "mp_description": "If you have a flock of sheep to guard, you can't do better than the massive and regal Great Pyrenees. The same traits that make them fearless defenders of the herd contribute to their independent, intelligent and patient nature. Your little white bear of a Great Pyrenees puppy will grow up to be tall and strong, weighing up to 100 pounds. He'll form close bonds with his humans and is affectionate and calm with the family. The breed's strong, instinctual protective nature requires sensitive, kind obedience training and daily exercise."
                 }
             },
@@ -473,7 +476,7 @@
                 "great-pyrenees": {
                     "markings": [
                         {
-                            "marking_index": 432,
+                            "marking_index": 433,
                             "breed_name_url": "great-pyrenees",
                             "breed_name": "Great Pyrenees",
                             "akc_code": "615",
@@ -483,7 +486,7 @@
                             "markings_short": "BDGR MKGS"
                         },
                         {
-                            "marking_index": 433,
+                            "marking_index": 434,
                             "breed_name_url": "great-pyrenees",
                             "breed_name": "Great Pyrenees",
                             "akc_code": "615",
@@ -493,7 +496,7 @@
                             "markings_short": "TN MKGS"
                         },
                         {
-                            "marking_index": 434,
+                            "marking_index": 435,
                             "breed_name_url": "great-pyrenees",
                             "breed_name": "Great Pyrenees",
                             "akc_code": "615",
@@ -503,7 +506,7 @@
                             "markings_short": "GR MKGS"
                         },
                         {
-                            "marking_index": 435,
+                            "marking_index": 436,
                             "breed_name_url": "great-pyrenees",
                             "breed_name": "Great Pyrenees",
                             "akc_code": "615",
@@ -519,7 +522,7 @@
                 "great-pyrenees": {
                     "colors": [
                         {
-                            "color_index": 1415,
+                            "color_index": 1430,
                             "breed_name_url": "great-pyrenees",
                             "breed_name": "Great Pyrenees",
                             "akc_code": "615",
@@ -631,8 +634,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24593%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -680,8 +683,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -732,8 +735,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -758,8 +761,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -784,8 +787,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -888,8 +891,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -899,7 +902,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop Great Pyrenees Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/great-pyrenees?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Great_Pyrenees/great-pyrenees",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Great-Pyrenese-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1264,53 +1278,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Since 1935, the Great Pyrenees Club of America has been the official AKC Parent Club for the Great Pyrenees."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>\u200bGreat Pyrenees were bred centuries ago to work with peasant shepherds and herding dogs in the Pyrenees Mountains, the natural border between France and Spain.\u00a0The dog&#8217;s job was to watch the flock and deter predators, whether wolves, bears, or livestock rustlers. The breed&#8217;s innate patience came in handy when sitting atop a freezing-cold mountain for days on end with nothing to do but look at sheep. Their courage when defending the flock was legendary.</p>\n<p>In the 17th century, the Great Pyrenees was adopted as the Royal Dog of France in the court of\u00a0King Louis XIV, after they proved useful as guardians of the chateaux.</p>\n",
-            "excerpt": "\u200bGreat Pyrenees were bred centuries ago to work with peasant shepherds and herding dogs in the Pyrenees Mountains, the natural border between France and Spain.\u00a0The dog&#8217;s job was to watch the flock and deter predators, whether wolves, bears, or livestock&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Great Pyrenees standing in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Great Pyrenees winning Best in Show.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of two Great Pyrenees together.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of two Great Pyrenees at a dog show.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Great Pyrenees with its front legs propped up on the shoulders of a standing woman.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-05.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-05.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-05-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-05-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Great-Pryenees-History-05-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1319,6 +1294,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Great Pyrenees"
+        "breed_name_formatted": "Great Pyrenees",
+        "shopCta": {
+            "title": "Shop Great Pyrenees Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/great-pyrenees?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Great_Pyrenees/great-pyrenees",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Great-Pyrenese-Merchandise-Collection.png"
+        }
     }
 }

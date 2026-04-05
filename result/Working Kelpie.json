@@ -12,14 +12,14 @@
                 "working-kelpie": {
                     "breed_name_url": "working-kelpie",
                     "breed_name": "Working Kelpie",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>The majority of Working Kelpies are healthy dogs. Working with a responsible breeder, those wishing to own a Working Kelpie can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_health": "<p>The majority of Working Kelpies are healthy dogs. Working with a responsible breeder, those wishing to own a Working Kelpie can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.</p>",
                     "akc_org_nutrition": "<p>The Working Kelpie should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>As a smooth-coated breed with minimal undercoat, it will suffice to occasionally go over your Working Kelpie with a hound mitt to remove any dried-on dirt. Beyond regular weekly grooming, the occasional bath will keep your Working Kelpie clean and looking his best. Grooming can be a wonderful bonding experience for you and your pet. The strong, fast-growing nails should be trimmed when needed with a nail clipper or grinder to avoid overgrowth, splitting, and cracking. The ears should be checked occasionally to avoid a buildup of wax and debris, which can result in infection. Teeth should be brushed as needed.</p>",
                     "akc_org_exercise": "<p>Working Kelpies are very energetic and require a lot of exercise. Options for exercise include play time in the backyard, preferably fenced, or going for walks several times a day. Exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or learning new tricks. Certain outdoor activities like hiking and retrieving balls or flying discs can provide a good outlet for expending energy. Training for dog sports like agility, obedience, and rally is also a possibility.</p>",
                     "akc_org_training": "<p>Dogs should be trained or taken to reputable training classes from the age of 16 weeks to learn basic commands. Appropriate advice (e.g. from a reputable livestock working dog handler/trainer or veterinarian, or dog behaviorist) should be sought at the early stages of a behavioral problem. Training sessions should be short and regular and should be determined by the animal's reactions and condition, without overworking the animal.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -45,34 +45,17 @@
                     "breed_group": "Foundation Stock Service",
                     "year_recognized": 0,
                     "life_expectancy": "12-15 years",
-                    "related_breeds": "Australian Kelpie, Border Collie, Australian Cattle Dog, Collie, Beauceron",
+                    "related_breeds": "Border Collie, Australian Cattle Dog, Collie, Beauceron, Australian Kelpie",
                     "links": [],
                     "related_groups_characteristics": "Medium Dog Breeds",
                     "related_breeds_items_url": [
-                        "australian-kelpie",
                         "border-collie",
                         "australian-cattle-dog",
                         "collie",
-                        "beauceron"
+                        "beauceron",
+                        "australian-kelpie"
                     ],
                     "related_breeds_items": {
-                        "australian-kelpie": {
-                            "breed_name_url": "australian-kelpie",
-                            "breed_name": "Australian Kelpie",
-                            "breed_name_oracle": "Australian Kelpie",
-                            "matches_oracle": "Australian Kelpie",
-                            "akc_code": "867",
-                            "breed_name_plural": null,
-                            "breed_nicknames": "Aussie",
-                            "origin": "United States",
-                            "breed_group": "Foundation Stock Service",
-                            "year_recognized": 0,
-                            "life_expectancy": "10-13 years",
-                            "related_breeds": "Australian Cattle Dog, Working Kelpie, Australian Stumpy Tail Cattle Dog, Australian Terrier, Australian Shepherd",
-                            "links": [],
-                            "related_groups_characteristics": "Smartest Breeds of Dogs, Medium Dog Breeds",
-                            "temperament": "alert / loyal / intelligent"
-                        },
                         "border-collie": {
                             "breed_name_url": "border-collie",
                             "breed_name": "Border Collie",
@@ -87,6 +70,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Australian Shepherd, Collie, Pyrenean Shepherd, Miniature American Shepherd, Icelandic Sheepdog",
                             "links": [],
+                            "popularity_2025": 26,
                             "popularity_2024": 30,
                             "popularity_2023": 31,
                             "popularity_2022": 30,
@@ -114,6 +98,8 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Australian Shepherd, Australian Kelpie, Australian Terrier, Australian Stumpy Tail Cattle Dog, Working Kelpie",
                             "links": [],
+                            "popularity_2025": 47,
+                            "popularity_2024": 49,
                             "popularity_2023": 52,
                             "popularity_2022": 48,
                             "popularity_2021": 51,
@@ -140,6 +126,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Shetland Sheepdog, Border Collie, Belgian Sheepdog, Dutch Shepherd, Bearded Collie",
                             "links": [],
+                            "popularity_2025": 39,
                             "popularity_2024": 39,
                             "popularity_2023": 40,
                             "popularity_2022": 39,
@@ -167,6 +154,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Briard, Belgian Malinois, Dutch Shepherd, Berger Picard, Border Collie",
                             "links": [],
+                            "popularity_2025": 102,
                             "popularity_2024": 100,
                             "popularity_2023": 109,
                             "popularity_2022": 111,
@@ -179,10 +167,27 @@
                             "popularity_2015": 142,
                             "related_groups_characteristics": "Best Dog Breeds for Kids, Largest Dog Breeds, Best Guard Dogs",
                             "temperament": "faithful / gentle / obedient"
+                        },
+                        "australian-kelpie": {
+                            "breed_name_url": "australian-kelpie",
+                            "breed_name": "Australian Kelpie",
+                            "breed_name_oracle": "Australian Kelpie",
+                            "matches_oracle": "Australian Kelpie",
+                            "akc_code": "867",
+                            "breed_name_plural": null,
+                            "breed_nicknames": "Aussie",
+                            "origin": "United States",
+                            "breed_group": "Foundation Stock Service",
+                            "year_recognized": 0,
+                            "life_expectancy": "10-13 years",
+                            "related_breeds": "Australian Cattle Dog, Working Kelpie, Australian Stumpy Tail Cattle Dog, Australian Terrier, Australian Shepherd",
+                            "links": [],
+                            "related_groups_characteristics": "Smartest Breeds of Dogs, Medium Dog Breeds",
+                            "temperament": "alert / loyal / intelligent"
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -436,7 +441,7 @@
                     "breed_name_url": "working-kelpie",
                     "breed_name": "Working Kelpie",
                     "akc_org_blurb": "The Working Kelpie is extremely alert, eager and highly intelligent. He possesses an open, friendly, active but placid disposition with a good balance between keenness to work and ability to relax. With an almost inexhaustible energy, the Working Kelpie has a marked loyalty and devotion to work and a strongly-inherited natural instinct and aptitude in working sheep and other livestock, both in open country and in the yards.",
-                    "akc_org_about": "The overall appearance of the Working Kelpie is that of a medium-sized, lithe, active, strongly-muscled dog conveying the capability of untiring work. He has been successfully used to manage a variety of stock, including reindeer, goats, cattle and of course sheep. Kelpies in Sweden have gained police dog titles and have pulled sleds. They are also being widely used as search and rescue dogs.\n\n\n\n Kelpies need companionship. Though he can be content to stay for hours on the chain, he also needs to be with you for some time each day and needs exercise, walks or games with a ball or a stick. One cannot expect this dog, which has been bred to work, to stay outside the house without any mental or physical stimulation. Inevitably, he will set about looking for an occupation, which could include chasing cars, trying to 'work' them as he would control sheep. A Working Kelpie makes a fine family dog, gets along well with 'his' children and, because they are naturally gentle, almost all Working Kelpies live peaceably with other family pets.",
+                    "akc_org_about": "The overall appearance of the Working Kelpie is that of a medium-sized, lithe, active, strongly-muscled dog conveying the capability of untiring work. He has been successfully used to manage a variety of stock, including reindeer, goats, cattle and of course sheep. Kelpies in Sweden have gained police dog titles and have pulled sleds. They are also being widely used as search and rescue dogs.\n\n\n\n Kelpies need companionship. Though he can be content to stay for hours on the chain, he also needs to be with you for some time each day and needs exercise, walks or games with a ball or a stick. One cannot expect this dog, which has been bred to work, to stay outside the house without any mental or physical stimulation. Inevitably, he will set about looking for an occupation, which could include chasing cars, trying to '\u00bfwork' them as he would control sheep. A Working Kelpie makes a fine family dog, gets along well with '\u00bfhis' children and, because they are naturally gentle, almost all Working Kelpies live peaceably with other family pets.",
                     "mp_description": "The Working Kelpie is extremely alert, eager and highly intelligent. He possesses an open, friendly, active but placid disposition with a good balance between keenness to work and ability to relax. With an almost inexhaustible energy, the Working Kelpie has a marked loyalty and devotion to work and a strongly-inherited natural instinct and aptitude in working sheep and other livestock, both in open country and in the yards."
                 }
             },
@@ -482,7 +487,7 @@
                 "working-kelpie": {
                     "markings": [
                         {
-                            "marking_index": 622,
+                            "marking_index": 624,
                             "breed_name_url": "working-kelpie",
                             "breed_name": "Working Kelpie",
                             "akc_code": "865",
@@ -498,7 +503,7 @@
                 "working-kelpie": {
                     "colors": [
                         {
-                            "color_index": 1989,
+                            "color_index": 2005,
                             "breed_name_url": "working-kelpie",
                             "breed_name": "Working Kelpie",
                             "akc_code": "865",
@@ -509,7 +514,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1990,
+                            "color_index": 2006,
                             "breed_name_url": "working-kelpie",
                             "breed_name": "Working Kelpie",
                             "akc_code": "865",
@@ -520,7 +525,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1991,
+                            "color_index": 2007,
                             "breed_name_url": "working-kelpie",
                             "breed_name": "Working Kelpie",
                             "akc_code": "865",
@@ -531,7 +536,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1992,
+                            "color_index": 2008,
                             "breed_name_url": "working-kelpie",
                             "breed_name": "Working Kelpie",
                             "akc_code": "865",
@@ -542,7 +547,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1993,
+                            "color_index": 2009,
                             "breed_name_url": "working-kelpie",
                             "breed_name": "Working Kelpie",
                             "akc_code": "865",
@@ -559,12 +564,12 @@
                 "working-kelpie": {
                     "breed_name_url": "working-kelpie",
                     "breed_name": "Working Kelpie",
-                    "breed_club_name": "The Working Kelpie Council of Australia Breed Standard",
-                    "breed_club_url": "http://www.wkc.org.au/About-Kelpies/Charateristics-and-Confirmation.php",
+                    "breed_club_name": "Working Kelpie",
+                    "breed_club_url": null,
                     "breed_club_pdf_url": "",
                     "breed_rescue_url": null,
-                    "national_breed_club": "The Working Kelpie Council of Australia Breed Standard",
-                    "national_breed_club_url": "http://www.wkc.org.au/About-Kelpies/Charateristics-and-Confirmation.php",
+                    "national_breed_club": "Working Kelpie",
+                    "national_breed_club_url": "",
                     "breed_referral_contact_name": "",
                     "breed_referral_contact_phone_number": "",
                     "breed_referral_contact_email": "",
@@ -654,8 +659,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B26073%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -703,8 +708,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -755,8 +760,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -781,8 +786,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -807,8 +812,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -911,8 +916,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -922,7 +927,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1287,49 +1294,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Historically, it is interesting to observe that the dogs which formed the foundation of the Australian Working Kelpie sheepdog were not owned, as one might expect, by shepherds, but land/property holders who were members of highly-respected and well-known families.\u00a0George Robertson and his cousin John G. Robertson came from Scotland to Victoria; the 5 Rutherford brothers immigrated to Australia in the mid-1800s and are from a very well-established sheep farming family in Sutherlandshire, NSW; Gilbert S. Elliot and William Allan were both sons of very well-connected families in England and Scotland.\u00a0The foundation of the Kelpie breed happened by sheer chance and the results have been of tremendous value to the Australian pastoral industries.</p>\n<p>The breed&#8217;s origins begin with a\u00a0pair of black and tan <a href=\"https://www.akc.org/dog-breeds/collie/\">Collies</a>, named Brutus and Jennie, who were brought from Jedburgh, Scotland by Arthur Robinson for his brother-in-law Gilbert Elliot. Following the death of Gilbert Elliot, William Allan took Brutus with him to Queensland. Caesar, one of the litter born on the way to Australia, became the property of Mr. John Rich of Narriah station, a property that adjoined Yalgogrin. It was while Jack Gleeson was managing Yalgogrin that he mated his dog, named Kelpie, to Caesar to produce the litter of which Kings Kelpie was a part.</p>\n<p>Because of the short time between the arrival of Brutus and Jennie, Gilbert Elliot\u2019s death, and Williams Allan\u2019s move to Queensland, the bloodlines of this imported Collie pair was limited and, to date, the only records held are that Caesar mated to Gleeson\u2019s Kelpie producing Kings Kelpie; Nero owned by James Cunningham of Kildary station; Swan ll and Wylie ll all of which bred on well; Laddie, Caesar&#8217;s litter brother, was mated to King&#8217;s Kelpie to produce the dam of The Barb and a couple of unnamed dogs bred and owned by R M Macpherson. During the 1800s, these early ancestors of the Working Kelpie were shown and displayed at various sheepdog trials and other competitions, where they won not only the competitions, but the love and admiration of the people who watched them work so quickly and effortlessly.</p>\n<p>Kelpies have been exported throughout the world and are used to muster livestock, primarily sheep, cattle and goats. They were brought to North America around the turn of the century to expedite livestock handling.</p>\n",
-            "excerpt": "Historically, it is interesting to observe that the dogs which formed the foundation of the Australian Working Kelpie sheepdog were not owned, as one might expect, by shepherds, but land/property holders who were members of highly-respected and well-known families.\u00a0George Robertson&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Working Kelpie\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Working Kelpie\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Working Kelpie\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Working Kelpies standing side by side outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie.history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie.history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie.history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie.history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie.history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Working-Kelpie.history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1338,6 +1310,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Working Kelpie"
+        "breed_name_formatted": "Working Kelpie",
+        "shopCta": false
     }
 }

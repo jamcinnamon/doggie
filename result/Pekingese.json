@@ -13,13 +13,13 @@
                     "breed_name_url": "pekingese",
                     "breed_name": "Pekingese",
                     "parent_club_health_statement_link": "http://cdn.akc.org/Marketplace/Health-Statement/Pekingese.pdf",
-                    "mp_health": "For 140 years Pekingese have been one of healthiest of all breeds, as they still are today. As with all short-faced breeds, the natural ease of breathing can be a major concern. It is important to choose a Pekingese with wide open nostrils on a moderate-sized nose. Because Pekingese dont have a long muzzle to act as a natural barrier of protection for the eyes, it is important to ensure that your environment is safe for your Peke and that nothing can jab or irritate its eyes. Pekingese appreciate cold temperatures and therefore some owners travel with their Pekes on frozen ice packs, or an ice pillow, even for rides in the car, which provides a level of comfort that Pekingese thoroughly enjoy.",
+                    "mp_health": "For 140 years Pekingese have been one of healthiest of all breeds, as they still are today. As with all short-faced breeds, the natural ease of breathing can be a major concern. It is important to choose a Pekingese with wide open nostrils on a moderate-sized nose. Because Pekingese don\u00bft have a long muzzle to act as a natural barrier of protection for the eyes, it is important to ensure that your environment is safe for your Peke and that nothing can jab or irritate its eyes. Pekingese appreciate cold temperatures and therefore some owners travel with their Pekes on frozen ice packs, or an ice pillow, even for rides in the car, which provides a level of comfort that Pekingese thoroughly enjoy.",
                     "akc_org_health": "As with all short-faced breeds, it is important to choose a Pekingese with wide-open nostrils on a moderate-sized nose. Because Pekingese don't have a long muzzle to act as a natural barrier of protection for the eyes, it is important to ensure that your environment is safe for your Peke and that nothing can jab or irritate his eyes. Pekingese appreciate cold temperatures, and therefore some owners travel with their Pekes on frozen ice packs, or an ice pillow, even for rides in the car, which provides a level of comfort that Pekingese thoroughly enjoy. Working with a responsible breeder, those wishing to own a Peke can gain the education they need to know about specific health concerns within the breed. Good breeders utilize health testing of their breeding stock to reduce the likelihood of disease in their puppies.",
                     "akc_org_nutrition": "The Pekingese should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
                     "akc_org_grooming": "The thick double coat of the Pekingese requires a good bit of maintenance. Pekingese shed seasonally. Brushing him at least one hour per week will help to remove loose hairs and prevent matting, and an occasional bath will help to keep him looking his best. Mats or tangles can be gently worked out with a slicker brush or metal comb. As with all breeds, the nails should be trimmed regularly, as overly long nails can cause the dog discomfort.",
                     "akc_org_exercise": "Pekingese are charming, confident companions who develop a close bond with their people. Their whole purpose in life is to amuse and comfort. Although they are fairly sedate most of the time and have only modest exercise requirements, they do enjoy participating in canine sports at their own pace.",
-                    "akc_org_training": "A hallmark of the breed is their friendly, outgoing, loving personality. Pekes are affectionate and intelligent and develop very strong connections to their people. As dogs who for centuries lived in palaces, Pekes can be as serenely independent as the emperors who owned them. (They're 'opinionated,' Peke people often say.) Ever alert, they make good little watchdogs. Pekes might tolerate children, but are not appropriate for children to roughhouse with.",
-                    "text_yumove_link": "",
+                    "akc_org_training": "A hallmark of the breed is their friendly, outgoing, loving personality. Pekes are affectionate and intelligent and develop very strong connections to their people. As dogs who for centuries lived in palaces, Pekes can be as serenely independent as the emperors who owned them. (They're 'opinionated,'\u009d Peke people often say.) Ever alert, they make good little watchdogs. Pekes might tolerate children, but are not appropriate for children to roughhouse with.",
+                    "text_yumove_link": null,
                     "test_1": "No recommended health tests",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Shih Tzu, Chinese Crested, English Toy Spaniel, Tibetan Spaniel, Japanese Chin",
                     "links": [],
+                    "popularity_2025": 90,
                     "popularity_2024": 87,
                     "popularity_2023": 91,
                     "popularity_2022": 96,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-18 years",
                             "related_breeds": "Tibetan Spaniel, Tibetan Terrier, Russian Tsvetnaya Bolonka, Lhasa Apso, Havanese",
                             "links": [],
+                            "popularity_2025": 21,
                             "popularity_2024": 20,
                             "popularity_2023": 20,
                             "popularity_2022": 20,
@@ -107,6 +109,7 @@
                             "life_expectancy": "13-18 years",
                             "related_breeds": "Xoloitzcuintli, Peruvian Inca Orchid, Chihuahua, Papillon, American Hairless Terrier",
                             "links": [],
+                            "popularity_2025": 72,
                             "popularity_2024": 68,
                             "popularity_2023": 79,
                             "popularity_2022": 80,
@@ -134,6 +137,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Cavalier King Charles Spaniel, Japanese Chin, Chihuahua, Pekingese, Affenpinscher",
                             "links": [],
+                            "popularity_2025": 134,
                             "popularity_2024": 146,
                             "popularity_2023": 145,
                             "popularity_2022": 134,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "English Toy Spaniel, Japanese Chin, Pug, Tibetan Terrier, Pekingese",
                             "links": [],
+                            "popularity_2025": 122,
                             "popularity_2024": 126,
                             "popularity_2023": 121,
                             "popularity_2022": 127,
@@ -188,6 +193,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Pekingese, Shih Tzu, Chihuahua, Tibetan Spaniel, English Toy Spaniel",
                             "links": [],
+                            "popularity_2025": 103,
                             "popularity_2024": 103,
                             "popularity_2023": 103,
                             "popularity_2022": 105,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,7 +463,7 @@
                     "breed_name_url": "pekingese",
                     "breed_name": "Pekingese",
                     "akc_org_blurb": "The Pekingese, a compact toy companion of regal bearing and a distinctive rolling gait, is one of several breeds created for the ruling classes of ancient China. These are sophisticated dogs of undying loyalty and many subtle delights.",
-                    "akc_org_about": "Pekingese are compact, stocky toy dogs weighing up to 14 pounds. The coat is longest at the neck and shoulders, giving Pekes their famous 'lion's mane.' Coats come in various reds, from a golden-red to darker shades. The large, short-muzzled head is a wider-than-long 'envelope shaped' rectangle, and the eyes are large, dark, and sparkly. A unique feature of Pekes is their effortless 'rolling' gait.\n\n\n\n Pekes are charming, confident companions who develop a tight bond with their favorite human. Bred to live in palaces, they can be as serenely independent as the emperors who owned them. (They're 'opinionated,' Peke people say.) Ever alert, they make good watchdogs. Pekes will tolerate kids but won't stand for a lot of roughhousing.",
+                    "akc_org_about": "Pekingese are compact, stocky toy dogs weighing up to 14 pounds. The coat is longest at the neck and shoulders, giving Pekes their famous 'lion's mane.'\u009d Coats come in various reds, from a golden-red to darker shades. The large, short-muzzled head is a wider-than-long 'envelope shaped'\u009d rectangle, and the eyes are large, dark, and sparkly. A unique feature of Pekes is their effortless 'rolling'\u009d gait.\n\n\n\n Pekes are charming, confident companions who develop a tight bond with their favorite human. Bred to live in palaces, they can be as serenely independent as the emperors who owned them. (They're 'opinionated,'\u009d Peke people say.) Ever alert, they make good watchdogs. Pekes will tolerate kids but won't stand for a lot of roughhousing.",
                     "mp_description": "There's a lot of confidence packed into the compact frame of a Pekingese. For centuries, the breed was the companion of Chinese royalty and they are a bit regal themselves, known for their independence, intelligence and self-esteem. Your Pekingese puppy can be a charming and amusing family member, who will be happier with adults or older children. He doesn't need a lot of exercise, but will enjoy a walk and some indoor playtime. He's an alert and loyal companion who forms close bonds to his human."
                 }
             },
@@ -503,7 +509,7 @@
                 "pekingese": {
                     "markings": [
                         {
-                            "marking_index": 369,
+                            "marking_index": 371,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -513,7 +519,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 370,
+                            "marking_index": 372,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -523,7 +529,7 @@
                             "markings_short": "PRTI"
                         },
                         {
-                            "marking_index": 371,
+                            "marking_index": 373,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -533,7 +539,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 372,
+                            "marking_index": 374,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -543,7 +549,7 @@
                             "markings_short": "BLK FCE"
                         },
                         {
-                            "marking_index": 373,
+                            "marking_index": 375,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -553,7 +559,7 @@
                             "markings_short": "BLK FCE WH MKGS"
                         },
                         {
-                            "marking_index": 374,
+                            "marking_index": 376,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -563,7 +569,7 @@
                             "markings_short": "BLK MSK WH MKGS"
                         },
                         {
-                            "marking_index": 375,
+                            "marking_index": 377,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -573,7 +579,7 @@
                             "markings_short": "BLK MZL"
                         },
                         {
-                            "marking_index": 376,
+                            "marking_index": 378,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -589,7 +595,7 @@
                 "pekingese": {
                     "colors": [
                         {
-                            "color_index": 1210,
+                            "color_index": 1226,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -600,7 +606,7 @@
                             "color_short": "BSCT"
                         },
                         {
-                            "color_index": 1211,
+                            "color_index": 1227,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -611,7 +617,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1212,
+                            "color_index": 1228,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -622,7 +628,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1213,
+                            "color_index": 1229,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -633,7 +639,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 1214,
+                            "color_index": 1230,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -644,7 +650,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1215,
+                            "color_index": 1231,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -655,7 +661,7 @@
                             "color_short": "FN SBL"
                         },
                         {
-                            "color_index": 1216,
+                            "color_index": 1232,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -666,7 +672,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1217,
+                            "color_index": 1233,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -677,7 +683,7 @@
                             "color_short": "GR SBL"
                         },
                         {
-                            "color_index": 1218,
+                            "color_index": 1234,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -688,7 +694,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1219,
+                            "color_index": 1235,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -699,7 +705,7 @@
                             "color_short": "RD SBL"
                         },
                         {
-                            "color_index": 1220,
+                            "color_index": 1236,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -710,7 +716,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1221,
+                            "color_index": 1237,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -721,7 +727,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 1222,
+                            "color_index": 1238,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -732,7 +738,7 @@
                             "color_short": "FN BRDL"
                         },
                         {
-                            "color_index": 1223,
+                            "color_index": 1239,
                             "breed_name_url": "pekingese",
                             "breed_name": "Pekingese",
                             "akc_code": "510",
@@ -844,8 +850,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25235%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -893,8 +899,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -945,8 +951,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -971,8 +977,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -997,8 +1003,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1101,8 +1107,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1112,7 +1118,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1391,7 +1399,7 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05133942/Pekingese_standing_portrait.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Pekingese_standing_portrait.jpg",
                     "alt": "Pekingese standing for a studio portrait indoors.",
                     "caption": "",
                     "credit": "Tom Weigand"
@@ -1409,13 +1417,13 @@
                     "credit": "deviddo/Stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05135002/Pekingese_running_FastCAT.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Pekingese_running_FastCAT.jpg",
                     "alt": "Pekingese running in FastCAT.",
                     "caption": "",
                     "credit": "MLBaer Photography"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05134156/Pekingese_standing_garden.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Pekingese_standing_garden.jpg",
                     "alt": "Pekingese standing in the garden.",
                     "caption": "",
                     "credit": "David Fitzpatrick"
@@ -1427,7 +1435,7 @@
                     "credit": "Mariia/Stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05134702/Pekingese-standing-in-the-grass_1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Pekingese-standing-in-the-grass_1.jpg",
                     "alt": "Pekingese standing in the grass in profile.",
                     "caption": "",
                     "credit": "Rita Kochmarjova/Stock.adobe.com"
@@ -1459,32 +1467,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>A Chinese legend says the Pekingese was created by the Buddha, who shrunk a lion down to dog size. The breed is of such antiquity that we will never know its true beginnings, but the fanciful origin myth does contain a grain of probable truth. The Peke was likely bred down to toy size from a larger dog, not by the Buddha, of course, but by his earthly servants, the Chinese emperors and their courtiers. For many centuries, Chinese nobles were preoccupied with the breeding of flat-faced lapdogs. The Peke, Pug, and Shih Tzu are surviving samples of their handiwork. It is said that stealing one of these dogs was a crime punishable by death.</p>\n<p>Pekes were unknown to the West until 1860, when British troops invaded Peking (Beijing) during the Opium Wars. As the Brits stormed the emperor\u2019s magnificent summer palace with the intention of looting and burning it, the royal family killed their Pekes rather than see them fall into enemy hands. A British captain discovered the emperor\u2019s aunt dead, a suicide, but five of her Pekes were still alive, hiding behind a drapery. The dogs were returned to England as a gift for a delighted Queen Victoria, and the breed quickly caught on among her subjects.</p>\n<p>By the late 1890s, Pekes had arrived in America. They were first registered by the AKC in 1906. Six years later, the breed made headlines when a Pekingese was one of only three dogs to survive the sinking of the Titanic.</p>\n",
-            "excerpt": "A Chinese legend says the Pekingese was created by the Buddha, who shrunk a lion down to dog size. The breed is of such antiquity that we will never know its true beginnings, but the fanciful origin myth does contain&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1493,6 +1483,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Pekingese"
+        "breed_name_formatted": "Pekingese",
+        "shopCta": false
     }
 }

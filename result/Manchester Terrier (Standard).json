@@ -13,13 +13,13 @@
                     "breed_name_url": "manchester-terrier-standard",
                     "breed_name": "Manchester Terrier (Standard)",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2022/03/17085928/Manchester-Terrier-Health-Statement2022.pdf",
-                    "mp_health": "<p>Manchester Terriers are generally a healthy breed. Like all breeds there may be some health issues, like eye disease, auto-immune thyroiditis and von Willebrands disease. Some dogs may be faced with these health challenges in their lives, but the majority of Manchester Terriers are healthy dogs.</p>",
+                    "mp_health": "<p>Manchester Terriers are generally a healthy breed. Like all breeds there may be some health issues, like eye disease, auto-immune thyroiditis and von Willebrand\u00bfs disease. Some dogs may be faced with these health challenges in their lives, but the majority of Manchester Terriers are healthy dogs.</p>",
                     "akc_org_health": "<p>Lovers of the Manchester Terrier around the globe are currently banding together to develop a genetic test for juvenile cardiomyopathy, a deadly disease that can affect the breed (and several others). If your Manchester ever requires surgery, remind your vet that the breed should be given anesthesia with the same caution as their Greyhound ancestors. Also, like some small dogs, the Manchester can be affected by 'loose knees,' or patellar luxation.</p>",
                     "akc_org_nutrition": "<p>The Manchester Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Manchester is a very easily maintained, 'wash and wear' kind of dog. An occasional bath with a shampoo formulated for dogs is all that is necessary to keep him looking quite dapper. Wiping him down weekly with a damp towel or a hound glove will give the coat a healthy shine. Nail trimming should be done every couple of weeks to maintain the proper alignment of his joints. Ears should be cleaned regularly to keep them free of excess wax or debris that can cause a painful ear infection. The Manchester will look forward to these grooming times as a bonding experience with the human he loves.</p>",
+                    "akc_org_grooming": "<p>The Manchester is a very easily maintained, 'wash and wear'\u009d kind of dog. An occasional bath with a shampoo formulated for dogs is all that is necessary to keep him looking quite dapper. Wiping him down weekly with a damp towel or a hound glove will give the coat a healthy shine. Nail trimming should be done every couple of weeks to maintain the proper alignment of his joints. Ears should be cleaned regularly to keep them free of excess wax or debris that can cause a painful ear infection. The Manchester will look forward to these grooming times as a bonding experience with the human he loves.</p>",
                     "akc_org_exercise": "<p>Active, swift, and athletic, the Manchester will require a couple of good walks with his human every day to maintain his mental and physical health. He can enjoy relaxing on the sofa with his owner but will be equally eager to go outside and chase a few tennis balls or run around and play vigorously.</p>",
                     "akc_org_training": "<p>The Manchester is very intelligent and likes to think his way through every situation. He enjoys pleasing his people and can be easily trained using positive, reward-based methods. He does not react well to harsh corrections, so keep your training sessions fun and filled with lots of effusive praise for jobs well done. The breed is an ideal candidate for a variety of dog sports including obedience, rally, agility, lure coursing, barn hunt, earthdog, tracking, flyball, scent work, and even freestyle dancing. They love a challenge! They should be well socialized early on.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Cardiac Exam",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Thyroid Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "15-17 years",
                     "related_breeds": "Whippet, Miniature Pinscher, Doberman Pinscher, German Pinscher",
                     "links": [],
+                    "popularity_2025": 131,
                     "popularity_2024": 115,
                     "popularity_2023": 126,
                     "popularity_2022": 130,
@@ -79,6 +80,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Greyhound, Italian Greyhound, Azawakh, Pharaoh Hound, Manchester Terrier (Standard)",
                             "links": [],
+                            "popularity_2025": 48,
                             "popularity_2024": 50,
                             "popularity_2023": 51,
                             "popularity_2022": 54,
@@ -106,6 +108,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Toy Fox Terrier, Rat Terrier, Italian Greyhound, Manchester Terrier (Toy), German Pinscher",
                             "links": [],
+                            "popularity_2025": 67,
                             "popularity_2024": 73,
                             "popularity_2023": 74,
                             "popularity_2022": 72,
@@ -133,6 +136,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Boxer, Rottweiler, Miniature Pinscher, Beauceron, German Pinscher",
                             "links": [],
+                            "popularity_2025": 15,
                             "popularity_2024": 16,
                             "popularity_2023": 15,
                             "popularity_2022": 15,
@@ -160,6 +164,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Doberman Pinscher, Jagdterrier, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 139,
                             "popularity_2024": 133,
                             "popularity_2023": 151,
                             "popularity_2022": 145,
@@ -175,7 +180,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -491,7 +496,7 @@
                 "manchester-terrier-standard": {
                     "colors": [
                         {
-                            "color_index": 314,
+                            "color_index": 315,
                             "breed_name_url": "manchester-terrier-standard",
                             "breed_name": "Manchester Terrier (Standard)",
                             "akc_code": "213",
@@ -502,7 +507,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 315,
+                            "color_index": 316,
                             "breed_name_url": "manchester-terrier-standard",
                             "breed_name": "Manchester Terrier (Standard)",
                             "akc_code": "213",
@@ -530,7 +535,7 @@
                     "breed_referral_contact_email": "iachesters@gmail.com",
                     "breed_referral_contact_address": "208 S ELM ST\nGILMAN, IA 50106-7707",
                     "breed_referral_directory_title": "website",
-                    "breed_referral_directory_url": "http://www.americanmanchester.org/index.php/breeders-referral/breeders-listing",
+                    "breed_referral_directory_url": "https://www.americanmanchester.org/?page_id=773",
                     "breed_referral_regional_club_title": "",
                     "breed_referral_regional_club_url": "",
                     "breed_referral_breed_steward_title": "",
@@ -614,8 +619,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24973%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -663,8 +668,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -715,8 +720,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -741,8 +746,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -767,8 +772,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -871,8 +876,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -882,7 +887,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1235,32 +1242,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Long before Manchester was famous for a soccer team, it was a center of England\u2019s booming textile trade. Local mill workers of the mid-1800s had two favorite sports: hunting rabbits with small hounds, and the revolting pastime of rat killing (turning a terrier loose in a rat pit and betting on the results). Breeders worked toward a two-in-one dog to excel at both. They crossed a popular ratter called the Black and Tan Terrier with Whippets; the result was a distinct Manchester type of terrier.</p>\n<p>Up until 1959, the Standard Manchester and the <a href=\"https://www.akc.org/dog-breeds/manchester-terrier-toy/\">Toy Manchester</a> were registered as separate breeds, although interbreeding was permitted. Since then, the two breeds have combined to form one breed, the Manchester Terrier, with two varieties: the Toy and Standard. However, the AKC has grouped the two varieties separately. The Standard Manchester belongs to the <a href=\"https://www.akc.org/dog-breeds/groups/terrier/\">Terrier Group</a> while the Toy belongs to the <a href=\"https://www.akc.org/dog-breeds/groups/toy/\">Toy Group</a>.</p>\n",
-            "excerpt": "Long before Manchester was famous for a soccer team, it was a center of England\u2019s booming textile trade. Local mill workers of the mid-1800s had two favorite sports: hunting rabbits with small hounds, and the revolting pastime of rat killing&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1269,6 +1258,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Manchester Terrier Standard"
+        "breed_name_formatted": "Manchester Terrier Standard",
+        "shopCta": false
     }
 }

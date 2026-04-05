@@ -14,12 +14,12 @@
                     "breed_name": "Chinook",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/03/01153407/Chinook-Health-Statement-September-2022.pdf",
                     "mp_health": "<p>Chinooks are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, eye disease or patellar luxation, Some dogs may be faced with these health challenges in their lives, but the majority of Chinooks are healthy dogs.</p>",
-                    "akc_org_health": "<p>The Chinook is a robust, healthy breed, but there are certain health conditions that it is prone to. These include hip dysplasia, cryptorchidism (the absence of one or both testes from the scrotum), gastrointestinal disorders, and allergies. Some Chinooks suffer from a condition called 'Chinook seizures,' although it is generally thought to be a movement disorder and not true seizures. As with all breeds, a Chinook's ears should be checked regularly for signs of infection, and the teeth should be brushed often.</p>",
+                    "akc_org_health": "<p>The Chinook is a robust, healthy breed, but there are certain health conditions that it is prone to. These include hip dysplasia, cryptorchidism (the absence of one or both testes from the scrotum), gastrointestinal disorders, and allergies. Some Chinooks suffer from a condition called 'Chinook seizures,'\u009d although it is generally thought to be a movement disorder and not true seizures. As with all breeds, a Chinook's ears should be checked regularly for signs of infection, and the teeth should be brushed often.</p>",
                     "akc_org_nutrition": "<p>Breeders recommend that the Chinook be fed a high-quality dog food appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Give table scraps sparingly, if at all, especially avoiding cooked bones. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
                     "akc_org_grooming": "<p>The Chinook's plush double coat is fairly easy to care for. Like all mammals, Chinooks shed a bit throughout the year. Weekly brushing will help to remove dirt and loose hair and keep the dog looking his best. Longer, daily brushing sessions will be required during shedding season, which generally occurs twice a year, but happens more often with spayed or neutered animals. As with all breeds, the nails should be trimmed regularly, as overly long nails can be painful to the dog and cause problems walking and running.</p>",
                     "akc_org_exercise": "<p>While they often appear relaxed and mellow around the house, Chinooks have a tremendous amount of energy, and they thrive on exercise and play. Because they bond strongly with their owners, they make great companions on long walks, hikes, bicycle rides, and camping trips. They even enjoy swimming and boating with their human family. Of course, Chinooks were bred to pull sleds, so it's no surprise that they excel at sports such as sledding, skijoring, bikejoring, and scootering. Chinooks also enjoy participating in agility, obedience, rally, tracking, and lure coursing events.</p>",
                     "akc_org_training": "<p>Early socialization and puppy training classes are recommended for all dogs and help to ensure that the Chinook grows into a well-adjusted, well-mannered companion. Chinooks are easy to train using positive reinforcement techniques. Unlike most sledding breeds, they can be reliable off-leash. Chinooks, especially young ones, are enthusiastic and affectionate, and they tend to jump up and go face to face with human friends and family members unless they are trained early on not to do so. Because of his friendly, confident, outgoing personality, no amount of training will make a guard dog out of a Chinook.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Chondrodysplasia (Karelian Bear Dog & Norwegian Elkhound) - DNA Test",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Siberian Husky, Mastiff, Samoyed, Yakutian Laika, Alaskan Malamute",
                     "links": [],
+                    "popularity_2025": 198,
                     "popularity_2024": 182,
                     "popularity_2023": 179,
                     "popularity_2022": 180,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Alaskan Malamute, Yakutian Laika, Akita, Chinook, Samoyed",
                             "links": [],
+                            "popularity_2025": 30,
                             "popularity_2024": 26,
                             "popularity_2023": 24,
                             "popularity_2022": 21,
@@ -107,6 +109,7 @@
                             "life_expectancy": "6-10 years",
                             "related_breeds": "Neapolitan Mastiff, Bullmastiff, Pyrenean Mastiff, Tibetan Mastiff, Spanish Mastiff",
                             "links": [],
+                            "popularity_2025": 40,
                             "popularity_2024": 40,
                             "popularity_2023": 38,
                             "popularity_2022": 37,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Yakutian Laika, Siberian Husky, Norwegian Elkhound, Swedish Lapphund, Lapponian Herder",
                             "links": [],
+                            "popularity_2025": 55,
                             "popularity_2024": 53,
                             "popularity_2023": 50,
                             "popularity_2022": 53,
@@ -181,6 +185,7 @@
                                 "mp_url": "https://marketplace.akc.org/puppies/alaskan-malamute",
                                 "akc_url": "https://www.akc.org/dog-breeds/alaskan-malamute"
                             },
+                            "popularity_2025": 81,
                             "popularity_2024": 79,
                             "popularity_2023": 71,
                             "popularity_2022": 67,
@@ -196,7 +201,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -496,7 +501,7 @@
                 "chinook": {
                     "markings": [
                         {
-                            "marking_index": 476,
+                            "marking_index": 478,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -506,7 +511,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 477,
+                            "marking_index": 479,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -516,7 +521,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 478,
+                            "marking_index": 480,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -532,7 +537,7 @@
                 "chinook": {
                     "colors": [
                         {
-                            "color_index": 1552,
+                            "color_index": 1568,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -543,7 +548,7 @@
                             "color_short": "RD GLD"
                         },
                         {
-                            "color_index": 1553,
+                            "color_index": 1569,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -554,7 +559,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1554,
+                            "color_index": 1570,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -565,7 +570,7 @@
                             "color_short": "TWNY"
                         },
                         {
-                            "color_index": 1555,
+                            "color_index": 1571,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -576,7 +581,7 @@
                             "color_short": "PLMNO"
                         },
                         {
-                            "color_index": 1556,
+                            "color_index": 1572,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -587,7 +592,7 @@
                             "color_short": "GRY RD"
                         },
                         {
-                            "color_index": 1557,
+                            "color_index": 1573,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -598,7 +603,7 @@
                             "color_short": "SLVR FN"
                         },
                         {
-                            "color_index": 1558,
+                            "color_index": 1574,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -609,7 +614,7 @@
                             "color_short": "BF"
                         },
                         {
-                            "color_index": 1559,
+                            "color_index": 1575,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -620,7 +625,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1560,
+                            "color_index": 1576,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -631,7 +636,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1561,
+                            "color_index": 1577,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -642,7 +647,7 @@
                             "color_short": "GR & TN"
                         },
                         {
-                            "color_index": 1562,
+                            "color_index": 1578,
                             "breed_name_url": "chinook",
                             "breed_name": "Chinook",
                             "akc_code": "653",
@@ -665,10 +670,10 @@
                     "breed_rescue_url": "http://www.chinookclubofamerica.org/",
                     "national_breed_club": "Chinook Club of America",
                     "national_breed_club_url": "www.chinookclubofamerica.org",
-                    "breed_referral_contact_name": "Heather Osborne",
-                    "breed_referral_contact_phone_number": "(860) 684-4068",
-                    "breed_referral_contact_email": "ChinookClubofAmerica.Secretary@gmail.com",
-                    "breed_referral_contact_address": "200 BRANDY HILL RD\nVERNON ROCKVILLE, CT 06066-5610",
+                    "breed_referral_contact_name": "Keirsten Wagner",
+                    "breed_referral_contact_phone_number": "(267) 454-0254",
+                    "breed_referral_contact_email": "wagzmom2@gmail.com",
+                    "breed_referral_contact_address": "10 ENDSLOW LN\nPERKASIE, PA 18944-2600",
                     "breed_referral_directory_title": "See Parent Club website - Breeders List",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -754,8 +759,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24045%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -803,8 +808,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -855,8 +860,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -881,8 +886,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -907,8 +912,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1011,8 +1016,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1022,7 +1027,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1351,45 +1358,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. The Chinook Club of America is the official AKC Parent Club representing the Chinook breed."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Chinook was founded by adventurer and polar explorer Arthur Treadwell Walden, of Wonalancet, New Hampshire. In 1896, the 24-year-old New Englander\u2019s wanderlust led him to Alaska at the height of the Gold Rush. For six years Walden worked his way across the Klondike as a prospector, stevedore, logger, riverboat pilot, and, most significantly, a sled-dog driver.</p>\n<p>By the time Walden returned to his hometown, he was a devoted musher determined to breed his own line of sled dogs. As his foundation stock, Walden used a mastiff-type dog and descendants of one of Admiral Robert Peary\u2019s Greenland huskies. The pups he bred were admired for their all-around sledding ability and a friendly, affectionate nature. Walden named the breed after Chinook, the lead dog of his sled team. (Chinook is a Native American word meaning \u201cwarm wind.\u201d) This dog was the breed\u2019s granddaddy and the one to which all Chinooks trace their lineage.</p>\n<p>Walden\u2019s breeding program was a fabulous success, and he and his new breed became well-known in sledding circles. Their fame was soon eclipsed, however, by Len Seppala and his <a href=\"https://www.akc.org/dog-breeds/siberian-husky/\">Siberian Huskies</a>, who became international celebrities for their 1925 \u201cSerum Run\u201d to Nome, Alaska.</p>\n<p>Walden and his Chinook team accompanied Admiral Richard Byrd\u2019s celebrated 1928 expedition to Antarctica. Byrd was duly impressed by the grit of the 58-year-old Walden and his 11-year-old lead dog, Chinook. He wrote, \u201cWalden\u2019s single team of thirteen dogs moved 3,500 pounds of supplies from ship to base, a distance of 16 miles each trip, in two journeys. Walden\u2019s team was the backbone of our transport.\u201d</p>\n<p>Walden died in 1947 while saving his wife\u2019s life from the fire that destroyed their Wonalancet farmhouse. In the following years, the numbers of the breed he created dwindled to the point of near extinction. In 1965, Guinness World Records listed the Chinook as the rarest dog breed, with only 125 known specimens. That number dipped even lower before dedicated Chinook enthusiasts around the world slowly brought the breed back from the brink. Their hard work paid off in 2013, when the Chinook joined the <a href=\"https://www.akc.org/dog-breeds/working/\">AKC Working Group</a>. The Chinook is the official state dog of New Hampshire.</p>\n",
-            "excerpt": "The Chinook was founded by adventurer and polar explorer Arthur Treadwell Walden, of Wonalancet, New Hampshire. In 1896, the 24-year-old New Englander\u2019s wanderlust led him to Alaska at the height of the Gold Rush. For six years Walden worked his&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A Chinook portrait of its head facing right.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-06-e1512594224755.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-06-e1512594224755.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-06-e1512594224755-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-06-e1512594224755-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-06-e1512594224755-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Chinook with its front legs propped up on the arm of a standing man.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of two Chinooks sitting next to a man.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Chinook-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1398,6 +1374,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Chinook"
+        "breed_name_formatted": "Chinook",
+        "shopCta": false
     }
 }

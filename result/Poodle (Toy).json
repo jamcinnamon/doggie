@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>Unless you plan to keep your Poodle clipped in a short trim, you will need to learn how to brush how to brush him daily to keep his coat from matting. If you do not brush and comb a full-coated Poodle completely to the skin, the hair will mat near the roots and will have to be shaved off to start all over with new growth. Most pet owners opt to keep the Poodle in a shorter trim. Some owners learn to do this clipping and trimming themselves, while others choose to take their dog to a professional dog groomer every four to six weeks for a bath, grooming, and nail trim. The breed's relatively nonshedding coat makes the breed a good choice for people with allergies.</p>",
                     "akc_org_exercise": "<p>Poodles of any size are very active dogs who require good exercise every day to suit their high energy level. Poodles are eager for all kinds of activity, and they enjoy keeping busy. Swimming is great exercise for them, and most Poodles love to get in the water. Bred as hunting dogs, their impulse is to retrieve, so tossing toys, sticks, or balls for them will exercise both their mind and body. They also thrive on going for jogs or long walks with their human.</p>",
                     "akc_org_training": "<p>Toy Poodles are extremely intelligent and are easily trained. They are agile and graceful as well as smart, and they enjoy and excel in a variety of canine sports, including agility, obedience, and tracking. They are excellent water-retrievers and also compete in dock diving and retriever hunt tests. Poodles are very people-oriented, and if your training routines are fun and positive, they are quick to please you. Just be sure that you are being consistent with what you ask.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Progressive Retinal Atrophy, PRCD (PRA-prcd, PRCD) - DNA Test",
@@ -99,6 +99,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Russian Toy, Toy Fox Terrier, Chihuahua, Japanese Chin",
                             "links": [],
+                            "popularity_2025": 42,
                             "popularity_2024": 44,
                             "popularity_2023": 45,
                             "popularity_2022": 51,
@@ -126,6 +127,7 @@
                             "life_expectancy": "14-15 years",
                             "related_breeds": "Bolognese, Maltese, West Highland White Terrier, Havanese, Coton de Tulear",
                             "links": [],
+                            "popularity_2025": 49,
                             "popularity_2024": 46,
                             "popularity_2023": 44,
                             "popularity_2022": 47,
@@ -153,6 +155,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "German Spitz, Papillon, Pekingese, Keeshond",
                             "links": [],
+                            "popularity_2025": 19,
                             "popularity_2024": 22,
                             "popularity_2023": 22,
                             "popularity_2022": 23,
@@ -180,6 +183,7 @@
                             "life_expectancy": "15-17 years",
                             "related_breeds": "Manchester Terrier (Standard), Rat Terrier, Miniature Pinscher, Toy Fox Terrier, Italian Greyhound",
                             "links": [],
+                            "popularity_2025": 131,
                             "popularity_2024": 115,
                             "popularity_2023": 126,
                             "popularity_2022": 130,
@@ -195,7 +199,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -495,7 +499,7 @@
                 "poodle-toy": {
                     "markings": [
                         {
-                            "marking_index": 634,
+                            "marking_index": 641,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -505,7 +509,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 635,
+                            "marking_index": 642,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -515,7 +519,7 @@
                             "markings_short": "BLK PTS"
                         },
                         {
-                            "marking_index": 636,
+                            "marking_index": 643,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -525,7 +529,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 637,
+                            "marking_index": 644,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -541,7 +545,7 @@
                 "poodle-toy": {
                     "colors": [
                         {
-                            "color_index": 2044,
+                            "color_index": 2089,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -552,7 +556,7 @@
                             "color_short": "APCT"
                         },
                         {
-                            "color_index": 2045,
+                            "color_index": 2090,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -563,7 +567,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 2046,
+                            "color_index": 2091,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -574,7 +578,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 2047,
+                            "color_index": 2092,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -585,7 +589,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 2048,
+                            "color_index": 2093,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -596,7 +600,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 2049,
+                            "color_index": 2094,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -607,7 +611,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 2050,
+                            "color_index": 2095,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -618,7 +622,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 2051,
+                            "color_index": 2096,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -629,7 +633,7 @@
                             "color_short": "SLVR BG"
                         },
                         {
-                            "color_index": 2052,
+                            "color_index": 2097,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -640,7 +644,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 2053,
+                            "color_index": 2098,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -651,7 +655,7 @@
                             "color_short": "CAFE"
                         },
                         {
-                            "color_index": 2054,
+                            "color_index": 2099,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -662,7 +666,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 2055,
+                            "color_index": 2100,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -673,7 +677,7 @@
                             "color_short": "BLK & CR"
                         },
                         {
-                            "color_index": 2056,
+                            "color_index": 2101,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -684,7 +688,7 @@
                             "color_short": "BLK & GR"
                         },
                         {
-                            "color_index": 2057,
+                            "color_index": 2102,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -695,7 +699,7 @@
                             "color_short": "BLK & SLVR"
                         },
                         {
-                            "color_index": 2058,
+                            "color_index": 2103,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -706,7 +710,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 2059,
+                            "color_index": 2104,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -717,7 +721,7 @@
                             "color_short": "BL & WH"
                         },
                         {
-                            "color_index": 2060,
+                            "color_index": 2105,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -728,7 +732,7 @@
                             "color_short": "BR & APCT"
                         },
                         {
-                            "color_index": 2061,
+                            "color_index": 2106,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -739,7 +743,7 @@
                             "color_short": "BR & WH"
                         },
                         {
-                            "color_index": 2062,
+                            "color_index": 2107,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -750,7 +754,7 @@
                             "color_short": "BLK & APCT"
                         },
                         {
-                            "color_index": 2063,
+                            "color_index": 2108,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -761,7 +765,7 @@
                             "color_short": "CR & WH"
                         },
                         {
-                            "color_index": 2064,
+                            "color_index": 2109,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -772,7 +776,7 @@
                             "color_short": "BLK & BR"
                         },
                         {
-                            "color_index": 2065,
+                            "color_index": 2110,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -783,7 +787,7 @@
                             "color_short": "GR & WH"
                         },
                         {
-                            "color_index": 2066,
+                            "color_index": 2111,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -794,7 +798,7 @@
                             "color_short": "RD & APCT"
                         },
                         {
-                            "color_index": 2067,
+                            "color_index": 2112,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -805,7 +809,7 @@
                             "color_short": "RD & WH"
                         },
                         {
-                            "color_index": 2068,
+                            "color_index": 2113,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -816,7 +820,7 @@
                             "color_short": "WH & APCT"
                         },
                         {
-                            "color_index": 2069,
+                            "color_index": 2114,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -827,7 +831,7 @@
                             "color_short": "WH & SLVR"
                         },
                         {
-                            "color_index": 2070,
+                            "color_index": 2115,
                             "breed_name_url": "poodle-toy",
                             "breed_name": "Poodle (Toy)",
                             "akc_code": null,
@@ -939,8 +943,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B49148%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -988,8 +992,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -1040,8 +1044,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1066,8 +1070,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1092,8 +1096,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1196,8 +1200,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1207,7 +1211,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1572,49 +1578,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Poodle is the national dog of France, and the French sure do love their Poodles. There is, however, no such breed as the \u201cFrench Poodle.\u201d In France, Poodles are known as the Caniche, or \u201cduck dog.\u201d</p>\n<p>Despite the Poodle\u2019s association with France, the breed originated as a duck hunter in Germany, where the word \u201cpudelin\u201d refers to splashing in water. The <a href=\"https://www.akc.org/dog-breeds/poodle-miniature-standard/\">Standard Poodle</a> began its development as a retrieving water dog more than 400 years ago. With a crisp, curly coat as protection against the elements, superlative swimming ability, and off-the-charts intelligence, the Poodle was, and still is, a magnificent retriever. (The <a href=\"https://www.akc.org/dog-breeds/poodle-miniature-standard/\">Standard</a> is the only breed classified as a non-sporting dog that is eligible for AKC Retriever Hunting Tests.)</p>\n<p>The flamboyant Poodle show coat served a practical purpose in the breed\u2019s early years. Hunters wanted their dogs to have free range of movement in the water, but they also wished to protect vital areas of the anatomy from the cold. They shaved the legs, neck, and tail but left the chest, hips, and leg joints coated. The rounded tufts on the legs, hips, and tail tip are called pompons. (Note the spelling: Cheerleaders have pom-poms; Poodles have pompons.)</p>\n<p>The Poodle\u2019s many fine qualities allowed it to move from the lake to the lap of luxury. Elegant Poodles of the <a href=\"https://www.akc.org/dog-breeds/poodle-miniature-standard/\">Standard</a> and <a href=\"https://www.akc.org/dog-breeds/poodle-miniature-standard/\">Miniature</a> varieties found favor among the nobles of France and, eventually, all of Europe. The breed\u2019s showy looks and trainability made it a natural entertainer, and Poodles have long been associated with the European circus tradition. An excellent nose brought the Poodle additional work as a truffle hunter.</p>\n<p>The <a href=\"https://www.akc.org/dog-breeds/poodle-miniature-standard/\">Standard</a> was bred down to the Miniature. The Toy was first bred in America, in the early 20th century, as a city-dwelling companion dog. Well-bred specimens of each variety are exact replicas of each other and are bred to the same standard.</p>\n",
-            "excerpt": "The Poodle is the national dog of France, and the French sure do love their Poodles. There is, however, no such breed as the \u201cFrench Poodle.\u201d In France, Poodles are known as the Caniche, or \u201cduck dog.\u201d Despite the Poodle\u2019s&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Toy Poodle\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/05/Poodle_Candids002.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/05/Poodle_Candids002.jpg 500w, https://www.akc.org/wp-content/uploads/2018/05/Poodle_Candids002-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/05/Poodle_Candids002-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/05/Poodle_Candids002-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2018/05/Poodle_Candids002-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Toy Poodle\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids003.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids003.jpg 500w, https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids003-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids003-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids003-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids003-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Toy Poodle\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids001.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids001.jpg 500w, https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids001-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids001-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids001-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2018/05/ToyPoodle_Candids001-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Toy Poodle\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/05/scan009.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/05/scan009.jpg 500w, https://www.akc.org/wp-content/uploads/2018/05/scan009-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/05/scan009-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/05/scan009-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2018/05/scan009-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1623,6 +1594,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Poodle Toy"
+        "breed_name_formatted": "Poodle Toy",
+        "shopCta": false
     }
 }

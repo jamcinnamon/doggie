@@ -13,13 +13,13 @@
                     "breed_name_url": "german-wirehaired-pointer",
                     "breed_name": "German Wirehaired Pointer",
                     "parent_club_health_statement_link": "http://cdn.akc.org/Marketplace/Health-Statement/German-Wirehaired-Pointer.pdf",
-                    "mp_health": "<p>German Wirehaired Pointers are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, thyroid, elbow dysplasia, cardiac disease and Von Willebrands Disease. Some dogs may be faced with these health challenges in their lives, but the majority of German Wirehaired Pointers are healthy dogs.</p>",
+                    "mp_health": "<p>German Wirehaired Pointers are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, thyroid, elbow dysplasia, cardiac disease and Von Willebrand\u00bfs Disease. Some dogs may be faced with these health challenges in their lives, but the majority of German Wirehaired Pointers are healthy dogs.</p>",
                     "akc_org_health": "<p>While German Wirehaired Pointers are generally healthy dogs, there are several health and genetic screening considerations specific to the breed. Responsible breeders test their stock for conditions the breed can be prone to and communicate with other dedicated breeders regularly, working together for breed health and preservation of the breed's qualities. A German Wirehair's ears should be checked regularly for signs of infection, and the teeth should be brushed often, using a toothpaste designed for dogs. Regular visits to the vet for checkups and parasite control help to ensure the dog a long, healthy life.</p>",
                     "akc_org_nutrition": "<p>The German Wirehaired Pointer should be fed a high-quality dog foodappropriate to the dog's age (puppy, adult, or senior) and activity level. Learn about which human foods are safe for dogs, and which are not. Check with your vet or the dog's breeder if you have any questions or concerns about your dog's weight or diet. Clean, fresh water should always be available.</p>",
-                    "akc_org_grooming": "<p>The German Wirehaired Pointer's harsh, wiry coat requires minimal maintenance. A weekly grooming with a comb and soft slicker brush will help to remove dirt and loose hair and keep the dog looking his best. The earsshould be regularly inspected and cleaned if needed with soft gauze and an ear-cleaning solution'the dog's veterinarian can recommend a good brand to use. The nails should be trimmed often, as overly long nails can cause the dog discomfort and problems walking and running.</p>",
+                    "akc_org_grooming": "<p>The German Wirehaired Pointer's harsh, wiry coat requires minimal maintenance. A weekly grooming with a comb and soft slicker brush will help to remove dirt and loose hair and keep the dog looking his best. The earsshould be regularly inspected and cleaned if needed with soft gauze and an ear-cleaning solution'\u00bfthe dog's veterinarian can recommend a good brand to use. The nails should be trimmed often, as overly long nails can cause the dog discomfort and problems walking and running.</p>",
                     "akc_org_exercise": "<p>German Wirehaired Pointers are high-energy sporting dogs who enjoy outdoor activities with human partners and make great companions on long walks or hikes. Regular daily exercise such as long walks and play sessions with their owner will help keep them healthy and happy. The breed also exercises mind and body by participating in hunting, obedience, tracking, agility, rally, and other activities that can be enjoyed by dog and owner.</p>",
                     "akc_org_training": "<p>German Wirehaired Pointers are very intelligent, responsive, and eager to please, so they are generally easy to train. Early socialization and puppy training classes are recommended and help to ensure that the dog grows into a well-adjusted, well-mannered companion. The breed is smart, talented, versatile, and athletic and excels in a wide range of canine sports and activities. German Wirehairs crave human companionship, and undesirable behaviors can result if they are regularly left alone for long periods of time.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "14-16 years",
                     "related_breeds": "German Shorthaired Pointer, Wirehaired Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Pointing Griffon",
                     "links": [],
+                    "popularity_2025": 58,
                     "popularity_2024": 61,
                     "popularity_2023": 61,
                     "popularity_2022": 59,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "German Wirehaired Pointer, Portuguese Pointer, Slovakian Wirehaired Pointer, German Longhaired Pointer, Pointer",
                             "links": [],
+                            "popularity_2025": 9,
                             "popularity_2024": 10,
                             "popularity_2023": 10,
                             "popularity_2022": 10,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Wirehaired Pointing Griffon, Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, German Wirehaired Pointer",
                             "links": [],
+                            "popularity_2025": 130,
                             "popularity_2024": 159,
                             "popularity_2023": 142,
                             "popularity_2022": 142,
@@ -168,6 +171,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Spinone Italiano, German Wirehaired Pointer, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Vizsla",
                             "links": [],
+                            "popularity_2025": 51,
                             "popularity_2024": 51,
                             "popularity_2023": 57,
                             "popularity_2022": 57,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -438,7 +442,7 @@
                     "breed_name_url": "german-wirehaired-pointer",
                     "breed_name": "German Wirehaired Pointer",
                     "akc_org_blurb": "With his sporty weatherproof coat and can-do attitude, the noble German Wirehaired Pointer is a versatile, sturdy gundog who thrives on outdoor activity. Around the house, the GWP is an eager, affectionate, and amusing family companion.",
-                    "akc_org_about": "Standing as high as 26 inches at the shoulder, GWPs are a bit taller and heavier than their close relative, the German Shorthaired Pointer. GWPs are balanced, well muscled, resilient, agile, and generally built to beat the bushes all day long without tiring. The harsh wire coat protects against thorny underbrush and foul weather, and the shaggy beard and eyebrows complete an intelligent, worldly expression.\n\n\n\n 'The need for running in the great outdoors is a must!' says one veteran owner. 'This breed will not be happy to be on the couch all day.' GWPs are bright and eager, but their independent, inquisitive nature might frustrate novice owners. A good fit for those looking for a loving companion who enjoys sports and togetherness.",
+                    "akc_org_about": "Standing as high as 26 inches at the shoulder, GWPs are a bit taller and heavier than their close relative, the German Shorthaired Pointer. GWPs are balanced, well muscled, resilient, agile, and generally built to beat the bushes all day long without tiring. The harsh wire coat protects against thorny underbrush and foul weather, and the shaggy beard and eyebrows complete an intelligent, worldly expression.\n\n\n\n 'The need for running in the great outdoors is a must!'\u009d says one veteran owner. 'This breed will not be happy to be on the couch all day.'\u009d GWPs are bright and eager, but their independent, inquisitive nature might frustrate novice owners. A good fit for those looking for a loving companion who enjoys sports and togetherness.",
                     "mp_description": "When the Germans set out to breed the perfect hunting and retrieving dog, the result was the German Wirehaired Pointer. With agility, stamina and a rough coat that resists brambles, this is a dog for the active, outdoorsy family. Eager, with an independent streak, your German Wirehaired Pointer puppy, with his intelligence and a touch of the comedian, will thrive on having jobs to do and close contact with his people. He's not the couch potato type and may find ways to amuse himself (or get into mischief) without lots of exercise and human contact. Make a place in your active family life for him and you'll have a playful, devoted and enthusiastic companion."
                 }
             },
@@ -664,8 +668,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24489%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -713,8 +717,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -765,8 +769,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -791,8 +795,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -817,8 +821,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -921,8 +925,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -932,7 +936,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1217,7 +1223,7 @@
                     "credit": "\u00a9Courtney Bastian"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/24113704/German-Wirehaired-Pointer-running-in-a-field-at-the-viewer.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-running-in-a-field-at-the-viewer.jpg",
                     "alt": "German Wirehaired Pointer running in a field at the viewer.",
                     "caption": "",
                     "credit": "Bigandt_Photography via Getty Images"
@@ -1297,53 +1303,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 1959, the German Wirehaired Pointer Club of America is the official AKC Parent Club for the Wirehair."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>British sportsmen bred specialized hunting dogs for various types of birds and different kinds of terrain, to work on either land or lake, and with disparate hunting techniques\u2014hence the profusion of British setters, spaniels, and retrievers. The hunters of Continental Europe took a different approach: They created bird dogs capable of doing it all. Italy\u2019s <a href=\"https://www.akc.org/dog-breeds/spinone-italiano/\" target=\"_blank\" rel=\"noopener\">Spinone</a>, Hungary\u2019s <a href=\"https://www.akc.org/dog-breeds/vizsla/\" target=\"_blank\" rel=\"noopener\">Vizsla</a>, and Germany\u2019s GWP are examples of these famously versatile hunting companions, sometimes called the \u201cEuropean utility breeds.\u201d</p>\n<p>The name German Wirehaired Pointer is the English translation of the German breed name, Deutsch-Drahthaar. The breeding of wire-coated pointing dogs was something of a mania among German sportsmen of the early 1800s. During the second half of the century, dog people in Britain and on the Continent became passionate about classifying dogs by breed rather than merely type. Thus, such harsh-coated gundogs as the GWP, <a href=\"https://www.akc.org/dog-breeds/pudelpointer/\" target=\"_blank\" rel=\"noopener\">Pudelpointer</a>, and German Broken-coated Pointer, among others, were officially established as separate breeds.</p>\n<p>From the breed&#8217;s very beginning, fanciers have considered the GWP&#8217;s coat to be of the utmost importance. Understandable, considering breeders conceived the GWP as an all-terrain, all-weather hunter, proficient in tall grass, deep woods, or water. The wiry coat serves as a waterproof suit of armor, and the shaggy brows and beard protect the eyes and face from the lacerations of thorny brush and brier.</p>\n<p>North American sportsmen began importing GWPs in the 1920s, and the AKC admitted the breed to its studbook in 1959.</p>\n",
-            "excerpt": "British sportsmen bred specialized hunting dogs for various types of birds and different kinds of terrain, to work on either land or lake, and with disparate hunting techniques\u2014hence the profusion of British setters, spaniels, and retrievers. The hunters of Continental&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph circa 1960 of a German Wirehaired Pointer on point next to a field.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/24114042/German-Wirehaired-Pointer-on-point-next-to-a-field-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/24114042/German-Wirehaired-Pointer-on-point-next-to-a-field-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/24114042/German-Wirehaired-Pointer-on-point-next-to-a-field-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/24114042/German-Wirehaired-Pointer-on-point-next-to-a-field-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/24114042/German-Wirehaired-Pointer-on-point-next-to-a-field-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a man showing his German Wirehaired Pointer.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage head portrait of a German Wirehaired Pointer.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Wire-Haired-Pointer-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a woman hunting with her German Wirehaired Pointers.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a German Wirehaired Pointer standing in the grass nursing her puppies.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/German-Wirehaired-Pointer-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1352,6 +1319,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "German Wirehaired Pointer"
+        "breed_name_formatted": "German Wirehaired Pointer",
+        "shopCta": false
     }
 }

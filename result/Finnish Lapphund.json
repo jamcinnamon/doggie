@@ -16,10 +16,10 @@
                     "mp_health": "<p>Finnish Lapphunds are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Finnish Lapphunds are healthy dogs.</p>",
                     "akc_org_health": "<p>Finnish Lapphunds are generally healthy dogs, but there are a few conditions the breed is prone to. Two of these are elbow and hip dysplasia, both of which can be detected with X-rays. Also present in some Lappies is progressive retinal atrophy, which causes vision loss. Responsible breeders check their breeding stock for conditions that can affect the breed. As with all breeds, a Lappy's ears should be checked regularly for signs of infection, and the teeth should be brushed often.</p>",
                     "akc_org_nutrition": "<p>A high-quality dog food appropriate to the dog's age (puppy, adult, or senior) will have all the nutrients the Finnish Lapphund needs. Treats can be an important aid in training, but giving too many can cause obesity. Give table scraps sparingly, if at all, especially avoiding cooked bones. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
-                    "akc_org_grooming": "<p>The Finnish Lapphund has a double coat: a smooth outer coat over a soft, dense undercoat. Weekly brushing'daily during shedding season'will help to remove dirt and loose hair and keep the dog looking his best. Lappies don't have a doggie odor, so an occasional bath is usually sufficient. Lappies should never be shaved, as it reduces their ability to keep cool in warm weather and warm in cold weather. As with all breeds, the nails should be trimmed regularly, as overly long nails can be painful to the dog and cause problems walking and running.</p>",
+                    "akc_org_grooming": "<p>The Finnish Lapphund has a double coat: a smooth outer coat over a soft, dense undercoat. Weekly brushing'\u00bfdaily during shedding season'\u00bfwill help to remove dirt and loose hair and keep the dog looking his best. Lappies don't have a doggie odor, so an occasional bath is usually sufficient. Lappies should never be shaved, as it reduces their ability to keep cool in warm weather and warm in cold weather. As with all breeds, the nails should be trimmed regularly, as overly long nails can be painful to the dog and cause problems walking and running.</p>",
                     "akc_org_exercise": "<p>Finnish Lapphunds are calm dogs with moderate exercise requirements. A long, brisk walk every day is usually enough to keep the breed healthy and happy. Lappies tend not to exercise themselves, but a half-hour play session with their owner and a ball, or with another dog, can also satisfy their exercise needs. This is herding breed, so many Lappies enjoy participating in herding trials. Other canine sports in which they can excel include agility, obedience, rally, and tracking.</p>",
                     "akc_org_training": "<p>Early socialization and puppy training classes are recommended. Gently exposing the puppy to a wide variety of people, places, and situations between the ages of about 7 weeks and 4 months helps to ensure that the Lappy grows into a well-adjusted, well-mannered companion. Like other herding breeds, the Finnish Lapphund is intelligent and quick to learn, but they also tend to be independent or even strong-willed. As a pack dog, the Lappy wants to be with his family, and undesirable behaviors can result if he is regularly left alone for long periods of time.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Elbow Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Icelandic Sheepdog, Norwegian Elkhound, Finnish Spitz, Yakutian Laika, Swedish Vallhund",
                     "links": [],
+                    "popularity_2025": 127,
                     "popularity_2024": 129,
                     "popularity_2023": 135,
                     "popularity_2022": 167,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Finnish Lapphund, Norwegian Buhund, Eurasier, Keeshond, Swedish Lapphund",
                             "links": [],
+                            "popularity_2025": 138,
                             "popularity_2024": 143,
                             "popularity_2023": 146,
                             "popularity_2022": 132,
@@ -105,8 +107,9 @@
                             "breed_group": "Hound Group",
                             "year_recognized": "1913",
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku, Karelian Bear Dog, Finnish Spitz",
+                            "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku Ken, Karelian Bear Dog, Finnish Spitz",
                             "links": [],
+                            "popularity_2025": 128,
                             "popularity_2024": 124,
                             "popularity_2023": 115,
                             "popularity_2022": 100,
@@ -134,6 +137,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Norwegian Buhund, Icelandic Sheepdog, Swedish Lapphund, Finnish Lapphund, Norwegian Elkhound",
                             "links": [],
+                            "popularity_2025": 194,
                             "popularity_2024": 194,
                             "popularity_2023": 194,
                             "popularity_2022": 188,
@@ -178,6 +182,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Cardigan Welsh Corgi, Icelandic Sheepdog, Swedish Lapphund, Pembroke Welsh Corgi, Norwegian Lundehund",
                             "links": [],
+                            "popularity_2025": 152,
                             "popularity_2024": 153,
                             "popularity_2023": 138,
                             "popularity_2022": 160,
@@ -193,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -446,8 +451,8 @@
                 "finnish-lapphund": {
                     "breed_name_url": "finnish-lapphund",
                     "breed_name": "Finnish Lapphund",
-                    "akc_org_blurb": "The weatherproof Finnish Lapphund is a tough and substantial reindeer herder from north of the Arctic Circle. This remarkably empathetic breed is among the friendliest of all dogs'once he's satisfied that you aren't a reindeer rustler.",
-                    "akc_org_about": "Finnish Lapphunds, with their luscious coat, sweet spitz-like face, and profusely coated tail that curves over the back, are instantly recognizable as Nordic dogs. Lappies stand about 20 inches at the shoulder and are surprisingly muscular and substantial for their inches. Quick and agile, they move effortlessly and can go from a trot to a full gallop in a second flat.\n\n\n\n Lappies are friendly and submissive companions, though a bit wary of strangers. They crave companionship and will be miserable when neglected. A distinctive breed trait is a strong 'startle reflex,' the result of centuries spent ducking the antlers of ornery reindeer. Despite their propensity for shedding and barking, Lappies are popular pets in their homeland.",
+                    "akc_org_blurb": "The weatherproof Finnish Lapphund is a tough and substantial reindeer herder from north of the Arctic Circle. This remarkably empathetic breed is among the friendliest of all dogs'\u00bfonce he's satisfied that you aren't a reindeer rustler.",
+                    "akc_org_about": "Finnish Lapphunds, with their luscious coat, sweet spitz-like face, and profusely coated tail that curves over the back, are instantly recognizable as Nordic dogs. Lappies stand about 20 inches at the shoulder and are surprisingly muscular and substantial for their inches. Quick and agile, they move effortlessly and can go from a trot to a full gallop in a second flat.\n\n\n\n Lappies are friendly and submissive companions, though a bit wary of strangers. They crave companionship and will be miserable when neglected. A distinctive breed trait is a strong 'startle reflex,'\u009d the result of centuries spent ducking the antlers of ornery reindeer. Despite their propensity for shedding and barking, Lappies are popular pets in their homeland.",
                     "mp_description": "Even if you don't have reindeer to herd, the Finnish Lapphund is happy to do any kind of activity, including agility, tracking, obedience and especially the chance to run full-speed. Powerful and agile in the field, the breed is submissive to humans and sociable at home. Your Finnish Lapphund puppy will grow quickly to be surprisingly strong and robust. He needs early training and socialization to be a good canine citizen. With daily exercise and lots of human companionship, he's a sweet, loyal and people-oriented companion."
                 }
             },
@@ -493,7 +498,7 @@
                 "finnish-lapphund": {
                     "markings": [
                         {
-                            "marking_index": 601,
+                            "marking_index": 599,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -503,7 +508,7 @@
                             "markings_short": "WH&TN MKGS"
                         },
                         {
-                            "marking_index": 602,
+                            "marking_index": 600,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -513,7 +518,7 @@
                             "markings_short": "DMNO"
                         },
                         {
-                            "marking_index": 603,
+                            "marking_index": 601,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -523,7 +528,7 @@
                             "markings_short": "TN PTS"
                         },
                         {
-                            "marking_index": 604,
+                            "marking_index": 602,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -533,7 +538,7 @@
                             "markings_short": "SBL WH MKGS"
                         },
                         {
-                            "marking_index": 605,
+                            "marking_index": 603,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -543,7 +548,7 @@
                             "markings_short": "SBL"
                         },
                         {
-                            "marking_index": 606,
+                            "marking_index": 604,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -553,7 +558,7 @@
                             "markings_short": "WLF SBL & WH"
                         },
                         {
-                            "marking_index": 607,
+                            "marking_index": 605,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -569,7 +574,7 @@
                 "finnish-lapphund": {
                     "colors": [
                         {
-                            "color_index": 1905,
+                            "color_index": 1914,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -580,7 +585,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1906,
+                            "color_index": 1915,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -591,7 +596,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1907,
+                            "color_index": 1916,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -602,7 +607,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 1908,
+                            "color_index": 1917,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -613,7 +618,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1909,
+                            "color_index": 1918,
                             "breed_name_url": "finnish-lapphund",
                             "breed_name": "Finnish Lapphund",
                             "akc_code": "848",
@@ -636,10 +641,10 @@
                     "breed_rescue_url": "http://www.finnishlapphund.org/rescue.php",
                     "national_breed_club": "Finnish Lapphund Club of America",
                     "national_breed_club_url": "http://www.finnishlapphund.org/",
-                    "breed_referral_contact_name": "Kim Englehart",
-                    "breed_referral_contact_phone_number": "(978) 808-2717",
-                    "breed_referral_contact_email": "kenglehardt@comcast.net",
-                    "breed_referral_contact_address": "PO BOX 247\nKINGSTON, NH 03848-0247",
+                    "breed_referral_contact_name": "Kit Brillinger",
+                    "breed_referral_contact_phone_number": "(989) 826-6051",
+                    "breed_referral_contact_email": "brillinger@i2k.com",
+                    "breed_referral_contact_address": "516 LOCKWOOD LN\nMIO, MI 48647-9387",
                     "breed_referral_directory_title": "website",
                     "breed_referral_directory_url": "http://finnishlapphund.org//",
                     "breed_referral_regional_club_title": "",
@@ -725,8 +730,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24370%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -774,8 +779,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -826,8 +831,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -852,8 +857,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -878,8 +883,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -982,8 +987,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -993,7 +998,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1352,45 +1359,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 2004, the Finnish Lapphund Club of America is the official AKC Parent Club for the Finnish Lapphund."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Lapland is a region north of the Arctic Circle that takes in parts of Norway, Sweden, Finland, and northwestern Russia. It is named for the Sami, or Lapp, people, who have sparsely inhabited the region for several thousand years.<br />\nIn ancient times, the Sami developed a profusely coated spitz-type dog (the \u201cLapps\u2019 dog,\u201d or Lapphund) used for hunting reindeer over expanses of barren tundra. Sami history is often obscure, but a few centuries ago they shifted from hunter-gathering to full-scale nomadism. The Sami became reindeer herders, moving large herds in search of pasture land.<br />\nOne authority tells us, \u201cThe Sami lived in tents or turf huts and migrated with their herds in units of five or six families, supplementing their diet along the way by hunting and fishing.\u201d As Sami society evolved, the Lapphund evolved with it. Like their masters, they went from hunting reindeer to herding them, while retaining their duties as hunting dogs, guarders, and close companions to their humans. (Lapphunds are among the Arctic breeds that spent thousands of years huddled together for warmth with their humans and other dogs on ferociously cold nights. This is one way of explaining the innate sociability of these dogs.)<br />\nUnlike the adorable cartoon characters who pull Santa\u2019s sleigh every December, actual reindeer are stubborn, cantankerous beasts whose antlers can do serious damage. Controlling reindeer requires dogs of great courage, quickness, and intelligence, qualities that still define the Lapphund.<br />\nReindeer herding was the bedrock of Sami society until very recently. Lapland is still home to several hundred thousand reindeer, and though modernity has encroached upon traditional reindeer territory, it is still possible to see the Finnish Lapphund, and its sister breed, the <a href=\"https://www.akc.org/dog-breeds/swedish-lapphund/\" target=\"_blank\" rel=\"noopener\">Swedish Lapphund</a>, moving herds across the vast frozen north.</p>\n",
-            "excerpt": "Lapland is a region north of the Arctic Circle that takes in parts of Norway, Sweden, Finland, and northwestern Russia. It is named for the Sami, or Lapp, people, who have sparsely inhabited the region for several thousand years. In&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Sami people with a Finnish Lapphund.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Sami-people-with-a-Finnish-Lapphund.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Sami-people-with-a-Finnish-Lapphund.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Sami-people-with-a-Finnish-Lapphund-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Sami-people-with-a-Finnish-Lapphund-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Sami-people-with-a-Finnish-Lapphund-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Sami-people-with-a-Finnish-Lapphund-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Finnish Lapphund standing in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-standing.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-standing.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-standing-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-standing-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-standing-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-standing-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Finnish Lapphund sitting on a log.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-sitting-on-a-log.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-sitting-on-a-log.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-sitting-on-a-log-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-sitting-on-a-log-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-sitting-on-a-log-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Lapphund-sitting-on-a-log-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1399,6 +1375,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Finnish Lapphund"
+        "breed_name_formatted": "Finnish Lapphund",
+        "shopCta": false
     }
 }

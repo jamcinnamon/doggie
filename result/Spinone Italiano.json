@@ -17,9 +17,9 @@
                     "akc_org_health": "Responsible breeders will screen their stock for health conditions such as hip and elbow dysplasia and eye anomalies. As with all breeds, the Spinone's ears should be checked regularly for signs of infection, and the teeth should be brushed often, ideally every day, using a toothpaste formulated for dogs.",
                     "akc_org_nutrition": "The Spinone should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some Spinoni can be picky eaters. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.\n\n\n\n Some Spinoni can experience bloat, which can be related to the very sensitive nature of the breed. Because Spinoni will worry more when their owners are worried, this can create a vicious cycle in terms of the dog not eating or possibly stressing himself into bloat. Making sure the Spinone has quiet time to digest after eating in order to help prevent bloat is important.",
                     "akc_org_grooming": "Despite the standard saying that the breed should be \"kept in a natural state,\" Spinoni do need some grooming. They should be hand-stripped, rather than scissored, to get out the dead hair, as well as maintain a coat length of one and a half to two and a half inches. Spinone need their ears cleaned at least once a week. The legs should be kept in a brushy column, and no feathers left on the tail. Nails should be trimmed once a week.",
-                    "akc_org_exercise": "Spinoni are 'low octane' compared to other sporting breeds. While a hike or walk is always a good idea, it is not something that must be done every day. A large, securely fenced yard and plenty of playtime will keep a Spinone happy, along with being part of the family, which is just as important to his well-being as exercise. Spinoni are not \"kennel dogs,\" or dogs who can just be left alone outside'they must be part of the family at all times, which means being a house dog, living inside with the family.",
-                    "akc_org_training": "One experienced breeder shares insight on breed trainability: 'Spinoni are very soft, very stubborn, and very smart. Training is mostly about 'barter.' With many breeds, if you say, 'Jump,' they will ask, 'How high?' as they are jumping, whereas a Spinone will ask, 'Why?' You can teach a Spinone the basics and even train them for competitive obedience'just don't expect them to be 'high and tight' about it every single time. They may tell you, 'No, not today. Maybe later.' They are smart, but a challenge, and they will shut down if training is too hard or harsh. When hunting, they hunt where they want and will put food on your table. Spinoni are not 'robot hunters' who will go where you tell them to. Spinoni teach hunters to trust their dogs in the field.'",
-                    "text_yumove_link": "",
+                    "akc_org_exercise": "Spinoni are 'low octane'\u009d compared to other sporting breeds. While a hike or walk is always a good idea, it is not something that must be done every day. A large, securely fenced yard and plenty of playtime will keep a Spinone happy, along with being part of the family, which is just as important to his well-being as exercise. Spinoni are not \"kennel dogs,\" or dogs who can just be left alone outside'\u00bfthey must be part of the family at all times, which means being a house dog, living inside with the family.",
+                    "akc_org_training": "One experienced breeder shares insight on breed trainability: 'Spinoni are very soft, very stubborn, and very smart. Training is mostly about '\u00bfbarter.' With many breeds, if you say, '\u00bfJump,' they will ask, '\u00bfHow high?' as they are jumping, whereas a Spinone will ask, '\u00bfWhy?' You can teach a Spinone the basics and even train them for competitive obedience'\u00bfjust don't expect them to be '\u00bfhigh and tight' about it every single time. They may tell you, '\u00bfNo, not today. Maybe later.' They are smart, but a challenge, and they will shut down if training is too hard or harsh. When hunting, they hunt where they want and will put food on your table. Spinoni are not '\u00bfrobot hunters' who will go where you tell them to. Spinoni teach hunters to trust their dogs in the field.'\u009d",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Bracco Italiano, Segugio Italiano, Pudelpointer, Otterhound, Wirehaired Pointing Griffon",
                     "links": [],
+                    "popularity_2025": 113,
                     "popularity_2024": 120,
                     "popularity_2023": 119,
                     "popularity_2022": 112,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-14 years",
                             "related_breeds": "Spinone Italiano, Pointer, Segugio Italiano, Bloodhound, Braque du Bourbonnais",
                             "links": [],
+                            "popularity_2025": 136,
                             "popularity_2024": 132,
                             "popularity_2023": 152,
                             "related_groups_characteristics": "Best Dog Breeds for Kids, Largest Dog Breeds",
@@ -133,6 +135,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Grand Basset Griffon Vend\u00e9en, Wirehaired Pointing Griffon, German Wirehaired Pointer, Wirehaired Vizsla, Slovakian Wirehaired Pointer",
                             "links": [],
+                            "popularity_2025": 189,
                             "popularity_2024": 196,
                             "popularity_2023": 189,
                             "popularity_2022": 176,
@@ -160,6 +163,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Spinone Italiano, German Wirehaired Pointer, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Vizsla",
                             "links": [],
+                            "popularity_2025": 51,
                             "popularity_2024": 51,
                             "popularity_2023": 57,
                             "popularity_2022": 57,
@@ -175,7 +179,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -429,7 +433,7 @@
                     "breed_name_url": "spinone-italiano",
                     "breed_name": "Spinone Italiano",
                     "akc_org_blurb": "The Spinone Italiano, a densely-coated hunting dog, is sociable, docile, and patient, sometimes stubborn but always endearing. Of ancient Italian lineage, the Spinone is among the field dogs of Continental Europe famed for versatility.",
-                    "akc_org_about": "The Spinone Italiano (plural: Spinoni Italiani) is a squarely and solidly built all-around hunter. Spinoni are muscular and powerful, built more for endurance than speed. The dense coat has a natural, unclippered look and comes in various colors and patterns. The face conveys the breed's abundant Old World charm. Those soft, sweetly expressive eyes set off by shaggy eyebrows and a tufted beard have won many a heart in Italy'and they're making new conquests here in America every day.",
+                    "akc_org_about": "The Spinone Italiano (plural: Spinoni Italiani) is a squarely and solidly built all-around hunter. Spinoni are muscular and powerful, built more for endurance than speed. The dense coat has a natural, unclippered look and comes in various colors and patterns. The face conveys the breed's abundant Old World charm. Those soft, sweetly expressive eyes set off by shaggy eyebrows and a tufted beard have won many a heart in Italy'\u00bfand they're making new conquests here in America every day.",
                     "mp_description": "If you've ever had a roommate who's a little eccentric, messy and goofy, but an all-around great guy, you know what it's like to live with a Spinone Italiano. This rugged hunting breed is calm around the house, but loves an energetic romp. Spinone Italiano puppies need early socialization and training. He can be stubborn and clever, pulling out all the stops to get his way. But he's soulful and affectionate with his family, other dogs and kids. With plenty of exercise and attention, he's an endearing companion."
                 }
             },
@@ -558,7 +562,7 @@
                     "breed_referral_contact_name": "Karen Luckey",
                     "breed_referral_contact_phone_number": "(516) 674-0988",
                     "breed_referral_contact_email": "kluluckey@gmail.com",
-                    "breed_referral_contact_address": "5 ROBIN CT\nGLEN HEAD, NY 11545-2020",
+                    "breed_referral_contact_address": "",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -644,8 +648,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25794%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -693,8 +697,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -745,8 +749,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -771,8 +775,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -797,8 +801,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -901,8 +905,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -912,7 +916,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1247,53 +1253,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Founded in 1987, the Spinone Club of America is the official AKC Parent Club for the Spinone Italiano."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Spinoni, a very old breed, are among the many field dogs of Continental Europe famed for versatility. Their strengths as hunter\u2019s companions include intelligence, a great nose, the ability to retrieve on land or lake, and the stamina to work all day and eagerly ask for more. The name Spinone refers to \u201cpino,\u201d the thorny undergrowth found in Italy\u2019s Piedmont region. It was there that all-weather, all-purpose Spinoni were first bred to work alongside human huntsmen on the hilly terrain of Alpine Italy.\u00a0The Spinone is estimated to be a cross of coarsehaired Italian Setters, bred with those left by Greek traders and others from the Adriatic coast, in addition to crosses with the White Mastiff and perhaps French Griffons.</p>\n",
-            "excerpt": "Spinoni, a very old breed, are among the many field dogs of Continental Europe famed for versatility. Their strengths as hunter\u2019s companions include intelligence, a great nose, the ability to retrieve on land or lake, and the stamina to work&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Spinone Italiano\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Spinone Italiano\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Spinone_BreedStandards_001.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Spinone_BreedStandards_001.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Spinone_BreedStandards_001-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Spinone_BreedStandards_001-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Spinone_BreedStandards_001-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Spinone_BreedStandards_001-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Spinoni Italiani with game.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Spinoni-Italiani-with-game.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Spinoni-Italiani-with-game.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Spinoni-Italiani-with-game-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Spinoni-Italiani-with-game-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Spinoni-Italiani-with-game-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Spinoni-Italiani-with-game-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Spinone Italiano hunting.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-hunting.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-hunting.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-hunting-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-hunting-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-hunting-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-hunting-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\".Spinone Italiano holding game.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-holding-game.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-holding-game.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-holding-game-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-holding-game-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-holding-game-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Spinone-Italiano-holding-game-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1302,6 +1269,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Spinone Italiano"
+        "breed_name_formatted": "Spinone Italiano",
+        "shopCta": false
     }
 }

@@ -13,13 +13,13 @@
                     "breed_name_url": "bouvier-des-flandres",
                     "breed_name": "Bouvier des Flandres",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/22111117/Bouvier-Health-Statement.pdf",
-                    "mp_health": "<p>Bouviers are a large breed and grow rapidly. A diet too high in protein can cause serious problems with bone growth. Limit heavy exercise while your puppy is growing. Exercise is healthy, but dont let, or force, your growing puppy to overdo it. Your Bouvier will be your loving companion for years to come. Puppyhood goes by quickly.</p>",
+                    "mp_health": "<p>Bouviers are a large breed and grow rapidly. A diet too high in protein can cause serious problems with bone growth. Limit heavy exercise while your puppy is growing. Exercise is healthy, but don\u00bft let, or force, your growing puppy to overdo it. Your Bouvier will be your loving companion for years to come. Puppyhood goes by quickly.</p>",
                     "akc_org_health": "<p>Bouviers are generally healthy dogs, and responsible breeders will screen their stock for health conditions such as Bouvier des Flandres myopathy, cataracts, deafness, ectopic ureters, epilepsy, glaucoma, hip dysplasia, hypothyroidism, laryngeal paralysis, megaesophagus, elbow dysplasia, portosystemic shunt, and subaortic stenosis. Like all large and deep-chested breeds, the Bouvier can experience gastric dilatation and bloat. Owners should learn how identify this potentially life-threatening condition and learn what emergency steps to take to address it.</p>",
                     "akc_org_nutrition": "<p>The Bouvier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior), and the Bouvier requires a diet lower in protein than most other breeds. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Bouvier's coat needs brushing once or twice a week. A good slicker brush or pin brush and large comb will work for this. The beard may need cleaning at the same time, and the dog's toenails should be trimmed every week or two.</p>",
                     "akc_org_exercise": "<p>The Bouvier was bred to do everything that needs doing in a barnyard and pasture except milk the cows. They are happiest when they stay busy. A bored Bouvier can be a very destructive one. They are an excellent fit for an active household with an owner who hikes or jogs or even bikes. The Bouvier needs a large, enclosed exercise area where he can romp and play, preferably with other dogs or kids who will keep him in good condition both mentally and physically. Heavy exercise should be limited while he is a growing puppy.</p>",
                     "akc_org_training": "<p>The Bouvier is happiest when he has a job to do, whether that job is babysitting, herding, obedience, or guard dog or rescue work. Bouviers are easily trained to do almost any type of dog sport or activity, and they usually excel at it. They have a strong prey drive so should be well socialized from the start. They are consummate showmen and enjoy working or competing with their owner at their side. Extremely eager to please, once they know what you want them to do, they will do their best to satisfy you. This breed is well suited for search and rescue work and adapts to the training easily.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Belgian Tervuren, Briard, Black Russian Terrier, Giant Schnauzer, Dutch Shepherd",
                     "links": [],
+                    "popularity_2025": 100,
                     "popularity_2024": 101,
                     "popularity_2023": 99,
                     "popularity_2022": 98,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Belgian Sheepdog, Beauceron, Dutch Shepherd, Belgian Laekenois, Belgian Malinois",
                             "links": [],
+                            "popularity_2025": 115,
                             "popularity_2024": 107,
                             "popularity_2023": 102,
                             "popularity_2022": 104,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12 years",
                             "related_breeds": "Schapendoes, Beauceron, Polish Lowland Sheepdog, Berger Picard, Pyrenean Shepherd",
                             "links": [],
+                            "popularity_2025": 172,
                             "popularity_2024": 145,
                             "popularity_2023": 150,
                             "popularity_2022": 151,
@@ -134,6 +137,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Giant Schnauzer, Bouvier des Flandres, Newfoundland, Soft Coated Wheaten Terrier, Airedale Terrier",
                             "links": [],
+                            "popularity_2025": 154,
                             "popularity_2024": 127,
                             "popularity_2023": 128,
                             "popularity_2022": 128,
@@ -161,6 +165,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Standard Schnauzer, Black Russian Terrier, Great Dane, Bouvier des Flandres, Miniature Schnauzer",
                             "links": [],
+                            "popularity_2025": 52,
                             "popularity_2024": 57,
                             "popularity_2023": 56,
                             "popularity_2022": 58,
@@ -193,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -447,7 +452,7 @@
                 "bouvier-des-flandres": {
                     "breed_name_url": "bouvier-des-flandres",
                     "breed_name": "Bouvier des Flandres",
-                    "akc_org_blurb": "<p>They don't build 'em like this anymore. Burly and broad-chested, the tousle-coated dog of Flandres is from a time and place where a dog had to work like ' well, a dog. These smart and steady all-purpose workers make excellent watchdogs.</p>",
+                    "akc_org_blurb": "<p>They don't build 'em like this anymore. Burly and broad-chested, the tousle-coated dog of Flandres is from a time and place where a dog had to work like '\u00a6 well, a dog. These smart and steady all-purpose workers make excellent watchdogs.</p>",
                     "akc_org_about": "<p>Standing as high as 27.5 inches, with heavy bone and powerful muscles beneath a weatherproof coat, and an impressive head accented by beard and mustache, Bouviers can do anything that needs doing in a barnyard or pasture except milk the cows. And yet, Bouviers are more than just farm equipment. Their sterling character, huge heart, and keen intelligence endear them to dog lovers the world over. The Bouvier work ethic must be accommodated, and happily the breed's versatility allows them to do myriad tasks. Bouviers are excellent watchdogs and guardians, and eager participants in dog sports, especially herding trials. These strong-willed dogs do best with owners who can devote ample time and space to a top-of-the-line working dog.</p>",
                     "mp_description": "<p>This rugged herding dog is the very definition of brawn and brains. Bouvier des Flandres were bred to work, in Flanders and the plains of Northern France. Big, powerful and intelligent, they performed almost any task the farmer needed. They're also affectionate and protective with the family and make excellent watchdogs. Your Bouvier des Flandres puppy will grow fast, and early socialization and training is essential. In fact, they're great candidates for puppy kindergarten. Take them on lots of outings where they can meet new people and dogs and get familiar with the outside world. They'll be happiest with owners who understand their herding dog temperament and can give then the time and attention they need.</p>"
                 }
@@ -494,7 +499,7 @@
                 "bouvier-des-flandres": {
                     "markings": [
                         {
-                            "marking_index": 534,
+                            "marking_index": 536,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -504,7 +509,7 @@
                             "markings_short": "BRDL MKGS"
                         },
                         {
-                            "marking_index": 535,
+                            "marking_index": 537,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -514,7 +519,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 536,
+                            "marking_index": 538,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -530,7 +535,7 @@
                 "bouvier-des-flandres": {
                     "colors": [
                         {
-                            "color_index": 1687,
+                            "color_index": 1703,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -541,7 +546,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1688,
+                            "color_index": 1704,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -552,7 +557,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 1689,
+                            "color_index": 1705,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -563,7 +568,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1690,
+                            "color_index": 1706,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -574,7 +579,7 @@
                             "color_short": "GR BRDL"
                         },
                         {
-                            "color_index": 1691,
+                            "color_index": 1707,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -585,7 +590,7 @@
                             "color_short": "PPR & SLT"
                         },
                         {
-                            "color_index": 1692,
+                            "color_index": 1708,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -596,7 +601,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1693,
+                            "color_index": 1709,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -607,7 +612,7 @@
                             "color_short": "BLK & BR"
                         },
                         {
-                            "color_index": 1694,
+                            "color_index": 1710,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -618,7 +623,7 @@
                             "color_short": "BLK & FN"
                         },
                         {
-                            "color_index": 1695,
+                            "color_index": 1711,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -629,7 +634,7 @@
                             "color_short": "BLK & GR"
                         },
                         {
-                            "color_index": 1696,
+                            "color_index": 1712,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -640,7 +645,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1697,
+                            "color_index": 1713,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -651,7 +656,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 1698,
+                            "color_index": 1714,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -662,7 +667,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1699,
+                            "color_index": 1715,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -673,7 +678,7 @@
                             "color_short": "BL & GR"
                         },
                         {
-                            "color_index": 1700,
+                            "color_index": 1716,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -684,7 +689,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1701,
+                            "color_index": 1717,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -695,7 +700,7 @@
                             "color_short": "SLVR & GR"
                         },
                         {
-                            "color_index": 1702,
+                            "color_index": 1718,
                             "breed_name_url": "bouvier-des-flandres",
                             "breed_name": "Bouvier des Flandres",
                             "akc_code": "806",
@@ -807,8 +812,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23743%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -856,8 +861,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -908,8 +913,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -934,8 +939,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -960,8 +965,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1064,8 +1069,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1075,7 +1080,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1416,32 +1423,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Bouvier des Flandres roughly translates as \u201ccowherd of Flanders.\u201d In the breed\u2019s formative years, it was called \u201cvuilbaard\u201d (\u201cdirty beard\u201d), \u201ckoehond\u201d (\u201ccow dog\u201d), and \u201ctoucher de boeuf or pic\u201d (\u201ccattle driver\u201d)\u2014apt descriptions of this majestic herder. Belgium once had several \u201cbouvier\u201d breeds; the Bouvier des Flandres is the last to exist in any great numbers.</p>\n<p>In medieval times, when the Bouvier was first conceived, Flanders was a principality encompassing parts of modern-day France, Belgium, and The Netherlands. (To this day, both France and Belgium claim the Bouvier as a native breed.) As the breed\u2019s many early names suggest, moving cattle was the Bouvier\u2019s primary occupation. But the thrifty farmers of France and the Low Countries preferred owning one versatile dog instead of a team of specialists, so Bouviers earned their keep as herders, watchdogs, guardians, and cart-pullers.</p>\n<p>By the turn of the 20th century, Bouviers were attracting the attention of international dog fanciers far from the farms and pastures of Flanders. A Belgian breed club was formed, and French and Belgian experts drew up a written standard. With the outbreak of World War I, however, the Bouvier\u2019s bucolic homeland became a nightmarish battlefield. The region\u2019s farmers were displaced, and their dogs lost or destroyed.</p>\n<p>The Belgian army was responsible for keeping the breed alive, and Bouviers distinguished themselves as courageous and resourceful dogs of war. In peacetime, Bouviers burnished their r\u00e9sum\u00e9 as European police K-9s and guide dogs for the blind.</p>\n<p>After the second world war the Bouvier was again nearly extinct, but European expatriates kept the breed alive in America. The American Bouvier des Flandres Club was formed in 1963.</p>\n",
-            "excerpt": "Bouvier des Flandres roughly translates as \u201ccowherd of Flanders.\u201d In the breed\u2019s formative years, it was called \u201cvuilbaard\u201d (\u201cdirty beard\u201d), \u201ckoehond\u201d (\u201ccow dog\u201d), and \u201ctoucher de boeuf or pic\u201d (\u201ccattle driver\u201d)\u2014apt descriptions of this majestic herder. Belgium once had several&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1450,6 +1439,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Bouvier Des Flandres"
+        "breed_name_formatted": "Bouvier Des Flandres",
+        "shopCta": false
     }
 }

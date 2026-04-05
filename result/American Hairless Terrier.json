@@ -12,14 +12,14 @@
                 "american-hairless-terrier": {
                     "breed_name_url": "american-hairless-terrier",
                     "breed_name": "American Hairless Terrier",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Like all breeds there may be some health issues, like cardiac disease, hip dysplasia, patellar luxation and Legg-Calve-Perthes. Some dogs may be faced with these health challenges in their lives, but the majority of American Hairless Terriers are healthy dogs.</p>",
                     "akc_org_health": "<p>Responsible breeders screen for health conditions such as hip dysplasia, cardiac conditions, luxating patella (a dislocated kneecap similar to what is called a 'trick knee' in humans), and Legg-Calve-Perthes disease, a hip condition that can be corrected with surgery. Skin problems are quite rare in the breed. As with all breeds, an American Hairless Terrier's ears should be checked regularly to remove foreign matter and avoid a buildup of wax, and the teeth should be brushed regularly.</p>",
                     "akc_org_nutrition": "<p>The American Hairless Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The American Hairless Terrier actually comes in two varieties: coated and hairless. For either type, grooming needs are minimal. For the hairless variety, there is little maintenance involved other than keeping the ears clean and making sure the dog is protected from sunburn. The variety with a short, shiny coat is almost as carefree. They hardly shed, so all that's called for is a quick session with a soft bristle brush once a week, and an occasional bath as needed. As with all breeds, the American Hairless Terrier's nails should be trimmed regularly.</p>",
+                    "akc_org_grooming": "<p>The American Hairless Terrier actually comes in two varieties: coated and hairless. For either type, grooming needs are minimal. For the hairless variety, there is little maintenance involved other than keeping the ears clean and making sure the dog is protected from sunburn. The variety with a short, shiny coat is almost as carefree. They hardly shed, so all that's called for is a quick session with a soft bristle brush once a week, and an occasional bath as needed. As with all breeds, the American Hairless Terrier'\u00bfs nails should be trimmed regularly.</p>",
                     "akc_org_exercise": "<p>The American Hairless Terrier has only moderate exercise needs. They have to go outside several times a day, of course, but brief daily sessions in a fenced-in yard or on regular walks will generally be all they require. They enjoy activity but are also quite happy to curl up on the couch next to their owner. The breed is friendly and happy to play with people or other dogs. Thanks to their high trainability, they can do well in a wide range of canine activities such as obedience, rally, and agility competitions.</p>",
                     "akc_org_training": "<p>As with all breeds, early socialization and puppy training classes are recommended. Gently exposing the puppy to a wide variety of people, places, and situations between the ages of about 7 weeks and 4 months will help him develop into a well-adjusted, well-mannered adult. Puppy training classes help owners learn how to recognize and avert any behavior problems and enhance the bond between the puppy and owner. The American Hairless Terrier is very intelligent and eager to please, so training is usually an easy and enjoyable activity.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "14-16 years",
                     "related_breeds": "Peruvian Inca Orchid, Rat Terrier, Smooth Fox Terrier, Chinese Crested, Xoloitzcuintli",
                     "links": [],
+                    "popularity_2025": 108,
                     "popularity_2024": 125,
                     "popularity_2023": 112,
                     "popularity_2022": 120,
@@ -96,6 +97,7 @@
                             "life_expectancy": "12-18 years",
                             "related_breeds": "Toy Fox Terrier, Smooth Fox Terrier, American Hairless Terrier, Teddy Roosevelt Terrier, Parson Russell Terrier",
                             "links": [],
+                            "popularity_2025": 84,
                             "popularity_2024": 81,
                             "popularity_2023": 86,
                             "popularity_2022": 85,
@@ -123,6 +125,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Wire Fox Terrier, Parson Russell Terrier, Russell Terrier, Teddy Roosevelt Terrier, Toy Fox Terrier",
                             "links": [],
+                            "popularity_2025": 144,
                             "popularity_2024": 139,
                             "popularity_2023": 133,
                             "popularity_2022": 141,
@@ -150,6 +153,7 @@
                             "life_expectancy": "13-18 years",
                             "related_breeds": "Xoloitzcuintli, Peruvian Inca Orchid, Chihuahua, Papillon, American Hairless Terrier",
                             "links": [],
+                            "popularity_2025": 72,
                             "popularity_2024": 68,
                             "popularity_2023": 79,
                             "popularity_2022": 80,
@@ -177,6 +181,7 @@
                             "life_expectancy": "13-18 years",
                             "related_breeds": "Peruvian Inca Orchid, Chinese Crested, Manchester Terrier (Standard), Chihuahua, American Hairless Terrier",
                             "links": [],
+                            "popularity_2025": 123,
                             "popularity_2024": 119,
                             "popularity_2023": 122,
                             "popularity_2022": 116,
@@ -192,7 +197,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -492,7 +497,7 @@
                 "american-hairless-terrier": {
                     "markings": [
                         {
-                            "marking_index": 108,
+                            "marking_index": 109,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -502,7 +507,7 @@
                             "markings_short": "BRDL PTS"
                         },
                         {
-                            "marking_index": 109,
+                            "marking_index": 110,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -512,7 +517,7 @@
                             "markings_short": "BRDL"
                         },
                         {
-                            "marking_index": 110,
+                            "marking_index": 111,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -522,7 +527,7 @@
                             "markings_short": "TN MKGS"
                         },
                         {
-                            "marking_index": 111,
+                            "marking_index": 112,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -532,7 +537,7 @@
                             "markings_short": "TN PTS"
                         },
                         {
-                            "marking_index": 112,
+                            "marking_index": 113,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -542,7 +547,7 @@
                             "markings_short": "SBL"
                         },
                         {
-                            "marking_index": 113,
+                            "marking_index": 114,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -552,7 +557,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 114,
+                            "marking_index": 115,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -562,7 +567,7 @@
                             "markings_short": "WH MKGS TAN PTS"
                         },
                         {
-                            "marking_index": 115,
+                            "marking_index": 116,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -578,7 +583,7 @@
                 "american-hairless-terrier": {
                     "colors": [
                         {
-                            "color_index": 394,
+                            "color_index": 400,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -589,7 +594,7 @@
                             "color_short": "APCT"
                         },
                         {
-                            "color_index": 395,
+                            "color_index": 401,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -600,7 +605,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 396,
+                            "color_index": 402,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -611,7 +616,7 @@
                             "color_short": "BLK SBL RD"
                         },
                         {
-                            "color_index": 397,
+                            "color_index": 403,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -622,7 +627,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 398,
+                            "color_index": 404,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -633,7 +638,7 @@
                             "color_short": "BL FN"
                         },
                         {
-                            "color_index": 399,
+                            "color_index": 405,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -644,7 +649,7 @@
                             "color_short": "CHLT"
                         },
                         {
-                            "color_index": 400,
+                            "color_index": 406,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -655,7 +660,7 @@
                             "color_short": "LMN"
                         },
                         {
-                            "color_index": 401,
+                            "color_index": 407,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -666,7 +671,7 @@
                             "color_short": "LI DLUT"
                         },
                         {
-                            "color_index": 402,
+                            "color_index": 408,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -677,7 +682,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 403,
+                            "color_index": 409,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -688,7 +693,7 @@
                             "color_short": "RD SBL"
                         },
                         {
-                            "color_index": 404,
+                            "color_index": 410,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -699,7 +704,7 @@
                             "color_short": "WH & APCT"
                         },
                         {
-                            "color_index": 405,
+                            "color_index": 411,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -710,7 +715,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 406,
+                            "color_index": 412,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -721,7 +726,7 @@
                             "color_short": "WH BLK SBL RD"
                         },
                         {
-                            "color_index": 407,
+                            "color_index": 413,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -732,7 +737,7 @@
                             "color_short": "WH & BL"
                         },
                         {
-                            "color_index": 408,
+                            "color_index": 414,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -743,7 +748,7 @@
                             "color_short": "WH & BL FN"
                         },
                         {
-                            "color_index": 409,
+                            "color_index": 415,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -754,7 +759,7 @@
                             "color_short": "WH & CHLT"
                         },
                         {
-                            "color_index": 410,
+                            "color_index": 416,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -765,7 +770,7 @@
                             "color_short": "WH & LMN"
                         },
                         {
-                            "color_index": 411,
+                            "color_index": 417,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -776,7 +781,7 @@
                             "color_short": "WH & RD"
                         },
                         {
-                            "color_index": 412,
+                            "color_index": 418,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -787,7 +792,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 413,
+                            "color_index": 419,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -798,7 +803,7 @@
                             "color_short": "BLK TN & WH"
                         },
                         {
-                            "color_index": 414,
+                            "color_index": 420,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -809,7 +814,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 415,
+                            "color_index": 421,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -820,7 +825,7 @@
                             "color_short": "BLK BRDL & WH"
                         },
                         {
-                            "color_index": 416,
+                            "color_index": 422,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -831,7 +836,7 @@
                             "color_short": "BL & TN"
                         },
                         {
-                            "color_index": 417,
+                            "color_index": 423,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -842,7 +847,7 @@
                             "color_short": "BL TN & WH"
                         },
                         {
-                            "color_index": 418,
+                            "color_index": 424,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -853,7 +858,7 @@
                             "color_short": "BL BRDL"
                         },
                         {
-                            "color_index": 419,
+                            "color_index": 425,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -864,7 +869,7 @@
                             "color_short": "BL BRDL & WH"
                         },
                         {
-                            "color_index": 420,
+                            "color_index": 426,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -875,7 +880,7 @@
                             "color_short": "BL FN & WH"
                         },
                         {
-                            "color_index": 421,
+                            "color_index": 427,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -886,7 +891,7 @@
                             "color_short": "CHLT BRDL"
                         },
                         {
-                            "color_index": 422,
+                            "color_index": 428,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -897,7 +902,7 @@
                             "color_short": "CHLT & TN"
                         },
                         {
-                            "color_index": 423,
+                            "color_index": 429,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -908,7 +913,7 @@
                             "color_short": "LMN & WH"
                         },
                         {
-                            "color_index": 424,
+                            "color_index": 430,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -919,7 +924,7 @@
                             "color_short": "RD & TN"
                         },
                         {
-                            "color_index": 425,
+                            "color_index": 431,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -930,7 +935,7 @@
                             "color_short": "RD & WH"
                         },
                         {
-                            "color_index": 426,
+                            "color_index": 432,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -941,7 +946,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 427,
+                            "color_index": 433,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -952,7 +957,7 @@
                             "color_short": "RD BRDL & WH"
                         },
                         {
-                            "color_index": 428,
+                            "color_index": 434,
                             "breed_name_url": "american-hairless-terrier",
                             "breed_name": "American Hairless Terrier",
                             "akc_code": "231",
@@ -1064,8 +1069,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010318",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775202168",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23307%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -1113,8 +1118,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -1165,8 +1170,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1191,8 +1196,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1217,8 +1222,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1321,8 +1326,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1332,7 +1337,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1636,12 +1643,12 @@
                 }
             ],
             "standard": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/30172436/American-Hairless-Terrier-illustration1.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-illustration1.jpg",
                 "alt": "American Hairless Terrier illustration."
             }
         },
         "standard": {
-            "image": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/30172436/American-Hairless-Terrier-illustration1.jpg"
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-illustration1.jpg"
         },
         "puppies": {
             "image": {
@@ -1661,41 +1668,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The American Hairless Terrier, the only hairless breed indigenous to the United States, is a naturally occurring offshoot of the <a href=\"https://www.akc.org/dog-breeds/rat-terrier/\">Rat Terrier</a>.</p>\n<p>Rat Terriers have been around since the early 1800s, when they were developed in England as one of dozens of terrier breeds created to exterminate rats that carried disease and raided food supplies in town and country. Originally called \u201cFeists\u201d as a testament to their feisty temperament, these proto\u2013Rat Terriers were prodigious ratters. They were employed on farms (where one ferocious barnyard Feist was said to have dispatched 2,500 rats on a single day) and in the infamous rat pits, where spectators bet on the number of rats that their favorite terrier could kill.</p>\n<p>In the late 1800s, Feists were brought to rural America by British miners who sought a new life. It was here that the Feist was stabilized as a breed with crosses to the <a href=\"https://www.akc.org/dog-breeds/smooth-fox-terrier/\">Smooth Fox Terrier</a>. It is said that President Theodore Roosevelt, who adored his Feist named Skip, coined the name Rat Terrier.</p>\n<p>Fast-forward some 70 years, from Roosevelt\u2019s time to 1972. It was then, in Trout, Louisiana, that a strange thing happened: A hairless was born into a litter of midsize Rat Terriers of normally coated parents. (This is a good place to note that the hairless pups are born with a birth coat that falls out when they are several weeks old.) A couple named Edwin and Willie Scott acquired the hairless and named her Josephine. She was bred and produced Gypsy, a hairless female. Eight years later, after producing several litters of coated pups, Josephine gave birth to a pair of hairless siblings, Jemima and Snoopy. In 1983, Snoopy was bred to his sisters and sired several hairless offspring. A new breed, the American Rat Terrier, was born.</p>\n<p>The Scotts continued their breeding program, kept careful records, and founded the first club devoted to their new breed. The breed\u2019s AKC parent club, the American Hairless Terrier Club of America, was established in 2009; the breed gained full AKC recognition in 2016.</p>\n",
-            "excerpt": "The American Hairless Terrier, the only hairless breed indigenous to the United States, is a naturally occurring offshoot of the Rat Terrier. Rat Terriers have been around since the early 1800s, when they were developed in England as one of&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"American Hairless Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-06-e1512596111656.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-06-e1512596111656.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-06-e1512596111656-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-06-e1512596111656-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-06-e1512596111656-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"American Hairless Terrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-07-e1512596127964.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-07-e1512596127964.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-07-e1512596127964-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-07-e1512596127964-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/American-Hairless-Terrier-History-07-e1512596127964-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1704,6 +1684,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "American Hairless Terrier"
+        "breed_name_formatted": "American Hairless Terrier",
+        "shopCta": false
     }
 }

@@ -12,14 +12,14 @@
                 "skye-terrier": {
                     "breed_name_url": "skye-terrier",
                     "breed_name": "Skye Terrier",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "Skye Terriers are generally a healthy breed. Like all breeds there may be some health issues, like patellar luxation and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Skyes are healthy dogs.",
                     "akc_org_health": "Because of their long and low structure, Skye Terriers can experience disk injuries, and Skye puppies should never be allowed to go up and down stairs excessively or jump onto hard surfaces from any height. Owners should closely monitor their Skyes for any potential signs of cancer, such as mammary cancer and hemangiosarcoma. Other conditions that responsible breeders screen for include autoimmune disease, skin allergies, hip dysplasia, and luxating patellas.",
                     "akc_org_nutrition": "The Skye Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
-                    "akc_org_grooming": "The Skye's long, luxurious double coat appears more challenging to maintain than it actually is. It does require weekly brushing and combing with a soft or pin brush and a long-toothed comb to keep it free of tangles, but the breed requires no trimming in the form of clippering or scissoring, and the coat should be kept in a natural condition. Nails should be kept trimmed short; usually a trim every couple of weeks to a month is sufficient. Ears should be checked at least weekly and cleaned of any excess wax or debris to avoid ear infections. Baths can be given as needed'usually once a month will be enough. Do not scrub the coat during shampooing, as that can cause it to mat.",
+                    "akc_org_grooming": "The Skye's long, luxurious double coat appears more challenging to maintain than it actually is. It does require weekly brushing and combing with a soft or pin brush and a long-toothed comb to keep it free of tangles, but the breed requires no trimming in the form of clippering or scissoring, and the coat should be kept in a natural condition. Nails should be kept trimmed short; usually a trim every couple of weeks to a month is sufficient. Ears should be checked at least weekly and cleaned of any excess wax or debris to avoid ear infections. Baths can be given as needed'\u00bfusually once a month will be enough. Do not scrub the coat during shampooing, as that can cause it to mat.",
                     "akc_org_exercise": "The Skye Terrier has minimal exercise needs and will usually be content with whatever level of activity is comfortable for his owner. Even a short daily outing will benefit him both physically and mentally. Skyes enjoy play sessions and participating in canine sports with their people, and the breed can be found competing in dog shows and agility, obedience, and earthdog events.",
                     "akc_org_training": "The Skye is a very intelligent but strong-willed breed, calmer than many of the terrier breeds. They are amenable to training, provided it is consistent and done in a positive manner. They are sensitive to correction and will withdraw from harsh or negative training methods. Like all terriers, they can be stubborn, but they enjoy interaction with their humans and are eager to please. The Skye is reserved by nature and should be well socialized from a very young age to ensure a happy and outgoing personality. For those who understand the breed's temperament and raise the dog with love and proper training and socialization, there is no more delightful companion.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "No recommended health tests",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Cesky Terrier, West Highland White Terrier, Cairn Terrier, Glen of Imaal Terrier, Scottish Terrier",
                     "links": [],
+                    "popularity_2025": 181,
                     "popularity_2024": 179,
                     "popularity_2023": 185,
                     "popularity_2022": 189,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Scottish Terrier, Sealyham Terrier, Dandie Dinmont Terrier, West Highland White Terrier, Skye Terrier",
                             "links": [],
+                            "popularity_2025": 197,
                             "popularity_2024": 187,
                             "popularity_2023": 192,
                             "popularity_2022": 191,
@@ -107,6 +109,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Cairn Terrier, Norfolk Terrier, Norwich Terrier, Scottish Terrier, Australian Terrier",
                             "links": [],
+                            "popularity_2025": 45,
                             "popularity_2024": 41,
                             "popularity_2023": 43,
                             "popularity_2022": 45,
@@ -134,6 +137,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Skye Terrier, West Highland White Terrier, Norwich Terrier, Border Terrier, Scottish Terrier",
                             "links": [],
+                            "popularity_2025": 68,
                             "popularity_2024": 71,
                             "popularity_2023": 68,
                             "popularity_2022": 70,
@@ -161,6 +165,7 @@
                             "life_expectancy": "10-15 years",
                             "related_breeds": "Skye Terrier, Dandie Dinmont Terrier, Norfolk Terrier, Sealyham Terrier, Norwich Terrier",
                             "links": [],
+                            "popularity_2025": 165,
                             "popularity_2024": 176,
                             "popularity_2023": 170,
                             "popularity_2022": 169,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12 years",
                             "related_breeds": "Skye Terrier, Cairn Terrier, West Highland White Terrier, Soft Coated Wheaten Terrier, Kerry Blue Terrier",
                             "links": [],
+                            "popularity_2025": 57,
                             "popularity_2024": 54,
                             "popularity_2023": 59,
                             "popularity_2022": 60,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -456,8 +462,8 @@
                 "skye-terrier": {
                     "breed_name_url": "skye-terrier",
                     "breed_name": "Skye Terrier",
-                    "akc_org_blurb": "The heavenly breed with the heart of a lion,' the long, low, and level Skye Terrier is among the AKC's most distinctive-looking breeds. This elegant but sturdy aristocrat was bred as an exterminator on Scotland's remote Isle of Skye.",
-                    "akc_org_about": "Long, low, and level, this unique earthdog is among the AKC's most distinctive-looking breeds. Skyes stand 9 or 10 inches high and feature a long, flat-lying coat and peekaboo hairdo. They're known for big, feathery ears that stand up like bat wings, but Skyes can also have 'drop ears,' which lie flat against the large, long head. Beneath the profuse coat are short, muscular legs and a deep chest. When seen in profile, these elegant but substantial terriers are twice as long as they are high.",
+                    "akc_org_blurb": "The heavenly breed with the heart of a lion,'\u009d the long, low, and level Skye Terrier is among the AKC's most distinctive-looking breeds. This elegant but sturdy aristocrat was bred as an exterminator on Scotland's remote Isle of Skye.",
+                    "akc_org_about": "Long, low, and level, this unique earthdog is among the AKC's most distinctive-looking breeds. Skyes stand 9 or 10 inches high and feature a long, flat-lying coat and peekaboo hairdo. They're known for big, feathery ears that stand up like bat wings, but Skyes can also have 'drop ears,'\u009d which lie flat against the large, long head. Beneath the profuse coat are short, muscular legs and a deep chest. When seen in profile, these elegant but substantial terriers are twice as long as they are high.",
                     "mp_description": "Having long been a companion to nobility, the Skye Terrier is prized for its loyalty and devotion. He's more refined and dignified than other working terrier, but he still has lots of his terrier traits, including fearlessness and curiosity. Whether on long walks or curled up on the couch with you, he's an affectionate and uncommonly loyal companion. Your Skye Terrier puppy needs early socialization to overcome his natural reserve and sensitive, but firm training. Once you've earned his affection, he will love you unreservedly for life."
                 }
             },
@@ -503,7 +509,7 @@
                 "skye-terrier": {
                     "colors": [
                         {
-                            "color_index": 336,
+                            "color_index": 342,
                             "breed_name_url": "skye-terrier",
                             "breed_name": "Skye Terrier",
                             "akc_code": "220",
@@ -514,7 +520,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 337,
+                            "color_index": 343,
                             "breed_name_url": "skye-terrier",
                             "breed_name": "Skye Terrier",
                             "akc_code": "220",
@@ -525,7 +531,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 338,
+                            "color_index": 344,
                             "breed_name_url": "skye-terrier",
                             "breed_name": "Skye Terrier",
                             "akc_code": "220",
@@ -536,7 +542,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 339,
+                            "color_index": 345,
                             "breed_name_url": "skye-terrier",
                             "breed_name": "Skye Terrier",
                             "akc_code": "220",
@@ -547,7 +553,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 340,
+                            "color_index": 346,
                             "breed_name_url": "skye-terrier",
                             "breed_name": "Skye Terrier",
                             "akc_code": "220",
@@ -558,7 +564,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 341,
+                            "color_index": 347,
                             "breed_name_url": "skye-terrier",
                             "breed_name": "Skye Terrier",
                             "akc_code": "220",
@@ -569,7 +575,7 @@
                             "color_short": "PLTM"
                         },
                         {
-                            "color_index": 342,
+                            "color_index": 348,
                             "breed_name_url": "skye-terrier",
                             "breed_name": "Skye Terrier",
                             "akc_code": "220",
@@ -587,12 +593,12 @@
                     "breed_name_url": "skye-terrier",
                     "breed_name": "Skye Terrier",
                     "breed_club_name": "Skye Terrier Club of America",
-                    "breed_club_url": "http://www.stca.us",
+                    "breed_club_url": "Skyeterrierclubofamerica.org",
                     "breed_club_pdf_url": "http://clubs.akc.org/skye/HTML/Rescue.htm",
                     "breed_rescue_url": null,
                     "national_breed_club": "Skye Terrier Club of America",
-                    "national_breed_club_url": "http://www.stca.us",
-                    "breed_referral_contact_name": "Marie Hammaker",
+                    "national_breed_club_url": "Skyeterrierclubofamerica.org",
+                    "breed_referral_contact_name": "Marie Hamaker",
                     "breed_referral_contact_phone_number": "(814) 653-2280",
                     "breed_referral_contact_email": "railwaymarie1@comcast.net",
                     "breed_referral_contact_address": "416 HILL ST\nREYNOLDSVILLE, PA 15851-1216",
@@ -681,8 +687,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25721%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -730,8 +736,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -782,8 +788,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -808,8 +814,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -834,8 +840,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -938,8 +944,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -949,7 +955,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1284,32 +1292,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Skye is the largest, most northerly of Scotland\u2019s Inner Hebrides islands. In the 1600s the rugged, hard-coated terrier bred by the island\u2019s farmers to control the fox and badger population became a favorite of British nobles, an unusual development for a working farm dog. The peak of Skye popularity came in the late 19th century, when Queen Victoria championed the breed. These were the days, a historian wrote, when \u201ca duchess would almost be ashamed to be seen in the park unaccompanied by her long-coated Skye.\u201d</p>\n",
-            "excerpt": "Skye is the largest, most northerly of Scotland\u2019s Inner Hebrides islands. In the 1600s the rugged, hard-coated terrier bred by the island\u2019s farmers to control the fox and badger population became a favorite of British nobles, an unusual development for&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1318,6 +1308,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Skye Terrier"
+        "breed_name_formatted": "Skye Terrier",
+        "shopCta": false
     }
 }

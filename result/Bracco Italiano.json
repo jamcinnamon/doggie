@@ -12,24 +12,24 @@
                 "bracco-italiano": {
                     "breed_name_url": "bracco-italiano",
                     "breed_name": "Bracco Italiano",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/11/19123111/Bracco-Italiano-Club-of-America-Health-Statement-FINAL.pdf",
                     "mp_health": "<p>The Bracco is an overall healthy breed, and responsible breeders screen their stock for health conditions such as hip and elbow dysplasia, eye anomalies such as entropion, ectropion, and cataracts, and kidney disorders such as renal amyloidosis. To avoid orthopedic stresses on their fast-growing bodies, Bracco puppies should be fed a balanced food and should not be run on hard surfaces such as on concrete or perform repeated high-impact exercises until at least one year of age. Check the Bracco's long, pendulous ears for ear infections, and use a veterinarian-recommended ear cleaner once or twice weekly to keep the ear clean and dry to prevent infections.</p>",
                     "akc_org_health": "<p>The Bracco is an overall healthy breed, and responsible breeders screen their stock for health conditions such as hip and elbow dysplasia, eye anomalies such as entropion, ectropion, and cataracts, and kidney disorders such as renal amyloidosis. To avoid orthopedic stresses on their fast-growing bodies, Bracco puppies should be fed a balanced food and should not be run on hard surfaces such as on concrete or perform repeated high-impact exercises until at least one year of age. Check the Bracco's long, pendulous ears for ear infections, and use a veterinarian-recommended ear cleaner once or twice weekly to keep the ear clean and dry to prevent infections.</p>",
                     "akc_org_nutrition": "<p>The Bracco Italiano should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Bracchi Italiani are easy to groom. Their short coats require minimal care and their long ears require routine cleaning to minimize the risk of ear infections. Beyond that, the occasional bath will keep them clean and looking their best. Their nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting and cracking. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>The Bracco is a moderate- to high-energy breed that requires daily exercise and mental stimulation. This can be accomplished by running free in a safe, enclosed space or by scheduled exercises such as daily jogs. At least 30 minutes of exercise per day is needed, but more is preferred. Furthermore, to be happy, they need time each day spent with their family doing organized training or playing.</p>",
                     "akc_org_training": "<p>A Bracco needs a calm, patient trainer who is gentle but firm. This breed may be slightly independent, but for the most part, they are eager to please and are thrilled when they see they've made you happy. They are most suited to a home that will use their hunting ability and give them a job to do. However, in lieu of hunting, training for dog sports like agility, obedience and rally can also be a great way to give your dog the physical and mental stimulation he needs.</p>",
-                    "text_yumove_link": "",
-                    "test_1": "No recommended health tests",
-                    "test_2": "",
-                    "test_3": "",
-                    "test_4": "",
+                    "text_yumove_link": null,
+                    "test_1": "Hips: X-rays evaluated by OFA or PennHip",
+                    "test_2": "Elbows: X-rays evaluated by OFA",
+                    "test_3": "OFA Eyes",
+                    "test_4": "Kidney Health Testing",
                     "test_5": "",
                     "test_6": "",
                     "test_7": "",
                     "test_8": "",
                     "test_9": "",
-                    "tests_pipe_delimited_list": "No recommended health tests"
+                    "tests_pipe_delimited_list": "Hips: X-rays evaluated by OFA or PennHip | Elbows: X-rays evaluated by OFA | OFA Eyes | Kidney Health Testing"
                 }
             },
             "basics": {
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-14 years",
                     "related_breeds": "Spinone Italiano, Pointer, Segugio Italiano, Bloodhound, Braque du Bourbonnais",
                     "links": [],
+                    "popularity_2025": 136,
                     "popularity_2024": 132,
                     "popularity_2023": 152,
                     "related_groups_characteristics": "Best Dog Breeds for Kids, Largest Dog Breeds",
@@ -72,6 +73,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Bracco Italiano, Segugio Italiano, Pudelpointer, Otterhound, Wirehaired Pointing Griffon",
                             "links": [],
+                            "popularity_2025": 113,
                             "popularity_2024": 120,
                             "popularity_2023": 119,
                             "popularity_2022": 112,
@@ -99,6 +101,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Portuguese Pointer, German Shorthaired Pointer, Slovakian Wirehaired Pointer, Pudelpointer, Braque du Bourbonnais",
                             "links": [],
+                            "popularity_2025": 111,
                             "popularity_2024": 121,
                             "popularity_2023": 125,
                             "popularity_2022": 107,
@@ -143,6 +146,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Hanoverian Scenthound, Transylvanian Hound, Bluetick Coonhound, Bavarian Mountain Scent Hound, Black and Tan Coonhound",
                             "links": [],
+                            "popularity_2025": 59,
                             "popularity_2024": 58,
                             "popularity_2023": 53,
                             "popularity_2021": 50,
@@ -174,7 +178,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -518,9 +522,9 @@
                             "akc_code": "133",
                             "standard_alternate": "S",
                             "conformation_eligible": null,
-                            "cde_color": "499",
-                            "color_long": "White & Chestnut",
-                            "color_short": "WH & CHSNT"
+                            "cde_color": "204",
+                            "color_long": "White & Brown",
+                            "color_short": "WH & BR"
                         }
                     ]
                 }
@@ -536,7 +540,7 @@
                     "national_breed_club": "Bracco Italiano Club of America",
                     "national_breed_club_url": "https://www.thebraccoclub.org/",
                     "breed_referral_contact_name": "Allison Schultz",
-                    "breed_referral_contact_phone_number": "(701) 696-2114",
+                    "breed_referral_contact_phone_number": "(847) 976-7324",
                     "breed_referral_contact_email": "delcaos@icloud.com",
                     "breed_referral_contact_address": "31696 270th St\nBadger, MN 56714",
                     "breed_referral_directory_title": "",
@@ -624,8 +628,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23794%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -673,8 +677,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -725,8 +729,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -751,8 +755,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -777,8 +781,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -881,8 +885,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -892,7 +896,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1257,45 +1263,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. "
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Bracco Italiano has been called the oldest European pointer, and its history reaches back to the fourth or fifth century BC. While the exact ancestral origins are unknown, it is generally accepted that the Bracco Italiano was first a cross between the Segugio Italiano and the Asiatic Mastiff, which has since become extinct.\u00a0The breed was developed in northern Italy, with two distinct varieties: the white-and-orange-colored variety known to be from the Piedmont region and the roan-and-brown from Lombardy.<br />\nBy the medieval period, the breed had become well-established and the Italian aristocracy exported the Bracco across the Old World. The Bracco\u2019s popularity peaked during the Renaissance, and they remained at healthy numbers until the turn of the twentieth century, when they faced a sharp decline.<br />\nBy the end of the 1800s, the Bracco Italiano faced extinction. Over the years, crossing with hounds and poor breeding resulted in dogs that were too heavily built to perform their work, and the breed suffered from various health problems. Diligent breeding selection and care aided in rebuilding the breed. In the 1920s, it was decided to unify the two variations of the breed in order to preserve genetic diversity.<br />\nFirst, the Piedmontese Pointer was a dog of lighter construction and color, and it originated in the Piedmont region of Italy, as its name suggests. This dog was used for work in the mountains, which its conformation and temperament reflected. The Piedmontese dog was smaller than its counterpart in Lombardy, and its hunting style was reminiscent of some western European pointers in that it traveled with a jaunty gallop. This dog was primarily white, with or without orange markings.<br />\nAlternately, the Lombard Pointer was a rich brown roan and had a heavier body type. This dog was used for hunting in the marshy lowlands, and was a trotting breed. These big dogs were bred both for their eye appeal and natural hunting ability.<br />\nShortly after the breed was officially unified, the working standard was written and released, and in 1949 the Societa Amatori Bracco Italiano was founded in Italy. When the Italian conformation standard was published, it incorporated aspects of both breed types, resulting in noted variability within the standard. The breed standard had existed for over a century prior to being compiled into this single document.<br />\nThe Bracco Italiano was brought to the United Kingdom in the late 1980s, however the United States did not experience the Italian Pointer until approximately 1994. In 2001, the Bracco was accepted into the AKC Foundation Stock Service. In 2005, the first national \u201cGathering\u201d was held, and the Bracco Italiano Club of America was founded in 2007.</p>\n",
-            "excerpt": "The Bracco Italiano has been called the oldest European pointer, and its history reaches back to the fourth or fifth century BC. While the exact ancestral origins are unknown, it is generally accepted that the Bracco Italiano was first a&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A historical photograph of a Bracco Italiano walking in profile hunting in a field.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/13114849/A-historical-photograph-of-a-Bracco-Italiano-walking-in-profile-hunting-in-a-field-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/13114849/A-historical-photograph-of-a-Bracco-Italiano-walking-in-profile-hunting-in-a-field-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/13114849/A-historical-photograph-of-a-Bracco-Italiano-walking-in-profile-hunting-in-a-field-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/13114849/A-historical-photograph-of-a-Bracco-Italiano-walking-in-profile-hunting-in-a-field-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/13114849/A-historical-photograph-of-a-Bracco-Italiano-walking-in-profile-hunting-in-a-field-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Bracco Italiano sitting in the garden.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-05.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-05.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-05-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-05-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-05-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Bracchi Italiani head portrait in profile outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Bracco-Italiano-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1304,6 +1279,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Bracco Italiano"
+        "breed_name_formatted": "Bracco Italiano",
+        "shopCta": false
     }
 }

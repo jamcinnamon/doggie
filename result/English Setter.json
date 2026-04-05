@@ -15,11 +15,11 @@
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/23123642/English-Setter-Health-Statements-November-2014.pdf",
                     "mp_health": "<p>English Setters are generally a healthy breed. Like all breeds there may be some health issues, like hip and elbow dysplasia and congenital deafness. Some dogs may be faced with these health challenges in their lives, but the majority of English Setters are healthy dogs.</p>",
                     "akc_org_health": "<p>English Setters are generally healthy dogs. Responsible breeders screen their breeding stock for health concerns such as elbow and hip dysplasia and deafness. The breed can experience bloat, a sudden, life-threatening stomach condition, and owners should learn what signs to look out for and what to do should it occur. The ears should be checked regularly for signs of infection.</p>",
-                    "akc_org_nutrition": "<p>English Setter puppies should be fed small amounts three times a day. Once the dog is a year old, feeding a good-quality dog food twice a day is ideal. Keep in mind that English Setters can easily overeat and become obese, so you'll need to monitor your dog's diet his entire life to make sure he maintains a healthy weight. And the breed loves to 'counter surf''try to not leave tempting food items within reach, and use positive training to discourage the behavior. An English Setter's nose can lead him to food anywhere: Some have been known to get into the dishwasher following the scent of a morsel left on a plate!</p>",
+                    "akc_org_nutrition": "<p>English Setter puppies should be fed small amounts three times a day. Once the dog is a year old, feeding a good-quality dog food twice a day is ideal. Keep in mind that English Setters can easily overeat and become obese, so you'll need to monitor your dog's diet his entire life to make sure he maintains a healthy weight. And the breed loves to 'counter surf'\u009d'\u00bftry to not leave tempting food items within reach, and use positive training to discourage the behavior. An English Setter's nose can lead him to food anywhere: Some have been known to get into the dishwasher following the scent of a morsel left on a plate!</p>",
                     "akc_org_grooming": "<p>To keep their long, silky coats beautiful, English Setters need to be brushed at least once a week with a soft bristle brush. A long-toothed metal dog comb can also come in handy for gently working through areas where tangles may be beginning to form. Left unattended, tangles and mats are uncomfortable for your dog and can cause skin problems to develop. Regular trimming around the face, feet, and other areas can keep your English Setter looking neat. Nails should be trimmed once a month, and a bath every four to six weeks keeps the English Setter's coat and skin clean and healthy.</p>",
                     "akc_org_exercise": "<p>An English Setter needs regular exercise to stay happy and healthy. Ideally this could be a daily vigorous run or play session in a large, securely fenced area. Many owners don't have access to such an area, however, so they may ride a bicycle with their English Setter alongside on a leash, jog with him, or take him for long walks or hikes. Because their bones and joints may not reach mature strength until two years of age, it's best to avoid very strenuous or high-impact activity with puppies and young dogs. Even though they are energetic athletes when outdoors, English Setters will usually settle right down as quiet companions in the home after their daily run or walk.</p>",
-                    "akc_org_training": "<p>English Setters are sensible, good-natured, and devoted companions. They are very sensitive and take reprimands to heart, so it's best to teach them with positive reinforcement rather than punishment. Their keen nose and prey drive can lead them to follow their instincts'but this can get them into trouble, so it's important to start training early and be consistent. As puppies they're especially curious about everything, so remember to keep valuable or dangerous items out of reach. When given the attention, training, and exercise he needs, an English Setter is wonderfully companionable and pleasantly manageable in the home.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>English Setters are sensible, good-natured, and devoted companions. They are very sensitive and take reprimands to heart, so it's best to teach them with positive reinforcement rather than punishment. Their keen nose and prey drive can lead them to follow their instincts'\u00bfbut this can get them into trouble, so it's important to start training early and be consistent. As puppies they're especially curious about everything, so remember to keep valuable or dangerous items out of reach. When given the attention, training, and exercise he needs, an English Setter is wonderfully companionable and pleasantly manageable in the home.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Thyroid Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12 years",
                     "related_breeds": "Irish Red and White Setter, Irish Setter, Pudelpointer, German Longhaired Pointer, Gordon Setter",
                     "links": [],
+                    "popularity_2025": 89,
                     "popularity_2024": 93,
                     "popularity_2023": 97,
                     "popularity_2022": 93,
@@ -80,6 +81,7 @@
                             "life_expectancy": "11-15 years",
                             "related_breeds": "English Setter, Irish Setter, English Springer Spaniel, Welsh Springer Spaniel, Gordon Setter",
                             "links": [],
+                            "popularity_2025": 162,
                             "popularity_2024": 170,
                             "popularity_2023": 165,
                             "popularity_2022": 168,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "English Setter, Irish Red and White Setter, English Springer Spaniel, Brittany, Gordon Setter",
                             "links": [],
+                            "popularity_2025": 73,
                             "popularity_2024": 85,
                             "popularity_2023": 76,
                             "popularity_2022": 71,
@@ -171,6 +174,7 @@
                                 "mp_url": "marketplace.akc.org/puppies/",
                                 "akc_url": "https://akc.org/dog-breeds/gordon-setter"
                             },
+                            "popularity_2025": 104,
                             "popularity_2024": 109,
                             "popularity_2023": 106,
                             "popularity_2022": 99,
@@ -186,7 +190,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -441,7 +445,7 @@
                     "breed_name_url": "english-setter",
                     "breed_name": "English Setter",
                     "akc_org_blurb": "The English Setter is a medium-sized sporting dog of sweet temper and show-stopping good looks. It is one of the AKC's four British setters created to work on the distinctly different terrains of England, Ireland, and Scotland.",
-                    "akc_org_about": "English Setters are elegant but solid dogs of beauty and charm. The word 'belton,' unique to the breed, describes the speckled coat patterns of colors that sound good enough to eat: liver, lemon, and orange among them. Under the showy coat is a well-balanced hunter standing about 25 inches at the shoulder.\n\n\n\n A graceful neck carries a long, oval-shaped head proudly, and dark brown eyes convey a soft expression. The merry English Setter is known as the gentleman of the dog world but is game and boisterous at play. English Setters get on well with other dogs and people. A veteran all-breed dog handler says, 'As a breed to share one's life and living space with, no other breed gives me more pleasure than the English Setter.'",
+                    "akc_org_about": "English Setters are elegant but solid dogs of beauty and charm. The word 'belton,'\u009d unique to the breed, describes the speckled coat patterns of colors that sound good enough to eat: liver, lemon, and orange among them. Under the showy coat is a well-balanced hunter standing about 25 inches at the shoulder.\n\n\n\n A graceful neck carries a long, oval-shaped head proudly, and dark brown eyes convey a soft expression. The merry English Setter is known as the gentleman of the dog world but is game and boisterous at play. English Setters get on well with other dogs and people. A veteran all-breed dog handler says, 'As a breed to share one's life and living space with, no other breed gives me more pleasure than the English Setter.'\u009d",
                     "mp_description": "Your English Setter puppy has hunting in his genes and the breed excels as bird dogs as well as in obedience and agility activities. They are as affectionate as they are graceful and beautiful. The English Setter wants to be with his people and won't be happy left alone in a kennel or yard. He's a gentle, loving family dog who thrives on lots of vigorous exercise in a fenced yard or on the leash. And if you're hunter, you can't ask for a better partner. Keep his elegant feathered coat at its best with regular brushing and grooming."
                 }
             },
@@ -654,8 +658,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24291%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -703,8 +707,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -755,8 +759,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -781,8 +785,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -807,8 +811,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -911,8 +915,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -922,7 +926,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1287,41 +1293,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community  thanks to AKC Breed Clubs located in every state  and more than 450 AKC Rescue Network groups across the country. The English Setter Association of America, Inc. is the official AKC Parent Club representing the English Setter in the US."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The English Setter&#8217;s history goes back some 400-500 years. Early authorities say the breed precedes the <a href=\"https://www.akc.org/dog-breeds/pointer/\">Pointer</a> in development. Evidence in sportsmen&#8217;s writings suggest the English Setter was originally produced from crosses of the Spanish pointer, the large water spaniel, and the <a href=\"https://www.akc.org/dog-breeds/english-springer-spaniel/\">Springer Spaniel</a>.</p>\n<p>The Setter was developed to\u00a0lay down quietly, or \u201cset,\u201d when they located game birds. This style of hunting at the time would then require the hunter to cast a net in the area, sometimes covering the dog as well, and flush and harvest the birds that were ensnared. This low-lying method was ideal for net hunting as a standing dog on point would be much more easily tangled in the net. Any breed that &#8220;set&#8221; was branded a setter, but ultimately, the Setting Spaniel&#8217;s keen nose and superiority in finding birds made it the best choice in the selective breeding that developed dogs for this particular purpose.\u00a0In the 18th century, firearms replaced the nets and further selective breeding developed an upright point in Setters, the better to see the dog from a distance. The 19th century saw a divergence of Setters into different breeds, evolving based on their location and the terrain in which they hunted.</p>\n<p>Considerable credit for the development of the modern Setter goes to Edward Laverack of England, who, in 1825, obtained &#8220;Ponto&#8221; and &#8220;Old Moll,&#8221; products of a 35-year-old English Setter line. Another prominent figure in this breed&#8217;s development was R. LL. Purcell Llewellyn of Wales. Though he had bought his dogs from Laverack, Llewellyn&#8217;s focus was on field performance, unlike Laverack, who is mostly associated with the show Setter. Once the breed was exported to America in the 19th century, C.N. Myers of Blue Bar Kennels in Pennsylvania played a major role in the development of the English Setter in the states.</p>\n",
-            "excerpt": "The English Setter&#8217;s history goes back some 400-500 years. Early authorities say the breed precedes the Pointer in development. Evidence in sportsmen&#8217;s writings suggest the English Setter was originally produced from crosses of the Spanish pointer, the large water spaniel,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage portrait of an English Setter standing stacked outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/English-Setter.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/English-Setter.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/English-Setter-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/English-Setter-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/English-Setter-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/English-Setter-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage portrait of an English Setter standing stacked outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/English-Setter-standing.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/English-Setter-standing.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/English-Setter-standing-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/English-Setter-standing-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/English-Setter-standing-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/English-Setter-standing-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1330,6 +1309,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "English Setter"
+        "breed_name_formatted": "English Setter",
+        "shopCta": false
     }
 }

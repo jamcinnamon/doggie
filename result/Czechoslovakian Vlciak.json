@@ -17,9 +17,9 @@
                     "akc_org_health": "<p>Czechoslovakian Vlcaks are a very healthy and robust breed. It is wise to ask the breeder what health concerns they have seen in each genetic line.</p>",
                     "akc_org_nutrition": "<p>A raw diet is preferable for the Czechoslovakian Vlcak, but a high quality, grain-free kibble with raw supplements is also acceptable. Many dog food companies have breed-specific formulas for small, medium, large and extra-large breeds. Czechoslovakian Vlcaks are a medium-sized breed. &nbsp;&nbsp;&nbsp;&nbsp;What you feed your dog is an individual choice, but working with your veterinarian and/or breeder will be the best way to determine frequency of meals as a puppy and the best adult diet to increase his longevity. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Czechoslovakian Vlcaks have a weather resistant coat; it naturally cleans itself of mud and dirt. They seldom need a bath and have little to no body odor. They shed twice-a-year and at that time daily brushing is required. The winter coat is thicker, heavier and longer than the shorter, thinner summer coat and this may require more grooming during the colder months of the year. Their strong, fast-growing nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting and cracking. Their ears should be checked regularly to avoid a buildup of wax and debris which can result in an infection. Teeth should be brushed regularly.</p>",
-                    "akc_org_exercise": "<p>This breed is known for having boundless energy, especially during puppyhood and young adolescence. Daily long walks/runs combined with mental stimulation work well. Turning them out into the back yard by themselves does not work. A Vlcak does best when they have a 'meaningful' job they can devote themselves to. They like to have an interactive experience with their owners. Activities like swimming, hiking, retrieving balls or flying discs can provide a good outlet for expending energy. A CSV may have prey drive towards small animals, so fenced enclosures and/or on-leash are always a good idea.</p>",
+                    "akc_org_exercise": "<p>This breed is known for having boundless energy, especially during puppyhood and young adolescence. Daily long walks/runs combined with mental stimulation work well. Turning them out into the back yard by themselves does not work. A Vlcak does best when they have a 'meaningful'\u009d job they can devote themselves to. They like to have an interactive experience with their owners. Activities like swimming, hiking, retrieving balls or flying discs can provide a good outlet for expending energy. A CSV may have prey drive towards small animals, so fenced enclosures and/or on-leash are always a good idea.</p>",
                     "akc_org_training": "<p>The Czechoslovakian Vlcak is a primitive breed of dog with a dominant and independent personality and so requires a different approach to training. Consistency and patience is a must. The CSV is confident, lively, active, high stamina, high energy, tough and obedient with quick reactions. They are also highly intelligent, versatile and curious. Early socialization and training is very important. With proper training, Vlcaks can excel in many different types of activities, but they need to see a purpose for the desired task. They bore very easily, do not like to do repetitive tasks and often refuse to perform the tasks regardless of treat incentives. Positive reinforcement training methods are highly recommended. The Czechoslovakian Vlcak is not recommended for first time owners as they need strong pack leadership and structure.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -66,6 +66,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Belgian Malinois, Czechoslovakian Vlciak, Belgian Sheepdog, Dutch Shepherd, Belgian Tervuren",
                             "links": [],
+                            "popularity_2025": 4,
                             "popularity_2024": 4,
                             "popularity_2023": 4,
                             "popularity_2022": 4,
@@ -81,7 +82,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -381,7 +382,7 @@
                 "czechoslovakian-vlciak": {
                     "colors": [
                         {
-                            "color_index": 1596,
+                            "color_index": 1612,
                             "breed_name_url": "czechoslovakian-vlciak",
                             "breed_name": "Czechoslovakian Vlciak",
                             "akc_code": "663",
@@ -392,7 +393,7 @@
                             "color_short": "YEL GRY"
                         },
                         {
-                            "color_index": 1597,
+                            "color_index": 1613,
                             "breed_name_url": "czechoslovakian-vlciak",
                             "breed_name": "Czechoslovakian Vlciak",
                             "akc_code": "663",
@@ -403,7 +404,7 @@
                             "color_short": "SLVR GR"
                         },
                         {
-                            "color_index": 1598,
+                            "color_index": 1614,
                             "breed_name_url": "czechoslovakian-vlciak",
                             "breed_name": "Czechoslovakian Vlciak",
                             "akc_code": "663",
@@ -426,10 +427,10 @@
                     "breed_rescue_url": null,
                     "national_breed_club": "Czechoslovakian Vlciak Club of America",
                     "national_breed_club_url": "https://www.csvca.org",
-                    "breed_referral_contact_name": "Jean Garrish",
-                    "breed_referral_contact_phone_number": "(252) 258-4148",
-                    "breed_referral_contact_email": "jdgarrish@earthlink.net",
-                    "breed_referral_contact_address": "506 LITTLE DR\nWINTERVILLE, NC 28590-8994",
+                    "breed_referral_contact_name": "Sharon DiGennaro",
+                    "breed_referral_contact_phone_number": "(863) 430-9760",
+                    "breed_referral_contact_email": "Beta.direwolfpack@gmail.com",
+                    "breed_referral_contact_address": "5025 FORESTGREEN DR W\nLAKELAND, FL 33811-1617",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -515,8 +516,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24160%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -564,8 +565,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -616,8 +617,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -642,8 +643,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -668,8 +669,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -772,8 +773,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -783,7 +784,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1142,53 +1145,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Officially established in 2011, the Czechoslovakian Vlcak Club of America is the AKC Breed Club representing the Czechoslovakian Vlcak."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>In 1955, a biological experiment took place in the CSSR of that time, namely, the crossing of a <a href=\"https://www.akc.org/dog-breeds/german-shepherd-dog/\">German Shepherd Dog</a> with a Carpathian Wolf. The experiment established that the progeny of the mating of a male dog to a female wolf as well as that of male wolf to female dog, could be reared. The overwhelming majority of the products of these matings possessed the genetic requirements for continuation of breeding. In 1965, after ending the experiment, a plan for the breeding of this new breed was worked out. This was to combine the usable qualities of the wolf with the favorable qualities of the dog. In 1982, the Czechoslovakian Wolfdog, through the general committee of the breeder&#8217;s associations of the CSSR of that time, was recognized as a national breed.</p>\n",
-            "excerpt": "In 1955, a biological experiment took place in the CSSR of that time, namely, the crossing of a German Shepherd Dog with a Carpathian Wolf. The experiment established that the progeny of the mating of a male dog to a&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Czechoslovakian Vlcak\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-01-e1516211734338.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-01-e1516211734338.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-01-e1516211734338-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-01-e1516211734338-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-01-e1516211734338-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Czechoslovakian Vlcak\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Czechoslovakian Vlcak\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Czechoslovakian Vlcak\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Czechoslovakian Vlcak\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-05.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-05.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-05-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-05-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Czechoslovakian-Vlcak-History-05-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1197,6 +1161,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Czechoslovakian Vlciak"
+        "breed_name_formatted": "Czechoslovakian Vlciak",
+        "shopCta": false
     }
 }

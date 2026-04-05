@@ -14,12 +14,12 @@
                     "breed_name": "Shiba Inu",
                     "parent_club_health_statement_link": "http://cdn.akc.org/Marketplace/Health-Statement/Shiba-Inu.pdf",
                     "mp_health": "Shiba Inu are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia, patellar luxation and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Shibas are healthy dogs.",
-                    "akc_org_health": "The most common health condition in Shibas and in most breeds, as well as humans, is allergies. In dogs, allergies manifest themselves as skin irritation and itching. There is no way of testing breeding stock, but dogs with active allergies should not be bred. Unless the source of the allergen can be identified, most dogs with allergies can lead normal lives with products that treat the symptoms'again, just like humans. Allergies usually don't manifest themselves until a dog is at least 6 months old. Responsible breeders screen their stock for health conditions such as hip dysplasia, eye disorders, and patella luxation.",
+                    "akc_org_health": "The most common health condition in Shibas and in most breeds, as well as humans, is allergies. In dogs, allergies manifest themselves as skin irritation and itching. There is no way of testing breeding stock, but dogs with active allergies should not be bred. Unless the source of the allergen can be identified, most dogs with allergies can lead normal lives with products that treat the symptoms'\u00bfagain, just like humans. Allergies usually don't manifest themselves until a dog is at least 6 months old. Responsible breeders screen their stock for health conditions such as hip dysplasia, eye disorders, and patella luxation.",
                     "akc_org_nutrition": "The Shiba Inu should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior).Some Shibas are picky, and others will eat anything in sight. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level; you should be able to feel the dog's ribs and backbone, but not see them.. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.\n\n\n\n &nbsp;",
-                    "akc_org_grooming": "Shibas shed ' a lot. It has been said that they shed twice a year, but some owners quip that it lasts for six months at a time. Unless a Shiba is a \"long coat,\" the coat does not mat, so infrequent brushing doesn't hurt the dog, but brushing or combing during periods of heavy shedding will reduce the amount of hair around the house. Blowing the dog with a strong blow-dryer or a shop vacuum in reverse is a good way to remove loose hair, dirt, and dandruff and to check for fleas. Most dogs learn to like the blower, as it feels good and doesn't scrape the skin or pull the coat. Don't let it get too hot, though. Shibas often object to nail trimming. Start a puppy early, but if it becomes a major struggle, let a professional do it.",
+                    "akc_org_grooming": "Shibas shed '\u00bf a lot. It has been said that they shed twice a year, but some owners quip that it lasts for six months at a time. Unless a Shiba is a \"long coat,\" the coat does not mat, so infrequent brushing doesn't hurt the dog, but brushing or combing during periods of heavy shedding will reduce the amount of hair around the house. Blowing the dog with a strong blow-dryer or a shop vacuum in reverse is a good way to remove loose hair, dirt, and dandruff and to check for fleas. Most dogs learn to like the blower, as it feels good and doesn't scrape the skin or pull the coat. Don't let it get too hot, though. Shibas often object to nail trimming. Start a puppy early, but if it becomes a major struggle, let a professional do it.",
                     "akc_org_exercise": "Most Shibas are fairly energetic and love to go for walks. They are not so hyper that they will climb the walls if they don't get daily exercise, but a Shiba owner should be dedicated to exercising the dog, especially if the dog doesn't have an adequate yard in which to exercise himself. In general, Shibas are not massively destructive if left alone once they reach maturity, but some can suffer separation anxiety and should be able to spend periods of time crated even when the owners are home and at night. Crating guarantees a home will remain intact.",
-                    "akc_org_training": "The one thing every Shiba owner must know is that a Shiba can never, ever be considered reliable off lead unless in a confined area. No amount of obedience training will ever change that. Letting a Shiba off lead'or any dog, for that matter'is playing Russian roulette with its life. An open door, an unlocked gate, a moment of inattentiveness, and the Shiba may be gone forever. On the positive side, a Shiba is practically born housebroken. By 4 weeks of age the puppy is trying to get as far away from his sleeping area as possible to eliminate. By 5 weeks the puppy will hold it all night and wait until taken outside to go. Controlling the bladder takes a little longer and depends a lot on immediate access to outdoors and diligence of the owner.",
-                    "text_yumove_link": "",
+                    "akc_org_training": "The one thing every Shiba owner must know is that a Shiba can never, ever be considered reliable off lead unless in a confined area. No amount of obedience training will ever change that. Letting a Shiba off lead'\u00bfor any dog, for that matter'\u00bfis playing Russian roulette with its life. An open door, an unlocked gate, a moment of inattentiveness, and the Shiba may be gone forever. On the positive side, a Shiba is practically born housebroken. By 4 weeks of age the puppy is trying to get as far away from his sleeping area as possible to eliminate. By 5 weeks the puppy will hold it all night and wait until taken outside to go. Controlling the bladder takes a little longer and depends a lot on immediate access to outdoors and diligence of the owner.",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -45,8 +45,9 @@
                     "breed_group": "Non-Sporting Group",
                     "year_recognized": "1992",
                     "life_expectancy": "13-16 years",
-                    "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku, Hokkaido",
+                    "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku Ken, Hokkaido",
                     "links": [],
+                    "popularity_2025": 44,
                     "popularity_2024": 42,
                     "popularity_2023": 46,
                     "popularity_2022": 43,
@@ -62,7 +63,7 @@
                         "akita",
                         "kishu-ken",
                         "kai-ken",
-                        "shikoku",
+                        "shikoku-ken",
                         "hokkaido"
                     ],
                     "related_breeds_items": {
@@ -78,11 +79,12 @@
                             "breed_group": "Working Group",
                             "year_recognized": "1972",
                             "life_expectancy": "10-14 years",
-                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku",
+                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku Ken",
                             "links": {
                                 "mp_url": "https://marketplace.akc.org/puppies/akita",
                                 "akc_url": "https://akc.org/dog-breeds/akita/"
                             },
+                            "popularity_2025": 62,
                             "popularity_2024": 59,
                             "popularity_2023": 58,
                             "popularity_2022": 55,
@@ -108,7 +110,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Hokkaido, Shikoku, Shiba Inu, Korean Jindo Dog, Kai Ken",
+                            "related_breeds": "Hokkaido, Shikoku Ken, Shiba Inu, Korean Jindo Dog, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "alert / good-natured / confident"
@@ -125,24 +127,24 @@
                             "breed_group": "Miscellaneous Class",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Shikoku, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
+                            "related_breeds": "Shikoku Ken, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "loyal / intelligent / agile"
                         },
-                        "shikoku": {
-                            "breed_name_url": "shikoku",
-                            "breed_name": "Shikoku",
-                            "breed_name_oracle": "Shikoku",
-                            "matches_oracle": "Shikoku",
-                            "akc_code": "9999",
-                            "breed_name_plural": "Shikokus",
+                        "shikoku-ken": {
+                            "breed_name_url": "shikoku-ken",
+                            "breed_name": "Shikoku Ken",
+                            "breed_name_oracle": "Shikoku Ken",
+                            "matches_oracle": "Shikoku Ken",
+                            "akc_code": "458",
+                            "breed_name_plural": "Shikoku Kens",
                             "breed_nicknames": "",
                             "origin": "Japan",
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "10-12 years",
-                            "related_breeds": "Kishu Ken, Kai Ken, Shiba Inu, Chow Chow, Hokkaido",
+                            "related_breeds": "Hokkaido, Kishu Ken, Chow Chow, Shiba Inu, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "alert / energetic / enthusiastic"
@@ -159,14 +161,14 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Kai Ken, Shikoku, Kishu Ken, Akita, Shiba Inu",
+                            "related_breeds": "Kai Ken, Shikoku Ken, Kishu Ken, Akita, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "dignified / alert / devoted"
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -466,7 +468,7 @@
                 "shiba-inu": {
                     "markings": [
                         {
-                            "marking_index": 178,
+                            "marking_index": 179,
                             "breed_name_url": "shiba-inu",
                             "breed_name": "Shiba Inu",
                             "akc_code": "315",
@@ -482,7 +484,7 @@
                 "shiba-inu": {
                     "colors": [
                         {
-                            "color_index": 609,
+                            "color_index": 620,
                             "breed_name_url": "shiba-inu",
                             "breed_name": "Shiba Inu",
                             "akc_code": "315",
@@ -493,7 +495,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 610,
+                            "color_index": 621,
                             "breed_name_url": "shiba-inu",
                             "breed_name": "Shiba Inu",
                             "akc_code": "315",
@@ -504,7 +506,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 611,
+                            "color_index": 622,
                             "breed_name_url": "shiba-inu",
                             "breed_name": "Shiba Inu",
                             "akc_code": "315",
@@ -515,7 +517,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 612,
+                            "color_index": 623,
                             "breed_name_url": "shiba-inu",
                             "breed_name": "Shiba Inu",
                             "akc_code": "315",
@@ -627,8 +629,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25649%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -676,8 +678,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -728,8 +730,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -754,8 +756,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -780,8 +782,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -884,8 +886,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -895,7 +897,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop Shiba Inu Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/shiba-inu?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Shiba_Inu/shiba-inu",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1242,53 +1255,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1992, the National Shiba Club of America is the official AKC Parent Club for the Shiba Inu."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The first documented Shiba to enter the United States was imported by a military family in 1954. But the Shiba is an ancient breed, having been around since 300 b.c. The breed is named after its history as a hunter in the rugged mountains of Japan; \u201cShiba\u201d means \u201cbrushwood\u201d (referring either to the brush in the mountains or to the dog\u2019s reddish color) in Japanese, and \u201cInu\u201d means \u201cdog.\u201d By the end of World War II Shibas were nearly extinct, but they survived Japan\u2019s wartime deprivations and are today the country\u2019s number-one companion animal. Their popularity has been growing in the United States for the past 50 years.</p>\n",
-            "excerpt": "The first documented Shiba to enter the United States was imported by a military family in 1954. But the Shiba is an ancient breed, having been around since 300 b.c. The breed is named after its history as a hunter&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Shiba Inu\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"498\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Shiba Inu\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-06-500x498.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-06-300x300.jpg 300w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Shiba Inu\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-10.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-10.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-10-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-10-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-10-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Shiba Inu\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-12.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-12.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-12-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-12-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-12-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Shiba Inu\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-11.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-11.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-11-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-11-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-History-11-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1297,6 +1271,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Shiba Inu"
+        "breed_name_formatted": "Shiba Inu",
+        "shopCta": {
+            "title": "Shop Shiba Inu Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/shiba-inu?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Shiba_Inu/shiba-inu",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Shiba-Inu-Merchandise-Collection.png"
+        }
     }
 }

@@ -12,14 +12,14 @@
                 "australian-stumpy-tail-cattle-dog": {
                     "breed_name_url": "australian-stumpy-tail-cattle-dog",
                     "breed_name": "Australian Stumpy Tail Cattle Dog",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p></p>",
                     "akc_org_health": "<p>Although a healthy breed - it is recommemded that all Stumpy's be screens for hip dysplasia, elbow dysplasia, Progress Retinal Aprophy, Rod Cone Atrophy, and all pups should be BAER tested as this breed carries deafness, and Primary Lens Luxation. A simply cheek swab for genetic testing for eye diseases sent to an approve lab will help assure this breed stays healthy in the future.</p>",
                     "akc_org_nutrition": "<p>Good quality foods that are formulated to all life stages is recommended. Feeding amounts will vary depending upon the activity levels the dog gets daily. Two Meals equally spaced during the day will suffice. Free feeding can be done as long as the dog does not get overweight. A high energy feed that has non-GMO grains seems to work well with these dogs. Transitioning from puppy food to adult foods is really not necessary.</p>",
                     "akc_org_grooming": "<p>Requirements for grooming are minimal. Weekly brushing with a slicker brush and a small tooth comb will keep the coat in good condition. Bathing should be done when the dog gets dirty. Facial whiskers need not be removed. Toe nails should be kept short and dull. The toe nails can grow quickly and become very sharp.</p>",
                     "akc_org_exercise": "<p>The \"Stumpy\" has a very high energy level and therefore needs daily exercise, a secure place to run, and mind stimulating work. With a high level of stamina, this breed can work stock all day in adverse condition for which it was developed. Hiking, backpacking, and obedience training is essential for healthy body and mind for the lifetime of the dog.</p>",
                     "akc_org_training": "<p>Easily trained using reward based methods. Problem solving and comical in nature. Temperament ranges from people friendly to a bit wary of strangers. Great with known persons. Can be a bit of a watch dog and alert owners to strangers nearing their property. Amenable to judges exams in the show rings</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -70,6 +70,8 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Australian Shepherd, Australian Kelpie, Australian Terrier, Australian Stumpy Tail Cattle Dog, Working Kelpie",
                             "links": [],
+                            "popularity_2025": 47,
+                            "popularity_2024": 49,
                             "popularity_2023": 52,
                             "popularity_2022": 48,
                             "popularity_2021": 51,
@@ -94,7 +96,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Australian Kelpie, Border Collie, Australian Cattle Dog, Collie, Beauceron",
+                            "related_breeds": "Border Collie, Australian Cattle Dog, Collie, Beauceron, Australian Kelpie",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "alert / intelligent / eager"
@@ -140,6 +142,7 @@
                             "life_expectancy": "11-15 years",
                             "related_breeds": "Norwich Terrier, Dandie Dinmont Terrier, Yorkshire Terrier, Cairn Terrier, Silky Terrier",
                             "links": [],
+                            "popularity_2025": 150,
                             "popularity_2024": 158,
                             "popularity_2023": 156,
                             "popularity_2022": 136,
@@ -172,7 +175,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -472,7 +475,7 @@
                 "australian-stumpy-tail-cattle-dog": {
                     "markings": [
                         {
-                            "marking_index": 625,
+                            "marking_index": 626,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -482,7 +485,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 626,
+                            "marking_index": 627,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -498,7 +501,7 @@
                 "australian-stumpy-tail-cattle-dog": {
                     "colors": [
                         {
-                            "color_index": 2006,
+                            "color_index": 2021,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -509,7 +512,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 2007,
+                            "color_index": 2022,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -520,7 +523,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 2008,
+                            "color_index": 2023,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -531,7 +534,7 @@
                             "color_short": "BL MOT"
                         },
                         {
-                            "color_index": 2009,
+                            "color_index": 2024,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -542,7 +545,7 @@
                             "color_short": "BL SPKLD"
                         },
                         {
-                            "color_index": 2010,
+                            "color_index": 2025,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -553,7 +556,7 @@
                             "color_short": "RED SPKLD"
                         },
                         {
-                            "color_index": 2011,
+                            "color_index": 2026,
                             "breed_name_url": "australian-stumpy-tail-cattle-dog",
                             "breed_name": "Australian Stumpy Tail Cattle Dog",
                             "akc_code": "869",
@@ -665,8 +668,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010318",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B57316%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -714,8 +717,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -766,8 +769,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -792,8 +795,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -818,8 +821,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -922,8 +925,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -933,7 +936,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1218,13 +1223,13 @@
                     "credit": "phramedau/Getty Images Plus via Getty Images"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2018/07/14150137/Australian-Stump-Tail-Cattle-Dog-running-in-FastCAT.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2018/07/Australian-Stump-Tail-Cattle-Dog-running-in-FastCAT.jpg",
                     "alt": "Australian Stump-Tail Cattle Dog running in the 2023 FastCAT Invitational.",
                     "caption": "",
                     "credit": "Mark L. Baer/MLBaer Photography"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2018/07/23133627/070822_RNC_92883.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2018/07/070822_RNC_92883.jpg",
                     "alt": "Australian Stumpy-Tail Cattle Dog at the 2022 Rally National Championship.",
                     "caption": "",
                     "credit": "Photo by Pix 'n Pages"
@@ -1262,53 +1267,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>There are two schools of thought regarding the development of the Australian Stumpy Tail Cattle Dog. During the 1840s, two stockmen in separate states of Australia began crossing local working dogs with imported drover&#8217;s dogs that may have carried the natural tailless-ness. It is believed that the Stumpy was the first breed developed in Australia. After a few more breeds were included into the development process, the <a href=\"https://www.akc.org/dog-breeds/australian-cattle-dog/\">Australian Cattle Dog</a> came to be.</p>\n<p>The Australian Cattle Dog and the Australian Stumpy Tail Cattle Dog developed from the same ancestors of early Halls Heelers and Timmons Biters. Breeding emphasized working ability and stamina. By the 1890s, the Cattle Dog was exhibited and early classes included both long-tailed and stumpy-tailed varieties. By 1917, the stumpy-tailed Cattle Dogs comprised of 50% of the Cattle Dog entrants\u00a0in some shows.</p>\n<p>Immediately after WWI there was a decline of the Stumpy as a benched breed and by the 1960s only one registered breeder remained. By the &#8217;80s, the Stumpy as a registered breed was nearing extinction. A redevelopment program by the Australian National Kennel Council began in 1988 and has been successful in preserving the breed in Australia.</p>\n<p>The Australian Stumpy Tail Cattle Dog was introduced to North America after WWII along with the Australian Cattle Dog. However, documented dogs that were registered with the ANKC were not introduced until the year 2000.</p>\n",
-            "excerpt": "There are two schools of thought regarding the development of the Australian Stumpy Tail Cattle Dog. During the 1840s, two stockmen in separate states of Australia began crossing local working dogs with imported drover&#8217;s dogs that may have carried the&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Australian Stumpy Tail Cattle Dog working a flock of sheep.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-01-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-01-1.jpg 500w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-01-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-01-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-01-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Australian Stumpy Tail Cattle Dog working a flock of sheep.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Three Australian Stumpy Tail Cattle Dog puppies peeking out from a dark doorway.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"499\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Two Australian Stumpy Tail Cattle Dog puppies romping around in the grass outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-05-500x499.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-05.jpg 500w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-05-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-05-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-History-05-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Australian Stumpy Tail Cattle Dog puppy standing in the grass outdoors in the sunshine.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-Histoty-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-Histoty-04.jpg 500w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-Histoty-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-Histoty-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/07/Australian-Stumpy-Tail-Cattle-Dog-Histoty-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1317,6 +1283,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Australian Stumpy Tail Cattle Dog"
+        "breed_name_formatted": "Australian Stumpy Tail Cattle Dog",
+        "shopCta": false
     }
 }

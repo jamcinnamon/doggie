@@ -12,14 +12,14 @@
                 "spanish-water-dog": {
                     "breed_name_url": "spanish-water-dog",
                     "breed_name": "Spanish Water Dog",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "Spanish Water Dogs are generally a healthy breed. Like all breeds there may be some health issues. Some dogs may be faced with these health challenges in their lives, but the majority of Spanish Water Dogs are healthy dogs.",
                     "akc_org_health": "Responsible breeders will screen their stock for health conditions such as hip dysplasia and eye anomalies. As with all breeds, the Spanish Water Dog's ears should be checked regularly for signs of infection, and the teeth should be brushed often, ideally every day, using a toothpaste formulated for dogs.",
                     "akc_org_nutrition": "While some owners do encounter occasional food allergies with their Spanish Water Dogs, the breed should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior).Owners will want to consider the activity level of the dog when choosing the type of food and level of protein, fat, and so on. Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. SWDs are also strong chewers and enjoy a substantial knuckle-bone from time to time, which may also help to keep their teeth clean.",
                     "akc_org_grooming": "The most important basic guidelines for a properly groomed Spanish Water Dog are that the coat is never to be brushed, and it should be the same length all over. Frequency of clipping is up to the owner's preference for the length of hair on their dog, with some owners choosing to let it grow for many months to form cords. While the breed is typically described as having a low-maintenance coat, the cording process does take ongoing attention and some expertise. Because the cording process for this breed is different from that of other corded breeds (such as the Komondor or Bergamasco), owners wanting to undertake this for the first time are encouraged to find someone experienced with Spanish Water Dog coats. The breed's national parent club, the Spanish Water Dog Club of America, has members on its e-mail list who are always willing to give advice and help.",
                     "akc_org_exercise": "Spanish Water Dogs benefit from a good run at least once a day. Once they have reached full maturity and the bone growth plates are closed, they have the capacity for lengthy, strenuous exercise and make great companions for activities such as running, hiking, or snow-shoeing. With their moderate size and natural athleticism, they enjoy being active, but they also have a good \"off switch\" for more settled time at home. SWDs are usually strong swimmers, and playing fetch in the water is a great way to burn off energy without the risk of injury that repetitive impact through retrieving on land can cause.",
                     "akc_org_training": "This is a highly intelligent and active (both mentally and physically) breed. They thrive on the problem-solving nature of positive training using a clicker or similar training style. SWDs are extremely biddable and willing to please and are showing themselves to be highly capable and very versatile. Harsh training methods may cause the SWD to lose his enthusiasm for the tasks asked of him, and he may \"shut down.\" Potential owners are reminded that as herding dogs, some SWDs have a very high prey drive. They need a reliable recall. Even with diligent training, some will not be able to resist the temptation of a squirrel, rabbit, or deer. The temperament of the Spanish Water Dog deserves special consideration. These dogs are very loyal to their owners but can be quite wary of strangers. Ongoing socialization as well as positive new experiences are essential from an early age.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Portuguese Water Dog, American Water Spaniel, Irish Water Spaniel, Barbet",
                     "links": [],
+                    "popularity_2025": 167,
                     "popularity_2024": 147,
                     "popularity_2023": 144,
                     "popularity_2022": 163,
@@ -79,6 +80,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Irish Water Spaniel, Barbet, Spanish Water Dog, American Water Spaniel",
                             "links": [],
+                            "popularity_2025": 43,
                             "popularity_2024": 45,
                             "popularity_2023": 49,
                             "popularity_2022": 46,
@@ -106,6 +108,7 @@
                             "life_expectancy": "10-14 years",
                             "related_breeds": "Chesapeake Bay Retriever, Curly-Coated Retriever, Portuguese Water Dog, Irish Water Spaniel, Spanish Water Dog",
                             "links": [],
+                            "popularity_2025": 176,
                             "popularity_2024": 167,
                             "popularity_2023": 168,
                             "popularity_2022": 166,
@@ -133,6 +136,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "American Water Spaniel, Barbet, Portuguese Water Dog, Spanish Water Dog",
                             "links": [],
+                            "popularity_2025": 169,
                             "popularity_2024": 177,
                             "popularity_2023": 177,
                             "popularity_2022": 183,
@@ -160,6 +164,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Portuguese Water Dog, Irish Water Spaniel, Spanish Water Dog, Otterhound",
                             "links": [],
+                            "popularity_2025": 129,
                             "popularity_2024": 142,
                             "popularity_2023": 136,
                             "popularity_2022": 147,
@@ -171,7 +176,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -472,7 +477,7 @@
                 "spanish-water-dog": {
                     "markings": [
                         {
-                            "marking_index": 620,
+                            "marking_index": 622,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -488,7 +493,7 @@
                 "spanish-water-dog": {
                     "colors": [
                         {
-                            "color_index": 1966,
+                            "color_index": 1982,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -499,7 +504,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1967,
+                            "color_index": 1983,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -510,7 +515,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 1968,
+                            "color_index": 1984,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -521,7 +526,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1969,
+                            "color_index": 1985,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -532,7 +537,7 @@
                             "color_short": "BR & WH"
                         },
                         {
-                            "color_index": 1970,
+                            "color_index": 1986,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -543,7 +548,7 @@
                             "color_short": "WHT BLK NS"
                         },
                         {
-                            "color_index": 1971,
+                            "color_index": 1987,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -554,7 +559,7 @@
                             "color_short": "WHT BRN NS"
                         },
                         {
-                            "color_index": 1972,
+                            "color_index": 1988,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -565,7 +570,7 @@
                             "color_short": "BGE BLK NS"
                         },
                         {
-                            "color_index": 1973,
+                            "color_index": 1989,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -576,7 +581,7 @@
                             "color_short": "BGE BRN NS"
                         },
                         {
-                            "color_index": 1974,
+                            "color_index": 1990,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -587,7 +592,7 @@
                             "color_short": "BG & WH BLK NS"
                         },
                         {
-                            "color_index": 1975,
+                            "color_index": 1991,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -598,7 +603,7 @@
                             "color_short": "BG & WH BRN NS"
                         },
                         {
-                            "color_index": 1976,
+                            "color_index": 1992,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -609,7 +614,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 1977,
+                            "color_index": 1993,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -620,7 +625,7 @@
                             "color_short": "WH & BR"
                         },
                         {
-                            "color_index": 1978,
+                            "color_index": 1994,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -631,7 +636,7 @@
                             "color_short": "WHT&BG BLK NS"
                         },
                         {
-                            "color_index": 1979,
+                            "color_index": 1995,
                             "breed_name_url": "spanish-water-dog",
                             "breed_name": "Spanish Water Dog",
                             "akc_code": "862",
@@ -743,8 +748,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25780%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -792,8 +797,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -844,8 +849,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -870,8 +875,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -896,8 +901,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1000,8 +1005,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1011,7 +1016,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1370,32 +1377,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Since April 2011, the Spanish Water Dog Club of America has been the official AKC Parent Club for the Spanish Water Dog."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The versatile Spanish Water Dog has been a fixture of the Iberian Peninsula\u2019s lakes and meadows for so long that we\u2019re not quite sure how it got there. One theory suggests it was brought from North Africa by the Moors who once occupied Spain. Another posits that the breed was introduced to Spain by Turkish traders, hence its old nickname \u201cThe Turkish Dog.\u201d The Spanish Water Dog was always been a dual-purpose breed, utilized as both a waterfowl retriever and a sheepherder.</p>\n",
-            "excerpt": "The versatile Spanish Water Dog has been a fixture of the Iberian Peninsula\u2019s lakes and meadows for so long that we\u2019re not quite sure how it got there. One theory suggests it was brought from North Africa by the Moors&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1404,6 +1393,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Spanish Water Dog"
+        "breed_name_formatted": "Spanish Water Dog",
+        "shopCta": false
     }
 }

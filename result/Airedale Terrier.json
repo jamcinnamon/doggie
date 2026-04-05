@@ -16,10 +16,10 @@
                     "mp_health": "<p>Daily exercise is vital to maintain your Airedale Terrier's health. It not only keeps them physically fit, but keeps their intelligent minds active. A bored dog can be destructive if not properly challenged. Responsible breeders make sure their dogs have been tested for hip dysplasia to reduce the incidence of this disease in their breeding programs.</p>",
                     "akc_org_health": "<p>Airedales are generally healthy dogs, and responsible breeders will test for health concerns such as hip dysplasia, a malformation of the hip joint. An Airedale's ears should be checked regularly to remove foreign matter and avoid a buildup of wax, and his teeth should be brushed regularly.</p>",
                     "akc_org_nutrition": "<p>The Airedale Terrier should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Airedale has a short, wiry coat that needs relatively little maintenance. Weekly brushing keeps the coat looking good and has the additional advantage of removing dead hair that would otherwise be shed around the house. (Some people with dog allergies have found that they can share a living space with a well-brushed Airedale without suffering any symptoms.) If the weekly session turns up any mats, they should be broken up with the fingers and then teased apart with a comb. Full grooming ' where the dog is bathed, brushed, and stripped or clipped ' should be done three or four times a year, either by the owner or a professional groomer.</p>",
+                    "akc_org_grooming": "<p>The Airedale has a short, wiry coat that needs relatively little maintenance. Weekly brushing keeps the coat looking good and has the additional advantage of removing dead hair that would otherwise be shed around the house. (Some people with dog allergies have found that they can share a living space with a well-brushed Airedale without suffering any symptoms.) If the weekly session turns up any mats, they should be broken up with the fingers and then teased apart with a comb. Full grooming '\u00bf where the dog is bathed, brushed, and stripped or clipped '\u00bf should be done three or four times a year, either by the owner or a professional groomer.</p>",
                     "akc_org_exercise": "<p>Terriers are generally known for their high energy levels. Given that the Airedale is the largest of all terriers, that energy must be channeled into safe outlets. Fortunately, Airedales love to play with other family members. A daily play session of moderate length, in addition to walks (or backyard time) several times a day, should be enough to satisfy the Airedale's exercise requirements. Airedales play well with children, but interactions with toddlers and smaller children should be closely supervised. Airedales are rangy but strong; that strength, combined with a boisterous personality, can lead to mishaps.</p>",
                     "akc_org_training": "<p>Because of the Airedale's size (he is a medium-sized dog, but the largest of the terrier breeds), strength, and rambunctiousness, obedience training is highly recommended. At a minimum, an Airedale should learn basic obedience commands such as come, sit, and stay. The breed's intelligence and the fact that they bond closely with family members can make training easy. Owners and trainers should keep in mind that an intelligent dog is an easily bored dog, so varied training sessions will be more successful than repetitive ones. Also, an easily bored dog who is often left alone for long periods of time will tend to develop undesirable behaviors. It often helps to provide the dog with challenging toys that will keep him happily occupied.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "11-14 years",
                     "related_breeds": "Welsh Terrier, Irish Terrier, Kerry Blue Terrier, Wire Fox Terrier, Lakeland Terrier",
                     "links": [],
+                    "popularity_2025": 70,
                     "popularity_2024": 64,
                     "popularity_2023": 67,
                     "popularity_2022": 65,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Irish Terrier, Airedale Terrier, Soft Coated Wheaten Terrier, Kerry Blue Terrier, Lakeland Terrier",
                             "links": [],
+                            "popularity_2025": 114,
                             "popularity_2024": 123,
                             "popularity_2023": 116,
                             "popularity_2022": 113,
@@ -107,6 +109,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Welsh Terrier, Lakeland Terrier, Soft Coated Wheaten Terrier, Kerry Blue Terrier, Airedale Terrier",
                             "links": [],
+                            "popularity_2025": 149,
                             "popularity_2024": 136,
                             "popularity_2023": 137,
                             "popularity_2022": 131,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Irish Terrier, Airedale Terrier, Standard Schnauzer, Soft Coated Wheaten Terrier, Welsh Terrier",
                             "links": [],
+                            "popularity_2025": 155,
                             "popularity_2024": 135,
                             "popularity_2023": 160,
                             "popularity_2022": 146,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Smooth Fox Terrier, Toy Fox Terrier, Rat Terrier, Parson Russell Terrier, Russell Terrier",
                             "links": [],
+                            "popularity_2025": 107,
                             "popularity_2024": 113,
                             "popularity_2023": 104,
                             "popularity_2022": 102,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Irish Terrier, Airedale Terrier, Soft Coated Wheaten Terrier, Kerry Blue Terrier, Welsh Terrier",
                             "links": [],
+                            "popularity_2025": 157,
                             "popularity_2024": 156,
                             "popularity_2023": 153,
                             "popularity_2022": 143,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,8 +463,8 @@
                 "airedale-terrier": {
                     "breed_name_url": "airedale-terrier",
                     "breed_name": "Airedale Terrier",
-                    "akc_org_blurb": "<p>His size, strength, and unflagging spirit have earned the Airedale Terrier the nickname 'The King of Terriers.' The Airedale stands among the world's most versatile dog breeds and has distinguished himself as hunter, athlete, and companion.</p>",
-                    "akc_org_about": "<p>The Airedale Terrier is the largest of all terrier breeds. Males stand about 23 inches at the shoulder, females a little less. The dense, wiry coat is tan with black markings. Long, muscular legs give Airedales a regal lift in their bearing, and the long head'with its sporty beard and mustache, dark eyes, and neatly folded ears'conveys a keen intelligence. Airedales are the very picture of an alert and willing terrier'only bigger. And, like his smaller cousins in the terrier family, he can be bold, determined, and stubborn. Airedales are docile and patient with kids but won't back down when protecting hearth and home. Thanks to their famous do-it-all attitude, Airedales excel in all kinds of sports and family activities.</p>",
+                    "akc_org_blurb": "<p>His size, strength, and unflagging spirit have earned the Airedale Terrier the nickname 'The King of Terriers.'\u009d The Airedale stands among the world's most versatile dog breeds and has distinguished himself as hunter, athlete, and companion.</p>",
+                    "akc_org_about": "<p>The Airedale Terrier is the largest of all terrier breeds. Males stand about 23 inches at the shoulder, females a little less. The dense, wiry coat is tan with black markings. Long, muscular legs give Airedales a regal lift in their bearing, and the long head'\u00bfwith its sporty beard and mustache, dark eyes, and neatly folded ears'\u00bfconveys a keen intelligence. Airedales are the very picture of an alert and willing terrier'\u00bfonly bigger. And, like his smaller cousins in the terrier family, he can be bold, determined, and stubborn. Airedales are docile and patient with kids but won't back down when protecting hearth and home. Thanks to their famous do-it-all attitude, Airedales excel in all kinds of sports and family activities.</p>",
                     "mp_description": "<p>Like most terriers, the Airedale Terrier lives to work and is at his best with a job to do. This is an extremely intelligent breed that was often used for wartime guard and messenger duty as well as for hunting rodents and game. Brisk walks will help him burn off some energy, but he'll really shine at games and dog sports. Like a precocious child, your Airedale Terrier puppy is eager to learn, but may get bored with repetitive tasks and lessons. He'll keep you on your toes coming up with new and interesting activities. This breed excels at sports like agility and flyball and they are always eager for a game of frisbee or a good romp. The Airedale Terrier is a devoted companion, always ready to join in any family activity.</p>"
                 }
             },
@@ -504,7 +510,7 @@
                 "airedale-terrier": {
                     "colors": [
                         {
-                            "color_index": 211,
+                            "color_index": 212,
                             "breed_name_url": "airedale-terrier",
                             "breed_name": "Airedale Terrier",
                             "akc_code": "201",
@@ -515,7 +521,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 212,
+                            "color_index": 213,
                             "breed_name_url": "airedale-terrier",
                             "breed_name": "Airedale Terrier",
                             "akc_code": "201",
@@ -627,8 +633,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010318",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23224%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -676,8 +682,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -728,8 +734,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -754,8 +760,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -780,8 +786,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -884,8 +890,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -895,7 +901,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1174,25 +1182,25 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165956/Airedale-Terrier-standing-stacked-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Airedale-Terrier-standing-stacked-outdoors.jpg",
                     "alt": "Airedale Terrier standing stacked in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9Callalloo Twisty - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02170103/Airedale-Terrier-head-in-profile.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Airedale-Terrier-head-in-profile.jpg",
                     "alt": "Airedale Terrier head portrait in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9dejavudesigns - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165844/Airedale-Terriers-together-in-the-grass.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Airedale-Terriers-together-in-the-grass.jpg",
                     "alt": "Airedale Terriers together in the garden.",
                     "caption": "",
                     "credit": "\u00a9lenkadan - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165740/Airedale-Terrier-at-the-National-Championship.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Airedale-Terrier-at-the-National-Championship.jpg",
                     "alt": "Airedale Terrier at the 2016 AKC National Championship.",
                     "caption": "",
                     "credit": "Photo by HOTdog"
@@ -1204,19 +1212,19 @@
                     "credit": "\u00a9Field Dog Imagery"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165811/Airedale-Terrier-on-the-dog-walk.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Airedale-Terrier-on-the-dog-walk.jpg",
                     "alt": "Airedale Terrier on the dog walk in an outdoors agility course.",
                     "caption": "",
                     "credit": "\u00a9zelenka68 - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02165921/Airedale-Terrier-going-through-an-agility-tunnel.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Airedale-Terrier-going-through-an-agility-tunnel.jpg",
                     "alt": "Airedale Terrier going through an open tunnel outdoors.",
                     "caption": "",
                     "credit": "\u00a9PROMA - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02170030/Airedale-Terrier-laying-in-the-grass.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Airedale-Terrier-laying-in-the-grass.jpg",
                     "alt": "Airedale Terrier laying down in the grass.",
                     "caption": "",
                     "credit": "\u00a9hemlep - stock.adobe.com"
@@ -1232,7 +1240,7 @@
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02171616/Airedale-Terrier-puppies-playing-outdoors.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Airedale-Terrier-puppies-playing-outdoors.jpg",
                 "alt": "Airedale Terrier puppies standing together outdoors."
             },
             "title": "Find Puppies",
@@ -1248,53 +1256,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Founded in 1900, the Airedale Terrier Club of America is the official AKC Parent Club for the Airedale Terrier."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>One of Britain\u2019s key manufacturing centers before the turn of the 20th century, the Aire Valley lies in the north of England, less than a hundred miles from the Scottish border. In the mid-1800s, at the height of the Industrial Revolution, the valley\u2019s factory hands and mill workers first bred tough, devil-may-care Airedales in their own image. (It\u2019s a neat irony that the King of Terriers was developed not by royals but by workingmen.)<br />\nAiredales were created to be large and fearless hunters of ducks and rats, and no doubt did some poaching on the side. Fittingly for a dog from a manufacturing community, this was a \u201cmanufactured\u201d breed: Several existing breeds went into its makeup. These include the <a href=\"https://www.akc.org/dog-breeds/otterhound/\">Otterhound</a> and such now-extinct breeds as the English Black and Tan Terrier. A practiced eye can also spot traces of the <a href=\"https://www.akc.org/dog-breeds/irish-terrier/\">Irish Terrier</a> and <a href=\"https://www.akc.org/dog-breeds/bedlington-terrier/\">Bedlington Terrier</a> in the Airedale. It\u2019s quite possible that setters, retrievers, and herding dogs also played a part in the development of the breed.<br />\nAiredales served in the British Armed Forces with distinction during the First World War as messengers, sentries, and guard dogs. In North America, the breed was known as a three-in-one hunting dog, equally adept on waterfowl, upland gamebirds, and furred prey. This will come as no surprise to anyone who has ever owned an Airedale, as the breed\u2019s versatility is legendary. Ratter, duck dog, big-game hunter, herder, guardian, warrior, actor, athlete, K-9 cop, and babysitter are all jobs held at various times by the mighty King of Terriers.</p>\n",
-            "excerpt": "One of Britain\u2019s key manufacturing centers before the turn of the 20th century, the Aire Valley lies in the north of England, less than a hundred miles from the Scottish border. In the mid-1800s, at the height of the Industrial&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a standing Airedale Terrier.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02171945/Airedale-Terrier-standing-for-a-portrait-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02171945/Airedale-Terrier-standing-for-a-portrait-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02171945/Airedale-Terrier-standing-for-a-portrait-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02171945/Airedale-Terrier-standing-for-a-portrait-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02171945/Airedale-Terrier-standing-for-a-portrait-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "William Brown/AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of Airedale Terriers at a conformation show.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172221/Airedale-Terriers-conformation-winshot-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172221/Airedale-Terriers-conformation-winshot-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172221/Airedale-Terriers-conformation-winshot-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172221/Airedale-Terriers-conformation-winshot-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172221/Airedale-Terriers-conformation-winshot-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a woman with an Airedale Terrier on leash.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172025/Airedale-Terrier-on-leash-with-a-woman-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172025/Airedale-Terrier-on-leash-with-a-woman-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172025/Airedale-Terrier-on-leash-with-a-woman-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172025/Airedale-Terrier-on-leash-with-a-woman-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172025/Airedale-Terrier-on-leash-with-a-woman-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Airedale Terrier standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172105/Airedale-Terrier-standing-outdoors1-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172105/Airedale-Terrier-standing-outdoors1-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172105/Airedale-Terrier-standing-outdoors1-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172105/Airedale-Terrier-standing-outdoors1-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172105/Airedale-Terrier-standing-outdoors1-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "William Brown/AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Airedale Terrier conformation win shot.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172142/Airedale-Terrier-conformation-winshot-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172142/Airedale-Terrier-conformation-winshot-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172142/Airedale-Terrier-conformation-winshot-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172142/Airedale-Terrier-conformation-winshot-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/02172142/Airedale-Terrier-conformation-winshot-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1303,6 +1272,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Airedale Terrier"
+        "breed_name_formatted": "Airedale Terrier",
+        "shopCta": false
     }
 }

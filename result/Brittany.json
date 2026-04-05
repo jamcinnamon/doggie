@@ -17,9 +17,9 @@
                     "akc_org_health": "<p>The Brittany is a very healthy breed, with few genetic health issues. A responsible breeder will screen breeding stock for health concerns such as hip dysplasia and eye disease. Ears should be checked regularly to remove foreign matter and avoid a buildup of wax, and the teeth should be brushed regularly.</p>",
                     "akc_org_nutrition": "<p>The Brittany should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Brittany's flat or wavy coat is mostly fairly short and requires minimal grooming. A once-over with a soft brush or hound glove and a quick comb-through of his featherings should keep him looking his best. For the show ring there is some light trimming done to neaten the dog's head and neck. The underside of the ears should be inspected regularly and wiped clean if needed, and the nails trimmed every month if not naturally worn down.</p>",
-                    "akc_org_exercise": "<p>The Brittany is a bright, high-energy dog who is bred to hunt, and he needs lots of exercise. Brittanys are a good fit for those seeking an all-purpose hunting partner, a dog-sport teammate, or a loyal companion suited to a lively, outdoorsy family life. He enjoys long, brisk walks and hikes or running on a leash alongside his human, as well as a wide variety of activities that occupy both his mind and his body. As well as field trials, other canine events such as agility, FAST CAT , and dock diving provide great outlets for the breed's talent and boundless energy.</p>",
-                    "akc_org_training": "<p>The Brittany is lively and smart and has an upbeat, willing disposition. The energy, versatility, and extraordinary working ability that make Brittanys shine as hunting dogs can be channeled into dog sports. Field trials , obedience, agility, flyball'you name it, this trainable breed is up for it. Patient, encouraging training works best with these gentle souls. As with all breeds, early socialization and puppy training classes are recommended.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_exercise": "<p>The Brittany is a bright, high-energy dog who is bred to hunt, and he needs lots of exercise. Brittanys are a good fit for those seeking an all-purpose hunting partner, a dog-sport teammate, or a loyal companion suited to a lively, outdoorsy family life. He enjoys long, brisk walks and hikes or running on a leash alongside his human, as well as a wide variety of activities that occupy both his mind and his body. As well as field trials, other canine events such as agility, FAST CAT\u00ae , and dock diving provide great outlets for the breed's talent and boundless energy.</p>",
+                    "akc_org_training": "<p>The Brittany is lively and smart and has an upbeat, willing disposition. The energy, versatility, and extraordinary working ability that make Brittanys shine as hunting dogs can be channeled into dog sports. Field trials , obedience, agility, flyball'\u00bfyou name it, this trainable breed is up for it. Patient, encouraging training works best with these gentle souls. As with all breeds, early socialization and puppy training classes are recommended.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "French Spaniel, Welsh Springer Spaniel, Drentsche Patrijshond, Boykin Spaniel, Deutscher Wachtelhund",
                     "links": [],
+                    "popularity_2025": 31,
                     "popularity_2024": 31,
                     "popularity_2023": 28,
                     "popularity_2022": 28,
@@ -97,6 +98,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Brittany, English Springer Spaniel, English Cocker Spaniel, Irish Red and White Setter, Nederlandse Kooikerhondje",
                             "links": [],
+                            "popularity_2025": 141,
                             "popularity_2024": 138,
                             "popularity_2023": 132,
                             "popularity_2022": 126,
@@ -141,6 +143,7 @@
                             "life_expectancy": "10-15 years",
                             "related_breeds": "English Springer Spaniel, American Water Spaniel, French Spaniel, Deutscher Wachtelhund, Field Spaniel",
                             "links": [],
+                            "popularity_2025": 64,
                             "popularity_2024": 65,
                             "popularity_2023": 75,
                             "popularity_2022": 82,
@@ -173,7 +176,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -428,7 +431,7 @@
                     "breed_name_url": "brittany",
                     "breed_name": "Brittany",
                     "akc_org_blurb": "Sportsmen on both sides of the Atlantic cherish the agile, energetic Brittany as a stylish and versatile gundog. Bright and eager at home, and tireless afield, Brittanys require a lot of exercises, preferably with their favorite humans.",
-                    "akc_org_about": "Brittanys are smaller than setters but leggier than spaniels, standing about 20 inches at the shoulder. Their beautiful, boldly patterned coat comes in combinations of white and vivid orange and liver (reddish-brown). They are rugged and strong but smooth, clean, and quick afoot. The face has the 'softness' prized by bird-dog lovers; high-set ears convey the breed's essential eagerness.\n\n\n\n The zeal and versatility that make Brittanys peerless hunters can be channeled into dog sports. Obedience, agility, flyball, dock diving'you name it, this trainable breed is up for it. The Brittany is a nice fit for those seeking an all-purpose hunting partner, a dog-sport teammate, or a companion in sync with an upbeat, outdoorsy family life.",
+                    "akc_org_about": "Brittanys are smaller than setters but leggier than spaniels, standing about 20 inches at the shoulder. Their beautiful, boldly patterned coat comes in combinations of white and vivid orange and liver (reddish-brown). They are rugged and strong but smooth, clean, and quick afoot. The face has the 'softness'\u009d prized by bird-dog lovers; high-set ears convey the breed's essential eagerness.\n\n\n\n The zeal and versatility that make Brittanys peerless hunters can be channeled into dog sports. Obedience, agility, flyball, dock diving'\u00bfyou name it, this trainable breed is up for it. The Brittany is a nice fit for those seeking an all-purpose hunting partner, a dog-sport teammate, or a companion in sync with an upbeat, outdoorsy family life.",
                     "mp_description": "The name Brittany Spaniel was a bit of a misnomer since this breed hunts more like pointers and is leggier than most spaniels. Now this versatile hunting dog is simply called a Brittany. They're recognizable by their boldly patterned coat and prized for their hunting skills and athleticism as well as their upbeat personality. Your Brittany puppy is an athlete-in-training and will shine at dog sports like field trials, agility, dock diving and more. Whatever it is, he's up for it. If you're ready for an active, eager and energetic companion, the Brittany is for you."
                 }
             },
@@ -732,8 +735,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775202168",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23814%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -781,8 +784,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -833,8 +836,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -859,8 +862,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -885,8 +888,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -989,8 +992,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1000,7 +1003,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1365,32 +1370,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Brittany is the westernmost region of France, surrounded by the English Channel to the north and the Bay of Biscay to the south. It was here, hundreds of years ago, that French hunters developed what is today considered one of the world\u2019s most versatile bird dogs, capable of working on duck, woodcock, pheasant, partridge\u2014just about anything with feathers.</p>\n<p>The Brittany first comes into historical focus in paintings and tapestries of the 17th century. The frequency with which Brittany-type dogs appear in the portraits and pastoral scenes by French, Flemish, and Dutch masters of the period suggest that liver-and-white pointing dogs were quite common in Western Europe.</p>\n<p>The Brittany is a rustic dog whose original devotees were medieval peasants and poachers, people for whom thriftiness was a way of life. Unable to support a full kennel, they placed a premium on dogs capable of being all-purpose workers. The versatility bred into Brittanys in the long-ago French countryside has never left the breed.</p>\n<p>The Brittany was introduced to America in 1931. In 1934, the AKC registered its first dog of the breed, then called the Brittany Spaniel. (In France, the breed is still known as \u201cl\u2019\u00e9pagneul Breton,\u201d or Brittany Spaniel.) During the 20th century, American and French lines diverged. By mid-century, the U.S. breed fancy considered their Brittanys more pointers than spaniels in working style, and the AKC breed named was shortened to Brittany in 1982.</p>\n<p>Under any classification, Brittanys are happy, durable hunting companions prized for stamina and an excellent nose for birds. They are among America\u2019s most popular and successful field dogs. Over the years, hundreds of Brittanys have earned the AKC\u2019s elusive Dual Champion title, indicating a dog that is both a handsome showman in the ring and a capable gundog in the field.</p>\n",
-            "excerpt": "Brittany is the westernmost region of France, surrounded by the English Channel to the north and the Bay of Biscay to the south. It was here, hundreds of years ago, that French hunters developed what is today considered one of&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1399,6 +1386,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Brittany"
+        "breed_name_formatted": "Brittany",
+        "shopCta": false
     }
 }

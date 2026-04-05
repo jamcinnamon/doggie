@@ -15,11 +15,11 @@
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/21144129/Akita-Club-of-America-November-2014.pdf",
                     "mp_health": "<p>The common health challenges of Akitas may be prevented, diagnosed and/or treated through the analysis of blood work, X-rays, thorough physical exams performed by a qualified veterinary medical professional, and/or genetic screening tests. Additionally, the health ailments Akitas are predisposed to many times may also be prevented through careful consultation with your personal veterinarian and breeder. For example, Akitas may experience bloat or gastric dilatation volvulus (GDV) a condition associated with stomach bloat. Akita dogs are particularly susceptible to this condition, when the stomach twists due to a variety of reasons. This condition is severe and requires immediate, emergency veterinary treatment. This condition without treatment (and sometimes with) is fatal. Akitas may have progressive retinal atrophy (PRA). This adult-onset condition gradually leads to the degeneration of the retina causing blindness and cataracts. Canine hip dysplasia, a malformation of the hip joints that causes arthritis, may be found in Akitas. Reputable breeders test potential parents for this before breeding to reduce the likelihood of the disease.</p>",
                     "akc_org_health": "<p>Like many dogs, Akitas can experience bloat, a sudden, life-threatening condition where the stomach can twist without veterinary intervention. Bloat is a medical emergency, and Akita owners should learn to recognize the signs. Prospective owners should be sure to work with a reputable breeder who tests his or her breeding stock for health concerns such as eye and thyroid disorders, and hip dysplasia, a malformation of the hip joints that can cause pain and arthritis.</p>",
-                    "akc_org_nutrition": "<p>The Akita should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior).Some breed experts recommend that Akitas aged 7 years and older be fed a 'light' or less calorie-dense diet as a defense against possible onset of kidney disease. &nbsp;&nbsp;Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. It's important to remember that some Akitas can be food-possessive, and should be given their food bowl or treats well away from other animals or children.</p>",
-                    "akc_org_grooming": "<p>Akitas tend to be clean and have little 'doggy odor.' They don't require extensive grooming, but their thick, luxurious double coat should be brushed at least once a week to look its best. Although Akitas shed only minimally most of the time, expect their dense undercoat to 'blow' twice a year, where it will shed so profusely that it comes out in clumps all over your house. During this time it helps to brush the dog more frequently to get rid of the dead coat. The nails should also be trimmed regularly, as overly long nails can cause pain and problems for the dog. Remember also to brush the dog's teeth often to ensure dental health.</p>",
-                    "akc_org_exercise": "<p>The Akita is generally not a highly active breed but does require moderate exercise. A jog or brisk walk around the block at least once a day can meet the needs of most individuals of the breed. Akitas also enjoy playing energetically. Although they are large dogs ' males often weigh more than 100 pounds ' with sufficient daily exercise Akitas can do well in a relatively small home. They are hardy dogs bred to withstand the harsh outdoor conditions of northern Japan, but they were bred as housedogs and guardians as well as hunters, and adapt very well to life in the home.</p>",
+                    "akc_org_nutrition": "<p>The Akita should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior).Some breed experts recommend that Akitas aged 7 years and older be fed a 'light'\u009d or less calorie-dense diet as a defense against possible onset of kidney disease. &nbsp;&nbsp;Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times. It's important to remember that some Akitas can be food-possessive, and should be given their food bowl or treats well away from other animals or children.</p>",
+                    "akc_org_grooming": "<p>Akitas tend to be clean and have little 'doggy odor.'\u009d They don't require extensive grooming, but their thick, luxurious double coat should be brushed at least once a week to look its best. Although Akitas shed only minimally most of the time, expect their dense undercoat to 'blow'\u009d twice a year, where it will shed so profusely that it comes out in clumps all over your house. During this time it helps to brush the dog more frequently to get rid of the dead coat. The nails should also be trimmed regularly, as overly long nails can cause pain and problems for the dog. Remember also to brush the dog's teeth often to ensure dental health.</p>",
+                    "akc_org_exercise": "<p>The Akita is generally not a highly active breed but does require moderate exercise. A jog or brisk walk around the block at least once a day can meet the needs of most individuals of the breed. Akitas also enjoy playing energetically. Although they are large dogs '\u00bf males often weigh more than 100 pounds '\u00bf with sufficient daily exercise Akitas can do well in a relatively small home. They are hardy dogs bred to withstand the harsh outdoor conditions of northern Japan, but they were bred as housedogs and guardians as well as hunters, and adapt very well to life in the home.</p>",
                     "akc_org_training": "<p>Akitas are very intelligent and loyal but also have an independent, headstrong nature. As large and very powerful dogs, it is vital that they are trained consistently, &nbsp;beginning in puppyhood. They are instinctive guardians, so it's especially important that Akitas have early and extensive socialization when young. They must learn to accept a wide variety of strangers and not perceive them as a threat. Because of their independence and strong prey drive, they should never be off lead in an unsecured area. Akitas tend to be aggressive toward other dogs, particularly of the same sex, and extreme caution should be used in canine interactions.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Thyroid Evaluation",
@@ -45,11 +45,12 @@
                     "breed_group": "Working Group",
                     "year_recognized": "1972",
                     "life_expectancy": "10-14 years",
-                    "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku",
+                    "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku Ken",
                     "links": {
                         "mp_url": "https://marketplace.akc.org/puppies/akita",
                         "akc_url": "https://akc.org/dog-breeds/akita/"
                     },
+                    "popularity_2025": 62,
                     "popularity_2024": 59,
                     "popularity_2023": 58,
                     "popularity_2022": 55,
@@ -66,7 +67,7 @@
                         "kishu-ken",
                         "hokkaido",
                         "shiba-inu",
-                        "shikoku"
+                        "shikoku-ken"
                     ],
                     "related_breeds_items": {
                         "kai-ken": {
@@ -81,7 +82,7 @@
                             "breed_group": "Miscellaneous Class",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Shikoku, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
+                            "related_breeds": "Shikoku Ken, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "loyal / intelligent / agile"
@@ -98,7 +99,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Hokkaido, Shikoku, Shiba Inu, Korean Jindo Dog, Kai Ken",
+                            "related_breeds": "Hokkaido, Shikoku Ken, Shiba Inu, Korean Jindo Dog, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "alert / good-natured / confident"
@@ -115,7 +116,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Kai Ken, Shikoku, Kishu Ken, Akita, Shiba Inu",
+                            "related_breeds": "Kai Ken, Shikoku Ken, Kishu Ken, Akita, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "dignified / alert / devoted"
@@ -132,8 +133,9 @@
                             "breed_group": "Non-Sporting Group",
                             "year_recognized": "1992",
                             "life_expectancy": "13-16 years",
-                            "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku, Hokkaido",
+                            "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku Ken, Hokkaido",
                             "links": [],
+                            "popularity_2025": 44,
                             "popularity_2024": 42,
                             "popularity_2023": 46,
                             "popularity_2022": 43,
@@ -147,26 +149,26 @@
                             "related_groups_characteristics": "Smallest Dog Breeds",
                             "temperament": "alert / active / attentive"
                         },
-                        "shikoku": {
-                            "breed_name_url": "shikoku",
-                            "breed_name": "Shikoku",
-                            "breed_name_oracle": "Shikoku",
-                            "matches_oracle": "Shikoku",
-                            "akc_code": "9999",
-                            "breed_name_plural": "Shikokus",
+                        "shikoku-ken": {
+                            "breed_name_url": "shikoku-ken",
+                            "breed_name": "Shikoku Ken",
+                            "breed_name_oracle": "Shikoku Ken",
+                            "matches_oracle": "Shikoku Ken",
+                            "akc_code": "458",
+                            "breed_name_plural": "Shikoku Kens",
                             "breed_nicknames": "",
                             "origin": "Japan",
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "10-12 years",
-                            "related_breeds": "Kishu Ken, Kai Ken, Shiba Inu, Chow Chow, Hokkaido",
+                            "related_breeds": "Hokkaido, Kishu Ken, Chow Chow, Shiba Inu, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "alert / energetic / enthusiastic"
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -466,7 +468,7 @@
                 "akita": {
                     "markings": [
                         {
-                            "marking_index": 441,
+                            "marking_index": 442,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -476,7 +478,7 @@
                             "markings_short": "BLK MSK WH MKGS"
                         },
                         {
-                            "marking_index": 442,
+                            "marking_index": 443,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -486,7 +488,7 @@
                             "markings_short": "BK&WH MK WH MRK"
                         },
                         {
-                            "marking_index": 443,
+                            "marking_index": 444,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -496,7 +498,7 @@
                             "markings_short": "PNT BL WH MSK"
                         },
                         {
-                            "marking_index": 444,
+                            "marking_index": 445,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -506,7 +508,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 445,
+                            "marking_index": 446,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -516,7 +518,7 @@
                             "markings_short": "WH MSK"
                         },
                         {
-                            "marking_index": 446,
+                            "marking_index": 447,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -526,7 +528,7 @@
                             "markings_short": "PNTO BLK MSK"
                         },
                         {
-                            "marking_index": 447,
+                            "marking_index": 448,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -536,7 +538,7 @@
                             "markings_short": "WHT MSK WHT MRK"
                         },
                         {
-                            "marking_index": 448,
+                            "marking_index": 449,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -546,7 +548,7 @@
                             "markings_short": "PNTO"
                         },
                         {
-                            "marking_index": 449,
+                            "marking_index": 450,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -562,7 +564,7 @@
                 "akita": {
                     "colors": [
                         {
-                            "color_index": 1455,
+                            "color_index": 1470,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -573,7 +575,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1456,
+                            "color_index": 1471,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -584,7 +586,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1457,
+                            "color_index": 1472,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -595,7 +597,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1458,
+                            "color_index": 1473,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -606,7 +608,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1459,
+                            "color_index": 1474,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -617,7 +619,7 @@
                             "color_short": "BR BRDL"
                         },
                         {
-                            "color_index": 1460,
+                            "color_index": 1475,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -628,7 +630,7 @@
                             "color_short": "RD, BL OVRLY"
                         },
                         {
-                            "color_index": 1461,
+                            "color_index": 1476,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -639,7 +641,7 @@
                             "color_short": "SLVR, BL OVRLY"
                         },
                         {
-                            "color_index": 1462,
+                            "color_index": 1477,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -650,7 +652,7 @@
                             "color_short": "BR, BL OVRLY"
                         },
                         {
-                            "color_index": 1463,
+                            "color_index": 1478,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -661,7 +663,7 @@
                             "color_short": "FWN, BL OVRLY"
                         },
                         {
-                            "color_index": 1464,
+                            "color_index": 1479,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -672,7 +674,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 1465,
+                            "color_index": 1480,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -683,7 +685,7 @@
                             "color_short": "SLVR BRDL"
                         },
                         {
-                            "color_index": 1466,
+                            "color_index": 1481,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -694,7 +696,7 @@
                             "color_short": "BL, RD UNDRCT"
                         },
                         {
-                            "color_index": 1467,
+                            "color_index": 1482,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -705,7 +707,7 @@
                             "color_short": "BL, FWN UNDRCT"
                         },
                         {
-                            "color_index": 1468,
+                            "color_index": 1483,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -716,7 +718,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 1469,
+                            "color_index": 1484,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -727,7 +729,7 @@
                             "color_short": "FN BRDL"
                         },
                         {
-                            "color_index": 1470,
+                            "color_index": 1485,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -738,7 +740,7 @@
                             "color_short": "BL, BR UNDRCT"
                         },
                         {
-                            "color_index": 1471,
+                            "color_index": 1486,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -749,7 +751,7 @@
                             "color_short": "BL, SLVR UNDRCT"
                         },
                         {
-                            "color_index": 1472,
+                            "color_index": 1487,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -760,7 +762,7 @@
                             "color_short": "WHT, RD SHD"
                         },
                         {
-                            "color_index": 1473,
+                            "color_index": 1488,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -771,7 +773,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1474,
+                            "color_index": 1489,
                             "breed_name_url": "akita",
                             "breed_name": "Akita",
                             "akc_code": "630",
@@ -794,8 +796,8 @@
                     "breed_rescue_url": "https://www.akitaclub.org/rescue-page/",
                     "national_breed_club": "Akita Club of America",
                     "national_breed_club_url": "www.akitaclub.org",
-                    "breed_referral_contact_name": "Julia Dunford",
-                    "breed_referral_contact_phone_number": "(757) 850-8270",
+                    "breed_referral_contact_name": "Julie Dunford",
+                    "breed_referral_contact_phone_number": "(757) 218-6597",
                     "breed_referral_contact_email": "",
                     "breed_referral_contact_address": "96 FORT WORTH ST\nHAMPTON, VA 23669-1146",
                     "breed_referral_directory_title": "website",
@@ -883,8 +885,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010319",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23239%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -932,8 +934,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -984,8 +986,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -1010,8 +1012,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1036,8 +1038,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1140,8 +1142,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1151,7 +1153,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1430,59 +1434,59 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06154034/Akita-standing-outdoors-in-the-summer.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-standing-outdoors-in-the-summer.jpg",
                     "alt": "Akita standing outdoors in the summer.",
                     "caption": "",
                     "credit": "Liliya Kulianionak/Shutterstock"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06153939/Akita-head-portrait-outdoors1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-head-portrait-outdoors1.jpg",
                     "alt": "Akita head portrait outdoors.",
                     "caption": "",
                     "credit": "\u00a9otsphoto - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06154012/Akita-at-the-AKC-National-Championship.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-at-the-AKC-National-Championship.jpg",
                     "alt": "Akita at the AKC National Championship.",
                     "caption": "",
                     "credit": "David Woo \u00a9American Kennel Club"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06153836/Akita-standing-in-the-forest-in-winter.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-standing-in-the-forest-in-winter.jpg",
                     "alt": "Akita standing in the snow.",
                     "caption": "",
                     "credit": "\u00a9Eudyptula - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06154139/Akita-laying-outdoors1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-laying-outdoors1.jpg",
                     "alt": "Akita laying down in profile outdoors.",
                     "caption": "",
                     "credit": "Eve Photography/Shutterstock"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06153907/Akita-head-portrait-outdoors-in-the-summer.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-head-portrait-outdoors-in-the-summer.jpg",
                     "alt": "Akita head portrait outdoors.",
                     "caption": "",
                     "credit": "\u00a9Grigorita Ko - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06154107/Akita-standing-outdoors1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-standing-outdoors1.jpg",
                     "alt": "Akita standing on a cliff in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9Wendy Sorrell"
                 }
             ],
             "standard": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06155318/Akita-illustration.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-illustration.jpg",
                 "alt": "Akita illustration standing in profile."
             }
         },
         "standard": {
-            "image": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06155318/Akita-illustration.jpg"
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Akita-illustration.jpg"
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06155050/Akita-puppy-standing-in-the-grass.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Akita-puppy-standing-in-the-grass.jpg",
                 "alt": "Akita puppy standing in the grass."
             },
             "title": "Find Puppies",
@@ -1498,57 +1502,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Akitas are Japan\u2019s entry in the ancient canine clan of spitz-type dogs bred around the world on the globe\u2019s northern latitudes. The breed as we know it was developed in the early 17th century in the Akita prefecture of northern Japan. It is said that the emperor banished a wayward nobleman to the prefecture, the northernmost province of the island of Honshu, where the nobleman was ordered to live out his days as a provincial ruler. As it happens, this exiled aristocrat was an ardent dog man and encouraged the barons under his sway to compete in the breeding of a large, versatile hunting dog. Generations of selective breeding produced the Akita, a powerful hunter with a strong work ethic and stout heart who worked in packs on such big game as wild boar, deer, and the fearsome Yezo bear. Owning Akitas was once restricted to the imperial family and their court. In more recent times, just plain folks the world over have employed their Akitas as world-class family guardians.</p>\n<p>Akitas have for centuries been the object of myth and legend and occupy a special place in Japanese culture. When a child is born, the parents will usually receive an Akita figurine signifying happiness and long life, in keeping with an old Japanese tradition. A famously loyal Akita of the 1920s named Hachiko is among Japan\u2019s most cherished symbols.</p>\n<p>Various times during the Akita\u2019s long history, the breed teetered on the brink of extinction. To ensure the Akita\u2019s survival, a Japanese national breed club was founded in 1927. Helen Keller is credited with bringing the first Akita to the United States, a gift she received while visiting Japan. Akitas caught on in America after WWII, when returning GIs brought them back from the Pacific. The breed entered the AKC Stud Book in 1972.</p>\n<p>(Historical photographs courtesy of the <a href=\"https://www.akc.org/about/archive/\" target=\"_blank\" rel=\"noopener\">AKC Library and Archives</a> &#8211; <a href=\"http://akc.libraryhost.com/repositories/2/resources/65\" target=\"_blank\" rel=\"noopener\">Akita Club of America Collection</a>)</p>\n",
-            "excerpt": "Akitas are Japan\u2019s entry in the ancient canine clan of spitz-type dogs bred around the world on the globe\u2019s northern latitudes. The breed as we know it was developed in the early 17th century in the Akita prefecture of northern&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Akita standing in a rural landscape.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161416/Akita-standing-in-rural-landscape-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161416/Akita-standing-in-rural-landscape-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161416/Akita-standing-in-rural-landscape-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161416/Akita-standing-in-rural-landscape-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161416/Akita-standing-in-rural-landscape-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives/Akita Club of America Collection"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Akita being shown by an Asian woman outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161304/Akita-being-shown-in-conformation-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161304/Akita-being-shown-in-conformation-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161304/Akita-being-shown-in-conformation-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161304/Akita-being-shown-in-conformation-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161304/Akita-being-shown-in-conformation-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives/Akita Club of America Collection"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage portrait of an Akita head.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161454/Akita-head-portrait-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161454/Akita-head-portrait-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161454/Akita-head-portrait-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161454/Akita-head-portrait-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161454/Akita-head-portrait-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives/Akita Club of America Collection"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Akita with a young Asian girl and woman.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161340/Akita-with-a-young-girl-and-woman-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161340/Akita-with-a-young-girl-and-woman-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161340/Akita-with-a-young-girl-and-woman-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161340/Akita-with-a-young-girl-and-woman-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161340/Akita-with-a-young-girl-and-woman-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives/Akita Club of America Collection"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Akita being shown by an Asian man outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161607/Akita-in-conformation-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161607/Akita-in-conformation-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161607/Akita-in-conformation-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161607/Akita-in-conformation-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161607/Akita-in-conformation-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives/Akita Club of America Collection"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Four Akitas sitting side by side outdoors in Japan in 1956.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161531/Akitas-in-Japan-circa-1956-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161531/Akitas-in-Japan-circa-1956-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161531/Akitas-in-Japan-circa-1956-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161531/Akitas-in-Japan-circa-1956-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/06161531/Akitas-in-Japan-circa-1956-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "AKC Library and Archives/Akita Club of America Collection"
-                }
-            ],
-            "tall_credits": true
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1557,6 +1518,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Akita"
+        "breed_name_formatted": "Akita",
+        "shopCta": false
     }
 }

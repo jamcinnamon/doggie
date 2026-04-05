@@ -18,8 +18,8 @@
                     "akc_org_nutrition": "<p>The Rottweiler should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Rottweiler has a straight, coarse, medium-length outer coat that lies flat. The undercoat is present on the neck and thighs. He should be brushed weekly and bathed regularly. He sheds only very moderately for most of the year, although he will shed more profusely twice a year, usually in the spring and fall. His teeth should be brushed and nails trimmed weekly. The use of a grinding tool such as a Dremel is especially effective in trimming the nails.</p>",
                     "akc_org_exercise": "<p>Rottweilers love swimming, walking, and trotting, especially with their people. The breed is muscular and athletic, and should have the opportunity to exercise on a daily basis. If there are jobs to do, Rottweilers learn easily to cart and are excellent workers in herding, tracking, and obedience. There is no limit to the canine activities that the Rottweiler can learn to do. Excess weight is not good for any dog, and exercise can help to keep your Rottweiler fit and healthy.</p>",
-                    "akc_org_training": "<p>The Rottweiler must be trained starting early in his life. Leadership, puppy socialization, basic training classes, and living in the owner's home are key to raising a well-mannered Rottweiler. Rottweilers are 'people dogs' who do not do well isolated from humans and life experiences. No matter the breed, dogs must live in this world complete with strange animals and people. One expert in the breed notes, 'As a Rottweiler owner, it is my responsibility to spend time, energy, and money giving my dog the opportunities to learn on a day-to-day basis.' The breed is intelligent, highly trainable and wants to please, although some may be stubborn. It is very important that discipline be consistent, fair, and firm, without being rough. Roughhousing with the Rottweiler may encourage aggression and should be avoided. Rottweilers excel in many canine sports, and the breed works with a human partner in many functional roles.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>The Rottweiler must be trained starting early in his life. Leadership, puppy socialization, basic training classes, and living in the owner's home are key to raising a well-mannered Rottweiler. Rottweilers are 'people dogs'\u009d who do not do well isolated from humans and life experiences. No matter the breed, dogs must live in this world complete with strange animals and people. One expert in the breed notes, 'As a Rottweiler owner, it is my responsibility to spend time, energy, and money giving my dog the opportunities to learn on a day-to-day basis.'\u009d The breed is intelligent, highly trainable and wants to please, although some may be stubborn. It is very important that discipline be consistent, fair, and firm, without being rough. Roughhousing with the Rottweiler may encourage aggression and should be avoided. Rottweilers excel in many canine sports, and the breed works with a human partner in many functional roles.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "9-10 years",
                     "related_breeds": "Doberman Pinscher, Staffordshire Bull Terrier, Cane Corso, German Pinscher, German Shepherd Dog",
                     "links": [],
+                    "popularity_2025": 8,
                     "popularity_2024": 8,
                     "popularity_2023": 9,
                     "popularity_2022": 7,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Boxer, Rottweiler, Miniature Pinscher, Beauceron, German Pinscher",
                             "links": [],
+                            "popularity_2025": 15,
                             "popularity_2024": 16,
                             "popularity_2023": 15,
                             "popularity_2022": 15,
@@ -104,9 +106,10 @@
                             "origin": "England",
                             "breed_group": "Terrier Group",
                             "year_recognized": "1974",
-                            "life_expectancy": "12-14 years",
+                            "life_expectancy": "12-15 years",
                             "related_breeds": "American Staffordshire Terrier, Bull Terrier, Miniature Bull Terrier, Bulldog, Boxer",
                             "links": [],
+                            "popularity_2025": 61,
                             "popularity_2024": 63,
                             "popularity_2023": 72,
                             "popularity_2022": 75,
@@ -134,6 +137,7 @@
                             "life_expectancy": "9-12 years",
                             "related_breeds": "Presa Canario, Neapolitan Mastiff, Rottweiler, Bullmastiff, Tosa",
                             "links": [],
+                            "popularity_2025": 11,
                             "popularity_2024": 14,
                             "popularity_2023": 16,
                             "popularity_2022": 18,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Doberman Pinscher, Jagdterrier, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 139,
                             "popularity_2024": 133,
                             "popularity_2023": 151,
                             "popularity_2022": 145,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Belgian Malinois, Czechoslovakian Vlciak, Belgian Sheepdog, Dutch Shepherd, Belgian Tervuren",
                             "links": [],
+                            "popularity_2025": 4,
                             "popularity_2024": 4,
                             "popularity_2023": 4,
                             "popularity_2022": 4,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -451,12 +457,194 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "rottweiler": {
+                    "breed_name_url": "rottweiler",
+                    "breed_name": "Rottweiler",
+                    "akc_org_blurb": "The Rottweiler is a robust working breed of great strength descended from the mastiffs of the Roman legions. A gentle playmate and protector within the family circle, the Rottie observes the outside world with a self-assured aloofness.",
+                    "akc_org_about": "A male Rottweiler will stand anywhere from 24 to 27 muscular inches at the shoulder; females run a bit smaller and lighter. The glistening, short black coat with smart rust markings add to the picture of imposing strength. A thickly muscled hindquarters powers the Rottie's effortless trotting gait.\n\n\n\n A well-bred and properly raised Rottie will be calm and confident, courageous but not unduly aggressive. The aloof demeanor these world-class guardians present to outsiders belies the playfulness, and downright silliness, that endear Rotties to their loved ones. (No one told the Rottie he's not a toy breed, so he is liable plop onto your lap for a cuddle.) Early training and socialization will harness a Rottie's territorial instincts in a positive way.",
+                    "mp_description": "Rottweilers are natural herders and carry those same traits today, so plan on spending time training and socializing your Rottweiler puppy. He'll also want you to join him for a few solid workouts daily. This intelligent, working dog loves his people and but a well-trained puppy who gets plenty of exercise will reward you with affection and loyalty."
+                }
+            },
+            "standards": {
+                "rottweiler": {
+                    "breed_name_url": "rottweiler",
+                    "breed_name": "Rottweiler",
+                    "title_1": "General Appearance",
+                    "description_1": "The ideal Rottweiler is a medium large, robust and powerful dog, black with clearly defined rust markings. His compact and substantial build denotes great strength, agility and endurance. Dogs are characteristically more massive throughout with larger frame and heavier bone than bitches. Bitches are distinctly feminine, but without weakness of substance or structure.",
+                    "title_2": "Head",
+                    "description_2": "Of medium length, broad between the ears; forehead line seen in profile is moderately arched; zygomatic arch and stop well developed with strong broad upper and lower jaws. The desired ratio of backskull to muzzle is 3 to 2. Forehead is preferred dry, however some wrinkling may occur when dog is alert. Expression is noble, alert, and self-assured.",
+                    "title_3": "Body",
+                    "description_3": "Body - The chest is roomy, broad and deep, reaching to elbow, with well pronounced forechest and well sprung, oval ribs. Back is straight and strong. Loin is short, deep and well muscled. Croup is broad, of medium length and only slightly sloping. Underline of a mature Rottweiler has a slight tuck-up. Males must have two normal testicles properly descended into the scrotum. Disqualification-Unilateral cryptorchid or cryptorchid males.",
+                    "title_4": "Forequarters",
+                    "description_4": "Shoulder blade is long and well laid back. Upper arm equal in length to shoulder blade, set so elbows are well under body. Distance from withers to elbow and elbow to ground is equal. Legs are strongly developed with straight, heavy bone, not set close together. Pasterns are strong, springy and almost perpendicular to the ground. Feet are round, compact with well arched toes, turning neither in nor out. Pads are thick and hard. Nails short, strong and black. Dewclaws may be removed.",
+                    "title_5": "Coat",
+                    "description_5": "Outer coat is straight, coarse, dense, of medium length and lying flat. Undercoat should be present on neck and thighs, but the amount is influenced by climatic conditions. Undercoat should not show through outer coat. The coat is shortest on head, ears and legs, longest on breeching. The Rottweiler is to be exhibited in the natural condition with no trimming.",
+                    "title_6": "Hindquarters",
+                    "description_6": "Angulation of hindquarters balances that of forequarters. Upper thigh is fairly long, very broad and well muscled. Stifle joint is well turned. Lower thigh is long, broad and powerful, with extensive muscling leading into a strong hock joint. Rear pasterns are nearly perpendicular to the ground. Viewed from the rear, hind legs are straight, strong and wide enough apart to fit with a properly built body. Feet are somewhat longer than the front feet, turning neither in nor out, equally compact with well arched toes. Pads are thick and hard. Nails short, strong, and black. Dewclaws must be removed.",
+                    "title_7": "Tail",
+                    "description_7": "Tail docked short, close to body, leaving one or two tail vertebrae. The set of the tail is more important than length. Properly set, it gives an impression of elongation of topline; carried slightly above horizontal when the dog is excited or moving.",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "22",
+                    "height_max": "27",
+                    "weight_min": "80",
+                    "weight_max": "135",
+                    "size": "Large",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/Rottweiler.pdf",
+                    "height_min_f": "22",
+                    "height_max_f": "27",
+                    "height_min_m": "22",
+                    "height_max_m": "27",
+                    "height_display": "24-27 inches (male), 22-25 inches (female)",
+                    "weight_min_f": "80",
+                    "weight_max_f": "135",
+                    "weight_min_m": "80",
+                    "weight_max_m": "135",
+                    "weight_display": "95-135 pounds (male), 80-100 pounds (female)"
+                }
+            },
+            "colors": {
+                "rottweiler": {
+                    "colors": [
+                        {
+                            "color_index": 1443,
+                            "breed_name_url": "rottweiler",
+                            "breed_name": "Rottweiler",
+                            "akc_code": "622",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "015",
+                            "color_long": "Black & Rust",
+                            "color_short": "BLK & RST"
+                        },
+                        {
+                            "color_index": 1444,
+                            "breed_name_url": "rottweiler",
+                            "breed_name": "Rottweiler",
+                            "akc_code": "622",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "013",
+                            "color_long": "Black & Mahogany",
+                            "color_short": "BLK & MHGY"
+                        },
+                        {
+                            "color_index": 1445,
+                            "breed_name_url": "rottweiler",
+                            "breed_name": "Rottweiler",
+                            "akc_code": "622",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "018",
+                            "color_long": "Black & Tan",
+                            "color_short": "BLK & TN"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "rottweiler": {
+                    "breed_name_url": "rottweiler",
+                    "breed_name": "Rottweiler",
+                    "breed_club_name": "American Rottweiler Club",
+                    "breed_club_url": "www.amrottclub.org",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2022/09/19133730/Rottweiler-Club-Flier-092022.pdf",
+                    "breed_rescue_url": "http://rottweilerrescuefoundation.org/",
+                    "national_breed_club": "American Rottweiler Club",
+                    "national_breed_club_url": "www.amrottclub.org",
+                    "breed_referral_contact_name": "Teresa Bradley",
+                    "breed_referral_contact_phone_number": "(360) 687-7778",
+                    "breed_referral_contact_email": "teresabradley@gmail.com",
+                    "breed_referral_contact_address": "16139 NE BOUTELLE RD\nBATTLE GROUND, WA 98604-9759",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "website",
+                    "breed_referral_regional_club_url": "http://www.amrottclub.org/node/18",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "http://rottweilerrescuefoundation.org/",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1620,
+                            "breed_id": "210",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:24",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 206,
+                            "breed_id": "210",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+                        },
+                        {
+                            "id": 1104,
+                            "breed_id": "210",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1106,
+                            "breed_id": "210",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1103,
+                            "breed_id": "210",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1105,
+                            "breed_id": "210",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "rottweiler": {
+                    "breed_name_url": "rottweiler",
+                    "breed_name": "Rottweiler",
+                    "akc_org_history": "The Roman Empire was the organizing force behind Western Europe's formative years, and dog breeding was among the many pursuits forever altered by the Roman genius for practical problem solving.\n \n \n \n When conquering Roman legions marched to far-flung corners of the world, they brought their herds with them as food on the hoof. The army required tough, durable dogs to move and guard the herd. Utilizing Asian mastiff types as breeding stock, the Romans developed the distant ancestor of today's Rottweiler. For centuries the legions struggled to contain Germanic tribes, the so-called barbarian hoards, massed on the Empire's northern borders. The dogs the Romans brought to these areas became foundation stock for many German breeds.\n \n \n \n In the centuries after the empire's collapse, the Roman drover dogs found work in the cattle town of Rottweil. It was here, moving herds from pasture to market and protecting all concerned from bandits and rustlers along the way, that they earned the name Rottweiler Metzgerhund, or Butcher's Dog of Rottweil.\n \n \n \n The Rottie's career in livestock ended with the rise of the railroad cattle cars in the 1800s. They found new work as police dogs, personal protectors, and all-around blue-collar dogs capable of performing various heavy-duty tasks. Rotties were among the first guide dogs for the blind, and in more recent times they distinguished themselves as search-and-rescue workers at such disaster sites as Oklahoma City and the World Trade Center.\n \n \n \n Considering the many roles the breed has played during its long history, it is remarkable that the Butcher's Dog has changed little in form and temper since its first German breed standard was drawn up in 1901.",
+                    "mp_history_job": "What do many of the really big, powerful breeds have in common (other than being able to splatter the walls with slobber)? They are descended from the Mastiff-type dogs that first appeared in Asia. The Rottweiler\u00bfs ancestors were thought to have originated with the Ancient Romans, who brought the dogs with them when they traveled across Europe, using them to guide cattle\u00bfthe Romans\u00bf food supply on the road\u00bfand guard encampments.",
+                    "did_you_know": "The Rottweiler is one of the descendents of Roman drover dogs. | The Rottweiler was admitted to the AKC Stud Book in 1931. | In these years (1901-07) the Rottweiler again found favor as a police dog. | Eventually, in the early 20th century, the reinvigorated Rottweiler remerged as a police dog. | The Rottweiler parent club was founded in 1971. | The annals of cynology make no further mention of the breed until 1901 when a combined Rottweiler and Leonberger club was formed."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674539",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25491%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -504,8 +692,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -556,8 +744,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -582,8 +770,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -608,8 +796,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -712,8 +900,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -723,7 +911,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1052,32 +1242,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Roman Empire was the organizing force behind Western Europe&#8217;s formative years, and dog breeding was among the many pursuits forever altered by the Roman genius for practical problem solving.</p>\n<p>When conquering Roman legions marched to far-flung corners of the world, they brought their herds with them as food on the hoof. The army required tough, durable dogs to move and guard the herd. Utilizing Asian mastiff types as breeding stock, the Romans developed the distant ancestor of today&#8217;s Rottweiler. For centuries the legions struggled to contain Germanic armies, the so-called barbarian hoards, massed on the Empire&#8217;s northern borders. The dogs the Romans brought to these areas became foundation stock for many German breeds.</p>\n<p>In the centuries after the empire&#8217;s collapse, the Roman drover dogs found work in the cattle town of Rottweil. It was here, moving herds from pasture to market and protecting all concerned from bandits and rustlers along the way, that they earned the name Rottweiler Metzgerhund, or Butcher&#8217;s Dog of Rottweil.</p>\n<p>The Rottie&#8217;s career in livestock ended with the rise of the railroad cattle cars in the 1800s. They found new work as police dogs, personal protectors, and all-around blue-collar dogs capable of performing various heavy-duty tasks. Rotties were among the first guide dogs for the blind, and in more recent times they distinguished themselves as search-and-rescue workers at such disaster sites as Oklahoma City and the World Trade Center.</p>\n<p>Considering the many roles the breed has played during its long history, it is remarkable that the Butcher&#8217;s Dog has changed little in form and temper since its first German breed standard was drawn up in 1901.</p>\n",
-            "excerpt": "The Roman Empire was the organizing force behind Western Europe&#8217;s formative years, and dog breeding was among the many pursuits forever altered by the Roman genius for practical problem solving. When conquering Roman legions marched to far-flung corners of the&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1086,6 +1258,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Rottweiler"
+        "breed_name_formatted": "Rottweiler",
+        "shopCta": false
     }
 }

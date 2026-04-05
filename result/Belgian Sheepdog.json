@@ -13,13 +13,13 @@
                     "breed_name_url": "belgian-sheepdog",
                     "breed_name": "Belgian Sheepdog",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/21162912/Belgian-Sheepdog-Health-Statement-2015.pdf",
-                    "mp_health": "<p>Like all living things, Belgian Sheepdogs can be susceptible to disease and affected by hereditary issues. In this breed, some problems that are seen are cancer, epilepsy, hip and elbow dysplasia, PRA and cataracts. Hypothyroidism and retained testicles issues are seen as well. Each of these health issues are commonly found across all pedigree lines. Most of these health issues are polygenetic and come from more than one gene pair. These traits are more complex than the typical dominant or recessive genetic trait and therefore, much more difficult to identify in breeding stock unless the dog is symptomatically affected. Another point to consider is that the health concerns highlighted here are very rarely unmanageableor result in the death of a pet. Many times, the health concerns referenced are much more of an inconvenience to the owners than they are to the dogswhich learn to compensate quickly.</p>",
+                    "mp_health": "<p>Like all living things, Belgian Sheepdogs can be susceptible to disease and affected by hereditary issues. In this breed, some problems that are seen are cancer, epilepsy, hip and elbow dysplasia, PRA and cataracts. Hypothyroidism and retained testicles issues are seen as well. Each of these health issues are commonly found across all pedigree lines. Most of these health issues are polygenetic and come from more than one gene pair. These traits are more complex than the typical dominant or recessive genetic trait and therefore, much more difficult to identify in breeding stock unless the dog is symptomatically affected. Another point to consider is that the health concerns highlighted here are very rarely unmanageable\u00bfor result in the death of a pet. Many times, the health concerns referenced are much more of an inconvenience to the owners than they are to the dogs\u00bfwhich learn to compensate quickly.</p>",
                     "akc_org_health": "<p>The Belgian Sheepdog is a robust, healthy breed. Responsible breeders will screen their breeding stock for health conditions such as epilepsy, elbow and hip dysplasia, eye issues such as progressive retinal atrophy and cataracts, and certain cancers. Should the need for surgery arise, note that Belgians are particularly sensitive to anesthesia. As with all breeds, a Belgian's ears should be checked regularly for signs of infection, and the teeth should be brushed regularly.</p>",
                     "akc_org_nutrition": "<p>The Belgian Sheepdog should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Belgian Sheepdog's double-layer coat, consisting of a dense undercoat and a harder outer coat, is quite easy to take care of ' as long as it's not shedding season. For most of the year, all a Belgian requires is a weekly brushing. Baths can be infrequent unless the dog gets into something messy. At least once a year, though, Belgians shed heavily. When this happens, a thorough brushing every day is required to remove the surprisingly large amount of dead hair. As with all breeds, the Belgian's nails should be trimmed regularly.</p>",
+                    "akc_org_grooming": "<p>The Belgian Sheepdog's double-layer coat, consisting of a dense undercoat and a harder outer coat, is quite easy to take care of '\u00bf as long as it's not shedding season. For most of the year, all a Belgian requires is a weekly brushing. Baths can be infrequent unless the dog gets into something messy. At least once a year, though, Belgians shed heavily. When this happens, a thorough brushing every day is required to remove the surprisingly large amount of dead hair. As with all breeds, the Belgian's nails should be trimmed regularly.</p>",
                     "akc_org_exercise": "<p>Like so many of the Herding breeds, Belgian Sheepdogs require a good amount of exercise every day. And because the Belgian is a sensitive soul who craves human companionship, just letting him out in the backyard for a couple of hours is not enough. Owners should expect to participate in daily exercise sessions with their Belgians. This might mean playing with a ball or going for a long run, or it could also mean training for and participating in obedience, agility, tracking, or herding competitions, or canine sports such as flyball.</p>",
                     "akc_org_training": "<p>Socialization and puppy-training classes are especially important. They promote good behavior, nip bad habits in the bud, and strengthen the bond between puppy and owner. Fortunately, Belgian Sheepdogs are very intelligent and want nothing more than to make their owners happy, so they take to training quickly.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Belgian Laekenois, Belgian Tervuren, Bouvier des Flandres, Dutch Shepherd, Belgian Malinois",
                     "links": [],
+                    "popularity_2025": 120,
                     "popularity_2024": 131,
                     "popularity_2023": 124,
                     "popularity_2022": 125,
@@ -80,6 +81,8 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Belgian Malinois, Belgian Sheepdog, Schipperke, Dutch Shepherd, Belgian Tervuren",
                             "links": [],
+                            "popularity_2025": 196,
+                            "popularity_2024": 190,
                             "popularity_2023": 195,
                             "popularity_2022": 195,
                             "popularity_2021": 194,
@@ -100,6 +103,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Belgian Sheepdog, Beauceron, Dutch Shepherd, Belgian Laekenois, Belgian Malinois",
                             "links": [],
+                            "popularity_2025": 115,
                             "popularity_2024": 107,
                             "popularity_2023": 102,
                             "popularity_2022": 104,
@@ -127,6 +131,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Belgian Tervuren, Briard, Black Russian Terrier, Giant Schnauzer, Dutch Shepherd",
                             "links": [],
+                            "popularity_2025": 100,
                             "popularity_2024": 101,
                             "popularity_2023": 99,
                             "popularity_2022": 98,
@@ -171,6 +176,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Belgian Sheepdog, Belgian Tervuren, Dutch Shepherd, Schipperke, Belgian Laekenois",
                             "links": [],
+                            "popularity_2025": 32,
                             "popularity_2024": 33,
                             "popularity_2023": 33,
                             "popularity_2022": 32,
@@ -186,7 +192,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -440,7 +446,7 @@
                     "breed_name_url": "belgian-sheepdog",
                     "breed_name": "Belgian Sheepdog",
                     "akc_org_blurb": "The Belgian Sheepdog is a highly trainable herder whose versatility and intelligence is the stuff of canine legend. This is a breed built for hard work, and plenty of it. These sensitive souls crave human companionship and abhor neglect.",
-                    "akc_org_about": "The stirring silhouette of a Belgian Sheepdog conveys both elegance and muscular determination. A handsome feature of the breed is the exceedingly proud carriage of the head and neck. A male might stand 26 inches at the shoulder; females are smaller. The dark eyes sparkle with a questioning intelligence, and the black coat is abundant, from the neck's 'collarette' to the 'breeches' of the hindquarters. In all ways, Belgian Sheepdogs are bright-eyed and bushy-tailed.\n\n\n\n In any sport or activity, a Belgian will always give 100 percent. In turn, owners tend to form a special bond with their eager workaholics. As one devotee puts it, Belgians 'inspire such intense loyalty because they themselves live and love with such great passion.'",
+                    "akc_org_about": "The stirring silhouette of a Belgian Sheepdog conveys both elegance and muscular determination. A handsome feature of the breed is the exceedingly proud carriage of the head and neck. A male might stand 26 inches at the shoulder; females are smaller. The dark eyes sparkle with a questioning intelligence, and the black coat is abundant, from the neck's 'collarette'\u009d to the 'breeches'\u009d of the hindquarters. In all ways, Belgian Sheepdogs are bright-eyed and bushy-tailed.\n\n\n\n In any sport or activity, a Belgian will always give 100 percent. In turn, owners tend to form a special bond with their eager workaholics. As one devotee puts it, Belgians 'inspire such intense loyalty because they themselves live and love with such great passion.'\u009d",
                     "mp_description": "This strong, agile member of the Herding Group is born to work. Belgian Sheepdogs are so smart and trainable that they excel at everything from dog sports like agility to roles as watchdogs, search and rescue dogs, service dogs and military K-9s. Lively and alert, Belgian Sheepdog puppies thrive on physical and mental exercise and human companionship. An owner who appreciates this elegant, active workaholic and gives him plenty to do will inspire undying loyalty and affection."
                 }
             },
@@ -486,7 +492,7 @@
                 "belgian-sheepdog": {
                     "markings": [
                         {
-                            "marking_index": 527,
+                            "marking_index": 529,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -496,7 +502,7 @@
                             "markings_short": "SPTD"
                         },
                         {
-                            "marking_index": 528,
+                            "marking_index": 530,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -506,7 +512,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 529,
+                            "marking_index": 531,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -522,7 +528,7 @@
                 "belgian-sheepdog": {
                     "colors": [
                         {
-                            "color_index": 1666,
+                            "color_index": 1682,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -533,7 +539,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1667,
+                            "color_index": 1683,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -544,7 +550,7 @@
                             "color_short": "BLK & WH"
                         },
                         {
-                            "color_index": 1668,
+                            "color_index": 1684,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -555,7 +561,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1669,
+                            "color_index": 1685,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -566,7 +572,7 @@
                             "color_short": "FN & BLK"
                         },
                         {
-                            "color_index": 1670,
+                            "color_index": 1686,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -577,7 +583,7 @@
                             "color_short": "SBL"
                         },
                         {
-                            "color_index": 1671,
+                            "color_index": 1687,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -588,7 +594,7 @@
                             "color_short": "SLVR"
                         },
                         {
-                            "color_index": 1672,
+                            "color_index": 1688,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -599,7 +605,7 @@
                             "color_short": "SLVR & BLK"
                         },
                         {
-                            "color_index": 1673,
+                            "color_index": 1689,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -610,7 +616,7 @@
                             "color_short": "WLFGR & BLK"
                         },
                         {
-                            "color_index": 1674,
+                            "color_index": 1690,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -621,7 +627,7 @@
                             "color_short": "BLK & CR"
                         },
                         {
-                            "color_index": 1675,
+                            "color_index": 1691,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -632,7 +638,7 @@
                             "color_short": "GR & BLK"
                         },
                         {
-                            "color_index": 1676,
+                            "color_index": 1692,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -643,7 +649,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1677,
+                            "color_index": 1693,
                             "breed_name_url": "belgian-sheepdog",
                             "breed_name": "Belgian Sheepdog",
                             "akc_code": "803",
@@ -666,10 +672,10 @@
                     "breed_rescue_url": "http://www.bscarescue.com/",
                     "national_breed_club": "Belgian Sheepdog Club of America, Inc.",
                     "national_breed_club_url": "www.BSCA.INFO",
-                    "breed_referral_contact_name": "Mary Buckwalter",
-                    "breed_referral_contact_phone_number": "(215) 643-3781",
-                    "breed_referral_contact_email": "buckwalters@verizon.net",
-                    "breed_referral_contact_address": "166 Hendricks St\nAmbler, PA 19002-5912",
+                    "breed_referral_contact_name": "Lisa Leffingwell",
+                    "breed_referral_contact_phone_number": "(214) 207-3247",
+                    "breed_referral_contact_email": "liswynbelgians@yahoo.com",
+                    "breed_referral_contact_address": "9406 ALTA MIRA DR\nDALLAS, TX 75218-3503",
                     "breed_referral_directory_title": "website",
                     "breed_referral_directory_url": "http://www.bsca.info/breedersDirectory.html",
                     "breed_referral_regional_club_title": "",
@@ -755,8 +761,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23537%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -804,8 +810,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -856,8 +862,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -882,8 +888,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -908,8 +914,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1012,8 +1018,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1023,7 +1029,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1370,32 +1378,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Belgium\u2019s climate and terrain are highly favorable for livestock and dairy farming, and the small but industrious country has always been self-sufficient in these commodities. Belgium has long been the world\u2019s leading exporter of milk chocolate, a key component to the national economy. It should, then, come as no surprise that old-time Belgian farmers were preoccupied with cattle herding.</p>\n<p>This preoccupation included the breeding of herding dogs. In fact, there were once eight types of shepherd dogs unique to Belgium. By the 1890s, when they were officially classified for the first time, there remained the four we know today: The Belgian Sheepdog (aka Groenendael or Chien de Berger Belge), <a href=\"/dog-breeds/belgian-malinois/\">Malinois</a>, <a href=\"/dog-breeds/belgian-tervuren/\">Tervuren</a> and <a href=\"https://www.akc.org/dog-breeds/belgian-laekenois/\">Laekenois</a>. They were anatomically identical but varied in coat textures, colors, and length. The name Groenendael was given to the longhaired black variety, today\u2019s Belgian Sheepdog, thanks to Nicolas Rose, an important breeder of the 1890s who operated a restaurant near Brussels called the Chateau Groenendael.</p>\n<p>By the turn of the 20th century, the versatility and work drive of Belgian Sheepdogs were becoming known beyond the pastures of Belgium. Paris and New York used Belgian Sheepdogs as police dogs in this era. Customs agent employed them on border patrols, rooting out smugglers. During World War I, they distinguished themselves as messengers, ambulance dogs, and freighters of heavy gunnery. Belgian Sheepdogs reprised their role as war dogs during the Second World War.</p>\n<p>The Belgian Sheepdog Club of America was formed in 1949, and since then this noble breed has done it all: show dog, athlete, police officer, soldier, service dog, searcher and rescuer, watchdog, and tireless backyard tennis-ball fetcher.</p>\n",
-            "excerpt": "Belgium\u2019s climate and terrain are highly favorable for livestock and dairy farming, and the small but industrious country has always been self-sufficient in these commodities. Belgium has long been the world\u2019s leading exporter of milk chocolate, a key component to&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1404,6 +1394,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Belgian Sheepdog"
+        "breed_name_formatted": "Belgian Sheepdog",
+        "shopCta": false
     }
 }

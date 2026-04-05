@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>Curlies do not have an undercoat, and the females will usually shed a fair amount of coat approximately every six months. Females may look relatively bare when not in coat. During shedding season a rake-type grooming tool with metal prongs is good at removing the dead hair, then the coat can be scissored down. The majority of owners never brush a Curly-Coated Retriever, as then the coat frizzes. A wet-down and air-dry is easy to do and often will enhance the curls. The breed does not need to be bathed frequently. As with all breeds, the nails should be trimmed regularly.</p>",
                     "akc_org_exercise": "<p>Curlies do need a fair amount of exercise but are also wonderful about settling down and relaxing at home. Their home does not need to be a large one as long as they are with their owner and have adequate exercise. The breed is very easy to live with as long as they have been shown their \"good manners\" with basic training. They love to be outside, yet they are very happy to spend time indoors at home with their people. They are not a breed who is good at being left alone for long periods of time.</p>",
                     "akc_org_training": "<p>The owner of a Curly-Coated Retriever needs to be firm but kind in training of the dog. Too rough, and they will turn tail; too soft or unclear, and they will not pay attention. They are an intelligent breed and smart enough to need an owner who is smarter than they are. Two things are helpful to remember regarding training a Curly: First, avoid too much repetition, as the dog may become bored and lose interest. Also, it is important for an owner to try to make the learning situation as much fun as possible. The goal is to make it so that the Curly enjoys what is being taught. Some Curlies do very well in the obedience ring, but for some the repetition of some of the exercises can cause disinterest. Training for fieldwork takes a knowledgeable approach and should not be rough. When new to the breed and interested in starting field training, find a training group in your area with whom you can train, and observe their methods before deciding to join.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Chesapeake Bay Retriever, Flat-Coated Retriever, Labrador Retriever, Golden Retriever, Nova Scotia Duck Tolling Retriever",
                     "links": [],
+                    "popularity_2025": 168,
                     "popularity_2024": 163,
                     "popularity_2023": 167,
                     "popularity_2022": 156,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Nova Scotia Duck Tolling Retriever, Curly-Coated Retriever, Flat-Coated Retriever, Golden Retriever, Labrador Retriever",
                             "links": [],
+                            "popularity_2025": 56,
                             "popularity_2024": 52,
                             "popularity_2023": 54,
                             "popularity_2022": 52,
@@ -107,6 +109,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Golden Retriever, Curly-Coated Retriever, Chesapeake Bay Retriever, Nova Scotia Duck Tolling Retriever, Labrador Retriever",
                             "links": [],
+                            "popularity_2025": 98,
                             "popularity_2024": 97,
                             "popularity_2023": 100,
                             "popularity_2022": 103,
@@ -134,6 +137,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Nova Scotia Duck Tolling Retriever, Chesapeake Bay Retriever, Flat-Coated Retriever, Curly-Coated Retriever, Golden Retriever",
                             "links": [],
+                            "popularity_2025": 2,
                             "popularity_2024": 2,
                             "popularity_2023": 2,
                             "popularity_2022": 2,
@@ -164,6 +168,7 @@
                                 "mp_url": "marketplace.akc.org/puppies/",
                                 "akc_url": "https://akc.org/dog-breeds/golden-retriever"
                             },
+                            "popularity_2025": 3,
                             "popularity_2024": 3,
                             "popularity_2023": 3,
                             "popularity_2022": 3,
@@ -191,6 +196,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Nederlandse Kooikerhondje, Curly-Coated Retriever, Flat-Coated Retriever, Golden Retriever, Labrador Retriever",
                             "links": [],
+                            "popularity_2025": 69,
                             "popularity_2024": 69,
                             "popularity_2023": 83,
                             "popularity_2022": 81,
@@ -206,7 +212,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -455,12 +461,183 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "curly-coated-retriever": {
+                    "breed_name_url": "curly-coated-retriever",
+                    "breed_name": "Curly-Coated Retriever",
+                    "akc_org_blurb": "The Curly-Coated Retriever, among the oldest of the retriever breeds, is a famously versatile gundog and peerless swimmer. Poised, proud, and wickedly smart, the Curly is a thinking person's retriever who will never quit before you do.",
+                    "akc_org_about": "The Curly-Coated Retriever's tight, crisp curls of either black or liver serve as waterproof and thorn-resistant all-weather gear for work in thick bramble and icy lakes. The Curly is a big, durable gun dog, but more elegant and graceful than other retrievers. Another trait that sets Curlies apart from the usual retriever is a tapered, wedge-shaped head.\n\n\n\n Like Labradors and Goldens, Curlies are affectionate and gentle, but they are a bit more independent and less needy. Playful and mischievous with loved ones, Curlies can be aloof with strangers. This wariness makes them more discerning watchdogs than other, more gregarious retrievers. These tireless dogs need lots of outdoor exercise. Bored, underemployed Curlies are a handful.",
+                    "mp_description": "A bit more independent-minded than other retrievers, the Curly-Coated Retriever is still an affectionate, people-oriented dog. He's energetic, extremely smart and hard-working--a good match for an active, outdoorsy family. Curly-Coated Retriever puppies need early socialization and training. Unlike other more gregarious retrievers, they may be reserved with strangers and should be taught good manners. They love human interaction and will be thrilled to join you on runs, swims and challenging play times. With plenty of exercise, they are gentle, charming companions."
+                }
+            },
+            "standards": {
+                "curly-coated-retriever": {
+                    "breed_name_url": "curly-coated-retriever",
+                    "breed_name": "Curly-Coated Retriever",
+                    "title_1": "General Appearance",
+                    "description_1": "This smartly upstanding, multi-purpose hunting retriever is recognized by most canine historians as one of the oldest of the retrieving breeds. Developed in England, the Curly was long a favorite of English gamekeepers. Prized for innate field ability, courage and indomitable perseverance, a correctly built and tempered Curly will work as long as there is work to be done, retrieving both fur and feather in the heaviest of cover and the iciest of waters. To work all day a Curly must be balanced and sound, strong and robust, and quick and agile.",
+                    "title_2": "Head",
+                    "description_2": "The head is a longer-than-wide wedge, readily distinguishable from that of all other retriever breeds, and of a size in balance with the body. Length of foreface is equal, or nearly equal, to length of backskull and, when viewed in profile, the planes are parallel. The stop is shallow and sloping. At the point of joining, the width of foreface may be slightly less than the width of the backskull but blending of the two should be smooth. The head has a nearly straight, continuous taper to the nose and is clean cut, not coarse, blocky or cheeky.",
+                    "title_3": "Body",
+                    "description_3": "Neck-Strong and slightly arched, of medium length, free from throatiness and flowing freely into moderately laid-back shoulders. Backline-The back, that portion of the body from the rear point of the withers to the beginning of the loin, is strong and level. The loin, that part of the body extending from the end of the rib cage to the start of the pelvis, is short and muscular. The croup, that portion of the body from the start of the pelvis to the tail set-on, is only slightly sloping. Body- Chest is decidedly deep and not too wide, oval in cross-section, with brisket reaching elbow. While the impression of the chest should be of depth not width, the chest is not pinched or narrow. The ribs are well-sprung, neither barrel-shaped nor slab-sided, and extend well back into a deep, powerful loin with a moderate tuck-up of flank",
+                    "title_4": "Forequarters",
+                    "description_4": "Shoulder blades are very long, well covered with muscle, and are moderately laid back at about a 55 degree angle. The width between shoulder blades is adequate to allow enough flexibility to easily retrieve game. Upper arm bones are about equal in length with shoulder blades and laid back at approximately the same angle as the blades, meaning the forelegs are set under the withers. The equal length of shoulder blade and upper arm bone and the balanced angulation between the two allows for good extension of the front legs. The forelegs are straight with strong, true pasterns.",
+                    "title_5": "Coat",
+                    "description_5": "The coat is a distinguishing characteristic and quite different from that of any other breed. The body coat is a thick mass of small, tight, crisp curls, lying close to the skin, resilient, water resistant, and of sufficient density to provide protection against weather, water and punishing cover. Curls also extend up the entire neck to the occiput, down the thigh and back leg to at least the hock, and over the entire tail. Elsewhere, the coat is short, smooth and straight, including on the forehead, face, front of forelegs, and feet. A patch of uncurled hair behind the withers or bald patches anywhere on the body, including bald strips down the back of the legs or a triangular bald patch on the throat, should be severely penalized. A looser, more open curl is acceptable on the ears.",
+                    "title_6": "Hindquarters",
+                    "description_6": "Strong and in balance with front angulation. Thighs are powerful with muscling carrying well down into the second thigh. Stifle is of moderate bend. The hocks are strong and true, turning neither in nor out, with hock joint well let down.",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "23",
+                    "height_max": "27",
+                    "weight_min": "60",
+                    "weight_max": "95",
+                    "size": "Large",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/CurlyCoatedRetriever.pdf",
+                    "height_min_f": "23",
+                    "height_max_f": "27",
+                    "height_min_m": "23",
+                    "height_max_m": "27",
+                    "height_display": "25-27 inches (male), 23-25 inches (female)",
+                    "weight_min_f": "60",
+                    "weight_max_f": "95",
+                    "weight_min_m": "60",
+                    "weight_max_m": "95",
+                    "weight_display": "60-95 pounds"
+                }
+            },
+            "colors": {
+                "curly-coated-retriever": {
+                    "colors": [
+                        {
+                            "color_index": 27,
+                            "breed_name_url": "curly-coated-retriever",
+                            "breed_name": "Curly-Coated Retriever",
+                            "akc_code": "105",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "007",
+                            "color_long": "Black",
+                            "color_short": "BLK"
+                        },
+                        {
+                            "color_index": 28,
+                            "breed_name_url": "curly-coated-retriever",
+                            "breed_name": "Curly-Coated Retriever",
+                            "akc_code": "105",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "123",
+                            "color_long": "Liver",
+                            "color_short": "LVR"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "curly-coated-retriever": {
+                    "breed_name_url": "curly-coated-retriever",
+                    "breed_name": "Curly-Coated Retriever",
+                    "breed_club_name": "Curly-Coated Retriever Club of America",
+                    "breed_club_url": "www.ccrca.org",
+                    "breed_club_pdf_url": "http://cdn.akc.org/CurlyCoatedRetriever-club-flier.pdf",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Curly-Coated Retriever Club of America",
+                    "national_breed_club_url": "www.ccrca.org",
+                    "breed_referral_contact_name": "Leslie Puppo-Rogers",
+                    "breed_referral_contact_phone_number": "(707) 245-7537",
+                    "breed_referral_contact_email": "avanticcr@yahoo.com",
+                    "breed_referral_contact_address": "6220 SHERRILLS FORD RD\nSALISBURY, NC 28147-7558",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1498,
+                            "breed_id": "84",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 84,
+                            "breed_id": "84",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+                        },
+                        {
+                            "id": 616,
+                            "breed_id": "84",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:17",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 618,
+                            "breed_id": "84",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:17",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 615,
+                            "breed_id": "84",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:17",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 617,
+                            "breed_id": "84",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:17",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "curly-coated-retriever": {
+                    "breed_name_url": "curly-coated-retriever",
+                    "breed_name": "Curly-Coated Retriever",
+                    "akc_org_history": "<p>Curlies are thought to be among the oldest of the retriever breeds. In contrast to spaniels and setters, though, retrievers are newbies on the sporting scene. They arrived only in the late 1700s, after wing shooting with rifles became practical.</p>\n<p><br></p>\n<p>The genetic jigsaw puzzle that is the Curly-Coated Retriever was pieced together in England during the 1800s. No written records of the breed's earliest history exist, but we can make some educated assumptions. The Curly is popularly believed to be descended from two breeds now extinct, the English Water Spaniel and the Retrieving Setter. It is assumed that Irish Water Spaniel blood is also among the Curly's ancestor breeds, as was the St. John's Dog, a smallish type of Newfoundland. By 1860, their unique look and proud bearing made Curlies popular attractions at England's first dog shows.</p>\n<p><br></p>\n<p>In the early 1880s, the Curly was said to have been crossed to the Poodle to tighten the Curly's distinctive, low-shedding curls. Poodle blood might have also contributed to the Curly's elegant carriage and complex character.</p>\n<p><br></p>\n<p>By the late 19th century the Curly had taken his place as a cherished companion of British sportsmen. In this period the Curly was exported as far afield as Australia and New Zealand, where it remains popular among hunters as an all-purpose retriever admired for a steady disposition and tender mouth.&nbsp;</p>\n<p><br></p>\n<p>The spectacular rise of Labs and Goldens has long since eclipsed the Curly's prominence among the retriever breeds, but they retain a small but ardent following around the world. The Curly entered the AKC Stud Book in 1924.</p>",
+                    "mp_history_job": "<p>Developed during the 1800s by judicious crosses of older water-dog breeds\u00bfIrish Water Spaniels and Poodles are possible components\u00bfCurlies are thought to be among the oldest retrievers. (Compared with spaniels and setters, retrievers are newbies on the sporting scene. They arrived only after wing shooting with rifles became practical, sometime in the late 1700s.) By 1860, their unique look and proud bearing made Curlies popular attractions at England's first dog shows. Since then, they\u00bfve won a small but ardent following around the world.</p>",
+                    "did_you_know": "The Curly-Coated Retriever is one of the oldest breeds classified as retrievers. | The first breed club for the Curly-Coated Retriever was formed in England in 1896. | The Curly-Coated Retriever was first introduced to the US in 1907; first AKC registration in 1924. | The Curly-Coated Retriever is believed to have been descended from the 16th century English Water Spaniel, Retrieving Setter and possibly the Irish Water Spaniel. | The Curly-Coated Retriever was first exhibited in 1860 at England's Birmingham show. | The Curly-Coated Retriever developed serious popularity in New Zealand and Australia after breed specimens were exported there from England in 1889."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674540",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24146%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -508,8 +685,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -560,8 +737,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -586,8 +763,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -612,8 +789,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -716,8 +893,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -727,7 +904,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1074,41 +1253,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Curlies are thought to be among the oldest of the retriever breeds. In contrast to spaniels and setters, though, retrievers are newbies on the sporting scene. They arrived only in the late 1700s, after wing shooting with rifles became practical.</p>\n<p>The genetic jigsaw puzzle that is the Curly-Coated Retriever was pieced together in England during the 1800s. No written records of the breed\u2019s earliest history exist, but we can make some educated assumptions. The Curly is popularly believed to be descended from two breeds now extinct, the English Water Spaniel and the Retrieving Setter. It is assumed that Irish Water Spaniel blood is also among the Curly\u2019s ancestor breeds, as was the St. John\u2019s Dog, a smallish type of Newfoundland. By 1860, their unique look and proud bearing made Curlies popular attractions at England\u2019s first dog shows.</p>\n<p>In the early 1880s, the Curly was said to have been crossed to the Poodle to tighten the Curly\u2019s distinctive, low-shedding curls. Poodle blood might have also contributed to the Curly\u2019s elegant carriage and complex character.</p>\n<p>By the late 19th century the Curly had taken his place as a cherished companion of British sportsmen. In this period the Curly was exported as far afield as Australia and New Zealand, where it remains popular among hunters as an all-purpose retriever admired for a steady disposition and tender mouth.</p>\n<p>The spectacular rise of Labs and Goldens has long since eclipsed the Curly\u2019s prominence among the retriever breeds, but they retain a small but ardent following around the world. The Curly entered the AKC Stud Book in 1924.</p>\n",
-            "excerpt": "Curlies are thought to be among the oldest of the retriever breeds. In contrast to spaniels and setters, though, retrievers are newbies on the sporting scene. They arrived only in the late 1700s, after wing shooting with rifles became practical.&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Curly-Coated Retriever\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-06-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Curly-Coated Retriever\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Curly-Coated-Retriever-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1117,6 +1269,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Curly Coated Retriever"
+        "breed_name_formatted": "Curly Coated Retriever",
+        "shopCta": false
     }
 }

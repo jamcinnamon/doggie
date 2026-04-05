@@ -18,8 +18,8 @@
                     "akc_org_nutrition": "<p>The Standard Schnauzer should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>Standard Schnauzers require regular grooming. Washing beards and leg furnishings, dental care, keeping foreign materials from between foot pads, and nail trims are weekly tasks. SS have a double coat; if the harsh, wiry outer coat is clippered instead of hand-stripped, it loses its dirt-, bramble-, and water resistance, which results in more dirt and shedding of hair in the house. Clippering the coat also makes the coat soft, and each clippering lightens the coat color. Once a coat has been hand-stripped, it can be maintained over a long period of time simply by regular brushing and plucking out long hairs.</p>",
                     "akc_org_exercise": "<p>Standard Schnauzers are an energetic breed. They love to play, both with their people and with other dogs. They insist on being included in family activities and don't do well left out alone or tied up in the yard. The love long hikes with their people. They're excellent at performance sports such as agility, barn hunt, herding, and lure coursing. As long as their person enjoys an activity, most SS will participate with enthusiasm.</p>",
-                    "akc_org_training": "<p>Early socialization in puppyhood is a must. Standard Schnauzers are extremely intelligent, wily, and crafty. They \"get\" an idea or an exercise with very few repetitions. A big problem with SS is over-training; after a few repetitions, they get bored and look at the trainer as though the trainer is stupid. Because of their intelligence, they do require training'and if their person doesn't teach them, they learn on their own, but it may not be what the owner wants the dog to learn.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>Early socialization in puppyhood is a must. Standard Schnauzers are extremely intelligent, wily, and crafty. They \"get\" an idea or an exercise with very few repetitions. A big problem with SS is over-training; after a few repetitions, they get bored and look at the trainer as though the trainer is stupid. Because of their intelligence, they do require training'\u00bfand if their person doesn't teach them, they learn on their own, but it may not be what the owner wants the dog to learn.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "Dilated Cardiomyopathy (Schnauzer) (DCM) - DNA Test",
@@ -47,6 +47,7 @@
                     "life_expectancy": "13-16 years",
                     "related_breeds": "Miniature Schnauzer, Kerry Blue Terrier, Soft Coated Wheaten Terrier, German Pinscher, Giant Schnauzer",
                     "links": [],
+                    "popularity_2025": 93,
                     "popularity_2024": 91,
                     "popularity_2023": 96,
                     "popularity_2022": 94,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Standard Schnauzer, Kerry Blue Terrier, Giant Schnauzer, Brussels Griffon",
                             "links": [],
+                            "popularity_2025": 17,
                             "popularity_2024": 18,
                             "popularity_2023": 17,
                             "popularity_2022": 17,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Irish Terrier, Airedale Terrier, Standard Schnauzer, Soft Coated Wheaten Terrier, Welsh Terrier",
                             "links": [],
+                            "popularity_2025": 155,
                             "popularity_2024": 135,
                             "popularity_2023": 160,
                             "popularity_2022": 146,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Irish Terrier, Kerry Blue Terrier, Lakeland Terrier, Airedale Terrier, Glen of Imaal Terrier",
                             "links": [],
+                            "popularity_2025": 76,
                             "popularity_2024": 75,
                             "popularity_2023": 69,
                             "popularity_2022": 66,
@@ -161,6 +165,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Doberman Pinscher, Jagdterrier, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 139,
                             "popularity_2024": 133,
                             "popularity_2023": 151,
                             "popularity_2022": 145,
@@ -188,6 +193,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Standard Schnauzer, Black Russian Terrier, Great Dane, Bouvier des Flandres, Miniature Schnauzer",
                             "links": [],
+                            "popularity_2025": 52,
                             "popularity_2024": 57,
                             "popularity_2023": 56,
                             "popularity_2022": 58,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -452,12 +458,183 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "standard-schnauzer": {
+                    "breed_name_url": "standard-schnauzer",
+                    "breed_name": "Standard Schnauzer",
+                    "akc_org_blurb": "The bold, bewhiskered Standard Schnauzer is a high-spirited farm dog from Germany. They are the sometimes-willful but ever reliable medium-sized members of the Schnauzer family of breeds. The Standard's sporty look is a canine classic.",
+                    "akc_org_about": "A medium-size dog weighing between 35 and 45 pounds, the Standard Schnauzer is truly the standard Schnauzer: larger than Miniatures, smaller than Giants. Schnauzers of all three sizes share several breed hallmarks: a wiry, tight-fitting coat of pure black or 'pepper and salt'\u009d; a robust, square-built frame; and an elongated head furnished with arched eyebrows and bristly whiskers, framing eyes gleaming with keen intelligence.\n\n\n\n Standards are sociable companions, alert watchdogs, enthusiastic backyard squirrel chasers, and are good with kids and protective of loved ones. Approached with a firm but gentle hand, Standards train beautifully. Owners must provide outlets for their dog's upbeat athleticism and highly developed senses.",
+                    "mp_description": "Schnauzers have been family and working companions since at least the 15th century. Of all Schnauzers, the Standard Schnauzer is the breed prototype, at about 18 inches tall and 35-45 pounds. High-spirited and devoted to his family, he is an energetic playmate who loves a good off-leash romp and playtime with his people. Your Standard Schnauzer puppy will grow up to be alert and naturally protective of his family. With keen intelligence, he can be a bit strong-willed, so plan on starting obedience training early. He thrives on lots of physical and mental stimulation and does well at many types of dog sports."
+                }
+            },
+            "standards": {
+                "standard-schnauzer": {
+                    "breed_name_url": "standard-schnauzer",
+                    "breed_name": "Standard Schnauzer",
+                    "title_1": "General Appearance",
+                    "description_1": "The Standard Schnauzer is a robust, heavy-set dog, sturdily built with good muscle and plenty of bone; square-built in proportion of body length to height. His rugged build and dense harsh coat are accentuated by the hallmark of the breed, the arched eyebrows and the bristly mustache and whiskers.",
+                    "title_2": "Head",
+                    "description_2": "Head strong, rectangular, and elongated; narrowing slightly from the ears to the eyes and again to the tip of the nose. The total length of the head is about one half the length of the back measured from the withers to the set-on of the tail. The head matches the sex and substance of the dog. Expression alert, highly intelligent, spirited. Eyes medium size; dark brown; oval in shape and turned forward; neither round nor protruding. The brow is arched and wiry, but vision is not impaired nor eyes hidden by too long an eyebrow.",
+                    "title_3": "Body",
+                    "description_3": "Body compact, strong, short-coupled and substantial so as to permit great flexibility and agility. Faults - Too slender or shelly; too bulky or coarse. Chest of medium width with well sprung ribs, and if it could be seen in cross section would be oval. The breastbone is plainly discernible. The brisket must descend at least to the elbows and ascend gradually to the rear with the belly moderately drawn up.",
+                    "title_4": "Forequarters",
+                    "description_4": "Shoulders - The sloping shoulder blades are strongly muscled, yet flat and well laid back so that the rounded upper ends are in a nearly vertical line above the elbows. They slope well forward to the point where they join the upper arm, forming as nearly as possible a right angle when seen from the side. Such an angulation permits the maximum forward extension of the forelegs without binding or effort. Forelegs straight, vertical, and without any curvature when seen from all sides; set moderately far apart; with heavy bone; elbows set close to the body and pointing directly to the rear. Dewclaws on the forelegs may be removed. Feet small and compact, round with thick pads and strong black nails. The toes are well closed and arched (cat's paws) and pointing straight ahead.",
+                    "title_5": "Coat",
+                    "description_5": "Tight, hard, wiry and as thick as possible, composed of a soft, close undercoat and a harsh outer coat which, when seen against the grain, stands up off the back, lying neither smooth nor flat. The outer coat (body coat) is trimmed (by plucking) only to accent the body outline.As coat texture is of the greatest importance, a dog may be considered in show coat with back hair measuring from 3/4 to 2 inches in length. Coat on the ears, head, neck, chest, belly and under the tail may be closely trimmed to give the desired typical appearance of the breed. On the muzzle and over the eyes the coat lengthens to form the beard and eyebrows; the hair on the legs is longer than that on the body. These \"furnishings\" should be of harsh texture and should not be so profuse as to detract from the neat appearance or working capabilities of the dog.",
+                    "title_6": "Hindquarters",
+                    "description_6": "Strongly muscled, in balance with the forequarters, never appearing higher than the shoulders. Thighs broad with well bent stifles. The second thigh, from knee to hock, is approximately parallel with an extension of the upper neck line. The legs, from the clearly defined hock joint to the feet, are short and perpendicular to the ground and, when viewed from the rear, are parallel to each other. Dewclaws, if any, on the hind legs are generally removed. Feet as in front.",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "17.5",
+                    "height_max": "19.5",
+                    "weight_min": "30",
+                    "weight_max": "50",
+                    "size": "Medium",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/StandardSchnauzer.pdf",
+                    "height_min_f": "17.5",
+                    "height_max_f": "19.5",
+                    "height_min_m": "17.5",
+                    "height_max_m": "19.5",
+                    "height_display": "18.5-19.5 inches (male), 17.5-18.5 inches (female)",
+                    "weight_min_f": "30",
+                    "weight_max_f": "50",
+                    "weight_min_m": "30",
+                    "weight_max_m": "50",
+                    "weight_display": "35-50 pounds (male), 30-45 pounds (female)"
+                }
+            },
+            "colors": {
+                "standard-schnauzer": {
+                    "colors": [
+                        {
+                            "color_index": 1468,
+                            "breed_name_url": "standard-schnauzer",
+                            "breed_name": "Standard Schnauzer",
+                            "akc_code": "627",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "007",
+                            "color_long": "Black",
+                            "color_short": "BLK"
+                        },
+                        {
+                            "color_index": 1469,
+                            "breed_name_url": "standard-schnauzer",
+                            "breed_name": "Standard Schnauzer",
+                            "akc_code": "627",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "139",
+                            "color_long": "Pepper & Salt",
+                            "color_short": "PPR & SLT"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "standard-schnauzer": {
+                    "breed_name_url": "standard-schnauzer",
+                    "breed_name": "Standard Schnauzer",
+                    "breed_club_name": "Standard Schnauzer Club of America, Inc.",
+                    "breed_club_url": "www.standardschnauzer.org",
+                    "breed_club_pdf_url": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2022/10/03122633/Standard-Schnauzer-Club-Flier.pdf",
+                    "breed_rescue_url": "http://www.standardschnauzer.org/rescue_contacts.htm",
+                    "national_breed_club": "Standard Schnauzer Club of America, Inc.",
+                    "national_breed_club_url": "www.standardschnauzer.org",
+                    "breed_referral_contact_name": "Kellae Fischer",
+                    "breed_referral_contact_phone_number": "(928) 607-1591",
+                    "breed_referral_contact_email": "kellae64@yahoo.com",
+                    "breed_referral_contact_address": "970 E PARKWAY DR\nCAMP VERDE, AZ 86322-6429",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "http://www.standardschnauzer.org/rescue_contacts.htm",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1651,
+                            "breed_id": "242",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:24",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 237,
+                            "breed_id": "242",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:12",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Formed in 1933, the Standard Schnauzer Club of America is the official AKC Parent Club representing the Standard Schnauzer."
+                        },
+                        {
+                            "id": 1228,
+                            "breed_id": "242",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1230,
+                            "breed_id": "242",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1227,
+                            "breed_id": "242",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1229,
+                            "breed_id": "242",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "standard-schnauzer": {
+                    "breed_name_url": "standard-schnauzer",
+                    "breed_name": "Standard Schnauzer",
+                    "akc_org_history": "The Standard is the original Schnauzer, progenitor of the Miniature and the Giant. In Germany, the Standard Schnauzer is known as the Mittelschnauzer (\"medium Schnauzer\").\n \n \n \n During the long centuries before mechanized agriculture, the world's farmers strove to breed versatile dogs to use as all-purpose helpers. The farmers of different regions found diverse solutions to the same challenge, resulting in such varied breeds as the Kerry Blue Terrier (Ireland), Rat Terrier (United States), and Belgian Tervuren. Germany's entry in the quest for an ideal farm dog was the breed that would come to be known as the Schnauzer.\n \n \n \n A creation of the Middle Ages, the breed came of age in the verdant farm country of Bavaria. Like the world's other barn-and-stable breeds, multitasking Schnauzers made their bones as ratters, herders, guardians, and hunters. Standards bear a superficial resemblance to several terrier breeds of Britain, but the breed is a product of Continental herders and working dogs.\n \n \n \n During the birth of Europe's organized show scene in the 1870s, the \"Wire-haired Pinscher\" proved to be a dashing show dog. By the turn of the century, fanciers began exhibiting the breed as the Schnauzer ('whiskered snout'\u009d). Schnauzers were in America since at least 1900, but it took until the '20s before they clicked with pet owners. In 1933, the Schnauzer's AKC parent club divided into separate clubs for the Standard and Miniature breeds.",
+                    "mp_history_job": "Standards are the original Schnauzer, the progenitor of the Mini and the Giant. For centuries, farmers worldwide strove to create breeds to use as all-purpose helpers. Different countries took different approaches to the same challenge, resulting in such diverse breeds as the Kerry Blue Terrier (Ireland), Rat Terrier (U.S.), and Belgian Tervuren. The Schnauzer was a German entry in the quest for the ideal farm dog. Like the world\u00bfs other barn-and-stable breeds, multitasking Schnauzers made their bones as ratters, herders, guardians, and hunters.",
+                    "did_you_know": "Of the three Schnauzers, the Standard is the prototype, a German breed that first appeared during the Middle Ages. | Dogs similar to today's Schnauzer appear in German artwork from the 15th and 16th centuries. | Originally known as Wire-Haired Pinschers, by the 1900s they were universally known as Schnauzers, a reference to their bearded muzzles. | The Standard Schnauzer was originally classified in the Working Group, but then they were moved into the Terrier Group in 1926. It was moved back to the Working Group in 1946. | The Standard Schnauzer was used by the German army as dispatch carriers and Red Cross aides. | The Standard Schnauzer became widely known in the country only after World War I."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746674540",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25825%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -505,8 +682,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -557,8 +734,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -583,8 +760,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -609,8 +786,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -713,8 +890,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -724,7 +901,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1077,49 +1256,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. Formed in 1933, the Standard Schnauzer Club of America is the official AKC Parent Club representing the Standard Schnauzer."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Standard is the original Schnauzer, progenitor of the Miniature and the Giant. In Germany, the Standard Schnauzer is known as the Mittelschnauzer (&#8220;medium Schnauzer&#8221;).</p>\n<p>During the long centuries before mechanized agriculture, the world&#8217;s farmers strove to breed versatile dogs to use as all-purpose helpers. The farmers of different regions found diverse solutions to the same challenge, resulting in such varied breeds as the <a href=\"https://www.akc.org/dog-breeds/kerry-blue-terrier/\" target=\"_blank\" rel=\"noopener\">Kerry Blue Terrier</a> (Ireland), <a href=\"https://www.akc.org/dog-breeds/rat-terrier/\" target=\"_blank\" rel=\"noopener\">Rat Terrier</a> (United States), and <a href=\"https://www.akc.org/dog-breeds/belgian-tervuren/\" target=\"_blank\" rel=\"noopener\">Belgian Tervuren</a>. Germany\u2019s entry in the quest for an ideal farm dog was the breed that would come to be known as the Schnauzer.</p>\n<p>A creation of the Middle Ages, the breed came of age in the verdant farm country of Bavaria. Like the world\u2019s other barn-and-stable breeds, multitasking Schnauzers made their bones as ratters, herders, guardians, and hunters. Standards bear a superficial resemblance to several terrier breeds of Britain, but the breed is a product of Continental herders and working dogs.</p>\n<p>During the birth of Europe&#8217;s organized show scene in the 1870s, the &#8220;Wire-haired Pinscher&#8221; proved to be a dashing show dog. By the turn of the century, fanciers began exhibiting the breed as the Schnauzer (\u201cwhiskered snout\u201d). Schnauzers were in America since at least 1900, but it took until the &#8217;20s before they clicked with pet owners. In 1933, the Schnauzer&#8217;s AKC parent club divided into separate clubs for the Standard and Miniature breeds.</p>\n",
-            "excerpt": "The Standard is the original Schnauzer, progenitor of the Miniature and the Giant. In Germany, the Standard Schnauzer is known as the Mittelschnauzer (&#8220;medium Schnauzer&#8221;). During the long centuries before mechanized agriculture, the world&#8217;s farmers strove to breed versatile dogs&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Standard Schnauzer circa 1928.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1928.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1928.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1928-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1928-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1928-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1928-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Standard Schnauzer circa 1935.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1935.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1935.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1935-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1935-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1935-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1935-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Standard Schnauzer circa 1960.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1960.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1960.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1960-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1960-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1960-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1960-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Standard Schnauzer circa 1934.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1934.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1934.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1934-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1934-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1934-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Standard-Schnauzer-circa-1934-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1128,6 +1272,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Standard Schnauzer"
+        "breed_name_formatted": "Standard Schnauzer",
+        "shopCta": false
     }
 }

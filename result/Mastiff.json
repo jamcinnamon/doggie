@@ -14,12 +14,12 @@
                     "breed_name": "Mastiff",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/02/19152644/Jan-16-2025-AKC-MCOA-Health-Statement-approved-by-BOD.pdf",
                     "mp_health": "<p>Mastiffs are generally a healthy breed. Like all breeds there may be some health issues, like bone cancer, lymphoma, Canine Multifocal Retinopathy (CMR) - retinal folds, Cystinuria can cause kidney stones in intact males, hip or elbow dysplasia and Progressive Retinal Atrophy (PRA). Some dogs may be faced with these health challenges in their lives, but the majority of Mastiffs are healthy dogs.</p>",
-                    "akc_org_health": "<p>The Mastiff Club of America (MCOA) &nbsp;provides in-depth information on breed health. Responsible breeders screen their stock for health conditions such as seasonal allergies, eye anomalies, heart disease, cancer, eye and hip dysplasia, von Willebrand's disease, degenerative myelopathy, and epilepsy. Hygromas'harmless natural 'cushions' that protect the elbow joints when the Mastiff is lying on hard surfaces'are common. Do not allow the vet to drain them. Finally, Mastiffs can experience bloat, a life-threatening condition where the stomach suddenly distends and often twists as well. Owners should educate themselves as to what symptoms indicate this is occurring and what to do should it occur.</p>",
+                    "akc_org_health": "<p>The Mastiff Club of America (MCOA) &nbsp;provides in-depth information on breed health. Responsible breeders screen their stock for health conditions such as seasonal allergies, eye anomalies, heart disease, cancer, eye and hip dysplasia, von Willebrand's disease, degenerative myelopathy, and epilepsy. Hygromas'\u00bfharmless natural 'cushions'\u009d that protect the elbow joints when the Mastiff is lying on hard surfaces'\u00bfare common. Do not allow the vet to drain them. Finally, Mastiffs can experience bloat, a life-threatening condition where the stomach suddenly distends and often twists as well. Owners should educate themselves as to what symptoms indicate this is occurring and what to do should it occur.</p>",
                     "akc_org_nutrition": "<p>For rapidly growing giant breeds such as the Mastiff, proper nutrition is critical through puppyhood and up to 2 years of age. Slow and steady growth is optimal. If fed a densely caloric diet lacking an appropriate calcium/phosphorous ratio, Mastiff puppies and young adults are prone to skeletal disorders. Most breed experts recommend that puppies start on an adult dog food formulation with a protein percentage no higher than 26 percent, and a calcium/phosphorous ratio of approx.1.2:1. Feeding scheduled meals is recommended, rather than free-feeding, to avoid excessive weight gain.</p>",
-                    "akc_org_grooming": "<p>The Mastiff's short, dense coat is easy to groom, usually requiring only a quick brushing every few days. During periods of heavy shedding once or twice a year, more frequent sessions with a strong, toothed comb are recommended to remove dead hair. The ears and the deep wrinkles around the Mastiff's head, eyes, and muzzle should be regularly inspected and cleaned, and the nails trimmed short. Finally, Mastiffs drool! Most owners keep cloths at hand to wipe 'slingers' off their Mastiff's face and their own and visitors' clothing.</p>",
-                    "akc_org_exercise": "<p>Bred to be guardians of 'hearth and home,' Mastiffs have comparatively low exercise requirements and can live happily in an apartment. They benefit physically and psychologically from free play and daily walks'a mile or two for adult Mastiffs. However, owners must be careful not to overtax growing puppies and young adults: Don't allow them to run up and down stairs, jump from heights, or engage in long walks. Begin with no more than half a block for a 2- to 3-month-old puppy. Additionally, Mastiffs are notorious for plopping down during walks when they are tired or overheated. Therefore, a rule of thumb is to not walk them farther than you can carry them back!</p>",
-                    "akc_org_training": "<p>Obedience training and early socialization are 'musts' for Mastiffs. Mastiffs learn quickly and want to please. However, the repetitions in a typical training class will quickly bore them, at which point they may lie down, snoring. Make eye contact with your Mastiff; they communicate a great deal with their eyes, and they are excellent at reading your expressions and body language. Use praise and positive rewards'you can easily hurt their feelings by raising your voice. Hold several short sessions during the day, keeping it fun and varied. When treated with love, inclusion, and respect, Mastiffs can be trained to excel in almost any sphere.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_grooming": "<p>The Mastiff's short, dense coat is easy to groom, usually requiring only a quick brushing every few days. During periods of heavy shedding once or twice a year, more frequent sessions with a strong, toothed comb are recommended to remove dead hair. The ears and the deep wrinkles around the Mastiff's head, eyes, and muzzle should be regularly inspected and cleaned, and the nails trimmed short. Finally, Mastiffs drool! Most owners keep cloths at hand to wipe 'slingers'\u009d off their Mastiff's face and their own and visitors' clothing.</p>",
+                    "akc_org_exercise": "<p>Bred to be guardians of 'hearth and home,'\u009d Mastiffs have comparatively low exercise requirements and can live happily in an apartment. They benefit physically and psychologically from free play and daily walks'\u00bfa mile or two for adult Mastiffs. However, owners must be careful not to overtax growing puppies and young adults: Don't allow them to run up and down stairs, jump from heights, or engage in long walks. Begin with no more than half a block for a 2- to 3-month-old puppy. Additionally, Mastiffs are notorious for plopping down during walks when they are tired or overheated. Therefore, a rule of thumb is to not walk them farther than you can carry them back!</p>",
+                    "akc_org_training": "<p>Obedience training and early socialization are 'musts'\u009d for Mastiffs. Mastiffs learn quickly and want to please. However, the repetitions in a typical training class will quickly bore them, at which point they may lie down, snoring. Make eye contact with your Mastiff; they communicate a great deal with their eyes, and they are excellent at reading your expressions and body language. Use praise and positive rewards'\u00bfyou can easily hurt their feelings by raising your voice. Hold several short sessions during the day, keeping it fun and varied. When treated with love, inclusion, and respect, Mastiffs can be trained to excel in almost any sphere.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Elbow Evaluation",
@@ -48,6 +48,7 @@
                     "life_expectancy": "6-10 years",
                     "related_breeds": "Neapolitan Mastiff, Bullmastiff, Pyrenean Mastiff, Tibetan Mastiff, Spanish Mastiff",
                     "links": [],
+                    "popularity_2025": 40,
                     "popularity_2024": 40,
                     "popularity_2023": 38,
                     "popularity_2022": 37,
@@ -81,6 +82,7 @@
                             "life_expectancy": "7-9 years",
                             "related_breeds": "Cane Corso, Mastiff, Rottweiler, Bullmastiff, Dogue de Bordeaux",
                             "links": [],
+                            "popularity_2025": 119,
                             "popularity_2024": 128,
                             "popularity_2023": 118,
                             "popularity_2022": 119,
@@ -108,6 +110,7 @@
                             "life_expectancy": "7-9 years",
                             "related_breeds": "Mastiff, Neapolitan Mastiff, Rottweiler, Dogue de Bordeaux, Cane Corso",
                             "links": [],
+                            "popularity_2025": 78,
                             "popularity_2024": 67,
                             "popularity_2023": 60,
                             "popularity_2022": 61,
@@ -152,6 +155,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Spanish Mastiff, Mastiff, Pyrenean Mastiff",
                             "links": [],
+                            "popularity_2025": 142,
                             "popularity_2024": 148,
                             "popularity_2023": 143,
                             "popularity_2022": 137,
@@ -184,7 +188,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -484,7 +488,7 @@
                 "mastiff": {
                     "markings": [
                         {
-                            "marking_index": 435,
+                            "marking_index": 437,
                             "breed_name_url": "mastiff",
                             "breed_name": "Mastiff",
                             "akc_code": "618",
@@ -500,7 +504,7 @@
                 "mastiff": {
                     "colors": [
                         {
-                            "color_index": 1417,
+                            "color_index": 1433,
                             "breed_name_url": "mastiff",
                             "breed_name": "Mastiff",
                             "akc_code": "618",
@@ -511,7 +515,7 @@
                             "color_short": "APCT"
                         },
                         {
-                            "color_index": 1418,
+                            "color_index": 1434,
                             "breed_name_url": "mastiff",
                             "breed_name": "Mastiff",
                             "akc_code": "618",
@@ -522,7 +526,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 1419,
+                            "color_index": 1435,
                             "breed_name_url": "mastiff",
                             "breed_name": "Mastiff",
                             "akc_code": "618",
@@ -545,10 +549,10 @@
                     "breed_rescue_url": "https://www.mastiff.org/rescue/",
                     "national_breed_club": "Mastiff Club of America, Inc.",
                     "national_breed_club_url": "https://www.mastiff.org/",
-                    "breed_referral_contact_name": "Kelly Meyer",
-                    "breed_referral_contact_phone_number": "(912) 238-3170",
-                    "breed_referral_contact_email": "kellysmastiffs@comcast.net",
-                    "breed_referral_contact_address": "2229 TENNESSEE AVE\nSAVANNAH, GA 31404-3117",
+                    "breed_referral_contact_name": "Tammy Kinkade",
+                    "breed_referral_contact_phone_number": "(419) 783-1259",
+                    "breed_referral_contact_email": "ttkinkade@gmail.com",
+                    "breed_referral_contact_address": "7266 STATE ROUTE 15\nDEFIANCE, OH 43512-6838",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -634,8 +638,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24987%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -683,8 +687,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -735,8 +739,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -761,8 +765,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -787,8 +791,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -891,8 +895,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -902,7 +906,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1225,45 +1231,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 1929, the Mastiff Club of America is the official AKC Parent Club for the Mastiff."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>In tracing the history of this noble breed, we can avoid confusion by noting the distinction between mastiffs, with a lowercase \u201cm,\u201d and Mastiffs, the traditional giant breed of England, sometimes called the Old English Mastiff. Dogs known as mastiffs have been known around the world for thousands of years. Surviving evidence from ancient Egypt, Greece, Rome, China, and Tibet all bear traces of ferocious giant canines classified as mastiffs. The <a href=\"https://www.akc.org/dog-breeds/tibetan-mastiff/\" target=\"_blank\" rel=\"noopener\">Tibetan Mastiff</a> and <a href=\"https://www.akc.org/dog-breeds/neapolitan-mastiff/\" target=\"_blank\" rel=\"noopener\">Neapolitan Mastiff</a> are examples of these ancient breeds that have endured to this day.</p>\n<p>The British mastiff type, the AKC breed we know as the Mastiff, is a similarly ancient breed. When Julius Caesar led an invasion of Britain in 55 BC, he was impressed by the mastiffs who helped defend the island against his legions and made note of it in his campaign journal. British mastiffs were brought back to Rome to battle wild beasts and human gladiators in the arena.</p>\n<p>The Mastiff as we know it came into focus in medieval England, used as big-game hunters, nighttime guardians of estates, and war dogs. In <em>Canterbury Tales</em>, Chaucer calls them \u201cAlaunts\u201d (a French breed name) and says they were \u201cas great as any steer/To hunt at the lion or the deer.\u201d Mastiffs fought alongside the British against the French in 1415 at the Battle of Agincourt, later immortalized by Shakespeare.</p>\n<p>At the end of World War II, England stood victorious but depleted. It was estimated that only 14 Mastiffs survived in the entire country. The Mastiff population was rebuilt with the help of U.S. breeders who exported specimens from good British stock back to the mother country. Today\u2019s Mastiff is more docile and friendly than his ancient forebears, but no less courageous.</p>\n",
-            "excerpt": "In tracing the history of this noble breed, we can avoid confusion by noting the distinction between mastiffs, with a lowercase \u201cm,\u201d and Mastiffs, the traditional giant breed of England, sometimes called the Old English Mastiff. Dogs known as mastiffs&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of Mastiffs standing in the park with a woman.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage head portrait of a Mastiff outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage portrait of a Mastiff laying down.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-08-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Mastiff-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1272,6 +1247,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Mastiff"
+        "breed_name_formatted": "Mastiff",
+        "shopCta": false
     }
 }

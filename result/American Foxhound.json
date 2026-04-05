@@ -12,14 +12,14 @@
                 "american-foxhound": {
                     "breed_name_url": "american-foxhound",
                     "breed_name": "American Foxhound",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Some American Foxhounds have been know to have hip dysplasia and ear infections but not enough to call it a chronic problem in the breed. While typically a healthy breed, some have occasionally suffered from thrombocytopathy which is caused by poorly functioning platelets and results in abnormal or excessive bleeding from minor scrapes.</p>",
                     "akc_org_health": "<p>The American Foxhound is typically a healthy breed, and a responsible breeder will test breeding stock for health conditions such as hip dysplasia and thrombocytopathy, which is a blood disorder. Long-eared breeds can develop ear infections, and a Foxhound's ears should be checked regularly to remove foreign matter and avoid a buildup of wax. Regular brushing will keep the hound's teeth healthy as well.</p>",
                     "akc_org_nutrition": "<p>The American Foxhound should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Foxhounds love to eat and can be prone to getting overweight, so to prevent obesity it can be better to feed an adult two measured feedings per day rather than allowing him to free-feed all day. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The American Foxhound's handsome coat is short and lies close to the body. The coat's hard texture protects the dog from the underbrush he courses through while on the hunt'and the coat also happens to be extremely easy to take care of. A short, once-a-week session with a bristle brush, a rubber grooming mitt or tool, or a hound glove is usually all that is needed. The Foxhound should not need to be bathed unless he gets into something particularly messy while outdoors. As with all breeds, the American Foxhound's nails should be trimmed regularly.</p>",
-                    "akc_org_exercise": "<p>Foxhounds were bred specifically to spend long hours chasing after prey. That's why an American Foxhound needs at least a solid hour or two of exercise every day'if he doesn't get it, he may become bored and destructive. If they get all the activity they need, they can fit in pretty much anywhere. While they are happiest living indoors with their human family, American Foxhounds make great companions on long walks or hikes. Because they were bred to hunt and chase animals and to follow a scent, they should only be allowed loose in areas that are securely fenced, and any walks must be taken on a leash. The breed also exercises mind and body by participating in canine sports such as tracking, rally, coursing ability tests, and other activities that can be enjoyed together by dog and owner.</p>",
+                    "akc_org_grooming": "<p>The American Foxhound's handsome coat is short and lies close to the body. The coat's hard texture protects the dog from the underbrush he courses through while on the hunt'\u00bfand the coat also happens to be extremely easy to take care of. A short, once-a-week session with a bristle brush, a rubber grooming mitt or tool, or a hound glove is usually all that is needed. The Foxhound should not need to be bathed unless he gets into something particularly messy while outdoors. As with all breeds, the American Foxhound'\u00bfs nails should be trimmed regularly.</p>",
+                    "akc_org_exercise": "<p>Foxhounds were bred specifically to spend long hours chasing after prey. That's why an American Foxhound needs at least a solid hour or two of exercise every day'\u00bfif he doesn't get it, he may become bored and destructive. If they get all the activity they need, they can fit in pretty much anywhere. While they are happiest living indoors with their human family, American Foxhounds make great companions on long walks or hikes. Because they were bred to hunt and chase animals and to follow a scent, they should only be allowed loose in areas that are securely fenced, and any walks must be taken on a leash. The breed also exercises mind and body by participating in canine sports such as tracking, rally, coursing ability tests, and other activities that can be enjoyed together by dog and owner.</p>",
                     "akc_org_training": "<p>American Foxhounds are easygoing and amiable. They also can be stubborn and independent, however, which can make training an exercise in patience. Obedience classes are recommended, and as scenthounds, it may never be safe to have them off-leash, because their noses can lead them into trouble. Foxhounds raised in the home tend to be wonderfully mild-tempered, devoted, and easygoing companions, and they get along well with children. Even so, owners will need patience and persistence when training them, and hounds can develop unwanted behaviors if not given enough exercise.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "No recommended health tests",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "11-13 years",
                     "related_breeds": "American English Coonhound, English Foxhound, Beagle, Treeing Walker Coonhound, Harrier",
                     "links": [],
+                    "popularity_2025": 188,
                     "popularity_2024": 193,
                     "popularity_2023": 182,
                     "popularity_2022": 196,
@@ -80,6 +81,7 @@
                             "life_expectancy": "11-12 years",
                             "related_breeds": "American Foxhound, Redbone Coonhound, Black and Tan Coonhound, Bluetick Coonhound, Treeing Walker Coonhound",
                             "links": [],
+                            "popularity_2025": 182,
                             "popularity_2024": 171,
                             "popularity_2023": 178,
                             "popularity_2022": 182,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "American Foxhound, Hamiltonstovare, American English Coonhound, Beagle, Harrier",
                             "links": [],
+                            "popularity_2025": 187,
                             "popularity_2024": 201,
                             "popularity_2023": 199,
                             "popularity_2022": 199,
@@ -136,6 +139,7 @@
                             "links": {
                                 "akc_url": null
                             },
+                            "popularity_2025": 7,
                             "popularity_2024": 7,
                             "popularity_2023": 8,
                             "popularity_2022": 8,
@@ -156,13 +160,14 @@
                             "matches_oracle": "Treeing Walker Coonhound",
                             "akc_code": "426",
                             "breed_name_plural": "Treeing Walker Coonhounds",
-                            "breed_nicknames": "The People\u00bfs Choice",
+                            "breed_nicknames": "The People's Choice",
                             "origin": "United States",
                             "breed_group": "Hound Group",
                             "year_recognized": "2012",
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Bluetick Coonhound, Treeing Tennessee Brindle, Plott Hound, Redbone Coonhound, Mountain Cur",
                             "links": [],
+                            "popularity_2025": 143,
                             "popularity_2024": 152,
                             "popularity_2023": 155,
                             "popularity_2022": 159,
@@ -190,6 +195,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "American Foxhound, English Foxhound, Transylvanian Hound, Beagle, Hamiltonstovare",
                             "links": [],
+                            "popularity_2025": 199,
                             "popularity_2024": 183,
                             "popularity_2023": 190,
                             "popularity_2022": 193,
@@ -205,7 +211,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -459,7 +465,7 @@
                     "breed_name_url": "american-foxhound",
                     "breed_name": "American Foxhound",
                     "akc_org_blurb": "American Foxhounds are good-natured, low-maintenance hounds who get on well with kids, dogs, even cats, but come with special considerations for prospective owners. They are closely associated with Revolutionary heroes and the rolling estates of old Virginia.",
-                    "akc_org_about": "American Foxhounds are sleek, rangy hunters known for their speed, endurance, and work ethic. You can tell the American Foxhound apart from their British cousin the English Foxhound by length of leg'the American's legs are longer and more finely boned'and by the American's slightly arched loin (back end). American Foxhounds have large, soft eyes with an expression described as gentle and pleading.\n\n\n\n So far, so good. But Foxhounds come with special considerations. They need lots of exercise or they can get depressed and destructive. A Foxhound's single-minded prey drive must be managed. Their loud bawling is melodious to hound lovers but can be a nuisance to neighbors, and training and housebreaking these independent souls can be a steep challenge for novice owners.",
+                    "akc_org_about": "American Foxhounds are sleek, rangy hunters known for their speed, endurance, and work ethic. You can tell the American Foxhound apart from their British cousin the English Foxhound by length of leg'\u00bfthe American's legs are longer and more finely boned'\u00bfand by the American's slightly arched loin (back end). American Foxhounds have large, soft eyes with an expression described as gentle and pleading.\n\n\n\n So far, so good. But Foxhounds come with special considerations. They need lots of exercise or they can get depressed and destructive. A Foxhound's single-minded prey drive must be managed. Their loud bawling is melodious to hound lovers but can be a nuisance to neighbors, and training and housebreaking these independent souls can be a steep challenge for novice owners.",
                     "mp_description": "It may be hard to resist the alert, intelligent demeanor of the American Foxhound, but as handsome as he is, ownership may be a challenge. This native breed is independent and can have a stubborn streak. He was born to run and hunt and may not be interested in what you have to say about it. Your American Foxhound puppy will need patient, persistent training. He needs a great deal of exercise and an experienced owner to manage his strong prey instinct. Like other hounds, he's a vocal dog, with the baying and bawling that might not suit a quiet living environment. But with plenty of training and exercise, he can learn to be a sweet-tempered, easy going family dog."
                 }
             },
@@ -505,7 +511,7 @@
                 "american-foxhound": {
                     "colors": [
                         {
-                            "color_index": 812,
+                            "color_index": 822,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -516,7 +522,7 @@
                             "color_short": "BLK WH & TN"
                         },
                         {
-                            "color_index": 813,
+                            "color_index": 823,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -527,7 +533,7 @@
                             "color_short": "WH BLK & TN"
                         },
                         {
-                            "color_index": 814,
+                            "color_index": 824,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -538,7 +544,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 815,
+                            "color_index": 825,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -549,7 +555,7 @@
                             "color_short": "WH & RD"
                         },
                         {
-                            "color_index": 816,
+                            "color_index": 826,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -560,7 +566,7 @@
                             "color_short": "WH & CR"
                         },
                         {
-                            "color_index": 817,
+                            "color_index": 827,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -571,7 +577,7 @@
                             "color_short": "BLK BR & WH"
                         },
                         {
-                            "color_index": 818,
+                            "color_index": 828,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -582,7 +588,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 819,
+                            "color_index": 829,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -593,7 +599,7 @@
                             "color_short": "TN"
                         },
                         {
-                            "color_index": 820,
+                            "color_index": 830,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -604,7 +610,7 @@
                             "color_short": "BR WH & TN"
                         },
                         {
-                            "color_index": 821,
+                            "color_index": 831,
                             "breed_name_url": "american-foxhound",
                             "breed_name": "American Foxhound",
                             "akc_code": "409",
@@ -716,8 +722,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23292%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -765,8 +771,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -817,8 +823,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -843,8 +849,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -869,8 +875,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -973,8 +979,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -984,7 +990,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1301,32 +1309,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>George Washington can be seen as the ultimate American. But he and other wealthy Virginia plantation owners who came of age in pre-Revolutionary times considered themselves in most ways thoroughly British. George and Martha Washington\u2019s life at Mount Vernon was modeled on the customs of British elites who inhabited England\u2019s vast country estates. The Washingtons played English music on their English-made pianoforte, danced English dances, and entertained their guests with English chinaware and crystal. The general even had his pre-Revolutionary uniforms made by a London tailor.</p>\n<p>Another cherished British institution upheld at Mount Vernon was the traditional English foxhunt, with scores of equestrians and hounds thundering across the countryside in pursuit of the wily fox. Washington was an avid foxhunter. He kept a pack of hounds bred from British imports and kept meticulous records of his breeding program. He refined his pack with French breeding stock given to him by his friend the Marquis de Lafayette. Washington didn\u2019t invent American Foxhounds single-handedly, but he was a key player in the breed\u2019s development. The Jeffersons, the Lees, and the Custises were among other famous families of America\u2019s founding generation for whom horses and hounds were a way of life.</p>\n<p>In post-Colonial times, further refinements were made to the American Foxhound throughout the South until the breed was distinctly separate from its cousin the English Foxhound. Until the coming of the Civil War, foxhunting with hounds was the principal field sport of the American gentry. Today, the American Foxhound is the state dog of Virginia.</p>\n",
-            "excerpt": "George Washington can be seen as the ultimate American. But he and other wealthy Virginia plantation owners who came of age in pre-Revolutionary times considered themselves in most ways thoroughly British. George and Martha Washington\u2019s life at Mount Vernon was&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1335,6 +1325,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "American Foxhound"
+        "breed_name_formatted": "American Foxhound",
+        "shopCta": false
     }
 }

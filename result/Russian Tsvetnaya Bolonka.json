@@ -2,9 +2,9 @@
     "settings": {
         "current_breed": "russian-tsvetnaya-bolonka",
         "current_breed_group": {
-            "name": "Miscellaneous Class",
-            "url": "https://www.akc.org/dog-breeds/miscellaneous-class/",
-            "tooltip": "<p>The AKC has grouped all of the breeds that it registers into seven categories, or groups, roughly based on function and heritage. Breeds are grouped together because they share traits of form and function or a common heritage. </p>\n"
+            "name": "Toy Group",
+            "url": "https://www.akc.org/dog-breeds/toy/",
+            "tooltip": "<p>The AKC has grouped all of the breeds that it registers into seven categories, or groups, roughly based on function and heritage. Breeds are grouped together because they share traits of form and function or a common heritage.</p>\n"
         },
         "api_url": "https://sbdapi.akc.org/admin-api/",
         "breed_data": {
@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The Russian Tsvetnaya Bolonka requires regular brushing and routine care for eyes, ears, teeth, and nails. Brush or comb the coat with a wide-tooth comb on a regular basis several times per week to prevent mats from forming. Dogs kept in full coat may need their face, mustache, and beard washed daily. For show purposes, no other trimming other than the feet is permitted, and the coat on the back should fall naturally and should not be deliberately parted. The eyes and ears should be checked frequently for foreign matter, injury, and irritation. Keeping the eyes clean will help avoid infections. Hair in the eyes can cause irritation, leading up to painful corneal scratches and ulcers. Drop ears are prone to infection, particularly after bathing or swimming, so be sure to keep ears clean and dry.</p>",
                     "akc_org_exercise": "<p>As classic lapdogs, Bolonki enjoy walks and playtime, but do not require a great deal exercise. They can be very energetic and play driven, however, and should have a good romp at least twice per week. In addition to walks, exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or learning new tricks.</p>",
                     "akc_org_training": "<p>More independent than is usual for a toy breed, Bolonki require early socialization with people. However, they are very friendly with children and other animals, though supervision is always a good idea. In addition, Bolonki may like to alert you to everything that is happening around them, so training them to understand when vocalizations are appropriate may be necessary. This breed is very clever and smart and does well in obedience, rally, tracking, and agility when trained with a firm, but gentle, hand.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -42,7 +42,7 @@
                     "breed_name_plural": "Russian Tysvetnaya Bolonki",
                     "breed_nicknames": "Bolonka",
                     "origin": "Russia",
-                    "breed_group": "Miscellaneous Class",
+                    "breed_group": "Toy Group",
                     "year_recognized": 0,
                     "life_expectancy": "14-20 years",
                     "related_breeds": "Bolognese, Lhasa Apso, Havanese, Coton de Tulear, Shih Tzu",
@@ -87,6 +87,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Shih Tzu, Havanese, Russian Tsvetnaya Bolonka, Bolognese, Coton de Tulear",
                             "links": [],
+                            "popularity_2025": 83,
                             "popularity_2024": 94,
                             "popularity_2023": 85,
                             "popularity_2022": 86,
@@ -114,6 +115,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Lhasa Apso, Bolognese, Coton de Tulear, Russian Tsvetnaya Bolonka, Silky Terrier",
                             "links": [],
+                            "popularity_2025": 25,
                             "popularity_2024": 25,
                             "popularity_2023": 25,
                             "popularity_2022": 25,
@@ -141,6 +143,7 @@
                             "life_expectancy": "15-19 years",
                             "related_breeds": "Bichon Frise, Bolognese, Havanese, Russian Tsvetnaya Bolonka, Maltese",
                             "links": [],
+                            "popularity_2025": 79,
                             "popularity_2024": 92,
                             "popularity_2023": 90,
                             "popularity_2022": 84,
@@ -168,6 +171,7 @@
                             "life_expectancy": "10-18 years",
                             "related_breeds": "Tibetan Spaniel, Tibetan Terrier, Russian Tsvetnaya Bolonka, Lhasa Apso, Havanese",
                             "links": [],
+                            "popularity_2025": 21,
                             "popularity_2024": 20,
                             "popularity_2023": 20,
                             "popularity_2022": 20,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -466,7 +470,7 @@
                     "weight_min": "4.5",
                     "weight_max": "11",
                     "size": "<p>XSmall</p>",
-                    "breed_standard_PDF": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/04/12172811/Russian-Tsvetnaya-Bolonka-Breed-Standard.pdf",
+                    "breed_standard_PDF": "https://www.akc.org/wp-content/uploads/2017/11/Russian-Tsvetnaya-Bolonka.pdf",
                     "height_min_f": "11",
                     "height_max_f": "11",
                     "height_min_m": "11",
@@ -483,7 +487,7 @@
                 "russian-tsvetnaya-bolonka": {
                     "markings": [
                         {
-                            "marking_index": 403,
+                            "marking_index": 405,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -493,7 +497,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 404,
+                            "marking_index": 406,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -503,7 +507,7 @@
                             "markings_short": "TN PTS"
                         },
                         {
-                            "marking_index": 405,
+                            "marking_index": 407,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -513,7 +517,7 @@
                             "markings_short": "TN MKGS"
                         },
                         {
-                            "marking_index": 406,
+                            "marking_index": 408,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -523,7 +527,7 @@
                             "markings_short": "SLVR MKGS"
                         },
                         {
-                            "marking_index": 407,
+                            "marking_index": 409,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -533,7 +537,7 @@
                             "markings_short": "FN MKGS"
                         },
                         {
-                            "marking_index": 408,
+                            "marking_index": 410,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -543,7 +547,7 @@
                             "markings_short": "SDL PTRN"
                         },
                         {
-                            "marking_index": 409,
+                            "marking_index": 411,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -559,29 +563,29 @@
                 "russian-tsvetnaya-bolonka": {
                     "colors": [
                         {
-                            "color_index": 1346,
+                            "color_index": 1362,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
-                            "standard_alternate": "A",
+                            "standard_alternate": "S",
                             "conformation_eligible": null,
                             "cde_color": "155",
                             "color_long": "Red Sable",
                             "color_short": "RD SBL"
                         },
                         {
-                            "color_index": 1347,
+                            "color_index": 1363,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
-                            "standard_alternate": "A",
+                            "standard_alternate": "S",
                             "conformation_eligible": null,
                             "cde_color": "093",
                             "color_long": "Golden",
                             "color_short": "GLDN"
                         },
                         {
-                            "color_index": 1348,
+                            "color_index": 1364,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -592,40 +596,40 @@
                             "color_short": "SBL"
                         },
                         {
-                            "color_index": 1349,
+                            "color_index": 1365,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
-                            "standard_alternate": "A",
+                            "standard_alternate": "S",
                             "conformation_eligible": null,
                             "cde_color": "018",
                             "color_long": "Black & Tan",
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1350,
+                            "color_index": 1366,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
-                            "standard_alternate": "A",
+                            "standard_alternate": "S",
                             "conformation_eligible": null,
                             "cde_color": "422",
                             "color_long": "Red, Black Overlay",
                             "color_short": "RD, BL OVRLY"
                         },
                         {
-                            "color_index": 1351,
+                            "color_index": 1367,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
-                            "standard_alternate": "A",
+                            "standard_alternate": "S",
                             "conformation_eligible": null,
                             "cde_color": "421",
                             "color_long": "Brown, Black Overlay",
                             "color_short": "BR, BL OVRLY"
                         },
                         {
-                            "color_index": 1352,
+                            "color_index": 1368,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -636,7 +640,7 @@
                             "color_short": "GRZL"
                         },
                         {
-                            "color_index": 1353,
+                            "color_index": 1369,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -647,7 +651,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 1354,
+                            "color_index": 1370,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -658,7 +662,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1355,
+                            "color_index": 1371,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -669,7 +673,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1356,
+                            "color_index": 1372,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -680,7 +684,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1357,
+                            "color_index": 1373,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -691,7 +695,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1358,
+                            "color_index": 1374,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -702,7 +706,7 @@
                             "color_short": "WLFGR"
                         },
                         {
-                            "color_index": 1359,
+                            "color_index": 1375,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -713,7 +717,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1360,
+                            "color_index": 1376,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -724,7 +728,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1361,
+                            "color_index": 1377,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -735,7 +739,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 1362,
+                            "color_index": 1378,
                             "breed_name_url": "russian-tsvetnaya-bolonka",
                             "breed_name": "Russian Tsvetnaya Bolonka",
                             "akc_code": "549",
@@ -847,8 +851,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25527%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -896,8 +900,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -948,8 +952,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -974,8 +978,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -1000,8 +1004,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1104,8 +1108,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1115,7 +1119,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1450,41 +1456,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Russian Tsvetnaya Bolonka&#8217;s origins may date as far back as the early 18th century when King Louis IV of France presented a small <a href=\"https://www.akc.org/dog-breeds/maltese/\">Maltese</a>-type dog as a gift to the Russian nobility. Later, more dogs (the ancestors of the Russian Tsvetnaya Bolonka) migrated to Russia with Napoleon\u2019s army and they were known as the French Bolonka.</p>\n<p>Russia was never known for its toy breeds, partly because of its harsh environment and its economic need for working dogs. Smaller breeds were considered superfluous and unnecessary, even more so during the Soviet Era under Stalin, when virtually no breeds besides working ones were bred.</p>\n<p>When Khrushchev came to power in 1960, restrictions of propagating toy breeds lifted somewhat and the demand for these little dogs grew.\u00a0During this time dogs were not imported to Russia, so breeds were developed by selections from already existing breeds including <a href=\"https://www.akc.org/dog-breeds/lhasa-apso/\">Lhasa Apsos</a>, <a href=\"https://www.akc.org/dog-breeds/poodle-toy/\">Toy Poodles</a>, <a href=\"https://www.akc.org/dog-breeds/shih-tzu/\">Shi Tzus</a>, French Bolognese and <a href=\"https://www.akc.org/dog-breeds/pekingese/\">Pekingese</a>, as well as small, local, fluffy mongrel dogs of the Moscow and St. Petersburg area, where the breeding was centralized.\u00a0The soft looping silky curls of today&#8217;s Bolonki were developed in response to and within the parameters of the scarcity and necessity that one encountered living in a Communist State, as water and fine shampoos and conditioners were not easily accessible. The focused development of a sociable toy breed was in part a response to scarce housing and the growth of apartments, where keeping large working dogs was not practicable. However, in an effort to inculcate some &#8220;working&#8221; attributes into the breed, guardianship of its territory was instilled into the Russian Tsvetnaya Bolonka.</p>\n<p>Interest in the Russian Tsvetnaya Bolonka revived after the fall of the Iron Curtain in 1991.\u00a0The standard for the breed was confirmed by the Russian Kennel Federation (RKF) in the summer of 1997.</p>\n<p>Today, the Russian Tsvetnaya Bolonki are becoming increasingly popular and are being called the dogs of the 21st century.\u00a0Bolonki could only be found occasionally in the United States prior to 2002 when, after long negotiations and agreements with the Russian Kennel Federation and the President of the National Russian Bolonka Club to honor and maintain the standard of its home country, Candace Mogavero of Faireland Kennel imported the first Bolonka from Russia. More importantly, the Bolonka came with the translated export pedigrees and legitimate papers needed in order for a rare breed to acquire American Kennel Club (AKC) recognition. Ladushki Ocharovashka, a bitch from breeder Elvira Romanenkova, was imported April 2000 and two more Tsvetnaya Bolonkas were imported the following years.</p>\n",
-            "excerpt": "The Russian Tsvetnaya Bolonka&#8217;s origins may date as far back as the early 18th century when King Louis IV of France presented a small Maltese-type dog as a gift to the Russian nobility. Later, more dogs (the ancestors of the&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Young Russian Tsvetnaya Bolonka head portrait outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Young-Russian-Tsvetnaya-Bolonka-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Young-Russian-Tsvetnaya-Bolonka-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Young-Russian-Tsvetnaya-Bolonka-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Young-Russian-Tsvetnaya-Bolonka-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Young-Russian-Tsvetnaya-Bolonka-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Young-Russian-Tsvetnaya-Bolonka-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Russian Tsvetnaya Bolonka laying down with two puppies.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Russian-Tsvetnaya-Bolonka-laying-down-with-two-puppies.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Russian-Tsvetnaya-Bolonka-laying-down-with-two-puppies.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Russian-Tsvetnaya-Bolonka-laying-down-with-two-puppies-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Russian-Tsvetnaya-Bolonka-laying-down-with-two-puppies-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Russian-Tsvetnaya-Bolonka-laying-down-with-two-puppies-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Russian-Tsvetnaya-Bolonka-laying-down-with-two-puppies-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1493,6 +1472,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Russian Tsvetnaya Bolonka"
+        "breed_name_formatted": "Russian Tsvetnaya Bolonka",
+        "shopCta": false
     }
 }

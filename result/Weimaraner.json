@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The biggest job in grooming the Weimaraner is keeping the nails short. This is important for the comfort and health of your dog and cannot be overemphasized. When nail length gets out of hand, it's difficult to get it back to a proper length. (If you can hear a tap-tap-tap when they cross a hardwood floor, the nails are too long.) The short coat should be brushed to remove 'dead hair.' Don't forget to clean the ears clean the ears, since having an ear structure that impedes air-flow makes for the potential of infected ears.</p>",
                     "akc_org_exercise": "<p>Weimaraners have high exercise requirements. They need consistent exercise for their physical and mental well-being. They love a good run. While walking is OK, stretching their legs and getting \"up a full head of steam\" is far better. A tired Weimaraner is a good Weimaraner.</p>",
                     "akc_org_training": "<p>As one longtime breeder says, 'The good news is that Weimaraners are smart; the bad news is that Weimaraners are smart.' They learn quickly, and that includes both good and bad behaviors. Get to a training class and be consistent with your training methods. Weimaraners operate on the principle of 'What's in it for me?' Be creative in your training by making what you want what they want. Early socialization and puppy training are vital and help to ensure that the Weimaraner grows into a well-adjusted, well-mannered companion.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-13 years",
                     "related_breeds": "Vizsla, Pointer, Dalmatian, Braque Francais Pyrenean, German Shorthaired Pointer",
                     "links": [],
+                    "popularity_2025": 54,
                     "popularity_2024": 55,
                     "popularity_2023": 48,
                     "popularity_2022": 44,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Wirehaired Vizsla, German Shorthaired Pointer, Pointer, Weimaraner",
                             "links": [],
+                            "popularity_2025": 36,
                             "popularity_2024": 35,
                             "popularity_2023": 35,
                             "popularity_2022": 33,
@@ -107,6 +109,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Portuguese Pointer, German Shorthaired Pointer, Slovakian Wirehaired Pointer, Pudelpointer, Braque du Bourbonnais",
                             "links": [],
+                            "popularity_2025": 111,
                             "popularity_2024": 121,
                             "popularity_2023": 125,
                             "popularity_2022": 107,
@@ -134,6 +137,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "German Shorthaired Pointer, Weimaraner, Pointer, Rhodesian Ridgeback, Vizsla",
                             "links": [],
+                            "popularity_2025": 50,
                             "popularity_2024": 48,
                             "popularity_2023": 47,
                             "popularity_2022": 49,
@@ -178,6 +182,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "German Wirehaired Pointer, Portuguese Pointer, Slovakian Wirehaired Pointer, German Longhaired Pointer, Pointer",
                             "links": [],
+                            "popularity_2025": 9,
                             "popularity_2024": 10,
                             "popularity_2023": 10,
                             "popularity_2022": 10,
@@ -193,7 +198,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -446,7 +451,7 @@
                 "weimaraner": {
                     "breed_name_url": "weimaraner",
                     "breed_name": "Weimaraner",
-                    "akc_org_blurb": "The Weimaraner, Germany's sleek and swift 'Gray Ghost,' is beloved by hunters and pet owners alike for their friendliness, obedience, and beauty. They enjoy exercise, and plenty of it, along with lots of quality time with their humans.",
+                    "akc_org_blurb": "The Weimaraner, Germany's sleek and swift 'Gray Ghost,'\u009d is beloved by hunters and pet owners alike for their friendliness, obedience, and beauty. They enjoy exercise, and plenty of it, along with lots of quality time with their humans.",
                     "akc_org_about": "Instantly recognized by a distinctive silvery-gray coat, male Weimaraners stand 25 to 27 inches at the shoulder, and females 23 to 25 inches. A properly bred Weimaraner will be solid colored, with maybe a small white spot on the chest. The face, with its amber or blue-gray eyes framed by long velvety ears, is amiable and intelligent. Overall, the breed presents a picture of streamlined grace and balance. A well-conditioned Weimaraner on point is a breathtaking sight.\n\n\n\n Weimaraners are excellent with kids and yearn to be full-fledged family members. Easy grooming, trainability, a loving nature, and a can-do-attitude make them excellent pets, as long as owners are committed to keeping them physically active and mentally engaged.",
                     "mp_description": "With his distinctive silvery coat, light eyes and graceful carriage, there's not a more handsome dog than the Weimaraner. And looks aren't everything. Weimaraner puppies grow up to be intelligent, trainable and affectionate. Bred to hunt, they have great speed and endurance and thrive on lots of activity. He'll be your best running partner or teammate in a vigorous game of Frisbee. Next to exercise, the Weimaraner loves his people best and wants nothing more than to be a beloved family member."
                 }
@@ -499,9 +504,9 @@
                             "akc_code": "123",
                             "standard_alternate": "S",
                             "conformation_eligible": null,
-                            "cde_color": "037",
-                            "color_long": "Blue",
-                            "color_short": "BL"
+                            "cde_color": "100",
+                            "color_long": "Gray",
+                            "color_short": "GR"
                         },
                         {
                             "color_index": 138,
@@ -510,20 +515,20 @@
                             "akc_code": "123",
                             "standard_alternate": "S",
                             "conformation_eligible": null,
-                            "cde_color": "100",
-                            "color_long": "Gray",
-                            "color_short": "GR"
+                            "cde_color": "189",
+                            "color_long": "Silver Gray",
+                            "color_short": "SLVR GR"
                         },
                         {
                             "color_index": 139,
                             "breed_name_url": "weimaraner",
                             "breed_name": "Weimaraner",
                             "akc_code": "123",
-                            "standard_alternate": "S",
+                            "standard_alternate": "A",
                             "conformation_eligible": null,
-                            "cde_color": "189",
-                            "color_long": "Silver Gray",
-                            "color_short": "SLVR GR"
+                            "cde_color": "564",
+                            "color_long": "Blue*",
+                            "color_short": "BL*"
                         }
                     ]
                 }
@@ -627,8 +632,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25953%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -676,8 +681,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -728,8 +733,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -754,8 +759,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -780,8 +785,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -884,8 +889,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -895,7 +900,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1248,32 +1255,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. The Weimaraner Club of America was established in 1943 and is the official AKC Parent Club representing the Weimaraner in the U.S."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Developed in the early 1800s, the Weimaraner (WY-mah-rah-ner ) is a veritable puppy among dog breeds. The key figure of the Weimaraner\u2019s early history was Germany\u2019s Grand Duke Karl August, who held court in the town of Weimar. The duke, like so many European nobles of the age, was an avid sportsman. His dream was to develop the perfect hunting dog. In pursuit of this ambition, he is said to have crossed <a href=\"https://www.akc.org/dog-breeds/bloodhound/\">Bloodhounds</a> with various German and French hunting dogs. The result was the Weimar Pointer, or Weimaraner.</p>\n<p>The duke and his fellow noblemen at first used these unique-looking dogs as big-game hunters, in pursuit of bears, mountain lions, and wolves. As Europe\u2019s population of these predators decreased, the Weimaraner found new work as an all-purpose hunter who points and retrieves gamebirds.</p>\n<p>The Weimaraner was a jealously guarded secret for many years among the German aristocracy, but good specimens began arriving in America by the late 1920s. The breed\u2019s U.S. popularity as a pet and hunting dog took off in the 1950s, with such celebrity owners as President Eisenhower and movie star Grace Kelly. The breed received another boost from photographer and artist William Wegman, who became world famous for his Weimaraner portraits.</p>\n",
-            "excerpt": "Developed in the early 1800s, the Weimaraner (WY-mah-rah-ner ) is a veritable puppy among dog breeds. The key figure of the Weimaraner\u2019s early history was Germany\u2019s Grand Duke Karl August, who held court in the town of Weimar. The duke,&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1282,6 +1271,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Weimaraner"
+        "breed_name_formatted": "Weimaraner",
+        "shopCta": false
     }
 }

@@ -19,7 +19,7 @@
                     "akc_org_grooming": "Both the rough- and smooth-coated Chows have a profuse double coat and require regular grooming. Thorough brushing at least twice per week and a monthly bath can keep the dog's skin and coat healthy. Be sure to immediately remedy any parasite issues, such as fleas or ticks. Include eye and ear care with each grooming, and trim nails regularly. Puppy coat and the coat around the head can become badly matted if not groomed regularly. Care must be taken to remove all mats and brush or comb through the undercoat. It is preferable to use a cool air dryer to thoroughly dry the Chow after a bath.",
                     "akc_org_exercise": "The Chow Chow is an active and alert dog with moderate exercise needs. The Chow requires daily walks and moderate play with toys, with minimal rough play or high-impact exercise. Avoid exercise during hot periods of the day, as the breed does not tolerate high heat or humidity well. A moderate-paced walk four or more times a day will help to keep Chow and owner happy and healthy, and doing activities together enhances the human-canine bond.",
                     "akc_org_training": "Early socialization and puppy training classes are recommended and help to ensure that the Chow grows into a well-adjusted, well-mannered companion. Patience and positive, consistent reinforcement are the keys to successful training. The Chow Chow is a very intelligent dog but can be stubborn. Harsh training methods are to be avoided in order to develop a trusting relationship. Patience, praise, and regular practice are the best tools to use with your Chow.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Elbow Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "8-12 years",
                     "related_breeds": "Chinese Shar-Pei, Tibetan Mastiff, Hokkaido, Shiba Inu, Akita",
                     "links": [],
+                    "popularity_2025": 94,
                     "popularity_2024": 88,
                     "popularity_2023": 88,
                     "popularity_2022": 92,
@@ -80,6 +81,7 @@
                             "life_expectancy": "8-12 years",
                             "related_breeds": "Chow Chow, Pug, Thai Ridgeback, Shiba Inu, Tibetan Mastiff",
                             "links": [],
+                            "popularity_2025": 80,
                             "popularity_2024": 83,
                             "popularity_2023": 70,
                             "popularity_2022": 68,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Spanish Mastiff, Mastiff, Pyrenean Mastiff",
                             "links": [],
+                            "popularity_2025": 142,
                             "popularity_2024": 148,
                             "popularity_2023": 143,
                             "popularity_2022": 137,
@@ -132,7 +135,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Kai Ken, Shikoku, Kishu Ken, Akita, Shiba Inu",
+                            "related_breeds": "Kai Ken, Shikoku Ken, Kishu Ken, Akita, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "dignified / alert / devoted"
@@ -149,8 +152,9 @@
                             "breed_group": "Non-Sporting Group",
                             "year_recognized": "1992",
                             "life_expectancy": "13-16 years",
-                            "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku, Hokkaido",
+                            "related_breeds": "Akita, Kishu Ken, Kai Ken, Shikoku Ken, Hokkaido",
                             "links": [],
+                            "popularity_2025": 44,
                             "popularity_2024": 42,
                             "popularity_2023": 46,
                             "popularity_2022": 43,
@@ -176,11 +180,12 @@
                             "breed_group": "Working Group",
                             "year_recognized": "1972",
                             "life_expectancy": "10-14 years",
-                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku",
+                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku Ken",
                             "links": {
                                 "mp_url": "https://marketplace.akc.org/puppies/akita",
                                 "akc_url": "https://akc.org/dog-breeds/akita/"
                             },
+                            "popularity_2025": 62,
                             "popularity_2024": 59,
                             "popularity_2023": 58,
                             "popularity_2022": 55,
@@ -196,7 +201,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -498,7 +503,7 @@
                 "chow-chow": {
                     "colors": [
                         {
-                            "color_index": 489,
+                            "color_index": 495,
                             "breed_name_url": "chow-chow",
                             "breed_name": "Chow Chow",
                             "akc_code": "303",
@@ -509,7 +514,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 490,
+                            "color_index": 496,
                             "breed_name_url": "chow-chow",
                             "breed_name": "Chow Chow",
                             "akc_code": "303",
@@ -520,7 +525,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 491,
+                            "color_index": 497,
                             "breed_name_url": "chow-chow",
                             "breed_name": "Chow Chow",
                             "akc_code": "303",
@@ -531,7 +536,7 @@
                             "color_short": "CMN"
                         },
                         {
-                            "color_index": 492,
+                            "color_index": 498,
                             "breed_name_url": "chow-chow",
                             "breed_name": "Chow Chow",
                             "akc_code": "303",
@@ -542,7 +547,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 493,
+                            "color_index": 499,
                             "breed_name_url": "chow-chow",
                             "breed_name": "Chow Chow",
                             "akc_code": "303",
@@ -654,8 +659,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775198602",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24060%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -703,8 +708,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -755,8 +760,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -781,8 +786,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -807,8 +812,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -911,8 +916,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -922,7 +927,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1245,32 +1252,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Chow Chow, among the world\u2019s most singular and possibly oldest breeds, is depicted in artifacts of China\u2019s Han Dynasty (c. 206 b.c.), but evidence suggests Chows go back much further and are progenitors of other spitz-type breeds\u2014from the burly Norwegian Elkhound to the dainty Pomeranian.</p>\n<p>Chows have played many roles during their long history. At times, they were the lordly companions to Chinese nobles. An emperor of the Tang Dynasty, circa eighth century, was said to have owned a kennel facility that housed some 5,000 Chows and a permanent staff of twice that number. But over the centuries they also earned their keep as guarders, haulers, and hunters. Their ancestors were even a food source in the distant past of their densely populated, protein-starved homeland. An ancient breed nickname is the Edible Dog, and a theory behind the origin of the name Chow maintains that it derives from the Cantonese word for \u201cedible.\u201d</p>\n<p>A more popular explanation of the breed name concerns 18th-century trading ships of the British Empire. At that time, the pidgin-English expression \u201cchow chow\u201d described the small, miscellaneous items within a ship\u2019s cargo that weren\u2019t itemized. \u201cChow chow\u201d was simply another way of saying \u201cetcetera,\u201d and the odd-looking dogs British traders acquired in China were included on the ship\u2019s manifest under the catchall \u201cchow chow.\u201d</p>\n<p>In the 1820s Chow Chows were exhibited at the London Zoo as the \u201cWild Dogs of China,\u201d but they didn\u2019t really catch on in the West until Queen Victoria, an inveterate dog lover, acquired one later in the century. Chows were first exhibited in America in the 1890s and were admitted to the AKC in 1903.</p>\n",
-            "excerpt": "The Chow Chow, among the world\u2019s most singular and possibly oldest breeds, is depicted in artifacts of China\u2019s Han Dynasty (c. 206 b.c.), but evidence suggests Chows go back much further and are progenitors of other spitz-type breeds\u2014from the burly&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1279,6 +1268,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Chow Chow"
+        "breed_name_formatted": "Chow Chow",
+        "shopCta": false
     }
 }

@@ -16,10 +16,10 @@
                     "mp_health": "<p>Pointers are generally a healthy breed. Like all breeds there may be some health issues, such as epilepsy, hip dysplasia, eye and autoimmune disorders (skin allergies, hypothyroidism, etc). Even though parents have been x-rayed and cleared of genetic disorders, they can still carry the genes for them. It is always recommended that health tests be performed before you consider breeding your dog in order to decrease the odds of passing on harmful genes. Some dogs may be faced with these health challenges in their lives, but the majority of Pointers are healthy dogs.</p>",
                     "akc_org_health": "<p>Pointers are generally very healthy dogs, and responsible breeders will screen their stock for health conditions such as hip dysplasia and eye disorders. Like other large and deep-chested dogs, Pointers can experience bloat, a sudden, life-threatening stomach condition. Owners should learn what signs to look out for, and what to do should they occur. The Pointer's ears should be checked regularly for signs of infection, and the teeth should be brushed often, using a toothpaste designed for dogs.</p>",
                     "akc_org_nutrition": "<p>The Pointer should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>The Pointer's short, dense, glossy coat requires minimal maintenance. A weekly brushing with a soft-bristle brush or a hound glove will help to remove dirt and loose hair and keep the dog looking his best. The ears should be regularly inspected and cleaned if needed with soft gauze and an ear-cleaning solution'your veterinarian can recommend a good brand to use. The nails should be trimmed often if not worn down naturally, as overly long nails can cause the dog discomfort and problems walking and running.</p>",
+                    "akc_org_grooming": "<p>The Pointer's short, dense, glossy coat requires minimal maintenance. A weekly brushing with a soft-bristle brush or a hound glove will help to remove dirt and loose hair and keep the dog looking his best. The ears should be regularly inspected and cleaned if needed with soft gauze and an ear-cleaning solution'\u00bfyour veterinarian can recommend a good brand to use. The nails should be trimmed often if not worn down naturally, as overly long nails can cause the dog discomfort and problems walking and running.</p>",
                     "akc_org_exercise": "<p>The athletic, exuberant Pointer is a very active sporting breed and requires lots of exercise every day to keep him healthy and happy. This can come in the form of long daily walks and vigorous play sessions with his owner. Providing a securely fenced yard where the Pointer can run full out and burn off some of his renowned \"hunt all day\" endurance is beneficial and will make for a calmer, more contented companion inside the home. The breed also exercises mind and body by participating in canine sports such as field events, obedience, tracking, agility, rally, and other activities that can be enjoyed by dog and owner.</p>",
                     "akc_org_training": "<p>The Pointer's amiable, even temperament and alert good sense make him a congenial and trainable companion both in the field and in the home. Pointers are versatile! Many have multiple titles before and after their names, indicating their ability to perfect their inherent talents and happily learn new ones. Pointers have also been known to excel at service and therapy work, as well as in search-and-rescue.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Thyroid Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Portuguese Pointer, German Shorthaired Pointer, Slovakian Wirehaired Pointer, Pudelpointer, Braque du Bourbonnais",
                     "links": [],
+                    "popularity_2025": 111,
                     "popularity_2024": 121,
                     "popularity_2023": 125,
                     "popularity_2022": 107,
@@ -97,6 +98,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "German Wirehaired Pointer, Portuguese Pointer, Slovakian Wirehaired Pointer, German Longhaired Pointer, Pointer",
                             "links": [],
+                            "popularity_2025": 9,
                             "popularity_2024": 10,
                             "popularity_2023": 10,
                             "popularity_2022": 10,
@@ -163,7 +165,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -417,7 +419,7 @@
                     "breed_name_url": "pointer",
                     "breed_name": "Pointer",
                     "akc_org_blurb": "The Pointer is the ultimate expression of canine power and grace. The breed's name is its job description: Pointers point game birds, and they have been pointing for centuries. The high-energy Pointer is an excellent runner's companion.",
-                    "akc_org_about": "The noble Pointer is the ultimate expression of canine power and grace. Unquestioned aristocrats of the sporting world, Pointers carry themselves proudly and are capable of great speed and agility. The coat comes in several colors, solid or in patterns'but as the breed's devotees like to say, a good Pointer can't be a bad color. A large male can stand 28 inches at the shoulder and weigh up to 75 pounds; a small female might weigh as little as 45 pounds and stand 23 inches.",
+                    "akc_org_about": "The noble Pointer is the ultimate expression of canine power and grace. Unquestioned aristocrats of the sporting world, Pointers carry themselves proudly and are capable of great speed and agility. The coat comes in several colors, solid or in patterns'\u00bfbut as the breed's devotees like to say, a good Pointer can't be a bad color. A large male can stand 28 inches at the shoulder and weigh up to 75 pounds; a small female might weigh as little as 45 pounds and stand 23 inches.",
                     "mp_description": "The Pointer's build, temperament and work ethic exemplify everything a great hunting partner should be. He's intelligent and alert, ready to do his job with agility and grace. This is a high-energy breed that can run all day or play endlessly. Your Pointer puppy benefits from early training and socialization to make him a happy canine member of the family. With plenty of exercise and a fenced yard to run in, he'll be happy to snooze with his beloved family at the end of the day."
                 }
             },
@@ -620,7 +622,7 @@
                     "breed_rescue_url": "http://www.americanpointerclub.org/ForeverFriends.shtml",
                     "national_breed_club": "American Pointer Club, Inc.",
                     "national_breed_club_url": "www.americanpointerclub.org",
-                    "breed_referral_contact_name": "Tonya Saska",
+                    "breed_referral_contact_name": "Tonya Saksa",
                     "breed_referral_contact_phone_number": "(228) 218-3693",
                     "breed_referral_contact_email": "correspondingsecretary@americanpointerclub.org",
                     "breed_referral_contact_address": "8515 JAMES PIERCE RD\nMOSS POINT, MS 39562",
@@ -709,8 +711,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775351598",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25297%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -758,8 +760,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -810,8 +812,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -836,8 +838,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -862,8 +864,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -966,8 +968,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -977,7 +979,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1336,49 +1340,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country.\r\nFounded in 1938, the American Pointer Club, Inc. is the official AKC Parent Club representing the Pointer."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The breed\u2019s name is also its job description: Pointers point, and they\u2019ve been pointing for centuries. In the days before rifles, British pointing dogs hunted hares in tandem with coursing hounds. The Pointer would find and indicate prey, and the hounds gave chase. In the 1700s, with the rise of wing-shooting, the Pointer became a devoted and durable gundog. In pointing and retrieving game birds, Pointers have few peers\u2014and their fans say that no dog does it better.</p>\n",
-            "excerpt": "The breed\u2019s name is also its job description: Pointers point, and they\u2019ve been pointing for centuries. In the days before rifles, British pointing dogs hunted hares in tandem with coursing hounds. The Pointer would find and indicate prey, and the&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Pointer\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-09.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Pointer\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-06-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-06-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-06-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-06-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-06-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Pointer\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"499\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Pointer\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-08-499x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-08.jpg 499w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Pointer-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 499px) 100vw, 499px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1387,6 +1356,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Pointer"
+        "breed_name_formatted": "Pointer",
+        "shopCta": false
     }
 }

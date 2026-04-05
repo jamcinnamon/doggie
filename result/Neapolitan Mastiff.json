@@ -13,13 +13,13 @@
                     "breed_name_url": "neapolitan-mastiff",
                     "breed_name": "Neapolitan Mastiff",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/02/24160223/Neapolitan-Mastiff-March-2020.pdf",
-                    "mp_health": "<p>Neapolitan Mastiffs are generally healthy. Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease, and cardiac disease. One minor problem that often occurs is cherry eye. Tissue in the corner of the eye becomes red and inflamed. This looks terrible, but is cured with a minor veterinarian procedure. Despite impressive wrinkles and loose skin, they should not have skin problems. Young Mastini grow very rapidly for the first year or so, and they can develop temporary problems related to this rapid growth, such as panosteitis (growing pains). There are health problems that are common in giant dogs and the Mastino is not immune. Bloat is a mysterious problem of all deep-chested breeds.</p>",
+                    "mp_health": "<p>Neapolitan Mastiffs are generally healthy. Like all breeds there may be some health issues, like hip and elbow dysplasia, eye disease, and cardiac disease. One minor problem that often occurs is \u00bfcherry eye.\u00bf Tissue in the corner of the eye becomes red and inflamed. This looks terrible, but is cured with a minor veterinarian procedure. Despite impressive wrinkles and loose skin, they should not have skin problems. Young Mastini grow very rapidly for the first year or so, and they can develop temporary problems related to this rapid growth, such as panosteitis (growing pains). There are health problems that are common in giant dogs and the Mastino is not immune. Bloat is a mysterious problem of all deep-chested breeds.</p>",
                     "akc_org_health": "<p>Neapolitans are generally hardy dogs. One minor problem that often occurs is \"cherry eye,\" where tissue in the corner of the eye becomes red and inflamed. In the vast majority of cases, there is no permanent damage. Despite the breed's impressive wrinkles and loose skin, most do not have skin problems. There are health problems that are common in giant dogs to which the breed is not immune. Bloat is a sudden, life-threatening condition that can affect all deep-chested dogs. Its causes are not fully understood, but owners should learn the signs that bloat is occurring and know what action to take. As with all breeds, the Mastino can also develop hip dysplasia. It is important to discuss any health concerns with the dog's breeder and veterinarian.</p>",
                     "akc_org_nutrition": "<p>The Neapolitan Mastiff should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Experienced Neapolitan Mastiff breeders recommend food that is slightly higher in fat and lower in protein, especially when the dog is young, as they grow so fast. Do not supplement with calcium. &nbsp;Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Neapolitan Mastiff is a short-coated breed, so in general a bath now and again is about all you need. The eyes and ears should be checked and gently cleaned whenever necessary with a damp cloth or paper towel. You will find that you will need to keep a towel handy to dry the face and lips (and yourself!), especially after the dog eats or drinks. Nails should be kept short.</p>",
-                    "akc_org_exercise": "<p>Every dog should have the opportunity to run and romp often, but don't emphasize the running and quick turning, as joints can be easily damaged. This is a big, heavily built breed that overheats easily, so be careful in warm weather. The Neo puppy may want to play beyond when he should, so it is up to the owner to stop before the puppy gets too tired. Be careful about letting him go up and down stairs'many an exuberant puppy's knee has been injured by a leap off a porch or a jump down those last few stairs. Breed experts do not recommend lots of tug-of-war games or violent wrestling, since the growing Mastino will quickly learn he is stronger than his smaller human friend and think that he no longer needs to listen.</p>",
+                    "akc_org_exercise": "<p>Every dog should have the opportunity to run and romp often, but don't emphasize the running and quick turning, as joints can be easily damaged. This is a big, heavily built breed that overheats easily, so be careful in warm weather. The Neo puppy may want to play beyond when he should, so it is up to the owner to stop before the puppy gets too tired. Be careful about letting him go up and down stairs'\u00bfmany an exuberant puppy's knee has been injured by a leap off a porch or a jump down those last few stairs. Breed experts do not recommend lots of tug-of-war games or violent wrestling, since the growing Mastino will quickly learn he is stronger than his smaller human friend and think that he no longer needs to listen.</p>",
                     "akc_org_training": "<p>While most adults of the breed are calm animals who sleep a lot, Neapolitan puppies are as active, curious, cute, and cuddly as the most winsome toy puppy. And many people find that the adolescent Neapolitan, when awake, is an energetic, powerful animal. It is important to train the Mastino when he is young, so that when dealing with the strong, stubborn teenage personality stage, the appropriate hierarchy is already in place. By the age of 3 or 4, most Neapolitans demonstrate desirable laidback adult-type behavior. Neapolitans do not respond well to harsh training, and need an encouraging and rewarding atmosphere. Be patient and consistent.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "7-9 years",
                     "related_breeds": "Cane Corso, Mastiff, Rottweiler, Bullmastiff, Dogue de Bordeaux",
                     "links": [],
+                    "popularity_2025": 119,
                     "popularity_2024": 128,
                     "popularity_2023": 118,
                     "popularity_2022": 119,
@@ -80,6 +81,7 @@
                             "life_expectancy": "9-12 years",
                             "related_breeds": "Presa Canario, Neapolitan Mastiff, Rottweiler, Bullmastiff, Tosa",
                             "links": [],
+                            "popularity_2025": 11,
                             "popularity_2024": 14,
                             "popularity_2023": 16,
                             "popularity_2022": 18,
@@ -107,6 +109,7 @@
                             "life_expectancy": "6-10 years",
                             "related_breeds": "Neapolitan Mastiff, Bullmastiff, Pyrenean Mastiff, Tibetan Mastiff, Spanish Mastiff",
                             "links": [],
+                            "popularity_2025": 40,
                             "popularity_2024": 40,
                             "popularity_2023": 38,
                             "popularity_2022": 37,
@@ -134,6 +137,7 @@
                             "life_expectancy": "9-10 years",
                             "related_breeds": "Doberman Pinscher, Staffordshire Bull Terrier, Cane Corso, German Pinscher, German Shepherd Dog",
                             "links": [],
+                            "popularity_2025": 8,
                             "popularity_2024": 8,
                             "popularity_2023": 9,
                             "popularity_2022": 7,
@@ -161,6 +165,7 @@
                             "life_expectancy": "7-9 years",
                             "related_breeds": "Mastiff, Neapolitan Mastiff, Rottweiler, Dogue de Bordeaux, Cane Corso",
                             "links": [],
+                            "popularity_2025": 78,
                             "popularity_2024": 67,
                             "popularity_2023": 60,
                             "popularity_2022": 61,
@@ -188,6 +193,7 @@
                             "life_expectancy": "5-8 years",
                             "related_breeds": "Neapolitan Mastiff, Cane Corso, Broholmer, Rottweiler, Bullmastiff",
                             "links": [],
+                            "popularity_2025": 95,
                             "popularity_2024": 96,
                             "popularity_2023": 84,
                             "popularity_2022": 78,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,7 +463,7 @@
                     "breed_name_url": "neapolitan-mastiff",
                     "breed_name": "Neapolitan Mastiff",
                     "akc_org_blurb": "The Neapolitan Mastiff is a huge, powerful guarder whose astounding appearance has intimidated intruders since the days of ancient Rome. Wary with strangers, the profusely wrinkled Mastino is sweet, placid, and steady among loved ones.",
-                    "akc_org_about": "Unless you've been to Jurassic Park, you've never seen anything like a Mastino. These majestic guardians of startling appearance are massive, powerful dogs. The U.S. Neapolitan Mastiff Club describes their dog's head as 'astounding''and give them credit for hitting upon just the right adjective. The profuse hanging wrinkles and folds, and pendulous lips, make a Mastino look like a marzipan Mastiff that's been out in the sun too long. And yet, the breed's inner dignity and nobility can only be described as beautiful.",
+                    "akc_org_about": "Unless you've been to Jurassic Park, you've never seen anything like a Mastino. These majestic guardians of startling appearance are massive, powerful dogs. The U.S. Neapolitan Mastiff Club describes their dog's head as 'astounding'\u009d'\u00bfand give them credit for hitting upon just the right adjective. The profuse hanging wrinkles and folds, and pendulous lips, make a Mastino look like a marzipan Mastiff that's been out in the sun too long. And yet, the breed's inner dignity and nobility can only be described as beautiful.",
                     "mp_description": "Once you see a Neapolitan Mastiff you're unlikely to forget it. They're massive dogs, with folds of skin, pendulous dewlaps and a heavily wrinkled face. Bred as a defender and guard dog, he is loyal to his family and a serious deterrent to others. Because of his size and temperament, this may not be the right breed for families with small children or for first-time pet owners. It's important to teach your Neapolitan Mastiff puppy basic obedience early while he's still a manageable 40-60 pounds. He'll grow up quickly and will do best with owners who are mindful of the specific needs of the breed."
                 }
             },
@@ -503,7 +509,7 @@
                 "neapolitan-mastiff": {
                     "markings": [
                         {
-                            "marking_index": 468,
+                            "marking_index": 469,
                             "breed_name_url": "neapolitan-mastiff",
                             "breed_name": "Neapolitan Mastiff",
                             "akc_code": "642",
@@ -519,7 +525,7 @@
                 "neapolitan-mastiff": {
                     "colors": [
                         {
-                            "color_index": 1519,
+                            "color_index": 1534,
                             "breed_name_url": "neapolitan-mastiff",
                             "breed_name": "Neapolitan Mastiff",
                             "akc_code": "642",
@@ -530,7 +536,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1520,
+                            "color_index": 1535,
                             "breed_name_url": "neapolitan-mastiff",
                             "breed_name": "Neapolitan Mastiff",
                             "akc_code": "642",
@@ -541,7 +547,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1521,
+                            "color_index": 1536,
                             "breed_name_url": "neapolitan-mastiff",
                             "breed_name": "Neapolitan Mastiff",
                             "akc_code": "642",
@@ -552,7 +558,7 @@
                             "color_short": "MHGY"
                         },
                         {
-                            "color_index": 1522,
+                            "color_index": 1537,
                             "breed_name_url": "neapolitan-mastiff",
                             "breed_name": "Neapolitan Mastiff",
                             "akc_code": "642",
@@ -664,8 +670,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775365901",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25063%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -713,8 +719,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -765,8 +771,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -791,8 +797,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -817,8 +823,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -921,8 +927,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -932,7 +938,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1279,41 +1287,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Established in 1991, the United States Neapolitan Mastiff Club is the official AKC Parent Club for the Neapolitan Mastiff."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>If Mastinos look like strange visitors from antiquity, it\u2019s because that\u2019s exactly what they are. The breed might go back as far as 700 BC, with artifacts from several ancient civilizations depicting Mastino-like canines. In the Roman Empire, they found employment as war dogs, gladiators, and guardians whose bestial looks and huge frame were calculated to throw the fear of Jove into their adversaries. Today, those attributes are still terrifying enough to send an ill-willed intruder running for the hills.</p>\n",
-            "excerpt": "If Mastinos look like strange visitors from antiquity, it\u2019s because that\u2019s exactly what they are. The breed might go back as far as 700 BC, with artifacts from several ancient civilizations depicting Mastino-like canines. In the Roman Empire, they found&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Neapolitan Mastiff head in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-head-in-profile.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-head-in-profile.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-head-in-profile-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-head-in-profile-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-head-in-profile-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-head-in-profile-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Neapolitan Mastiff laying down.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-laying-down.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-laying-down.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-laying-down-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-laying-down-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-laying-down-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Neapolitan-Mastiff-laying-down-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1322,6 +1303,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Neapolitan Mastiff"
+        "breed_name_formatted": "Neapolitan Mastiff",
+        "shopCta": false
     }
 }

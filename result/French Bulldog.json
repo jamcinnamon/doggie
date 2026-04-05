@@ -13,13 +13,13 @@
                     "breed_name_url": "french-bulldog",
                     "breed_name": "French Bulldog",
                     "parent_club_health_statement_link": "http://images.akc.org/pdf/breeds/French-Bulldog.pdf",
-                    "mp_health": "<p>Provide your Frenchie with regular checkups, routine vaccinations, tests for intestinal parasites, heartworm prevention, and flea and tick control. Your vet should do regular dental checkups and care, and you should clean your dogs teeth regularly at home as well. As a short-faced, brachycephalic, dwarf breed, French Bulldogs may have some health concerns that you should be aware of. The short face can make their breathing less efficient than that of long-nosed breeds, so Frenchies have less tolerance of heat, exercise, and stress, all of which increase their need to breathe. If your dog seems to overheat or become stressed too easily, with noisy breathing and sometimes spitting up foam, consult the vet and have its airway evaluated for pinched nostrils or an elongated soft palate. Anesthesia is also more risky in short-faced dogs, so be sure your vet is experienced with such breeds should your Frenchie need to be anesthetized. Like other dwarf breeds, the stocky French Bulldog may also have abnormal vertebrae and/or premature degeneration of the intervertebral discs. While the spine is supported by good musculature, herniation of degenerated discs can cause major problems, and most symptomatic back problems are due to disc disease rather than to abnormal vertebrae.</p>",
+                    "mp_health": "<p>Provide your Frenchie with regular checkups, routine vaccinations, tests for intestinal parasites, heartworm prevention, and flea and tick control. Your vet should do regular dental checkups and care, and you should clean your dog\u00bfs teeth regularly at home as well. As a short-faced, brachycephalic, dwarf breed, French Bulldogs may have some health concerns that you should be aware of. The short face can make their breathing less efficient than that of long-nosed breeds, so Frenchies have less tolerance of heat, exercise, and stress, all of which increase their need to breathe. If your dog seems to overheat or become stressed too easily, with noisy breathing and sometimes spitting up foam, consult the vet and have its airway evaluated for pinched nostrils or an elongated soft palate. Anesthesia is also more risky in short-faced dogs, so be sure your vet is experienced with such breeds should your Frenchie need to be anesthetized. Like other dwarf breeds, the stocky French Bulldog may also have abnormal vertebrae and/or premature degeneration of the intervertebral discs. While the spine is supported by good musculature, herniation of degenerated discs can cause major problems, and most symptomatic back problems are due to disc disease rather than to abnormal vertebrae.</p>",
                     "akc_org_health": "<p>Because of their front-heavy structure, Frenchies cannot swim and should never be left unattended near a tub, pool, or body of water. Like all flat-faced breeds, Frenchies are prone to breathing problems and do poorly in hot or humid weather. Flat-faced breeds are also more sensitive to anesthesia. Frenchies occasionally have eye conditions such as cherry eye, juvenile cataracts, or entropion, and skin allergies and autoimmune skin disorders also are known to occur. A responsible breeder will take advantage of available tests to screen breeding stock for conditions that can affect the breed.</p>",
                     "akc_org_nutrition": "<p>A high-quality dog food appropriate to the dog's age (puppy, adult, or senior) will have all the nutrients the breed needs. Frenchies are prone to obesity, which can damage their physical structure and puts them at higher risk for some of the breed's health issues, so it is vital to watch their calorie intake and weight. If you choose to give your dog treats, do so in moderation. Give table scraps sparingly, if at all, especially avoiding cooked bones and foods high in fat. Learn about which human foods are safe for dogs and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
                     "akc_org_grooming": "<p>The Frenchie's short coat sheds minimally. Weekly brushing with a medium-bristle brush, a rubber grooming mitt or tool, or a hound glove will help to remove shed hair and keep him looking his best. Brushing promotes new hair growth and distributes skin oils throughout the coat to help keep it healthy. A Frenchie's facial folds should be kept clean and dry. The Frenchie's nailsshould be trimmed regularly, as overly long nails can cause him pain.</p>",
                     "akc_org_exercise": "<p>A short walk or outdoor play session with their owner each day should provide enough exercise to keep the French Bulldog in shape. Frenchies enjoy participating in canine sports such as obedience, agility, and rally. As a flat-faced breed, however, they are prone to breathing difficulties and should never be allowed to exert themselves in hot or humid weather.</p>",
                     "akc_org_training": "<p>Early socialization and puppy training classes are recommended. Exposing the puppy to a wide variety of people, places, and situations will help him develop into a well-adjusted adult. Puppy training classes serve as part of the socialization process, promote good behavior, and help the owner learn to recognize and correct bad habits. Frenchies have big personalities and can need a fair amount of training to make them civilized companions. They can be stubborn, but at heart they're people pleasers and therefore easy to train. The proper motivation (such as food) and making a game of the process will ensure their cooperation.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Cardiac Exam",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Boston Terrier, Bulldog, Bull Terrier, Miniature Bull Terrier, Pug",
                     "links": [],
+                    "popularity_2025": 1,
                     "popularity_2024": 1,
                     "popularity_2023": 1,
                     "popularity_2022": 1,
@@ -80,6 +81,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "French Bulldog, Affenpinscher, Pug, Rat Terrier",
                             "links": [],
+                            "popularity_2025": 23,
                             "popularity_2024": 23,
                             "popularity_2023": 23,
                             "popularity_2022": 24,
@@ -107,6 +109,7 @@
                             "life_expectancy": "8-10 years",
                             "related_breeds": "Bull Terrier, French Bulldog, Bullmastiff, American Staffordshire Terrier, Staffordshire Bull Terrier",
                             "links": [],
+                            "popularity_2025": 10,
                             "popularity_2024": 9,
                             "popularity_2023": 7,
                             "popularity_2022": 6,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Miniature Bull Terrier, American Staffordshire Terrier, Staffordshire Bull Terrier, Bulldog",
                             "links": [],
+                            "popularity_2025": 86,
                             "popularity_2024": 72,
                             "popularity_2023": 65,
                             "popularity_2022": 64,
@@ -161,6 +165,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Bulldog, Staffordshire Bull Terrier, French Bulldog, American Staffordshire Terrier, Bull Terrier",
                             "links": [],
+                            "popularity_2025": 105,
                             "popularity_2024": 105,
                             "popularity_2023": 107,
                             "popularity_2022": 110,
@@ -203,7 +208,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -503,7 +508,7 @@
                 "french-bulldog": {
                     "markings": [
                         {
-                            "marking_index": 148,
+                            "marking_index": 149,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -513,7 +518,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 149,
+                            "marking_index": 150,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -523,7 +528,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 150,
+                            "marking_index": 151,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -533,7 +538,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 151,
+                            "marking_index": 152,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -543,7 +548,7 @@
                             "markings_short": "BRDL MKGS"
                         },
                         {
-                            "marking_index": 152,
+                            "marking_index": 153,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -553,14 +558,14 @@
                             "markings_short": "PBLD"
                         },
                         {
-                            "marking_index": 153,
+                            "marking_index": 154,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
                             "standard_alternate": "A",
-                            "cde_markings": "013",
-                            "markings_long": "Ticked",
-                            "markings_short": "TKD"
+                            "cde_markings": "453",
+                            "markings_long": "Tan Points*",
+                            "markings_short": "TN PTS*"
                         }
                     ]
                 }
@@ -569,7 +574,7 @@
                 "french-bulldog": {
                     "colors": [
                         {
-                            "color_index": 500,
+                            "color_index": 506,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -580,7 +585,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 501,
+                            "color_index": 507,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -591,7 +596,7 @@
                             "color_short": "BRDL & WH"
                         },
                         {
-                            "color_index": 502,
+                            "color_index": 508,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -602,7 +607,7 @@
                             "color_short": "CR"
                         },
                         {
-                            "color_index": 503,
+                            "color_index": 509,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -613,7 +618,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 504,
+                            "color_index": 510,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -624,7 +629,7 @@
                             "color_short": "FN & WH"
                         },
                         {
-                            "color_index": 505,
+                            "color_index": 511,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -635,7 +640,7 @@
                             "color_short": "FN BRDL"
                         },
                         {
-                            "color_index": 506,
+                            "color_index": 512,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -646,7 +651,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 507,
+                            "color_index": 513,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -657,7 +662,7 @@
                             "color_short": "WH & BRDL"
                         },
                         {
-                            "color_index": 508,
+                            "color_index": 514,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -668,7 +673,7 @@
                             "color_short": "FN BRDL & WH"
                         },
                         {
-                            "color_index": 509,
+                            "color_index": 515,
                             "breed_name_url": "french-bulldog",
                             "breed_name": "French Bulldog",
                             "akc_code": "305",
@@ -677,6 +682,61 @@
                             "cde_color": "207",
                             "color_long": "White & Fawn",
                             "color_short": "WH & FN"
+                        },
+                        {
+                            "color_index": 516,
+                            "breed_name_url": "french-bulldog",
+                            "breed_name": "French Bulldog",
+                            "akc_code": "305",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "565",
+                            "color_long": "Black*",
+                            "color_short": "BLK*"
+                        },
+                        {
+                            "color_index": 517,
+                            "breed_name_url": "french-bulldog",
+                            "breed_name": "French Bulldog",
+                            "akc_code": "305",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "566",
+                            "color_long": "Black & Fawn*",
+                            "color_short": "BLK & FWN*"
+                        },
+                        {
+                            "color_index": 518,
+                            "breed_name_url": "french-bulldog",
+                            "breed_name": "French Bulldog",
+                            "akc_code": "305",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "567",
+                            "color_long": "Blue Fawn*",
+                            "color_short": "BL FWN*"
+                        },
+                        {
+                            "color_index": 519,
+                            "breed_name_url": "french-bulldog",
+                            "breed_name": "French Bulldog",
+                            "akc_code": "305",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "568",
+                            "color_long": "Chocolate*",
+                            "color_short": "CHLT*"
+                        },
+                        {
+                            "color_index": 520,
+                            "breed_name_url": "french-bulldog",
+                            "breed_name": "French Bulldog",
+                            "akc_code": "305",
+                            "standard_alternate": "A",
+                            "conformation_eligible": null,
+                            "cde_color": "564",
+                            "color_long": "Blue*",
+                            "color_short": "BL*"
                         }
                     ]
                 }
@@ -691,10 +751,10 @@
                     "breed_rescue_url": "http://www.frenchbulldogrescue.org/",
                     "national_breed_club": "French Bulldog Club of America",
                     "national_breed_club_url": "https://frenchbulldogclub.org/",
-                    "breed_referral_contact_name": "Robin Stansell",
-                    "breed_referral_contact_phone_number": "(919) 359-1150",
-                    "breed_referral_contact_email": "robinstansell33@gmail.com",
-                    "breed_referral_contact_address": "2199 GOVERNMENT RD\nCLAYTON, NC 27520-8427",
+                    "breed_referral_contact_name": "Robin Krieger",
+                    "breed_referral_contact_phone_number": "(810) 333-5091",
+                    "breed_referral_contact_email": "robinadvm@yahoo.com",
+                    "breed_referral_contact_address": "9155 Davisburg Rd\nClarkston, MI 48348",
                     "breed_referral_directory_title": "website",
                     "breed_referral_directory_url": "http://frenchbulldogclub.org/about-frenchies/breeder-directory",
                     "breed_referral_regional_club_title": "website",
@@ -780,8 +840,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775369483",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24410%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -829,8 +889,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -881,8 +941,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -907,8 +967,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -933,8 +993,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -1037,8 +1097,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1048,7 +1108,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop French Bulldog Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/french-bulldog?itm=breed-page-banner-shop-cta/french-bulldog/french-bulldog",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/French-Bulldog-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1407,37 +1478,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. The first specialty club to represent this breed was the French Bull Dog Club of America."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>In the mid-1800s, a toy-size Bulldog found favor in some English cities, including Nottingham, then a center for lace making. The toy Bulldog became something of a mascot for Nottingham\u2019s lace makers. This was the height of the Industrial Revolution in England, and such \u201ccottage industries\u201d as lace making were increasingly threatened. Many in the lace trade relocated to northern France, and of course, they brought their toy Bulldogs with them.</p>\n<p>The little dogs became popular in the French countryside where lace makers settled. Over a span of decades, the toy Bulldogs were crossed with other breeds, perhaps terriers and <a href=\"/dog-breeds/pug/\"> Pugs</a>, and, along the way, developed their now-famous bat ears. They were given the name Bouledogue Fran\u00e7ais.</p>\n<p>Paris eventually discovered the delightful new breed, and thus began the Frenchie\u2019s reputation as city dog par excellence. The breed came to be associated with Paris caf\u00e9 life, and with the bon vivants and fancy ladies who sought nocturnal pleasures in Parisian dancehalls. Edgar Degas and Toulouse-Lautrec depicted the Frenchie in paintings of the Paris demimonde.</p>\n<p>By the end of the 19th century, the Frenchie\u2019s popularity had spread across Europe and to America. The breed was tougher sell in England. The Bulldog was a national symbol, and it rankled many Englishmen that their age-old rivals, the French, would dare adapt it to their purposes.</p>\n<p>American devotees of the early 1900s contributed to the breed by insisting that the bat ear, as opposed to the \u201crose ear,\u201d was the correct Frenchie type. It is by this distinctive feature that the Frenchie is instantly recognizable the world over.</p>\n",
-            "excerpt": "In the mid-1800s, a toy-size Bulldog found favor in some English cities, including Nottingham, then a center for lace making. The toy Bulldog became something of a mascot for Nottingham\u2019s lace makers. This was the height of the Industrial Revolution&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a French Bulldog standing for a portrait at a conformation competition.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/French-Bulldog-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/French-Bulldog-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/French-Bulldog-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/French-Bulldog-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/French-Bulldog-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the AKC Library and Archives"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1446,6 +1494,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "French Bulldog"
+        "breed_name_formatted": "French Bulldog",
+        "shopCta": {
+            "title": "Shop French Bulldog Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/french-bulldog?itm=breed-page-banner-shop-cta/french-bulldog/french-bulldog",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/French-Bulldog-Merchandise-Collection.png"
+        }
     }
 }

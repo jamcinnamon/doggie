@@ -16,10 +16,10 @@
                     "mp_health": "<p>Eurasiers were bred to be robust and sturdy. In general, they are a healthy breed. Breeding is subject to thorough testing to minimize health problems. Diseases that can occur in the breed are hip dysplasia, patellar luxation, distichiasis, thyroid conditions, EPI, and gastric torsion. The parent club requires health testing of all breeding dogs prior to mating and encourages testing of offspring to gain as much health information as possible on the breed.</p>",
                     "akc_org_health": "<p>Eurasiers were bred to be robust and sturdy. In general, they are a healthy breed. Breeding is subject to thorough testing to minimize health problems. Diseases that can occur in the breed are hip dysplasia, patellar luxation, distichiasis, thyroid conditions, EPI, and gastric torsion. The parent club requires health testing of all breeding dogs prior to mating and encourages testing of offspring to gain as much health information as possible on the breed.</p>",
                     "akc_org_nutrition": "<p>Like all dogs, Eurasiers should be fed only with high quality food. They can be picky eaters and do not eat big amounts of food. Instead, Eurasiers enjoy a variety of foods and changing their diet will help them avoid becoming bored with one type of food. Though picky, it is feasible to introduce them to different types of food. Each dog has his or her individual preferences. Clean, fresh water should be available at all times. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
-                    "akc_org_grooming": "<p>To keep them clean and happy, Eurasiers need a once-a-week to bi-weekly thorough combing/brushing with body checks for burrs or pests; a cleaning of their eyes, ears and a check of their pads; and occasional nail clippings, if needed (especially their dewclaws).They have little body odor and require infrequent bathing. Typically, Eurasiers shed their entire undercoat once or twice a year for a period of about 3 weeks. During undercoat shedding periods, daily combings/brushings are required to minimize picking up 'wool' balls from around the house. If Eurasiers are spayed or neutered their coats can become much thicker, longer and harder to manage.</p>",
+                    "akc_org_grooming": "<p>To keep them clean and happy, Eurasiers need a once-a-week to bi-weekly thorough combing/brushing with body checks for burrs or pests; a cleaning of their eyes, ears and a check of their pads; and occasional nail clippings, if needed (especially their dewclaws).They have little body odor and require infrequent bathing. Typically, Eurasiers shed their entire undercoat once or twice a year for a period of about 3 weeks. During undercoat shedding periods, daily combings/brushings are required to minimize picking up 'wool'\u009d balls from around the house. If Eurasiers are spayed or neutered their coats can become much thicker, longer and harder to manage.</p>",
                     "akc_org_exercise": "<p>Eurasiers should have good daily walks and active play with other dogs. Off-leash walks are preferred once trained and reliable to recall. Some Eurasiers like to swim and others enjoy agility or obedience. Some also work as therapy dogs. While they are calm in the house, they are active and energetic while outside.</p>",
                     "akc_org_training": "<p>Eurasiers are good-natured, but can be reserved towards strangers. This can be largely overcome with proper socialization. They are very loyal to their family, willing-to-please and good to train, although they can show some independence. The Eurasier is a sensitive dog that does not require harsh reprisals; rather, gentle affection, love and understanding provide its incentive to learn. Training must be interesting for the dog and not repetitive as he gets easily bored. The Eurasier is a very social dog that must be included as part of the family. Typically Eurasiers are non-confrontational and will only defend themselves when they absolutely need to.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -70,6 +70,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Icelandic Sheepdog, American Eskimo Dog, Pomeranian, German Spitz, Schipperke",
                             "links": [],
+                            "popularity_2025": 85,
                             "popularity_2024": 90,
                             "popularity_2023": 89,
                             "popularity_2022": 90,
@@ -97,6 +98,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Finnish Lapphund, Norwegian Buhund, Eurasier, Keeshond, Swedish Lapphund",
                             "links": [],
+                            "popularity_2025": 138,
                             "popularity_2024": 143,
                             "popularity_2023": 146,
                             "popularity_2022": 132,
@@ -122,7 +124,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Kai Ken, Shikoku, Kishu Ken, Akita, Shiba Inu",
+                            "related_breeds": "Kai Ken, Shikoku Ken, Kishu Ken, Akita, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "dignified / alert / devoted"
@@ -139,11 +141,12 @@
                             "breed_group": "Working Group",
                             "year_recognized": "1972",
                             "life_expectancy": "10-14 years",
-                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku",
+                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku Ken",
                             "links": {
                                 "mp_url": "https://marketplace.akc.org/puppies/akita",
                                 "akc_url": "https://akc.org/dog-breeds/akita/"
                             },
+                            "popularity_2025": 62,
                             "popularity_2024": 59,
                             "popularity_2023": 58,
                             "popularity_2022": 55,
@@ -171,6 +174,7 @@
                             "life_expectancy": "8-12 years",
                             "related_breeds": "Chinese Shar-Pei, Tibetan Mastiff, Hokkaido, Shiba Inu, Akita",
                             "links": [],
+                            "popularity_2025": 94,
                             "popularity_2024": 88,
                             "popularity_2023": 88,
                             "popularity_2022": 92,
@@ -186,7 +190,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -522,7 +526,7 @@
                 "eurasier": {
                     "colors": [
                         {
-                            "color_index": 685,
+                            "color_index": 695,
                             "breed_name_url": "eurasier",
                             "breed_name": "Eurasier",
                             "akc_code": "353",
@@ -533,7 +537,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 686,
+                            "color_index": 696,
                             "breed_name_url": "eurasier",
                             "breed_name": "Eurasier",
                             "akc_code": "353",
@@ -544,7 +548,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 687,
+                            "color_index": 697,
                             "breed_name_url": "eurasier",
                             "breed_name": "Eurasier",
                             "akc_code": "353",
@@ -555,7 +559,7 @@
                             "color_short": "WLFGR"
                         },
                         {
-                            "color_index": 688,
+                            "color_index": 698,
                             "breed_name_url": "eurasier",
                             "breed_name": "Eurasier",
                             "akc_code": "353",
@@ -566,7 +570,7 @@
                             "color_short": "WLF SBL"
                         },
                         {
-                            "color_index": 689,
+                            "color_index": 699,
                             "breed_name_url": "eurasier",
                             "breed_name": "Eurasier",
                             "akc_code": "353",
@@ -577,7 +581,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 690,
+                            "color_index": 700,
                             "breed_name_url": "eurasier",
                             "breed_name": "Eurasier",
                             "akc_code": "353",
@@ -588,7 +592,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 691,
+                            "color_index": 701,
                             "breed_name_url": "eurasier",
                             "breed_name": "Eurasier",
                             "akc_code": "353",
@@ -599,7 +603,7 @@
                             "color_short": "LVR"
                         },
                         {
-                            "color_index": 692,
+                            "color_index": 702,
                             "breed_name_url": "eurasier",
                             "breed_name": "Eurasier",
                             "akc_code": "353",
@@ -711,8 +715,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24353%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -760,8 +764,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -812,8 +816,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -838,8 +842,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -864,8 +868,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -968,8 +972,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -979,7 +983,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1344,53 +1350,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Julius Wipfel, who resided in Germany, searched to find a successor to his black, Spitz-type dog which was very intelligent and independent. He wished for a dog that would show the adaptability and social behavior of dog&#8217;s ancestor, the wolf, and a dog that would be a wonderful family pet. Wipfel and other dog enthusiasts started the long journey of trying to develop a family-oriented breed. Strict breeding plans and guided breeding resulted in the first litter of \u201cWolf-Chow\u201d puppies through the cross-breeding of a <a href=\"https://www.akc.org/dog-breeds/chow-chow/\">Chow Chow</a> and a Wolfspitz. Then, in 1972, a <a href=\"https://www.akc.org/dog-breeds/samoyed/\">Samoyed</a> was crossed in to introduce its friendly nature and their offspring was named \u201cEurasier\u201d to reflect the breed\u2019s European and Asian heritage. In 1973, the German Kennel Club and the Federation Cynologique International acknowledged the breed. The standard was re-written in 1994.</p>\n",
-            "excerpt": "Julius Wipfel, who resided in Germany, searched to find a successor to his black, Spitz-type dog which was very intelligent and independent. He wished for a dog that would show the adaptability and social behavior of dog&#8217;s ancestor, the wolf,&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Eurasier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Eurasier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Eurasier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-01-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-01-500x500.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Eurasier puppies.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/EurasierHist5.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/EurasierHist5.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/EurasierHist5-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/EurasierHist5-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/EurasierHist5-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/EurasierHist5-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Eurasier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Eurasier6.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Eurasier6.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier6-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier6-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier6-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Eurasier6-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1399,6 +1366,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Eurasier"
+        "breed_name_formatted": "Eurasier",
+        "shopCta": false
     }
 }

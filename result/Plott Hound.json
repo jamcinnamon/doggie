@@ -12,14 +12,14 @@
                 "plott-hound": {
                     "breed_name_url": "plott-hound",
                     "breed_name": "Plott Hound",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "Plotts are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Plotts are healthy dogs.",
                     "akc_org_health": "Plotts are generally healthy dogs. A responsible breeder will have had the dog's parents screened for health concerns such as hip dysplasia. Pendant ears such as the Plott's can be prone to infection, so the ears should be checked regularly. The teeth should be brushed often, using a toothpaste designed for dogs. Regular visits to the vet for checkups and parasite control help to ensure the Plott a long, healthy life.",
                     "akc_org_nutrition": "The Plott should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
-                    "akc_org_grooming": "The Plott's smooth, fine, glossy coat can be any shade of brindle (a streaked or striped pattern of dark hair imposed on a lighter background), solid black, or have a saddle or markings. It requires minimal maintenance, with just a weekly brushing with a soft-bristle brush or a hound glove to remove dirt and loose hair. An occasional bath can help keep him from having a doggy odor. The Plott's ears should be regularly inspected for debris or excess wax and cleaned if needed with soft gauze and an ear-cleaning solution'the dog's breeder or the veterinarian can recommend a good brand to use. The nails should be trimmed often if not worn down naturally.",
+                    "akc_org_grooming": "The Plott's smooth, fine, glossy coat can be any shade of brindle (a streaked or striped pattern of dark hair imposed on a lighter background), solid black, or have a saddle or markings. It requires minimal maintenance, with just a weekly brushing with a soft-bristle brush or a hound glove to remove dirt and loose hair. An occasional bath can help keep him from having a doggy odor. The Plott's ears should be regularly inspected for debris or excess wax and cleaned if needed with soft gauze and an ear-cleaning solution'\u00bfthe dog's breeder or the veterinarian can recommend a good brand to use. The nails should be trimmed often if not worn down naturally.",
                     "akc_org_exercise": "Plotts are tough, relentless athletes requiring lots of exercise and outdoor time. The breed's standard says: \"Noted for stamina, endurance, agility, determination, and aggressiveness when hunting, the powerful, well muscled, yet streamlined Plott combines courage with athletic ability.\" Daily vigorous exercise such as long walks or runs or play sessions with his owner will help to keep the Plott mentally and physically healthy. Because the Plott is extremely prey driven, he should always be walked on leash.",
                     "akc_org_training": "The Plott is intelligent, alert, and confident. He can be a tail-wagging, people-loving dog, but may be a bit standoffish, since he is extremely smart and focused. Puppies should be socialized thoroughly with gentle exposure to a wide variety of people and other animals. Prospective owners should plan on an energetic puppy who requires a lot of attention. Because of his intelligence, the Plott needs mental stimulation to keep him occupied, or he will find ways to amuse himself that may be undesirable. Plotts may become food or toy aggressive, and need to be trained to avoid these behaviors. Owners should be prepared to hear the Plott's \"voice\" in the home at times.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "No recommended health tests",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Hanoverian Scenthound, Bavarian Mountain Scent Hound, Mountain Cur, Transylvanian Hound",
                     "links": [],
+                    "popularity_2025": 171,
                     "popularity_2024": 173,
                     "popularity_2023": 181,
                     "popularity_2022": 173,
@@ -77,7 +78,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "10-14 years",
-                            "related_breeds": "Transylvanian Hound, Rhodesian Ridgeback, Hamiltonstovare, Bavarian Mountain Scent Hound, Bloodhound",
+                            "related_breeds": "Bloodhound, Transylvanian Hound, Rhodesian Ridgeback, Hamiltonstovare, Bavarian Mountain Scent Hound",
                             "links": [],
                             "related_groups_characteristics": "Largest Dog Breeds",
                             "temperament": "independent / loyal / calm"
@@ -135,7 +136,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -435,7 +436,7 @@
                 "plott-hound": {
                     "markings": [
                         {
-                            "marking_index": 276,
+                            "marking_index": 277,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -445,7 +446,7 @@
                             "markings_short": "GRY MZL & JW"
                         },
                         {
-                            "marking_index": 277,
+                            "marking_index": 278,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -455,7 +456,7 @@
                             "markings_short": "WHT CHST & FT"
                         },
                         {
-                            "marking_index": 278,
+                            "marking_index": 279,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -465,7 +466,7 @@
                             "markings_short": "BLK SDL"
                         },
                         {
-                            "marking_index": 279,
+                            "marking_index": 280,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -481,7 +482,7 @@
                 "plott-hound": {
                     "colors": [
                         {
-                            "color_index": 955,
+                            "color_index": 966,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -492,7 +493,7 @@
                             "color_short": "GR BRDL"
                         },
                         {
-                            "color_index": 956,
+                            "color_index": 967,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -503,7 +504,7 @@
                             "color_short": "BL BRDL"
                         },
                         {
-                            "color_index": 957,
+                            "color_index": 968,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -514,7 +515,7 @@
                             "color_short": "BLK BRDL"
                         },
                         {
-                            "color_index": 958,
+                            "color_index": 969,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -525,7 +526,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 959,
+                            "color_index": 970,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -536,7 +537,7 @@
                             "color_short": "YLW BRDL"
                         },
                         {
-                            "color_index": 960,
+                            "color_index": 971,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -547,7 +548,7 @@
                             "color_short": "TN BRDL"
                         },
                         {
-                            "color_index": 961,
+                            "color_index": 972,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -558,7 +559,7 @@
                             "color_short": "ORNG BRDL"
                         },
                         {
-                            "color_index": 962,
+                            "color_index": 973,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -569,7 +570,7 @@
                             "color_short": "MLTS"
                         },
                         {
-                            "color_index": 963,
+                            "color_index": 974,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -580,7 +581,7 @@
                             "color_short": "BCKSN"
                         },
                         {
-                            "color_index": 964,
+                            "color_index": 975,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -591,7 +592,7 @@
                             "color_short": "RD BRDL"
                         },
                         {
-                            "color_index": 965,
+                            "color_index": 976,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -602,7 +603,7 @@
                             "color_short": "BR BRDL"
                         },
                         {
-                            "color_index": 966,
+                            "color_index": 977,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -613,7 +614,7 @@
                             "color_short": "CHLT BRDL"
                         },
                         {
-                            "color_index": 967,
+                            "color_index": 978,
                             "breed_name_url": "plott-hound",
                             "breed_name": "Plott Hound",
                             "akc_code": "423",
@@ -725,8 +726,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25282%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -774,8 +775,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -826,8 +827,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -852,8 +853,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -878,8 +879,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -982,8 +983,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -993,7 +994,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1316,49 +1319,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Unique among the six AKC coonhound breeds, Plott Hounds are descended not from English Foxhounds but from German \u201cHanover hounds.\u201d In 1750, a German immigrant named Johannes Plott arrived in North Carolina. Accompanying him were five Hanover hounds he brought from the old country. Plott settled in the mountains, where he raised a family and hunted bears with his hounds. His son, Henry, bred the family pack to local stock and produced a big-game hunter originally known as &#8220;Plott\u2019s hound.&#8221;</p>\n",
-            "excerpt": "Unique among the six AKC coonhound breeds, Plott Hounds are descended not from English Foxhounds but from German \u201cHanover hounds.\u201d In 1750, a German immigrant named Johannes Plott arrived in North Carolina. Accompanying him were five Hanover hounds he brought&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Plott\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Plott-History-10.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Plott-History-10.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-10-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-10-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-10-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Plott\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Plott-History-07-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Plott-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Plott\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Plott-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Plott-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Plott\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Plott-History-08.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Plott-History-08.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-08-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-08-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Plott-History-08-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1367,6 +1335,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Plott Hound"
+        "breed_name_formatted": "Plott Hound",
+        "shopCta": false
     }
 }

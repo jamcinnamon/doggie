@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>The Beauceron has a short, dense double coat; the soft undercoat is covered by a rough, waterproof outer coat. It doesn't require a lot of grooming, but it does shed. A lot. And even more so twice a year during shedding season. Weekly brushing, daily during shedding season, with a medium-bristle brush, a rubber grooming mitt or tool, or a hound glove will remove the dead hair before it can fall onto the furniture, and it promotes new hair growth as well. As with all breeds, the Beauceron's nails should be trimmed regularly, because overly long nails can cause the dog pain as well as problems walking and running. Don't forget to trim the double dewclaws on the rear legs.</p>",
                     "akc_org_exercise": "<p>The Beauceron is a powerful, athletic, and intelligent breed that needs lots of physical and mental challenges. This is not a breed for novice owners. They need a variety of outdoor locations and types of exercise each day and are best suited to an experienced, active owner who can provide the mental and physical activity they need. Although the Beauceron was not bred to gather sheep as other shepherd breeds were, he can be trained to perform in herding events, as well as Schutzhund (protection work) and agility trials and activities such as carting, mushing, and skijoring (pulling a person who is on skis).</p>",
                     "akc_org_training": "<p>Socialization and &nbsp;obedience training are a must for this breed. Beaucerons are highly intelligent, loyal, and strongly devoted to their owners, which makes training them fairly easy. They do not respond well to harsh training methods, particularly physical correction. Firm, fair, consistent training and handling are usually quite successful. They are known for exuberant behaviors such as jumping on people and grabbing people and things with their mouths; these behaviors will often be the focus of early training sessions.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Briard, Belgian Malinois, Dutch Shepherd, Berger Picard, Border Collie",
                     "links": [],
+                    "popularity_2025": 102,
                     "popularity_2024": 100,
                     "popularity_2023": 109,
                     "popularity_2022": 111,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12 years",
                             "related_breeds": "Schapendoes, Beauceron, Polish Lowland Sheepdog, Berger Picard, Pyrenean Shepherd",
                             "links": [],
+                            "popularity_2025": 172,
                             "popularity_2024": 145,
                             "popularity_2023": 150,
                             "popularity_2022": 151,
@@ -107,6 +109,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Belgian Sheepdog, Belgian Tervuren, Dutch Shepherd, Schipperke, Belgian Laekenois",
                             "links": [],
+                            "popularity_2025": 32,
                             "popularity_2024": 33,
                             "popularity_2023": 33,
                             "popularity_2022": 32,
@@ -151,6 +154,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Pyrenean Shepherd, Briard, Portuguese Podengo, Dutch Shepherd, Belgian Laekenois",
                             "links": [],
+                            "popularity_2025": 166,
                             "popularity_2024": 166,
                             "popularity_2023": 157,
                             "popularity_2022": 153,
@@ -177,6 +181,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Australian Shepherd, Collie, Pyrenean Shepherd, Miniature American Shepherd, Icelandic Sheepdog",
                             "links": [],
+                            "popularity_2025": 26,
                             "popularity_2024": 30,
                             "popularity_2023": 31,
                             "popularity_2022": 30,
@@ -192,7 +197,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -493,7 +498,7 @@
                 "beauceron": {
                     "colors": [
                         {
-                            "color_index": 1894,
+                            "color_index": 1910,
                             "breed_name_url": "beauceron",
                             "breed_name": "Beauceron",
                             "akc_code": "846",
@@ -504,7 +509,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1895,
+                            "color_index": 1911,
                             "breed_name_url": "beauceron",
                             "breed_name": "Beauceron",
                             "akc_code": "846",
@@ -515,7 +520,7 @@
                             "color_short": "GR BLK TN"
                         },
                         {
-                            "color_index": 1896,
+                            "color_index": 1912,
                             "breed_name_url": "beauceron",
                             "breed_name": "Beauceron",
                             "akc_code": "846",
@@ -526,7 +531,7 @@
                             "color_short": "BLK & RST"
                         },
                         {
-                            "color_index": 1897,
+                            "color_index": 1913,
                             "breed_name_url": "beauceron",
                             "breed_name": "Beauceron",
                             "akc_code": "846",
@@ -549,10 +554,10 @@
                     "breed_rescue_url": "http://beauce.org/rescue/",
                     "national_breed_club": "American Beauceron Club",
                     "national_breed_club_url": "www.beauce.org",
-                    "breed_referral_contact_name": "Lan Hecimovich",
-                    "breed_referral_contact_phone_number": "(907) 441-8072",
-                    "breed_referral_contact_email": "president@beauce.org",
-                    "breed_referral_contact_address": "PO BOX 488\nPALMER, AK 99645-0488",
+                    "breed_referral_contact_name": "Ashleigh Mendard",
+                    "breed_referral_contact_phone_number": "(337) 660-6157",
+                    "breed_referral_contact_email": "vp@beauce.org",
+                    "breed_referral_contact_address": "119 BISHOP ST\nDEQUINCY, LA 70633-3003",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -638,8 +643,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775212428",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23489%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -687,8 +692,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -739,8 +744,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -765,8 +770,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -791,8 +796,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -895,8 +900,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -906,7 +911,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1265,53 +1272,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Beauceron, also known as the Berger de Beauce or the Bas Rouge, is a French shepherd dog whose name is derived from the vast agricultural region southwest of Paris.</p>\n<p>Since its development in the late Middle Ages, the Beauceron has played many roles: soldier, bodyguard, rescuer, competitor, companion, prankster, and peerless mover of livestock. Along the way, the breed has won hearts on both sides of the Atlantic, as much for its endearing personality as for its multifaceted working ability.</p>\n<p>Beauceron and <a href=\"https://www.akc.org/dog-breeds/briard/\">Briard</a> are names of two groups of French shepherd dogs identified in the 19th century. A dog show held at the 1863 Universal Exposition in Paris featured dogs recognizable as Beaucerons: upright ears, black with rust markings, and a wolflike build. Unlike the modern type, they had a narrower muzzle and a rougher coat.</p>\n<p>Leading authorities convened in 1896 to classify the French shepherd dogs. The name Beauceron was given to the shorter-coated dogs; the longer-haired one was called the Briard. In 1922, the French breed club, the Club des Amis Du Beauceron, was founded.</p>\n<p>The Beauceron is a dog of great power but of great sensitivity too. It&#8217;s an upright breed who works wide of the herd or flock, unlike such herders as the <a href=\"https://www.akc.org/dog-breeds/australian-shepherd/\">Australian Shepherd</a>, who works up close to his charges. The Beauceron approach to herding is quiet and calm; they can work into sheep without spooking them. This versatile and whip-smart breed also has a history of military and police K-9 work. They were especially useful in the trench warfare of World War I. The British War Museum houses a photo of a Beauceron leaping over a trench\u2014 a French dog used by Germans to penetrate the British line.</p>\n<p>Along the way, the Beauceron was discovered by the dog-loving French public, among them Sidonie-Gabrielle Colette (1873\u20131954), known to generations of adoring readers the world over as simply Colette. She wrote that her Beauceron was \u201cone of those rare companions who remain silent at the right time, respect our work and our sleep, howl for our own tears, and close their eyes with a bitter discretion in the face of anything\u2014the kiss of a lover, the tender hug of a child\u2014that deprives them of our fickle human friendship.\u201d</p>\n",
-            "excerpt": "The Beauceron, also known as the Berger de Beauce or the Bas Rouge, is a French shepherd dog whose name is derived from the vast agricultural region southwest of Paris. Since its development in the late Middle Ages, the Beauceron&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Beauceron and shepherd working a flock of sheep.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-02-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-02-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-02-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-02-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-02-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the American Kennel Club Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of two Beauceron dogs standing outdoors in sunlight.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-03-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-03-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-03-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-03-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-03-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the American Kennel Club Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Beauceron leaping over a wooden obstacle with owner standing nearby.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-01-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-01-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-01-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-01-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-01-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the American Kennel Club Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Beauceron dam and her litter of puppies outdoors in the grass.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-05-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-05-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-05-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-05-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-05-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the American Kennel Club Library and Archives"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage illustration of a Beauceron standing facing left.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-04-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-04-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-04-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-04-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Beauceron-History-04-2-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Courtesy of the American Kennel Club Library and Archives"
-                }
-            ],
-            "tall_credits": true
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1320,6 +1288,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Beauceron"
+        "breed_name_formatted": "Beauceron",
+        "shopCta": false
     }
 }

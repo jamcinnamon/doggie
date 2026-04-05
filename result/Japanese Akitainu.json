@@ -15,11 +15,11 @@
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/04/10091603/JACA-Health-Statement-AKC-2025.pdf",
                     "mp_health": "<p>null</p>",
                     "akc_org_health": "<p>Autoimmune disorders, for which there are currently no genetic tests, such as sebaceous adenitis, uveodermatalogic syndrome, pemphigus, discoid lupus, food and environmental allergies, etc., affect this breed. There have been cases of amelogenesis imperfecta which can be screened for. &nbsp;The national breed club requires testing of hips and eyes and strongly recommends screenings for patella, thyroid, and amelogenesis imperfecta/enamel hypoplasia issues.</p>",
-                    "akc_org_nutrition": "<p>The diet of the Japanese Akitainu depends on the individual dogs activity level, health needs, and owner preferences. This breed is prone to allergies so finding the right food ingredients/sources is important as well as ensuring the food is of high quality. Feeding three times a day for puppies and twice a day for adults is suggested.</p>",
+                    "akc_org_nutrition": "<p>The diet of the Japanese Akitainu depends on the individual dog\u00bfs activity level, health needs, and owner preferences. This breed is prone to allergies so finding the right food ingredients/sources is important as well as ensuring the food is of high quality. Feeding three times a day for puppies and twice a day for adults is suggested.</p>",
                     "akc_org_grooming": "<p>A slicker brush may be used during grooming sessions during normal times. However, the Japanese Akitainu blows its undercoat twice a year. Profusely. So expect tufts of hair everywhere during that time. A bath, followed by cold forced air dryer and a comb out will help expedite the natural process of blowing coat. Nails should be kept trimmed using clippers or a nail grinder. Regular teeth brushing and maintaining ear cleanliness are essential not just for appearance but for health. &nbsp;To maintain healthy and luxurious coats, gentle brushing every few days is recommended (depending on activities); for long coats, more frequent brushing will help to avoid matting.</p>",
                     "akc_org_exercise": "<p>The breed has a high prey drive and may be dog-aggressive; therefore, it is recommended to keep the Japanese Akitainu on leash in public spaces or around other animals and unfamiliar people. Regular walks and mental exercise are highly recommended for the breed. With proper training and precautions, they also make fine companions for outdoor activities such as hiking and camping.</p>",
                     "akc_org_training": "<p>The Japanese Akitainu responds best to positive training and methods that utilize their natural intelligence. They bore quickly with repetition, so short and varied sessions are more effective. Daily mental challenges and enrichment are necessary to keep dogs of this breed engaged. Because of their hunting background, Japanese Akitainu tend to enjoy using their natural instincts in nose work, barn hunt, and lure coursing.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Elbow Evaluation",
@@ -45,12 +45,12 @@
                     "breed_group": "Miscellaneous Class",
                     "year_recognized": 0,
                     "life_expectancy": "10-12 years",
-                    "related_breeds": "Akita, Shikoku, Kai Ken, Kishu Ken",
+                    "related_breeds": "Akita, Shikoku Ken, Kai Ken, Kishu Ken",
                     "links": [],
                     "related_groups_characteristics": "Medium Dog Breeds",
                     "related_breeds_items_url": [
                         "akita",
-                        "shikoku",
+                        "shikoku-ken",
                         "kai-ken",
                         "kishu-ken"
                     ],
@@ -67,11 +67,12 @@
                             "breed_group": "Working Group",
                             "year_recognized": "1972",
                             "life_expectancy": "10-14 years",
-                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku",
+                            "related_breeds": "Kai Ken, Kishu Ken, Hokkaido, Shiba Inu, Shikoku Ken",
                             "links": {
                                 "mp_url": "https://marketplace.akc.org/puppies/akita",
                                 "akc_url": "https://akc.org/dog-breeds/akita/"
                             },
+                            "popularity_2025": 62,
                             "popularity_2024": 59,
                             "popularity_2023": 58,
                             "popularity_2022": 55,
@@ -85,19 +86,19 @@
                             "related_groups_characteristics": "Largest Dog Breeds, Best Guard Dogs",
                             "temperament": "dignified / courageous / profoundly loyal"
                         },
-                        "shikoku": {
-                            "breed_name_url": "shikoku",
-                            "breed_name": "Shikoku",
-                            "breed_name_oracle": "Shikoku",
-                            "matches_oracle": "Shikoku",
-                            "akc_code": "9999",
-                            "breed_name_plural": "Shikokus",
+                        "shikoku-ken": {
+                            "breed_name_url": "shikoku-ken",
+                            "breed_name": "Shikoku Ken",
+                            "breed_name_oracle": "Shikoku Ken",
+                            "matches_oracle": "Shikoku Ken",
+                            "akc_code": "458",
+                            "breed_name_plural": "Shikoku Kens",
                             "breed_nicknames": "",
                             "origin": "Japan",
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "10-12 years",
-                            "related_breeds": "Kishu Ken, Kai Ken, Shiba Inu, Chow Chow, Hokkaido",
+                            "related_breeds": "Hokkaido, Kishu Ken, Chow Chow, Shiba Inu, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "alert / energetic / enthusiastic"
@@ -114,7 +115,7 @@
                             "breed_group": "Miscellaneous Class",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Shikoku, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
+                            "related_breeds": "Shikoku Ken, Kishu Ken, Korean Jindo Dog, Hokkaido, Shiba Inu",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "loyal / intelligent / agile"
@@ -131,14 +132,14 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Hokkaido, Shikoku, Shiba Inu, Korean Jindo Dog, Kai Ken",
+                            "related_breeds": "Hokkaido, Shikoku Ken, Shiba Inu, Korean Jindo Dog, Kai Ken",
                             "links": [],
                             "related_groups_characteristics": "Best Family Dogs, Smartest Breeds of Dogs, Medium Dog Breeds",
                             "temperament": "alert / good-natured / confident"
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -421,7 +422,7 @@
                     "weight_min": "55",
                     "weight_max": "75",
                     "size": "<p>Medium</p>",
-                    "breed_standard_PDF": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2020/11/06145646/Japanese-Akitainu_AKC_Standard_11052020.pdf",
+                    "breed_standard_PDF": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2025/06/20093952/Japanese-Akitainu.pdf",
                     "height_min_f": "22",
                     "height_max_f": "25",
                     "height_min_m": "25",
@@ -438,7 +439,7 @@
                 "japanese-akitainu": {
                     "markings": [
                         {
-                            "marking_index": 198,
+                            "marking_index": 199,
                             "breed_name_url": "japanese-akitainu",
                             "breed_name": "Japanese Akitainu",
                             "akc_code": "321",
@@ -454,7 +455,7 @@
                 "japanese-akitainu": {
                     "colors": [
                         {
-                            "color_index": 667,
+                            "color_index": 678,
                             "breed_name_url": "japanese-akitainu",
                             "breed_name": "Japanese Akitainu",
                             "akc_code": "321",
@@ -465,7 +466,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 668,
+                            "color_index": 679,
                             "breed_name_url": "japanese-akitainu",
                             "breed_name": "Japanese Akitainu",
                             "akc_code": "321",
@@ -476,7 +477,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 669,
+                            "color_index": 680,
                             "breed_name_url": "japanese-akitainu",
                             "breed_name": "Japanese Akitainu",
                             "akc_code": "321",
@@ -588,8 +589,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B116964%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -637,8 +638,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -689,8 +690,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -715,8 +716,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -741,8 +742,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -845,8 +846,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -856,7 +857,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1147,7 +1150,7 @@
                     "credit": "\u00a9Noriyuki Kaneko"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2020/11/28125620/Japanese-Akita-Inu-running-in-lure-coursing-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akita-Inu-running-in-lure-coursing-outdoors.jpg",
                     "alt": "Japanese Akita Inu running in lure coursing.",
                     "caption": "",
                     "credit": "\u00a9Connie Fore"
@@ -1171,13 +1174,13 @@
                     "credit": "\u00a9Sean Nollan"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2020/11/28125632/Japanese-Akita-Inu-standing-in-profile-on-the-sidewalk.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akita-Inu-standing-in-profile-on-the-sidewalk.jpg",
                     "alt": "Japanese Akita Inu standing in profile on the sidewalk.",
                     "caption": "",
                     "credit": "\u00a9Katya Oleynik"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2020/11/14141926/Japanese-Akitainu-running-in-FastCAT.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akitainu-running-in-FastCAT.jpg",
                     "alt": "Japanese Akitainu running in FastCAT.",
                     "caption": "",
                     "credit": "Mark L. Baer/MLBaer Photography"
@@ -1209,45 +1212,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. Founded in 1997, the Japanese Akita Club of America is the official AKC Parent Club for the Japanese Akitainu."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Japanese Akitainu\u2019s history parallels that of the other five existing native Japanese breeds, shifting from the brink of extinction to becoming a source of national pride. Over centuries, five major eras of the breed history may be identified, some of which overlap:</p>\n<p>Hunting &#8211; In the mountainous terrain of the T\u014dhoku region, where Akita Prefecture is located, traditional village hunters called Matagi developed the Matagiinu (Matagi dog), a slightly larger than medium-sized dog to hunt large game. The Matagiinu is considered the ancestor of the modern-day Akitainu.</p>\n<p>Guarding &#8211; Due to civil unrest in the \u014cdate area, noblemen began to use their hunting dogs to also guard their homes.</p>\n<p>Fighting &#8211; Across various historical periods (Edo to Meiji and Taisho), some Akitainu were crossed with larger western breeds such as Mastiffs to yield winning results in dog fight rings.</p>\n<p>Restoration &#8211; By the Meiji era, the Japanese agricultural department deemed the breed as existing in a state of impurity. In 1927, Akitainu Hozonkai (AKIHO), the world\u2019s first and most influential Akitainu registry and organization, was established in the city of \u014cdate, ushering in a concerted effort to restore and preserve the characteristics of the original native Akita dogs. The Akitainu was officially designated Tennen Kinen Butsu (Natural Monument) of Japan in 1931; however, continued restoration efforts were interrupted by WWII. It is believed that only 16 Akitainu existed by war\u2019s end and some were said to have been crossbred to military German Shepherd Dogs while a few pure specimens remained in a remote village in T\u014dhoku. Japanese Akitainu breeders again began to restore the breed away from the transitional mixed Akita dogs to their native origin.</p>\n<p>Preservation &#8211; Throughout the post-war decades, breeders have made great strides restoring and preserving the Akitainu. With encouragement from Japan, the first overseas AKIHO club was officially established in 1970 in the US. With encouragement from AKIHO North America, the Japanese Akitainu Club of America was formed in 1997.</p>\n",
-            "excerpt": "The Japanese Akitainu\u2019s history parallels that of the other five existing native Japanese breeds, shifting from the brink of extinction to becoming a source of national pride. Over centuries, five major eras of the breed history may be identified, some&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Japanese Akitainu and puppy laying down.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akitainu-and-puppy-laying-down.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akitainu-and-puppy-laying-down.jpg 500w, https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akitainu-and-puppy-laying-down-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akitainu-and-puppy-laying-down-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akitainu-and-puppy-laying-down-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2020/11/Japanese-Akitainu-and-puppy-laying-down-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Japanese Akitainu standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-standing-outdoors.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-standing-outdoors.jpg 500w, https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-standing-outdoors-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-standing-outdoors-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-standing-outdoors-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-standing-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Japanese Akitainu laying down in the grass\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-laying-down-in-the-grass.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-laying-down-in-the-grass.jpg 500w, https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-laying-down-in-the-grass-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-laying-down-in-the-grass-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-laying-down-in-the-grass-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2020/10/Japanese-Akitainu-laying-down-in-the-grass-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1256,6 +1228,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Japanese Akitainu"
+        "breed_name_formatted": "Japanese Akitainu",
+        "shopCta": false
     }
 }

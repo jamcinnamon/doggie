@@ -12,14 +12,14 @@
                 "barbado-da-terceira": {
                     "breed_name_url": "barbado-da-terceira",
                     "breed_name": "Barbado da Terceira",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>The Barbado da Terceira is a robust and athletic breed with a muscular physique that facilitates speed and endurance. Its double coat allows it to adapt to diverse weather conditions, and its strong bones and joints make it well-suited for an active lifestyle and various sports, such as agility, herding, and flyball.</p>\n<p>Hip problems are uncommon in BDTs; however, no dog breed can claim to have perfect hips. Breeders are dedicated to continuously improving hip health through Pennhip testing of all dogs in the US. Although DNA tests show that some BDTs are carriers of MDR-1 and CDDY, there have been no reported cases of adverse effects from these conditions.</p>",
                     "akc_org_health": "<p>The Barbado da Terceira is a robust and athletic breed with a muscular physique that facilitates speed and endurance. Its double coat allows it to adapt to diverse weather conditions, and its strong bones and joints make it well-suited for an active lifestyle and various sports, such as agility, herding, and flyball.</p>\n<p>Hip problems are uncommon in BDTs; however, no dog breed can claim to have perfect hips. Breeders are dedicated to continuously improving hip health through Pennhip testing of all dogs in the US. Although DNA tests show that some BDTs are carriers of MDR-1 and CDDY, there have been no reported cases of adverse effects from these conditions.</p>",
-                    "akc_org_nutrition": "<p>Dogs must always have access to clean water and high-quality food. Veterinarians should be consulted to determine whether commercially manufactured or home-prepared food is best for a dogs life stage.</p>\n<p><br></p>\n<p>Puppies generally require puppy food four times per day up to twelve weeks old, three times per day from three to six months old, and twice daily after six months old. Puppy food must be used until the dog is fully grown.</p>\n<p><br></p>\n<p>The BDT is not prone to being overweight, so free-feeding is also an option.</p>",
+                    "akc_org_nutrition": "<p>Dogs must always have access to clean water and high-quality food. Veterinarians should be consulted to determine whether commercially manufactured or home-prepared food is best for a dog\u00bfs life stage.</p>\n<p><br></p>\n<p>Puppies generally require puppy food four times per day up to twelve weeks old, three times per day from three to six months old, and twice daily after six months old. Puppy food must be used until the dog is fully grown.</p>\n<p><br></p>\n<p>The BDT is not prone to being overweight, so free-feeding is also an option.</p>",
                     "akc_org_grooming": "<p>Bath every two months or as needed. Frequent bathing removes essential skin oils. &nbsp;Should be brushed weekly or biweekly to prevent matting and remove debris. Summer trimming is unnecessary. &nbsp;Shaving should be avoided, if possible, as it can permanently damage the outer coat. If desired, the hair may be scissored down to 1-1.5 inches, following the natural lines of the dog's shape. The muzzle, beard, and top of the head may be kept longer, with some strands going over the eyes, as long as the dog can still see. Hair on the muzzle should be rounded. &nbsp;Nails, including dew claws, should be checked and trimmed every few weeks. Ears should be checked weekly and cleaned. Teeth should be regularly brushed.</p>",
-                    "akc_org_exercise": "<p>The intelligent and athletic Barbado da Terceira must have daily exercise, both mental and physical, to stave off problem behaviors. &nbsp;</p>\n<p><br></p>\n<p>BDTs are happiest when they have a cow to herd, but if these are not available, a ball, a squirrel, or a paper bag blowing in the wind will do. They willingly walk, hike, or jog with their human. Agility courses and herding courses, if available, are also great substitutes for those not living on a farm.&nbsp;</p>\n<p><br></p>\n<p>BDTs are giddy and vocal when playing with each other. Other breeds may be intimidated by the BTDs earnest play and herding tendencies.</p>\n<p><br></p>\n<p>A BDT rarely leaves its owner's side and doesn't typically need to learn recall due to its protective nature and instincts. Any fence built to contain a BDT should be 8 feet tall and should lack rungs to prevent climbing.</p>",
+                    "akc_org_exercise": "<p>The intelligent and athletic Barbado da Terceira must have daily exercise, both mental and physical, to stave off problem behaviors. &nbsp;</p>\n<p><br></p>\n<p>BDTs are happiest when they have a cow to herd, but if these are not available, a ball, a squirrel, or a paper bag blowing in the wind will do. They willingly walk, hike, or jog with their human. Agility courses and herding courses, if available, are also great substitutes for those not living on a farm.&nbsp;</p>\n<p><br></p>\n<p>BDTs are giddy and vocal when playing with each other. Other breeds may be intimidated by the BTD\u00bfs earnest play and herding tendencies.</p>\n<p><br></p>\n<p>A BDT rarely leaves its owner's side and doesn't typically need to learn recall due to its protective nature and instincts. Any fence built to contain a BDT should be 8 feet tall and should lack rungs to prevent climbing.</p>",
                     "akc_org_training": "<p>The Barbado da Terceira is a primitive breed that shares many characteristics with other herding breeds, but it stands apart due to its retention of original characteristics and instincts. These include a strong prey drive, high energy level, independence, intelligence, territorial and protective instincts, and a vocal and expressive nature.</p>\n<p><br></p>\n<p>While they can make excellent companions for active individuals and families who understand and appreciate their unique traits, Barbado da Terceira are not suitable for everyone and require experienced owners who can provide them with early socialization, training, activity and mental stimulation. Early socialization includes exposure to different surfaces, noises, strangers, dogs, and public places.&nbsp;</p>\n<p><br></p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -70,6 +70,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Bearded Collie, Schapendoes, Portuguese Sheepdog, Romanian Mioritic Shepherd Dog, Old English Sheepdog",
                             "links": [],
+                            "popularity_2025": 192,
                             "popularity_2024": 181,
                             "popularity_2023": 193,
                             "popularity_2022": 181,
@@ -114,6 +115,7 @@
                             "life_expectancy": "17-19 years",
                             "related_breeds": "Berger Picard, Dutch Shepherd, Croatian Sheepdog, Romanian Mioritic Shepherd Dog, Mudi",
                             "links": [],
+                            "popularity_2025": 191,
                             "popularity_2024": 188,
                             "popularity_2023": 187,
                             "popularity_2022": 190,
@@ -141,6 +143,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Collie, Portuguese Sheepdog, Pyrenean Shepherd, Schapendoes, Bergamasco Sheepdog",
                             "links": [],
+                            "popularity_2025": 140,
                             "popularity_2024": 140,
                             "popularity_2023": 154,
                             "popularity_2022": 124,
@@ -166,14 +169,14 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Polish Lowland Sheepdog, Bearded Collie, Portuguese Sheepdog, Romanian Mioritic Shepherd Dog, Bergamasco Sheepdog",
+                            "related_breeds": "Romanian Mioritic Shepherd Dog, Bergamasco Sheepdog, Polish Lowland Sheepdog, Bearded Collie, Portuguese Sheepdog",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "friendly / watchful / lively"
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -424,9 +427,9 @@
                 "barbado-da-terceira": {
                     "breed_name_url": "barbado-da-terceira",
                     "breed_name": "Barbado da Terceira",
-                    "akc_org_blurb": "<p>The Barbado da Terceira is a medium-sized herding dog from Terceira Island in the Azores, Portugal. Due to its intelligence, agility, strong work ethic, and trainability, in addition to herding cattle and livestock, the breeds close bonds with family also make it an excellent companion dog.</p>\n<p><br>\n&nbsp;</p>\n<p>Barbado da Terceira Club of the United States&nbsp;</p>\n<p>Club Contact: Dana Simel&nbsp;</p>\n<p>Website: https://barbadousa.com/</p>\n<p>Email: barbadoUSA@gmail.com</p>",
-                    "akc_org_about": "<p>Pronunciation - Bar-ba-dow da Tera-seat-a</p>\n<p><br></p>\n<p>The Barbado da Terceira is a medium-sized cattle and livestock herder that is a great companion. The breed is intelligent, easy to train, docile and willful, joyful, and sensitive. BDTs are athletic and need an experienced and loving owner.</p>\n<p><br></p>\n<p>The BDT finds its greatest joy in pleasing her owner, making her easily trainable. Although she is an assertive player with other dogs, the BDT is sweet to its family, including both humans and other pets. With proper socialization, the BDT can be a well-behaved companion. This breed thrives on companionship, walks, and exercise, and desires to be closely involved in family life. The BDT must have a job to be a successful pet.</p>\n<p><br></p>\n<p>The Barbado da Terceira is intelligent, loyal, athletic, adaptable, and strikingly beautiful. While their intelligence and independent nature may make them challenging to own, the rewards for those willing to invest time and effort in understanding and appreciating their unique traits are immeasurable.<br>\n&nbsp;</p>",
-                    "mp_description": "<p>The Barbado da Terceira is a medium-sized herding dog from Terceira Island in the Azores, Portugal. Due to its intelligence, agility, strong work ethic, and trainability, in addition to herding cattle and livestock, the breeds close bonds with family also make it an excellent companion dog.<br>\n&nbsp;</p>"
+                    "akc_org_blurb": "<p>The Barbado da Terceira is a medium-sized herding dog from Terceira Island in the Azores, Portugal. Due to its intelligence, agility, strong work ethic, and trainability, in addition to herding cattle and livestock, the breed's close bonds with family also make it an excellent companion dog.</p>\n<p><br>\n&nbsp;</p>\n<p>Barbado da Terceira Club of the United States&nbsp;</p>\n<p>Club Contact: Dana Simel&nbsp;</p>\n<p>Website: https://barbadousa.com/</p>\n<p>Email: barbadoUSA@gmail.com</p>",
+                    "akc_org_about": "<p>Pronunciation - Bar-ba-dow da Tera-seat-a</p>\n<p><br>\n</p>\n<p>Azores with more than 500 years of history as a versatile farm dog managing cattle and protecting property and livestock. This demanding role requires agility, resilience, and close cooperation with its handler.</p>\n<p><br></p>\n<p>The breed is gaining recognition among dedicated fanciers throughout the world. Preservation efforts focus on functional structure, temperament, long-term health, genetic stewardship, and the instinctive working ability that defines the Barbado as a true farm breed.</p>\n<p><br></p>\n<p>Intelligent and perceptive, the Barbado thrives with consistent training, meaningful work, and clear direction. It forms a strong bond with its owner and remains affectionate with its people while staying attentive to its surroundings. Playful and sometimes clownish, it pairs charm with serious working ability. Its rustic, beautiful appearance and structure reflect Portugal\u00bfs agricultural heritage and supports its success in canine sports and conformation.</p>\n<p><br></p>\n<p>The Barbado requires thoughtful socialization and may show natural reserve with unfamiliar people. It does best with owners who value partnership, structure, and active engagement. Not suited to every household, the Barbado da Terceira rewards the right home with devotion, capability, and enduring character.<br>\n&nbsp;</p>",
+                    "mp_description": "<p>The Barbado da Terceira is a medium-sized herding dog from Terceira Island in the Azores, Portugal. Due to its intelligence, agility, strong work ethic, and trainability, in addition to herding cattle and livestock, the breed's close bonds with family also make it an excellent companion dog.<br>\n&nbsp;</p>"
                 }
             },
             "standards": {
@@ -566,8 +569,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010317",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B123084%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -615,8 +618,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -667,8 +670,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -693,8 +696,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -719,8 +722,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -823,8 +826,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -834,7 +837,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1113,7 +1118,7 @@
             },
             "gallery": [
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/02/06110131/Barbado-da-Terceira-standing-backyard.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-standing-backyard.jpg",
                     "alt": "Barbado da Terceira standing in the backyard.",
                     "caption": "",
                     "credit": "Amanda Smiley"
@@ -1125,13 +1130,13 @@
                     "credit": "Joao Maria Drummond Oliveira e Sousa"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/02/06110141/Barbado-da-Terceira-standing-winter.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-standing-winter.jpg",
                     "alt": "Barbado da Terceira standing in the snow in the backyard.",
                     "caption": "",
                     "credit": "Jessica Fitzpatrick"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/02/06110827/Barbado-da-Terceira-laying-grass.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-laying-grass.jpg",
                     "alt": "Barbado da Terceira laying down in the grass.",
                     "caption": "",
                     "credit": "Dana Simel"
@@ -1143,7 +1148,7 @@
                     "credit": "Joao Maria Drummond Oliveira e Sousa"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2021/02/06110151/Barbados-da-Terceira-standing-fence.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2021/02/Barbados-da-Terceira-standing-fence.jpg",
                     "alt": "Barbados da Terceira standing up on a fence.",
                     "caption": "",
                     "credit": "Wendy Dreese"
@@ -1187,41 +1192,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The medium-sized Barbado da Terceira (BDT) was brought to the Portuguese island of Terceira, one of the archipelagos making up the Azore islands, by settlers in the 1500s to herd wild cattle and to guard livestock. The Azores are autonomous islands in the mid-Atlantic.</p>\n<p>There are several hypotheses regarding the origins of the breed, but the most likely is that the Barbado comes from medium-sized long-haired herding and/or cattle dogs that exist throughout Europe. The breed may have come from a similar stock of dogs that gave rise to the similar, but morphologically distinct, Azorean Cattle Dog, given the history of settlement of the Azores islands by the Portuguese, the Spanish, the French, the Belgians, the Flemish, the English, the Dutch, et. at.</p>\n<p>Under the direction of Carla Molinari, president of the <a href=\"https://www.cpc.pt/\">Clube Portugu\u00eas de Canicultura</a> (CPS), the official Portuguese Kennel Club, a protocol of action for the recognition of the \u201cBarbado da Terceira\u201d was signed in April, 2004, by the <a href=\"https://www.cpc.pt/\">CPC,</a> the Direc\u00e7\u00e3o Regional do Desenvolvimento Agr\u00e1rio (Regional Direction of Agricultural Development) and the University of the Azores. The first provisional standard of the Barbado da Terceira was presented to the CPC General Assembly members in 2005.</p>\n<p>The breed was brought to the mainland of Portugal only at the end of the 20th century. The popularity of the Barbado as a pet, herder, and show dog is growing in Portugal and abroad and is facilitated by the CPC, the Associa\u00e7\u00e3o A\u00e7oreana dos Criadores dos C\u00e3es Barbados da Ilha Terceira (The Azorean Association of Barbados Dog Breeders of Terceira Island), and the Clube Portugu\u00eas do Barbado da Terceira (CPBT).</p>\n<p>In 2018, the first two BDTs were brought to Maryland, U.S.A., from Terceira Island and the mainland of Portugal. The BDT is officially recognized by the:</p>\n<ul>\n<li>Clube Portugu\u00eas de Canicultura (Portugal)</li>\n<li>Soci\u00e9t\u00e9 Royale Saint-Hubert (Belgium)</li>\n<li><a href=\"https://en.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_Centrale_Canine\">Soci\u00e9t\u00e9 Centrale Canine</a> (France)</li>\n</ul>\n<p>Raad van Beheer op Kynologisch Gebied in Nederland (Dutch)</p>\n",
-            "excerpt": "The medium-sized Barbado da Terceira (BDT) was brought to the Portuguese island of Terceira, one of the archipelagos making up the Azore islands, by settlers in the 1500s to herd wild cattle and to guard livestock. The Azores are autonomous&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Barbado da Terceira herding cattle.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-herding-cattle.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-herding-cattle.jpg 500w, https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-herding-cattle-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-herding-cattle-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-herding-cattle-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-herding-cattle-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Barbado da Terceira sitting on the beach.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-sitting-on-the-beach.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-sitting-on-the-beach.jpg 500w, https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-sitting-on-the-beach-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-sitting-on-the-beach-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-sitting-on-the-beach-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2021/02/Barbado-da-Terceira-sitting-on-the-beach-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1230,6 +1208,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Barbado Da Terceira"
+        "breed_name_formatted": "Barbado Da Terceira",
+        "shopCta": false
     }
 }

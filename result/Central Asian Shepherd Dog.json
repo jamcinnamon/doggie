@@ -12,14 +12,14 @@
                 "central-asian-shepherd-dog": {
                     "breed_name_url": "central-asian-shepherd-dog",
                     "breed_name": "Central Asian Shepherd Dog",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "Like all breeds there may be some health issues. The Central Asian Shepherd Dog has less inherited genetic diseases than a majority of the man-made breeds but still requires clearances of hip dysplasia to take the place of natural selection. Working with a responsible breeder, those wishing to own a Central Asian Shepherd Dog can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.",
                     "akc_org_health": "Like all breeds there may be some health issues. The Central Asian Shepherd Dog has less inherited genetic diseases than a majority of the man-made breeds but still requires clearances of hip dysplasia to take the place of natural selection. Working with a responsible breeder, those wishing to own a Central Asian Shepherd Dog can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.",
                     "akc_org_nutrition": "You are going to want to feed your Central Asian Shepherd Dog a formula that will cater to his unique digestive needs throughout the various phases of his life. Many dog food companies have breed-specific formulas for small, medium, large and extra-large breeds. Central Asian Shepherd Dogs are a large-extra-large breed.\n\n\n\n What you feed your dog is an individual choice, but working with your veterinarian and/or breeder will be the best way to determine frequency of meals as a puppy and the best adult diet to increase his longevity. Clean, fresh water should be available at all times.",
                     "akc_org_grooming": "The Central Asian Shepherd Dog requires very little grooming for their well-developed undercoat, but their once-a-year shedding is appropriately called the \"fur storm.\" Beyond intermittent grooming, the occasional bath will keep them clean and looking their best. Grooming can be a wonderful bonding experience for you and your pet. Their strong, fast-growing nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting and cracking. Their ears should be checked regularly to avoid a buildup of wax and debris which can result in an infection. Teeth should be brushed regularly.",
                     "akc_org_exercise": "Central Asian Shepherd Dogs do best with a large yard and are suitable for families that like daily walks. For safety, because they are an intelligent and independent breed, they should be kept contained when exercised, such as in a fenced yard and on-leash when being walked. Even though it is a low energy dog, he should have good endurance for walking and hiking. Some breeders encourage endurance tests.",
                     "akc_org_training": "Extremely independent and intelligent, the Central Asian Shepherd Dog can prove difficult to train for obedience but not impossible. Although active while outdoors, they are usually fairly quiet in the house. Prospective owners should take note: the breed is highly protective of their family and property, so it may be difficult to bring people into your home.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -138,6 +138,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Spanish Mastiff, Mastiff, Pyrenean Mastiff",
                             "links": [],
+                            "popularity_2025": 142,
                             "popularity_2024": 148,
                             "popularity_2023": 143,
                             "popularity_2022": 137,
@@ -153,7 +154,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -453,7 +454,7 @@
                 "central-asian-shepherd-dog": {
                     "markings": [
                         {
-                            "marking_index": 474,
+                            "marking_index": 476,
                             "breed_name_url": "central-asian-shepherd-dog",
                             "breed_name": "Central Asian Shepherd Dog",
                             "akc_code": "652",
@@ -463,7 +464,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 475,
+                            "marking_index": 477,
                             "breed_name_url": "central-asian-shepherd-dog",
                             "breed_name": "Central Asian Shepherd Dog",
                             "akc_code": "652",
@@ -479,7 +480,7 @@
                 "central-asian-shepherd-dog": {
                     "colors": [
                         {
-                            "color_index": 1546,
+                            "color_index": 1562,
                             "breed_name_url": "central-asian-shepherd-dog",
                             "breed_name": "Central Asian Shepherd Dog",
                             "akc_code": "652",
@@ -490,7 +491,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1547,
+                            "color_index": 1563,
                             "breed_name_url": "central-asian-shepherd-dog",
                             "breed_name": "Central Asian Shepherd Dog",
                             "akc_code": "652",
@@ -501,7 +502,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 1548,
+                            "color_index": 1564,
                             "breed_name_url": "central-asian-shepherd-dog",
                             "breed_name": "Central Asian Shepherd Dog",
                             "akc_code": "652",
@@ -512,7 +513,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 1549,
+                            "color_index": 1565,
                             "breed_name_url": "central-asian-shepherd-dog",
                             "breed_name": "Central Asian Shepherd Dog",
                             "akc_code": "652",
@@ -523,7 +524,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1550,
+                            "color_index": 1566,
                             "breed_name_url": "central-asian-shepherd-dog",
                             "breed_name": "Central Asian Shepherd Dog",
                             "akc_code": "652",
@@ -534,7 +535,7 @@
                             "color_short": "FN"
                         },
                         {
-                            "color_index": 1551,
+                            "color_index": 1567,
                             "breed_name_url": "central-asian-shepherd-dog",
                             "breed_name": "Central Asian Shepherd Dog",
                             "akc_code": "652",
@@ -646,8 +647,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23972%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -695,8 +696,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -747,8 +748,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -773,8 +774,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -799,8 +800,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -903,8 +904,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -914,7 +915,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1214,13 +1217,13 @@
                     "src": "https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_219202207.jpg",
                     "alt": "Central Asian Shepherd Dog",
                     "caption": "",
-                    "credit": ""
+                    "credit": "\u00a9Subcomandantemarcos - stock.adobe.com"
                 },
                 {
                     "src": "https://www.akc.org/wp-content/uploads/2017/11/AdobeStock_161984992.jpg",
                     "alt": "Central Asian Shepherd Dog",
                     "caption": "",
-                    "credit": ""
+                    "credit": "\u00a9 Ricant Images 2017"
                 }
             ],
             "standard": {
@@ -1249,53 +1252,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": ""
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Central Asian Shepherd Dogs are said to be the oldest known group of dogs in existence today, dating back over 5,000 years according to artifacts found in native lands.\u00a0Unlike most breeds today, they are not man-made or created by any specific person or country. They were created by the climate and culture of an uncivilized time long forgotten. You will find in CASDs\u00a0different breed types depending on the terrain, from the mountains of Mongolia to the deserts of the Kara Kum.\u00a0Their history is merged with the civilization of man and their timeline can be found by tracing the history of the ancient Silk Road. To understand their past, you must understand a time when surviving one day against extreme climates, predators now extinct, and invading armies was a goal not easily achieved.\u00a0Today, you will find nomadic people using this pedigree group of dogs to guard what they hold sacred: their family and their ancient form of transportation, be it camels or horses. Recent history has these dogs improperly classified as traditional Livestock Guardian dogs.\u00a0They are territorial guardians bred to guard people and their possessions. They seek out human attention, thus bonding with their humans first and the flock second, and they guard whatever is placed in their perceived territory.</p>\n<p>Present history has a division between breed types and creations of new ones. The former USSR is credited with standardizing the breed in the 1920s, however, the recent creation of a new Russian standard years after USSR rule ended in their native lands has resulted in a modern version of the breed in Russia called the Central Asian Ovcharka.\u00a0This new version has separated them from other indigenous types found in the native countries of Central Asia. We are just now seeing the difference of size, color and temperament between the native species and the modern, Russian-cultivated dogs.</p>\n",
-            "excerpt": "The Central Asian Shepherd Dogs are said to be the oldest known group of dogs in existence today, dating back over 5,000 years according to artifacts found in native lands.\u00a0Unlike most breeds today, they are not man-made or created by&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Central Asian Shepherd Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-03-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-03-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-03-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-03-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-03-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Central Asian Shepherd Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-02-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-02-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-02-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-02-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-02-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Central Asian Shepherd Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-04-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-04-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-04-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-04-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-Shepherd-Dog-History-04-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Central Asian Shepherd Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-2-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-2-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Central Asian Shepherd Dog\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Central-Asian-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1304,6 +1268,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Central Asian Shepherd Dog"
+        "breed_name_formatted": "Central Asian Shepherd Dog",
+        "shopCta": false
     }
 }

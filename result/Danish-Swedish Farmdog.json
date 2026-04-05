@@ -12,14 +12,14 @@
                 "danish-swedish-farmdog": {
                     "breed_name_url": "danish-swedish-farmdog",
                     "breed_name": "Danish-Swedish Farmdog",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "Over the years, the DSF has proven to be a healthy breed, free of commonly reoccurring health issues, genetic or otherwise. Working with a responsible breeder, those wishing to own a Danish-Swedish Farmdog can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.",
                     "akc_org_health": "Over the years, the DSF has proven to be a healthy breed, free of commonly reoccurring health issues, genetic or otherwise. Working with a responsible breeder, those wishing to own a Danish-Swedish Farmdog can gain the education they need to know about specific health concerns within the breed. Good breeders utilize genetic testing of their breeding stock to reduce the likelihood of disease in their puppies.",
                     "akc_org_nutrition": "Generally, the Danish-Swedish Farmdog is an easy and thrifty dog to care for. Any good-quality food is recommended. Many dog food companies have breed-specific formulas for small, medium, large and extra-large breeds. Danish-Swedish Farmdogs are a small breed and may have a lifespan ranging from 11 to 13 years.\n\n\n\n What you feed your dog is an individual choice, but working with your veterinarian and/or breeder will be the best way to determine frequency of meals as a puppy and the best adult diet to increase his longevity. Clean, fresh water should be available at all times.\n\n\n\n &nbsp;",
                     "akc_org_grooming": "The Danish-Swedish Farmdog is an easy dog to groom, care for and maintain. Being very low maintenance, the occasional brushing and bath are all that is needed to keep them clean and looking their best. If necessary, their nails can be trimmed with a nail clipper or grinder to avoid overgrowth, splitting and cracking. Their ears should be checked to avoid a buildup of wax and debris which can result in an infection. Teeth can be brushed.",
                     "akc_org_exercise": "Daily exercise is recommended for proper conditioning. Options for exercise include play time in the backyard, preferably fenced, or taken for walks several times a day. Exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or teaching them new tricks. Certain outdoor activities like swimming, hiking, retrieving balls or flying discs can provide a good outlet for expending energy. If you live in an apartment, even short walks in the hallways can give your dog some exercise, especially during inclement weather. Training for dog sports like agility, obedience and rally can also be a great way to give your dog exercise.",
-                    "akc_org_training": "",
-                    "text_yumove_link": "",
+                    "akc_org_training": null,
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "11-13 years",
                     "related_breeds": "Beagle, Teddy Roosevelt Terrier, Rat Terrier, Parson Russell Terrier, Jagdterrier",
                     "links": [],
+                    "popularity_2025": 170,
                     "related_groups_characteristics": "Smallest Dog Breeds",
                     "related_breeds_items_url": [
                         "beagle",
@@ -72,6 +73,7 @@
                             "links": {
                                 "akc_url": null
                             },
+                            "popularity_2025": 7,
                             "popularity_2024": 7,
                             "popularity_2023": 8,
                             "popularity_2022": 8,
@@ -94,7 +96,7 @@
                             "breed_name_plural": "Teddy Roosevelt Terriers",
                             "breed_nicknames": "Teddy",
                             "origin": "United States",
-                            "breed_group": "Miscellaneous Class",
+                            "breed_group": "Terrier Group",
                             "year_recognized": 0,
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Smooth Fox Terrier, Rat Terrier, Miniature Bull Terrier, Dachshund, Manchester Terrier (Standard)",
@@ -116,6 +118,7 @@
                             "life_expectancy": "12-18 years",
                             "related_breeds": "Toy Fox Terrier, Smooth Fox Terrier, American Hairless Terrier, Teddy Roosevelt Terrier, Parson Russell Terrier",
                             "links": [],
+                            "popularity_2025": 84,
                             "popularity_2024": 81,
                             "popularity_2023": 86,
                             "popularity_2022": 85,
@@ -143,6 +146,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Russell Terrier, Jagdterrier, Danish-Swedish Farmdog, Wire Fox Terrier, Smooth Fox Terrier",
                             "links": [],
+                            "popularity_2025": 121,
                             "popularity_2024": 112,
                             "popularity_2023": 117,
                             "popularity_2022": 121,
@@ -175,7 +179,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -475,7 +479,7 @@
                 "danish-swedish-farmdog": {
                     "markings": [
                         {
-                            "marking_index": 494,
+                            "marking_index": 496,
                             "breed_name_url": "danish-swedish-farmdog",
                             "breed_name": "Danish-Swedish Farmdog",
                             "akc_code": "662",
@@ -491,7 +495,7 @@
                 "danish-swedish-farmdog": {
                     "colors": [
                         {
-                            "color_index": 1590,
+                            "color_index": 1606,
                             "breed_name_url": "danish-swedish-farmdog",
                             "breed_name": "Danish-Swedish Farmdog",
                             "akc_code": "662",
@@ -502,7 +506,7 @@
                             "color_short": "WH & BLK"
                         },
                         {
-                            "color_index": 1591,
+                            "color_index": 1607,
                             "breed_name_url": "danish-swedish-farmdog",
                             "breed_name": "Danish-Swedish Farmdog",
                             "akc_code": "662",
@@ -513,7 +517,7 @@
                             "color_short": "WH & BR"
                         },
                         {
-                            "color_index": 1592,
+                            "color_index": 1608,
                             "breed_name_url": "danish-swedish-farmdog",
                             "breed_name": "Danish-Swedish Farmdog",
                             "akc_code": "662",
@@ -524,7 +528,7 @@
                             "color_short": "WH & FN"
                         },
                         {
-                            "color_index": 1593,
+                            "color_index": 1609,
                             "breed_name_url": "danish-swedish-farmdog",
                             "breed_name": "Danish-Swedish Farmdog",
                             "akc_code": "662",
@@ -535,7 +539,7 @@
                             "color_short": "WH & TN"
                         },
                         {
-                            "color_index": 1594,
+                            "color_index": 1610,
                             "breed_name_url": "danish-swedish-farmdog",
                             "breed_name": "Danish-Swedish Farmdog",
                             "akc_code": "662",
@@ -546,7 +550,7 @@
                             "color_short": "AGT & WH"
                         },
                         {
-                            "color_index": 1595,
+                            "color_index": 1611,
                             "breed_name_url": "danish-swedish-farmdog",
                             "breed_name": "Danish-Swedish Farmdog",
                             "akc_code": "662",
@@ -571,7 +575,7 @@
                     "national_breed_club_url": "https://dsfca.clubexpress.com/content.aspx?page_id=0&club_id=459025",
                     "breed_referral_contact_name": "Carey Segebart",
                     "breed_referral_contact_phone_number": "(515) 890-7141",
-                    "breed_referral_contact_email": "carey.segebart@gmail.com",
+                    "breed_referral_contact_email": "cbmabry@gmail.com",
                     "breed_referral_contact_address": "203 ASHTON ST\nGILBERT, IA 50105-1014",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
@@ -658,8 +662,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721659",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24211%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -707,8 +711,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -759,8 +763,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -785,8 +789,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -811,8 +815,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -915,8 +919,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -926,7 +930,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1235,7 +1241,7 @@
                     "credit": "Rolf_52/Getty Images Plus"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/14145320/Danish-Swedish-Farmdog-running-in-FastCAT.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Danish-Swedish-Farmdog-running-in-FastCAT.jpg",
                     "alt": "Danish-Swedish Farmdog running in the 2023 FastCAT Invitaitonal.",
                     "caption": "",
                     "credit": "Mark L. Baer/MLBaer Photography"
@@ -1247,19 +1253,19 @@
                     "credit": "Kewalin Madsen/Shutterstock"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16153411/Danish-Swedish-Farmdog-retrieving-a-dumbbell-outdoors-as-dusk.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Danish-Swedish-Farmdog-retrieving-a-dumbbell-outdoors-as-dusk.jpg",
                     "alt": "Danish-Swedish Farmdog retrieving a dumbbell outdoors as dusk.",
                     "caption": "",
                     "credit": "\u00a9FED Wetherbee"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16153343/Danish-Swedish-Farmdog-standing-in-profile-outdoors.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Danish-Swedish-Farmdog-standing-in-profile-outdoors.jpg",
                     "alt": "Danish-Swedish Farmdog standing in profile outdoors.",
                     "caption": "",
                     "credit": "\u00a9Brooks H Mabry"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16153356/Danish-Swedish-Farmdog-standing-in-the-yard-with-a-ball.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Danish-Swedish-Farmdog-standing-in-the-yard-with-a-ball.jpg",
                     "alt": "Danish Swedish Farmdog standing in the yard with a ball.",
                     "caption": "",
                     "credit": "\u00a9Paul Scherer"
@@ -1291,41 +1297,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Until a few decades ago, the small farmer\u2019s dog, originally known as the Danish Pincher, was a natural part of the Danish rural life. The Danish-Swedish Farmdog&#8217;s everyday functions were many, including mouser/ratter, livestock herder, hunting dog, watchdog and family companion. As lifestyles have changed, smaller family farms have become rarer and so too has the faithful working Farmdog. Efforts from the Danish and Swedish Kennel Clubs to bring back this breed culminated in 1987 with the first breed standard for the Danish-Swedish Farmdog. In 1998, a DSF was imported to the United States to establish the first official breeding program there. The FCI Standard for the breed was officially published March 26, 2009. The Danish-Swedish Farmdog was recorded in the American Kennel Club Foundation Stock Services in 2011, its first step to its goal of becoming fully recognized by the AKC.</p>\n",
-            "excerpt": "Until a few decades ago, the small farmer\u2019s dog, originally known as the Danish Pincher, was a natural part of the Danish rural life. The Danish-Swedish Farmdog&#8217;s everyday functions were many, including mouser/ratter, livestock herder, hunting dog, watchdog and family&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Danish-Swedish Farmdog sitting outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160622/Danish-Swedish-Farmdog-sitting-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160622/Danish-Swedish-Farmdog-sitting-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160622/Danish-Swedish-Farmdog-sitting-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160622/Danish-Swedish-Farmdog-sitting-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160622/Danish-Swedish-Farmdog-sitting-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Brooks H Mabry"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Danish-Swedish Farmdog puppy standing in the grass.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160604/Danish-Swedish-Farmdog-puppy-standing-in-the-grass-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160604/Danish-Swedish-Farmdog-puppy-standing-in-the-grass-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160604/Danish-Swedish-Farmdog-puppy-standing-in-the-grass-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160604/Danish-Swedish-Farmdog-puppy-standing-in-the-grass-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16160604/Danish-Swedish-Farmdog-puppy-standing-in-the-grass-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9Aimee Kincaid"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1334,6 +1313,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Danish Swedish Farmdog"
+        "breed_name_formatted": "Danish Swedish Farmdog",
+        "shopCta": false
     }
 }

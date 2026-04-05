@@ -16,10 +16,10 @@
                     "mp_health": "<p>Like all breeds there may be some health issues, like hip dysplasia, eye disease and von Willebrand's disease. Some dogs may be faced with these health challenges in their lives, but the majority of Doberman Pinschers are healthy dogs. They may be affected by bloat, a digestive disorder of the stomach. Make sure to educate yourself about this potentially fatal condition by educating yourself on the symptoms of bloat.</p>",
                     "akc_org_health": "<p>Although Dobermans are generally healthy, there are certain conditions that the breed is prone to. One of these is bloat, a life-threatening digestive condition that owners should learn the signs of and know what to do should it occur. Genetic health conditions that can affect the breed include hip dysplasia, dilated cardiomyopathy (enlarged heart), von Willebrand's disease (a clotting disorder), progressive retinal atrophy, albinism, and hypothyroidism. Responsible breeders screen their breeding stock for these health conditions via medical testing. Never purchase a puppy or dog from a breeder who has not genetically tested their breeding stock for these conditions.</p>",
                     "akc_org_nutrition": "<p>Feeding an excellent-quality dog food throughout his lifetime is critical for the Doberman. The Doberman puppy should be fed an age-appropriate diet approved by the dog's breeder or veterinarian. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Ample amounts of clean, fresh water should be available at all times.</p>",
-                    "akc_org_grooming": "<p>Although mostly a 'wash and wear' breed, some routine grooming will help to keep the Doberman in optimal condition. A quick going-over daily with a short-bristled brush or a grooming mitt will keep his coat shiny and healthy. He does not need to be bathed often. He should have his nails trimmed at least monthly, and his teeth brushed regularly. The ears should be wiped out carefully every few days'a little baby oil on a paper towel is good for this. Your veterinarian can show you how to clean your dog's ears to avoid damage and stay on top of potential issues.</p>",
+                    "akc_org_grooming": "<p>Although mostly a 'wash and wear'\u009d breed, some routine grooming will help to keep the Doberman in optimal condition. A quick going-over daily with a short-bristled brush or a grooming mitt will keep his coat shiny and healthy. He does not need to be bathed often. He should have his nails trimmed at least monthly, and his teeth brushed regularly. The ears should be wiped out carefully every few days'\u00bfa little baby oil on a paper towel is good for this. Your veterinarian can show you how to clean your dog's ears to avoid damage and stay on top of potential issues.</p>",
                     "akc_org_exercise": "<p>The Doberman is an energetic athlete who needs a lot of exercise and free play. A Doberman will enjoy going for long daily walks or hikes with his owner, and having a large fenced area where he can run is vital for his physical and mental well-being. Participation in canine sports such as obedience, tracking, and agility will provide exercise for mind and body and fun times together for dog and owner.</p>",
                     "akc_org_training": "<p>Dobermans are very intelligent, learn easily, respond quickly, and make loving and fun companions. However, they are very strong dogs and can become pushy, destructive, and unmanageable if not raised properly. Socialization starting in puppyhood is imperative, as is obedience training. Puppy training classes are highly recommended as well. It is every Doberman owner's responsibility to ensure that the dog is raised to be a happy, well-mannered companion and canine citizen. The Doberman should always live inside the home with his people, rather than outdoors.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Cardiac Exam",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "10-12 years",
                     "related_breeds": "Boxer, Rottweiler, Miniature Pinscher, Beauceron, German Pinscher",
                     "links": [],
+                    "popularity_2025": 15,
                     "popularity_2024": 16,
                     "popularity_2023": 15,
                     "popularity_2022": 15,
@@ -80,6 +81,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Doberman Pinscher, American Staffordshire Terrier, Staffordshire Bull Terrier, Beauceron, Great Dane",
                             "links": [],
+                            "popularity_2025": 18,
                             "popularity_2024": 17,
                             "popularity_2023": 18,
                             "popularity_2022": 16,
@@ -107,6 +109,7 @@
                             "life_expectancy": "9-10 years",
                             "related_breeds": "Doberman Pinscher, Staffordshire Bull Terrier, Cane Corso, German Pinscher, German Shepherd Dog",
                             "links": [],
+                            "popularity_2025": 8,
                             "popularity_2024": 8,
                             "popularity_2023": 9,
                             "popularity_2022": 7,
@@ -134,6 +137,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Toy Fox Terrier, Rat Terrier, Italian Greyhound, Manchester Terrier (Toy), German Pinscher",
                             "links": [],
+                            "popularity_2025": 67,
                             "popularity_2024": 73,
                             "popularity_2023": 74,
                             "popularity_2022": 72,
@@ -161,6 +165,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Briard, Belgian Malinois, Dutch Shepherd, Berger Picard, Border Collie",
                             "links": [],
+                            "popularity_2025": 102,
                             "popularity_2024": 100,
                             "popularity_2023": 109,
                             "popularity_2022": 111,
@@ -188,6 +193,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Doberman Pinscher, Jagdterrier, Miniature Pinscher",
                             "links": [],
+                            "popularity_2025": 139,
                             "popularity_2024": 133,
                             "popularity_2023": 151,
                             "popularity_2022": 145,
@@ -203,7 +209,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -457,7 +463,7 @@
                     "breed_name_url": "doberman-pinscher",
                     "breed_name": "Doberman Pinscher",
                     "akc_org_blurb": "Sleek and powerful, possessing both a magnificent physique and keen intelligence, the Doberman Pinscher is one of dogkind's noblemen. This incomparably fearless and vigilant breed stands proudly among the world's finest protection dogs.",
-                    "akc_org_about": "Dobermans are compactly built dogs'muscular, fast, and powerful'standing between 24 to 28 inches at the shoulder. The body is sleek but substantial, and is covered with a glistening coat of black, blue, red, or fawn, with rust markings.\n\n\n\n These elegant qualities, combined with a noble wedge-shaped head and an easy, athletic way of moving, have earned Dobermans a reputation as royalty in the canine kingdom. A well-conditioned Doberman on patrol will deter all but the most foolish intruder.",
+                    "akc_org_about": "Dobermans are compactly built dogs'\u00bfmuscular, fast, and powerful'\u00bfstanding between 24 to 28 inches at the shoulder. The body is sleek but substantial, and is covered with a glistening coat of black, blue, red, or fawn, with rust markings.\n\n\n\n These elegant qualities, combined with a noble wedge-shaped head and an easy, athletic way of moving, have earned Dobermans a reputation as royalty in the canine kingdom. A well-conditioned Doberman on patrol will deter all but the most foolish intruder.",
                     "mp_description": "This powerful, muscular dog is known for its strong protective instincts, intelligence and fearlessness. He's elegant, athletic and very trainable. The breed's reputation as guard dogs is well-known, but they can also be loving, affectionate pets. It's crucial to select your Doberman Pinscher puppy from a reputable breeder and then socialize and train him early. For first-time owners of this breed, taking your puppy to obedience classes or working with a trainer will bring you the best results. He'll also need plenty of exercise to look and feel his best. If you're willing to put in the work, a well-trained and socialized Doberman Pinscher can be an absolute joy."
                 }
             },
@@ -503,7 +509,7 @@
                 "doberman-pinscher": {
                     "colors": [
                         {
-                            "color_index": 1388,
+                            "color_index": 1404,
                             "breed_name_url": "doberman-pinscher",
                             "breed_name": "Doberman Pinscher",
                             "akc_code": "611",
@@ -514,7 +520,7 @@
                             "color_short": "BLK & RST"
                         },
                         {
-                            "color_index": 1389,
+                            "color_index": 1405,
                             "breed_name_url": "doberman-pinscher",
                             "breed_name": "Doberman Pinscher",
                             "akc_code": "611",
@@ -525,7 +531,7 @@
                             "color_short": "BL & RST"
                         },
                         {
-                            "color_index": 1390,
+                            "color_index": 1406,
                             "breed_name_url": "doberman-pinscher",
                             "breed_name": "Doberman Pinscher",
                             "akc_code": "611",
@@ -536,7 +542,7 @@
                             "color_short": "FN(ISB) & RST"
                         },
                         {
-                            "color_index": 1391,
+                            "color_index": 1407,
                             "breed_name_url": "doberman-pinscher",
                             "breed_name": "Doberman Pinscher",
                             "akc_code": "611",
@@ -547,7 +553,7 @@
                             "color_short": "RD & RST"
                         },
                         {
-                            "color_index": 1392,
+                            "color_index": 1408,
                             "breed_name_url": "doberman-pinscher",
                             "breed_name": "Doberman Pinscher",
                             "akc_code": "611",
@@ -659,8 +665,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24216%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -708,8 +714,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -760,8 +766,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -786,8 +792,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -812,8 +818,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -916,8 +922,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -927,7 +933,18 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": {
+            "title": "Shop Doberman Pinscher Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/doberman-pinscher?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Doberman_Pinscher/doberman-pinscher",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Doberman-Merchandise-Collection.png"
+        },
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1292,37 +1309,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. The Doberman Pinscher Club of America was founded in 1921 and is the official AKC Parent Club for the Doberman Pinscher."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Since the invention of money, one thing has been certain at all times and in all places: The tax collector is never a welcome visitor. In certain precincts of 19th century Germany, the reception was downright hostile. All too aware of this was taxman and dog breeder Louis Dobermann, from the town of Apolda. He hoped to breed an imposing but dependable protector to accompany him on his rounds.<br />\nDobermann&#8217;s handiwork was a larger, less refined version of the pinscher that today bears his name (minus the extra &#8220;n,&#8221; which was dropped somewhere along the way). Historians mention the Black and Tan Terrier (forerunner of the <a href=\"https://www.akc.org/dog-breeds/manchester-terrier-standard/\" target=\"_blank\" rel=\"noopener\">Manchester Terrier</a>), <a href=\"https://www.akc.org/dog-breeds/german-pinscher/\" target=\"_blank\" rel=\"noopener\">German Pinscher</a>, <a href=\"https://www.akc.org/dog-breeds/rottweiler/\" target=\"_blank\" rel=\"noopener\">Rottweiler</a>, and smooth-coated herding dogs among the components of Dobermann&#8217;s new breed.<br />\nThe \u201cTax Collector\u2019s Dog\u201d quickly gained an international reputation as a working dog supreme. Dobermans have excelled at police and military K-9 duty, as therapy dogs and service dogs for the disabled, as search-and-rescuers, and in competitive dog sports. During World War II, the U.S. Marine Corps Dobermans of the Pacific won the breed great fame. Twenty-five of these loyal &#8220;Devil Dogs&#8221; died during the battle for Guam.<br />\nWith their muscular good looks and proud gait, Doberman Pinschers are consistent winners in the ring. A dog named Storm won Westminster&#8217;s Best in Show two years running, in 1952 and &#8217;53. The Doberman Pinscher came to the AKC in 1908 and has since reigned as one of America&#8217;s most popular working breeds.</p>\n",
-            "excerpt": "Since the invention of money, one thing has been certain at all times and in all places: The tax collector is never a welcome visitor. In certain precincts of 19th century Germany, the reception was downright hostile. All too aware&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Doberman Pinscher head in profile view outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Doberman-Pinscher-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Doberman-Pinscher-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Doberman-Pinscher-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Doberman-Pinscher-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Doberman-Pinscher-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1331,6 +1325,16 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Doberman Pinscher"
+        "breed_name_formatted": "Doberman Pinscher",
+        "shopCta": {
+            "title": "Shop Doberman Pinscher Collection",
+            "text": "Show your love with jewelry, home, accessories & more!",
+            "button": {
+                "text": "Shop Now",
+                "url": "https://shop.akc.org/collections/doberman-pinscher?utm_source=breed_page_banner_ad&#038;utm_medium=akcorg&#038;utm_campaign=AKCShop_march2026_marketing&#038;utm_id=AKCShop&#038;utm_term=shop_collection&#038;utm_content=Doberman_Pinscher/doberman-pinscher",
+                "is_external": true
+            },
+            "image": "https://www.akc.org/wp-content/uploads/2017/11/Doberman-Merchandise-Collection.png"
+        }
     }
 }

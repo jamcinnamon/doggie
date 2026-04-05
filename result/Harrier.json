@@ -16,10 +16,10 @@
                     "mp_health": "<p>Harriers are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Harriers are healthy dogs.</p>",
                     "akc_org_health": "<p>While Harriers are generally healthy dogs, there are several health and genetic screening considerations specific to the breed. Responsible breeders test their stock for conditions the breed can be prone to and communicate with other dedicated breeders regularly, working together for breed health and the preservation of the breed's qualities. A Harrier's ears should be checked weekly for signs of infection, and the teeth should be brushed often, using a toothpaste designed for dogs. Regular visits to the vet for checkups and parasite control help to ensure the dog a long, healthy life. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>\n<p><br></p>\n<p>Recommended Health Tests from the National Breed Club: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hip Evaluation &nbsp;&nbsp;&nbsp;&nbsp;Ophthalmologist Evaluation &nbsp;&nbsp;&nbsp;&nbsp;Read the Official Breed Club Health Statement.</p>",
                     "akc_org_nutrition": "<p>The Harrier should be fed a high-quality dog food appropriate to the dog's age (puppy, adult, or senior) and activity level. Give table scraps sparingly, if at all, especially avoiding cooked bones and foods with overly high fat content. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet.</p>",
-                    "akc_org_grooming": "<p>The Harrier's short, glossy coat requires minimal maintenance. A weekly brushing with a soft-bristle brush or a hound glove will help to remove dirt and loose hair and keep the dog looking his best, and an occasional bath(using a gentle shampoo) can help keep him from having a doggy odor. The ears should be regularly inspected and cleaned if needed with soft gauze and an ear-cleaning solution'the dog's breeder or the veterinarian can recommend a good brand to use. The nails should be trimmed often if not worn down naturally, as overly long nails can cause the dog discomfort and problems walking and running.</p>",
-                    "akc_org_exercise": "<p>Harriers were bred specifically to spend hours in the field chasing after prey, so they need ample exercise every day'without sufficient exercise, a Harrier may become bored and destructive. If they get all the activity they need, they can be adaptable to a range of home situations. While they are happiest living indoors with their human family, they make great companions on long walks or hikes. Because they were bred to hunt and chase animals and to follow a scent, they should only be allowed loose in areas that are securely fenced, and any walks must be taken on a leash. The breed also exercises mind and body by participating in canine sports such as tracking, rally, coursing ability tests, and other activities that can be enjoyed together by dog and owner.</p>",
+                    "akc_org_grooming": "<p>The Harrier's short, glossy coat requires minimal maintenance. A weekly brushing with a soft-bristle brush or a hound glove will help to remove dirt and loose hair and keep the dog looking his best, and an occasional bath(using a gentle shampoo) can help keep him from having a doggy odor. The ears should be regularly inspected and cleaned if needed with soft gauze and an ear-cleaning solution'\u00bfthe dog's breeder or the veterinarian can recommend a good brand to use. The nails should be trimmed often if not worn down naturally, as overly long nails can cause the dog discomfort and problems walking and running.</p>",
+                    "akc_org_exercise": "<p>Harriers were bred specifically to spend hours in the field chasing after prey, so they need ample exercise every day'\u00bfwithout sufficient exercise, a Harrier may become bored and destructive. If they get all the activity they need, they can be adaptable to a range of home situations. While they are happiest living indoors with their human family, they make great companions on long walks or hikes. Because they were bred to hunt and chase animals and to follow a scent, they should only be allowed loose in areas that are securely fenced, and any walks must be taken on a leash. The breed also exercises mind and body by participating in canine sports such as tracking, rally, coursing ability tests, and other activities that can be enjoyed together by dog and owner.</p>",
                     "akc_org_training": "<p>Like many other hounds, Harriers are loving and amiable but also tend to have an independent nature, and they can be stubborn. Training takes consistency, patience, and an understanding of scent hound temperament. They respond well to calm, loving, but firm leadership. Early socialization and puppy training classes are recommended and help to ensure that the Harrier grows into a well-adjusted, well-mannered companion.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Ophthalmologist Evaluation",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "American Foxhound, English Foxhound, Transylvanian Hound, Beagle, Hamiltonstovare",
                     "links": [],
+                    "popularity_2025": 199,
                     "popularity_2024": 183,
                     "popularity_2023": 190,
                     "popularity_2022": 193,
@@ -80,6 +81,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "American English Coonhound, English Foxhound, Beagle, Treeing Walker Coonhound, Harrier",
                             "links": [],
+                            "popularity_2025": 188,
                             "popularity_2024": 193,
                             "popularity_2023": 182,
                             "popularity_2022": 196,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "American Foxhound, Hamiltonstovare, American English Coonhound, Beagle, Harrier",
                             "links": [],
+                            "popularity_2025": 187,
                             "popularity_2024": 201,
                             "popularity_2023": 199,
                             "popularity_2022": 199,
@@ -153,6 +156,7 @@
                             "links": {
                                 "akc_url": null
                             },
+                            "popularity_2025": 7,
                             "popularity_2024": 7,
                             "popularity_2023": 8,
                             "popularity_2022": 8,
@@ -178,14 +182,14 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "14-17 years",
-                            "related_breeds": "Harrier, English Foxhound, American Foxhound, Bavarian Mountain Scent Hound, Transylvanian Hound",
+                            "related_breeds": "American Foxhound, Bavarian Mountain Scent Hound, Transylvanian Hound, Harrier, English Foxhound",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "versatile / agile / regal"
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -485,7 +489,7 @@
                 "harrier": {
                     "colors": [
                         {
-                            "color_index": 854,
+                            "color_index": 865,
                             "breed_name_url": "harrier",
                             "breed_name": "Harrier",
                             "akc_code": "412",
@@ -496,7 +500,7 @@
                             "color_short": "BLK WH & TN"
                         },
                         {
-                            "color_index": 855,
+                            "color_index": 866,
                             "breed_name_url": "harrier",
                             "breed_name": "Harrier",
                             "akc_code": "412",
@@ -507,7 +511,7 @@
                             "color_short": "LMN & WH"
                         },
                         {
-                            "color_index": 856,
+                            "color_index": 867,
                             "breed_name_url": "harrier",
                             "breed_name": "Harrier",
                             "akc_code": "412",
@@ -619,8 +623,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24638%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -668,8 +672,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -720,8 +724,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -746,8 +750,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -772,8 +776,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -876,8 +880,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -887,7 +891,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1222,49 +1228,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Among the AKC\u2019s rarest breeds, there are probably more theories about Harrier origins than there are Harriers in the United States. Among the agreed-upon facts of this old breed is that they were bred for hunting hare (the breed name is based on the word \u201chare\u201d) and that the first packs appeared in England sometime in the 1200s. Harriers have been in America since Colonial times, and it\u2019s possible that sportsmen like George Washington and his Virginia neighbors utilized them in creating uniquely American hounds.</p>\n",
-            "excerpt": "Among the AKC\u2019s rarest breeds, there are probably more theories about Harrier origins than there are Harriers in the United States. Among the agreed-upon facts of this old breed is that they were bred for hunting hare (the breed name&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Harrier\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-051.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-051.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-051-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-051-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-051-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Harrier: Winners Dog - Wesford Constant Comment\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-4.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-4.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-4-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-4-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-4-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Harrier: Winners Bitch/Best of Winners | Wesford&#039;s Fool Of Hares\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Harriere-History-Slide-5.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Harriere-History-Slide-5.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Harriere-History-Slide-5-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Harriere-History-Slide-5-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Harriere-History-Slide-5-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Harrier: Best of Breed | Ch. BlueHills Pacific Harmony\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-3.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-3.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-3-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-3-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Harrier-History-Slide-3-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1273,6 +1244,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Harrier"
+        "breed_name_formatted": "Harrier",
+        "shopCta": false
     }
 }

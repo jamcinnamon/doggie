@@ -17,9 +17,9 @@
                     "akc_org_health": "The Belgian Tervuren is typically a healthy breed, and a responsible breeder will screen breeding stock for health conditions such as hip dysplasia, a malformation of the hip joint; elbow dysplasia; progressive retinal atrophy, which causes vision loss and blindness; and epilepsy. As with all breeds, a Terv's ears should be checked regularly for signs of infection, and the teeth should be brushed regularly.",
                     "akc_org_nutrition": "The Belgian Tervuren should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
                     "akc_org_grooming": "The Belgian Tervuren has a double-layer coat, with a dense, protective undercoat covered by a harsher outer coat. For most of the year, all that's required to groom him is a quick but thorough brushing once or twice a week with a pin brush and a slicker brush. During shedding season, however, which occurs at least once a year, these sessions expand to 15 or 20 minutes and may become a bit more frequent, and a rake is added to the toolkit to help remove all the dead hair. As with all breeds, the Terv's nails should be trimmed regularly.",
-                    "akc_org_exercise": "The Belgian Tervuren's AKC standard says the breed is 'always in motion, seemingly never tiring '.' So, yes, this is a dog who needs a lot of exercise every day. Lots of hard work and challenging play'preferably with his owner rather than by himself'are a Terv's idea of heaven. This is not a breed for everyone, and a Terv owner should expect to spend a good amount of active quality time with his canine friend. Its strong herding instinct and quick intelligence make the breed suitable for any number of activities, including herding, agility, and obedience competitions, mushing and Schutzhund (protection) activities.",
+                    "akc_org_exercise": "The Belgian Tervuren's AKC standard says the breed is 'always in motion, seemingly never tiring '\u00a6.'\u009d So, yes, this is a dog who needs a lot of exercise every day. Lots of hard work and challenging play'\u00bfpreferably with his owner rather than by himself'\u00bfare a Terv's idea of heaven. This is not a breed for everyone, and a Terv owner should expect to spend a good amount of active quality time with his canine friend. Its strong herding instinct and quick intelligence make the breed suitable for any number of activities, including herding, agility, and obedience competitions, mushing and Schutzhund (protection) activities.",
                     "akc_org_training": "Socialization and obedience training are a must for the Belgian Tervuren. Exposing the puppy to a wide variety of people, places, and situations will help him develop into a well-adjusted, well-mannered adult. A Terv's intelligence and independence can lead him into trouble if he's not trained to channel his boundless energy into acceptable activities. Tervs tend to be play oriented and surprisingly sensitive, which means that harsh training methods seldom work, but turning the task into a game always does. Tervs take genuine delight in their ability to master a new task.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Belgian Sheepdog, Beauceron, Dutch Shepherd, Belgian Laekenois, Belgian Malinois",
                     "links": [],
+                    "popularity_2025": 115,
                     "popularity_2024": 107,
                     "popularity_2023": 102,
                     "popularity_2022": 104,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Belgian Laekenois, Belgian Tervuren, Bouvier des Flandres, Dutch Shepherd, Belgian Malinois",
                             "links": [],
+                            "popularity_2025": 120,
                             "popularity_2024": 131,
                             "popularity_2023": 124,
                             "popularity_2022": 125,
@@ -107,6 +109,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Briard, Belgian Malinois, Dutch Shepherd, Berger Picard, Border Collie",
                             "links": [],
+                            "popularity_2025": 102,
                             "popularity_2024": 100,
                             "popularity_2023": 109,
                             "popularity_2022": 111,
@@ -151,6 +154,8 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Belgian Malinois, Belgian Sheepdog, Schipperke, Dutch Shepherd, Belgian Tervuren",
                             "links": [],
+                            "popularity_2025": 196,
+                            "popularity_2024": 190,
                             "popularity_2023": 195,
                             "popularity_2022": 195,
                             "popularity_2021": 194,
@@ -171,6 +176,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Belgian Sheepdog, Belgian Tervuren, Dutch Shepherd, Schipperke, Belgian Laekenois",
                             "links": [],
+                            "popularity_2025": 32,
                             "popularity_2024": 33,
                             "popularity_2023": 33,
                             "popularity_2022": 32,
@@ -186,7 +192,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -440,7 +446,7 @@
                     "breed_name_url": "belgian-tervuren",
                     "breed_name": "Belgian Tervuren",
                     "akc_org_blurb": "The elegant, agile Belgian Tervuren is a bright and self-assured herding dog of medium size, known to be affectionate and possessive with loved ones. Lots of hard work and challenging play is heaven for this tireless, do-it-all dog.",
-                    "akc_org_about": "The Belgian Tervuren is characterized by a straight and abundant coat, an elegant but muscular frame, a proudly carried head, an alert and intelligent demeanor, and an insatiable work drive. The Terv's coat furnishings, like the sporty 'collarette' around the neck, are more profuse on males, who run larger than females.\n\n\n\n 'Their intelligence and high activity level can be a challenge for the less creative individual who may not understand the breed's need to work,' warns one longtime owner. But don't get the idea that Tervs are grim, mechanical worker drones. In fact, Tervs take real delight in their ability to master any task, and owners say a mischievous sense of humor is at work whenever Tervs outsmart their beloved human.",
+                    "akc_org_about": "The Belgian Tervuren is characterized by a straight and abundant coat, an elegant but muscular frame, a proudly carried head, an alert and intelligent demeanor, and an insatiable work drive. The Terv's coat furnishings, like the sporty 'collarette'\u009d around the neck, are more profuse on males, who run larger than females.\n\n\n\n 'Their intelligence and high activity level can be a challenge for the less creative individual who may not understand the breed's need to work,'\u009d warns one longtime owner. But don't get the idea that Tervs are grim, mechanical worker drones. In fact, Tervs take real delight in their ability to master any task, and owners say a mischievous sense of humor is at work whenever Tervs outsmart their beloved human.",
                     "mp_description": "This high-energy, intelligent herding dog is born to work. GIve him a job to do and plenty of exercise and he'll be a delightful companion. Your Belgian Tervuren puppy takes well to training and can excel at dog sports like coursing, agility and tracking. He's alert, always ready for the next task or activity. With proper training, he'll be devoted to you, take joy in any job or challenge you give him and occasionally outsmart you with his mischievousness."
                 }
             },
@@ -486,7 +492,7 @@
                 "belgian-tervuren": {
                     "markings": [
                         {
-                            "marking_index": 530,
+                            "marking_index": 532,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -496,7 +502,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 531,
+                            "marking_index": 533,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -506,7 +512,7 @@
                             "markings_short": "BLK MSK"
                         },
                         {
-                            "marking_index": 532,
+                            "marking_index": 534,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -516,7 +522,7 @@
                             "markings_short": "BLK MKGS"
                         },
                         {
-                            "marking_index": 533,
+                            "marking_index": 535,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -532,7 +538,7 @@
                 "belgian-tervuren": {
                     "colors": [
                         {
-                            "color_index": 1678,
+                            "color_index": 1694,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -543,7 +549,7 @@
                             "color_short": "FN & BLK"
                         },
                         {
-                            "color_index": 1679,
+                            "color_index": 1695,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -554,7 +560,7 @@
                             "color_short": "MHGY & BLK"
                         },
                         {
-                            "color_index": 1680,
+                            "color_index": 1696,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -565,7 +571,7 @@
                             "color_short": "BRDL"
                         },
                         {
-                            "color_index": 1681,
+                            "color_index": 1697,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -576,7 +582,7 @@
                             "color_short": "GR & BLK"
                         },
                         {
-                            "color_index": 1682,
+                            "color_index": 1698,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -587,7 +593,7 @@
                             "color_short": "SLVR & BLK"
                         },
                         {
-                            "color_index": 1683,
+                            "color_index": 1699,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -598,7 +604,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1684,
+                            "color_index": 1700,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -609,7 +615,7 @@
                             "color_short": "CR & BLK"
                         },
                         {
-                            "color_index": 1685,
+                            "color_index": 1701,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -620,7 +626,7 @@
                             "color_short": "FN & LVR"
                         },
                         {
-                            "color_index": 1686,
+                            "color_index": 1702,
                             "breed_name_url": "belgian-tervuren",
                             "breed_name": "Belgian Tervuren",
                             "akc_code": "804",
@@ -732,8 +738,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775321489",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23552%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -781,8 +787,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -833,8 +839,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -859,8 +865,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -885,8 +891,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -989,8 +995,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -1000,7 +1006,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1291,7 +1299,7 @@
                     "credit": "David Woo \u00a9American Kennel Club"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/27135211/Belgian-Tervuren-head-portrait-at-Meet-the-Breeds.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-head-portrait-at-Meet-the-Breeds.jpg",
                     "alt": "Belgian Tervuren at the 2019 Meet the Breeds in New York.",
                     "caption": "",
                     "credit": "\u00a9Sally Mizroch"
@@ -1309,7 +1317,7 @@
                     "credit": ""
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/31110036/Belgian-Tervuren-tracking-outdoors-in-a-field.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-tracking-outdoors-in-a-field.jpg",
                     "alt": "Belgian Tervuren tracking outdoors in a field.",
                     "caption": "",
                     "credit": "\u00a9Kyla Smay"
@@ -1365,41 +1373,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Belgian Tervuren are one of four Belgian herding breeds so similar that once they were recognized as a single breed, the big difference being coat type: Tervs (longhaired, \u201cblackened\u201d fawn or red), <a href=\"https://www.akc.org/dog-breeds/belgian-sheepdog/\">Belgian Sheepdogs</a> (longhaired, black), <a href=\"https://www.akc.org/dog-breeds/belgian-malinois/\">Malinois</a> (shorthaired), and <a href=\"https://www.akc.org/dog-breeds/belgian-laekenois/\">Laekenois</a> (wirehaired).</p>\n<p>Known in their homeland as the Chien de Berger Belge, the breed\u2019s English name derives from the village of Tervuren, the home of master breeder M.F. Corbeel. In the early years of the 20th century, Corbeel made judicious crosses between black dogs and fawn dogs to standardize the modern Terv.</p>\n<p>Before the industrial age, the farmers of Belgium had a great need for an all-around herding and guard dog. The protective instinct of these dogs provided security for farm and family, and their herding abilities assisted with guarding and moving stock. The mental development of the breed as a versatile helper and an attentive companion paralleled the physical evolution of a medium-sized, well-balanced dog of strength and stamina.</p>\n<p>Since the rise of mechanized farming, Terv owners have found new outlets for their breed\u2019s renowned work ethic and versatility, forged long ago in Belgium\u2019s pastures and barnyards. Today\u2019s Tervs are employed as military and police K-9s, search-and-rescue workers, service dogs for the disabled, actors (in the movie \u201cThe Company of Wolves,\u201d the wolves are played by Tervs), and champions at dog shows, on agility courses, and in obedience and herding trials.</p>\n",
-            "excerpt": "Belgian Tervuren are one of four Belgian herding breeds so similar that once they were recognized as a single breed, the big difference being coat type: Tervs (longhaired, \u201cblackened\u201d fawn or red), Belgian Sheepdogs (longhaired, black), Malinois (shorthaired), and Laekenois&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a Belgian Tervuren sitting on a wood chair.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of two Belgian Tervurens side-by-side outdoors in rough terrain.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Belgian-Tervuren-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1408,6 +1389,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Belgian Tervuren"
+        "breed_name_formatted": "Belgian Tervuren",
+        "shopCta": false
     }
 }

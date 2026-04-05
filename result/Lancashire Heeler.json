@@ -12,14 +12,14 @@
                 "lancashire-heeler": {
                     "breed_name_url": "lancashire-heeler",
                     "breed_name": "Lancashire Heeler",
-                    "parent_club_health_statement_link": "",
+                    "parent_club_health_statement_link": null,
                     "mp_health": "<p>Lancashire Heelers are generally a healthy breed. Like all breeds there may be some health issues. Some dogs may be faced with these health challenges in their lives, but the majority of Lancashire Heelers are healthy dogs.</p>",
                     "akc_org_health": "<p>The Lancashire Heeler is a generally healthy breed living well into their teens. In 2006, primary lens luxation, an inherited eye disease, was found. Aggressive action by breeders and research by animal health organizations has reduced the incidence of PLL. It is important to ensure that parents and their puppies are eye tested.</p>",
                     "akc_org_nutrition": "<p>The Lancashire Heeler should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Lancashire Heeler is a breed that can go from the field to the show ring. Their short, hard, flat coat is dense and waterproof, needing very little grooming. A light brushing and occasional bath will keep your Heeler happy and clean. The nails should be trimmed, if needed, with a nail clipper or grinder to avoid overgrowth, splitting, and cracking. Ears should be checked regularly to avoid a buildup of wax and debris, which can result in infection. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>The Lancashire Heeler likes exercise, human interaction, and mental stimulation. They can be demanding of your attention or somewhat laid back, but are always eager to play or just be by your side. Options for exercise include play time in the backyard, preferably fenced, or being taken for walks several times a day. Exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or learning new tricks. Certain outdoor activities like swimming, hiking, and retrieving balls or flying discs can provide a good outlet for expending energy. If you live in an apartment, even short walks in the hallways can give your dog some exercise, especially during inclement weather. Training for dog sports like agility, obedience, and rally can also be a great way to give your dog exercise.</p>",
                     "akc_org_training": "<p>Intelligent and quick to learn, Lancashire Heelers can have a mind of their own, so training should be kind but firm. They are attentive and affectionate to their owners, ready to go whenever they are asked. Though sometimes wary of strangers, once they have been introduced, they will happily greet their visitor with licks and kisses.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Primary Lens Luxation (PLL) - DNA Test",
                     "test_2": "Collie Eye Anomaly (CEA, CH) - DNA Test",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Pembroke Welsh Corgi, Teddy Roosevelt Terrier, Cardigan Welsh Corgi",
                     "links": [],
+                    "popularity_2025": 190,
                     "popularity_2024": 189,
                     "related_groups_characteristics": "Smallest Dog Breeds",
                     "related_breeds_items_url": [
@@ -69,6 +70,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "Cardigan Welsh Corgi, Drever, Teddy Roosevelt Terrier, Swedish Vallhund, Dachshund",
                             "links": [],
+                            "popularity_2025": 16,
                             "popularity_2024": 15,
                             "popularity_2023": 11,
                             "popularity_2022": 11,
@@ -91,7 +93,7 @@
                             "breed_name_plural": "Teddy Roosevelt Terriers",
                             "breed_nicknames": "Teddy",
                             "origin": "United States",
-                            "breed_group": "Miscellaneous Class",
+                            "breed_group": "Terrier Group",
                             "year_recognized": 0,
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Smooth Fox Terrier, Rat Terrier, Miniature Bull Terrier, Dachshund, Manchester Terrier (Standard)",
@@ -113,6 +115,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Pembroke Welsh Corgi, Lancashire Heeler, Teddy Roosevelt Terrier, Drever, Dachshund",
                             "links": [],
+                            "popularity_2025": 65,
                             "popularity_2024": 60,
                             "popularity_2023": 63,
                             "popularity_2022": 62,
@@ -128,7 +131,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -428,7 +431,7 @@
                 "lancashire-heeler": {
                     "colors": [
                         {
-                            "color_index": 1903,
+                            "color_index": 1919,
                             "breed_name_url": "lancashire-heeler",
                             "breed_name": "Lancashire Heeler",
                             "akc_code": "849",
@@ -439,7 +442,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1904,
+                            "color_index": 1920,
                             "breed_name_url": "lancashire-heeler",
                             "breed_name": "Lancashire Heeler",
                             "akc_code": "849",
@@ -462,10 +465,10 @@
                     "breed_rescue_url": null,
                     "national_breed_club": "United States Lancashire Heeler Club",
                     "national_breed_club_url": "https://www.unitedstateslancashireheelerclub.com/   ",
-                    "breed_referral_contact_name": "Tracie Zeitz",
-                    "breed_referral_contact_phone_number": "(440) 487-4131",
-                    "breed_referral_contact_email": "Traciezeitz@yahoo.com",
-                    "breed_referral_contact_address": "8200 PROCTOR RD\nPAINESVILLE, OH 44077-9151",
+                    "breed_referral_contact_name": "Jeffrey Kestner",
+                    "breed_referral_contact_phone_number": "(614) 571-7524",
+                    "breed_referral_contact_email": "kestnerj@aol.com",
+                    "breed_referral_contact_address": "231 MARIETTA ST\nBREMEN, OH 43107-1123",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -551,8 +554,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24923%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -600,8 +603,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -652,8 +655,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -678,8 +681,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -704,8 +707,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -808,8 +811,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -819,7 +822,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1104,25 +1109,25 @@
                     "credit": "Vera Reva / Shutterstock"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05141107/Lancashire-Heeler-head-portrait-outdoors.1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Lancashire-Heeler-head-portrait-outdoors.1.jpg",
                     "alt": "Lancashire Heeler head portrait outdoors",
                     "caption": "",
                     "credit": "\u00a9Sheryl Bradbury"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05141152/Lancashire-Heeler-herding-sheep-outdoors.1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Lancashire-Heeler-herding-sheep-outdoors.1.jpg",
                     "alt": "Lancashire Heeler herding sheep outdoors.",
                     "caption": "",
                     "credit": "\u00a9Ingrid Knorr"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05141121/Lancashire-Heeler-head-portrait-outdoors.2.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Lancashire-Heeler-head-portrait-outdoors.2.jpg",
                     "alt": "Lancashire Heeler head portrait outdoors.",
                     "caption": "",
                     "credit": "\u00a9Michelle Barlak"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05141208/Lancashire-Heeler-participating-in-barn-hunt.1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Lancashire-Heeler-participating-in-barn-hunt.1.jpg",
                     "alt": "Lancashire Heeler participating in barn hunt.",
                     "caption": "",
                     "credit": "\u00a9W Adam Hulin"
@@ -1134,19 +1139,19 @@
                     "credit": "David Woo \u00a9American Kennel Club"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/05141137/Lancashire-Heeler-herding-sheep-in-a-pen-in-winter.1.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Lancashire-Heeler-herding-sheep-in-a-pen-in-winter.1.jpg",
                     "alt": "Lancashire Heeler herding sheep in a pen in winter.",
                     "caption": "",
                     "credit": "\u00a9W Adam Hulin"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16181653/Lancashire-Heeler-head-portrait-in-the-forest.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Lancashire-Heeler-head-portrait-in-the-forest.jpg",
                     "alt": "Lancashire Heeler head portrait in the forest.",
                     "caption": "",
                     "credit": "\u00a9William - stock.adobe.com"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16181746/Lancashire-Heeler-running-down-a-path-through-the-forest.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Lancashire-Heeler-running-down-a-path-through-the-forest.jpg",
                     "alt": "Lancashire Heeler running down a path through the forest.",
                     "caption": "",
                     "credit": "\u00a9William - stock.adobe.com"
@@ -1178,45 +1183,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community thanks to AKC Breed Clubs located in every state and more than 450 AKC Rescue Network groups across the country. The United States Lancashire Heeler Club has been the official AKC Parent Club for the Lancashire Heeler since October 2017."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Lancashire Heeler\u2019s history extends back to the 17th\u00a0century, but the exact origin of the breed is unknown. However, it is generally accepted that a type of Welsh Corgi was utilized to drive stock to market in northern Wales to the Lancashire market. What is known is a small black and tan dog known as the butchers\u2019 dog was common in the Ormskirk area of West Lancashire. The possible ancestors for this dog include the corgi and <a href=\"https://www.akc.org/dog-breeds/manchester-terrier-standard/\" target=\"_blank\" rel=\"noopener\">Manchester Terrier</a>.</p>\n<p>These useful farm dogs were bred for generations within this particular district, developing their own characteristics. Once bred as a cattle herder and a ratter, these friendly little dogs have gained popularity as a wonderful family dog.</p>\n<p>The breed was recognized by the Kennel Club in the U.K. in 1981 and was deemed a vulnerable native breed in 2003.</p>\n<p>Today, there is a growing interest in this great companion dog that happily participates in obedience, agility, rally and herding events. The Lancashire Heeler has gained popularity in the U.S, Sweden, the Netherlands and Australia.</p>\n",
-            "excerpt": "The Lancashire Heeler\u2019s history extends back to the 17th\u00a0century, but the exact origin of the breed is unknown. However, it is generally accepted that a type of Welsh Corgi was utilized to drive stock to market in northern Wales to&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lancashire Heeler standing in profile exploring the outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183611/Lancashire-Heeler-standing-in-profile-exploring-the-outdoors-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183611/Lancashire-Heeler-standing-in-profile-exploring-the-outdoors-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183611/Lancashire-Heeler-standing-in-profile-exploring-the-outdoors-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183611/Lancashire-Heeler-standing-in-profile-exploring-the-outdoors-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183611/Lancashire-Heeler-standing-in-profile-exploring-the-outdoors-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9William - stock.adobe.com"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lancashire Heeler exploring in the forest.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183551/Lancashire-Heeler-exploring-in-the-forest-500x500.jpg\" data-srcset=\"https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183551/Lancashire-Heeler-exploring-in-the-forest-500x500.jpg 500w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183551/Lancashire-Heeler-exploring-in-the-forest-150x150.jpg 150w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183551/Lancashire-Heeler-exploring-in-the-forest-400x400.jpg 400w, https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/16183551/Lancashire-Heeler-exploring-in-the-forest-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "\u00a9William - stock.adobe.com"
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Lancashire Heeler head profile outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Lancashire-heeler.history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Lancashire-heeler.history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Lancashire-heeler.history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Lancashire-heeler.history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Lancashire-heeler.history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Lancashire-heeler.history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": "Leena Pohjaranta/Shutterstock"
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1225,6 +1199,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Lancashire Heeler"
+        "breed_name_formatted": "Lancashire Heeler",
+        "shopCta": false
     }
 }

@@ -8,11 +8,601 @@
         },
         "api_url": "https://sbdapi.akc.org/admin-api/",
         "breed_data": {
+            "health": {
+                "otterhound": {
+                    "breed_name_url": "otterhound",
+                    "breed_name": "Otterhound",
+                    "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2024/01/11102008/Otterhound-Health-Statement-July-2023.pdf",
+                    "mp_health": "<p>Otterhounds are a relatively healthy breed with an estimated lifespan of 10 to 14 years. Like other large breeds, they can be subject to hip dysplasia and occasionally bloat. Seizures are a concern but no genetic test is available. Otterhounds can also inherit a bleeding disorder (Glanzmann's Thrombasthenia) unless both parents have been cleared through a DNA test. Although some dogs may be faced with these health challenges in their lives, the majority of Otterhounds are healthy dogs.</p>",
+                    "akc_org_health": "<p>Otterhounds are healthy for a large breed, and responsible breeders screen their stock for health conditions such as epilepsy and hip dysplasia, though even dogs with moderate hip dysplasia on radiographs may move very well for their entire lives. Like all large dogs, Otterhounds can experience bloat, a life-threatening condition where the stomach enlarges and sometimes twists. Owners should educate themselves about the signs of bloat and the action to take should it occur.</p>",
+                    "akc_org_nutrition": "<p>The Otterhound should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
+                    "akc_org_grooming": "<p>While Otterhounds should be shown as naturally as possible, their coats do need brushing once or twice a week, depending on length and texture. A good slicker brush and medium comb work for this. The Otterhound's beard may need cleaning at the same time, since the dogs tend to drag them on the ground and store snacks in them. Nails should be trimmed every week or two.</p>",
+                    "akc_org_exercise": "<p>Otterhounds need mental as well as physical exercise. A large, securely fenced yard is a good beginning, but some hounds will lie under a tree in a fenced acre rather than self-exercise. Long walks to sniff the world and visit passersby are good for both owners and hounds. Obedience classes, tracking, and agility all provide mental stimulation as well as good exercise.</p>",
+                    "akc_org_training": "<p>As large and strong as Otterhounds are, they can be very sensitive. Use positive, reward-based training methods and praise to get the best results. Like people, Otterhounds love to be told how wonderful and talented they are when they master something. Be patient. Food usually works well in training, but the combination of food and praise together is even better. Clicker training can also work well with Otterhounds.</p>",
+                    "text_yumove_link": null,
+                    "test_1": "Hip Evaluation",
+                    "test_2": "Elbow Evaluation",
+                    "test_3": "CHIC DNA Repository",
+                    "test_4": "Glanzmann's Thrombasthenia (Otterhound) (GT) - DNA Test",
+                    "test_5": "",
+                    "test_6": "",
+                    "test_7": "",
+                    "test_8": "",
+                    "test_9": "",
+                    "tests_pipe_delimited_list": "Hip Evaluation | Elbow Evaluation | CHIC DNA Repository | Glanzmann's Thrombasthenia (Otterhound) (GT) - DNA Test"
+                }
+            },
+            "basics": {
+                "otterhound": {
+                    "breed_name_url": "otterhound",
+                    "breed_name": "Otterhound",
+                    "breed_name_oracle": "Otterhound",
+                    "matches_oracle": "Otterhound",
+                    "akc_code": "415",
+                    "breed_name_plural": "Otterhounds",
+                    "breed_nicknames": "OH",
+                    "origin": "England",
+                    "breed_group": "Hound Group",
+                    "year_recognized": "1909",
+                    "life_expectancy": "10-13 years",
+                    "related_breeds": "Grand Basset Griffon Vend\u00e9en, Wirehaired Pointing Griffon, German Wirehaired Pointer, Wirehaired Vizsla, Slovakian Wirehaired Pointer",
+                    "links": [],
+                    "popularity_2025": 189,
+                    "popularity_2024": 196,
+                    "popularity_2023": 189,
+                    "popularity_2022": 176,
+                    "popularity_2021": 178,
+                    "popularity_2020": 176,
+                    "popularity_2019": 174,
+                    "popularity_2018": 182,
+                    "popularity_2017": 186,
+                    "popularity_2016": 166,
+                    "popularity_2015": 180,
+                    "related_groups_characteristics": "Largest Dog Breeds",
+                    "related_breeds_items_url": [
+                        "grand-basset-griffon-vendeen",
+                        "wirehaired-pointing-griffon",
+                        "german-wirehaired-pointer",
+                        "wirehaired-vizsla",
+                        "slovakian-wirehaired-pointer"
+                    ],
+                    "related_breeds_items": {
+                        "grand-basset-griffon-vendeen": {
+                            "breed_name_url": "grand-basset-griffon-vendeen",
+                            "breed_name": "Grand Basset Griffon Vend\u00e9en",
+                            "breed_name_oracle": "Grand Basset Griffon Vend\u00e9en",
+                            "matches_oracle": "Grand Basset Griffon Vend\u00e9en",
+                            "akc_code": "439",
+                            "breed_name_plural": "Grand Basset Griffon Vend\u00e9ens",
+                            "breed_nicknames": "GBGV",
+                            "origin": "France",
+                            "breed_group": "Hound Group",
+                            "year_recognized": "2018",
+                            "life_expectancy": "13-15 years",
+                            "related_breeds": "Basset Hound, Otterhound, Wirehaired Pointing Griffon, Basset Fauve de Bretagne",
+                            "links": [],
+                            "popularity_2025": 200,
+                            "popularity_2024": 199,
+                            "popularity_2023": 197,
+                            "popularity_2022": 185,
+                            "popularity_2021": 189,
+                            "popularity_2020": 188,
+                            "popularity_2019": 180,
+                            "popularity_2018": 177,
+                            "related_groups_characteristics": "Medium Dog Breeds",
+                            "temperament": "independent / outgoing / happy"
+                        },
+                        "wirehaired-pointing-griffon": {
+                            "breed_name_url": "wirehaired-pointing-griffon",
+                            "breed_name": "Wirehaired Pointing Griffon",
+                            "breed_name_oracle": "Wirehaired Pointing Griffon",
+                            "matches_oracle": "Wirehaired Pointing Griffon",
+                            "akc_code": "124",
+                            "breed_name_plural": "Wirehaired Pointing Griffons",
+                            "breed_nicknames": "Supreme Gundog",
+                            "origin": "Continental Europe",
+                            "breed_group": "Sporting Group",
+                            "year_recognized": "1887",
+                            "life_expectancy": "12-15 years",
+                            "related_breeds": "Spinone Italiano, German Wirehaired Pointer, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Vizsla",
+                            "links": [],
+                            "popularity_2025": 51,
+                            "popularity_2024": 51,
+                            "popularity_2023": 57,
+                            "popularity_2022": 57,
+                            "popularity_2021": 60,
+                            "popularity_2020": 63,
+                            "popularity_2019": 63,
+                            "popularity_2018": 65,
+                            "popularity_2017": 65,
+                            "popularity_2016": 66,
+                            "popularity_2015": 66,
+                            "related_groups_characteristics": "Medium Dog Breeds",
+                            "temperament": "friendly / devoted / trainable"
+                        },
+                        "german-wirehaired-pointer": {
+                            "breed_name_url": "german-wirehaired-pointer",
+                            "breed_name": "German Wirehaired Pointer",
+                            "breed_name_oracle": "German Wirehaired Pointer",
+                            "matches_oracle": "German Wirehaired Pointer",
+                            "akc_code": "103",
+                            "breed_name_plural": "German Wirehaired Pointers",
+                            "breed_nicknames": "GWP, Wirehair",
+                            "origin": "Germany",
+                            "breed_group": "Sporting Group",
+                            "year_recognized": "1959",
+                            "life_expectancy": "14-16 years",
+                            "related_breeds": "German Shorthaired Pointer, Wirehaired Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, Wirehaired Pointing Griffon",
+                            "links": [],
+                            "popularity_2025": 58,
+                            "popularity_2024": 61,
+                            "popularity_2023": 61,
+                            "popularity_2022": 59,
+                            "popularity_2021": 59,
+                            "popularity_2020": 60,
+                            "popularity_2019": 64,
+                            "popularity_2018": 63,
+                            "popularity_2017": 62,
+                            "popularity_2016": 64,
+                            "popularity_2015": 68,
+                            "related_groups_characteristics": "Medium Dog Breeds",
+                            "temperament": "affectionate / eager / enthusiastic"
+                        },
+                        "wirehaired-vizsla": {
+                            "breed_name_url": "wirehaired-vizsla",
+                            "breed_name": "Wirehaired Vizsla",
+                            "breed_name_oracle": "Wirehaired Vizsla",
+                            "matches_oracle": "Wirehaired Vizsla",
+                            "akc_code": "141",
+                            "breed_name_plural": "Wirehaired Vizslas",
+                            "breed_nicknames": "WV",
+                            "origin": "Hungary",
+                            "breed_group": "Sporting Group",
+                            "year_recognized": "2014",
+                            "life_expectancy": "12-14 years",
+                            "related_breeds": "Wirehaired Pointing Griffon, Vizsla, Pudelpointer, Slovakian Wirehaired Pointer, German Wirehaired Pointer",
+                            "links": [],
+                            "popularity_2025": 130,
+                            "popularity_2024": 159,
+                            "popularity_2023": 142,
+                            "popularity_2022": 142,
+                            "popularity_2021": 144,
+                            "popularity_2020": 155,
+                            "popularity_2019": 147,
+                            "popularity_2018": 167,
+                            "popularity_2017": 155,
+                            "popularity_2016": 157,
+                            "popularity_2015": 156,
+                            "related_groups_characteristics": "Medium Dog Breeds",
+                            "temperament": "loyal / gentle / trainable"
+                        },
+                        "slovakian-wirehaired-pointer": {
+                            "breed_name_url": "slovakian-wirehaired-pointer",
+                            "breed_name": "Slovakian Wirehaired Pointer",
+                            "breed_name_oracle": "Slovakian Wirehaired Pointer",
+                            "matches_oracle": "Slovakian Wirehaired Pointer",
+                            "akc_code": "149",
+                            "breed_name_plural": null,
+                            "breed_nicknames": "",
+                            "origin": "Czechoslovakia",
+                            "breed_group": "Foundation Stock Service",
+                            "year_recognized": 0,
+                            "life_expectancy": "12-15 years",
+                            "related_breeds": "Vizsla, Pointer, Czechoslovakian Vlciak, German Wirehaired Pointer, Pudelpointer",
+                            "links": [],
+                            "related_groups_characteristics": "Medium Dog Breeds, ",
+                            "temperament": ""
+                        }
+                    },
+                    "total_breed_count": 293,
+                    "breed_count_display": 205
+                }
+            },
+            "traits": {
+                "otterhound": {
+                    "breed_name_url": "otterhound",
+                    "breed_name": "Otterhound",
+                    "temperament": "even-tempered / amiable / boisterous",
+                    "traits": {
+                        "adaptability_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 4,
+                            "traits_url": "adaptability_level",
+                            "traits": "Adaptability Level",
+                            "description": "How easily a breed handles change. This can include changes in living conditions, noise, weather, daily schedule, and other variations in day-to-day life.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Lives For Routine",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Highly Adaptable"
+                        },
+                        "affectionate_with_family": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 5,
+                            "traits_url": "affectionate_with_family",
+                            "traits": "Affectionate With Family",
+                            "description": "How affectionate a breed is likely to be with family members, or other people he knows well. Some breeds can be aloof with everyone but their owner, while other breeds treat everyone they know like their best friend.",
+                            "breed_group": "Family Life",
+                            "type": "radio",
+                            "low_value_1": "Independent",
+                            "middle_value_3": "Friendly",
+                            "high_value_5": "Lovey-Dovey"
+                        },
+                        "barking_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 5,
+                            "traits_url": "barking_level",
+                            "traits": "Barking Level",
+                            "description": "How often this breed vocalizes, whether it's with barks or howls. While some breeds will bark at every passer-by or bird in the window, others will only bark in particular situations. Some barkless breeds can still be vocal, using other sounds to express themselves.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Only To Alert",
+                            "middle_value_3": "Occasional",
+                            "high_value_5": "Very Vocal"
+                        },
+                        "coat_grooming_frequency": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 2,
+                            "traits_url": "coat_grooming_frequency",
+                            "traits": "Coat Grooming Frequency",
+                            "description": "How frequently a breed requires bathing, brushing, trimming, or other kinds of coat maintenance. Consider how much time, patience, and budget you have for this type of care when looking at the grooming effort needed. All breeds require regular nail trimming.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "Monthly",
+                            "middle_value_3": "Weekly",
+                            "high_value_5": "Daily"
+                        },
+                        "good_with_young_children": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "good_with_young_children",
+                            "traits": "Good With Young Children",
+                            "description": "A breed's level of tolerance and patience with childrens' behavior, and overall family-friendly nature. Dogs should always be supervised around young children, or children of any age who have little exposure to dogs.",
+                            "breed_group": "Family Life",
+                            "type": "radio",
+                            "low_value_1": "Not Recommended",
+                            "middle_value_3": "With Supervision",
+                            "high_value_5": "Good With Children"
+                        },
+                        "coat_length": {
+                            "selected": [
+                                "Medium"
+                            ],
+                            "choices": [
+                                "Short",
+                                "Medium",
+                                "Long"
+                            ],
+                            "score": 0,
+                            "traits_url": "coat_length",
+                            "traits": "Coat Length",
+                            "description": "How long the breed's coat is expected to be. Some long-haired breeds can be trimmed short, but this will require additional upkeep to maintain.",
+                            "breed_group": "Physical",
+                            "type": "checkbox",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": ""
+                        },
+                        "coat_type": {
+                            "selected": [
+                                "Double",
+                                "Rough"
+                            ],
+                            "choices": [
+                                "Wiry",
+                                "Hairless",
+                                "Smooth",
+                                "Rough",
+                                "Corded",
+                                "Double",
+                                "Curly",
+                                "Wavy",
+                                "Silky"
+                            ],
+                            "score": 0,
+                            "traits_url": "coat_type",
+                            "traits": "Coat Type",
+                            "description": "Canine coats come in many different types, depending on the breed's purpose. Each coat type comes with different grooming needs, allergen potential, and shedding level. You may also just prefer the look or feel of certain coat types over others when choosing a family pet.",
+                            "breed_group": "Physical",
+                            "type": "checkbox",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": ""
+                        },
+                        "drooling_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "drooling_level",
+                            "traits": "Drooling Level",
+                            "description": "How drool-prone a breed tends to be. If you're a neat freak, dogs that can leave ropes of slobber on your arm or big wet spots on your clothes may not be the right choice for you.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "Less Likely to Drool",
+                            "middle_value_3": "Average",
+                            "high_value_5": "Always Have a Towel"
+                        },
+                        "energy_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "energy_level",
+                            "traits": "Energy Level",
+                            "description": "The amount of exercise and mental stimulation a breed needs. High energy breeds are ready to go and eager for their next adventure. They'll spend their time running, jumping, and playing throughout the day. Low energy breeds are like couch potatoes - they're happy to simply lay around and snooze.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Couch Potato",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "High Energy"
+                        },
+                        "good_with_other_dogs": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "good_with_other_dogs",
+                            "traits": "Good With Other Dogs",
+                            "description": "How generally friendly a breed is towards other dogs. Dogs should always be supervised for interactions and introductions with other dogs, but some breeds are innately more likely to get along with other dogs, both at home and in public.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Not Recommended",
+                            "middle_value_3": "With Supervision",
+                            "high_value_5": "Good With Other Dogs"
+                        },
+                        "mental_stimulation_needs": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "mental_stimulation_needs",
+                            "traits": "Mental Stimulation Needs",
+                            "description": "How much mental stimulation a breed needs to stay happy and healthy. Purpose-bred dogs can have jobs that require decision-making, problem-solving, concentration, or other qualities, and without the brain exercise they need, they'll create their own projects to keep their minds busy -- and they probably won't be the kind of projects you'd like.",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Happy to Lounge",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Needs a Job or Activity"
+                        },
+                        "openness_to_strangers": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 4,
+                            "traits_url": "openness_to_strangers",
+                            "traits": "Openness To Strangers",
+                            "description": "How welcoming a breed is likely to be towards strangers. Some breeds will be reserved or cautious around all strangers, regardless of the location, while other breeds will be happy to meet a new human whenever one is around!",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Reserved",
+                            "middle_value_3": "Ambivalent",
+                            "high_value_5": "Everyone Is My Best Friend"
+                        },
+                        "playfulness_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "playfulness_level",
+                            "traits": "Playfulness Level",
+                            "description": "How enthusiastic about play a breed is likely to be, even past the age of puppyhood. Some breeds will continue wanting to play tug-of-war or fetch well into their adult years, while others will be happy to just relax on the couch with you most of the time.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "Only When You Want To Play",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Non-Stop"
+                        },
+                        "shedding_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 2,
+                            "traits_url": "shedding_level",
+                            "traits": "Shedding Level",
+                            "description": "How much fur and hair you can expect the breed to leave behind. Breeds with high shedding will need to be brushed more frequently, are more likely to trigger certain types of allergies, and are more likely to require more consistent vacuuming and lint-rolling.",
+                            "breed_group": "Physical",
+                            "type": "radio",
+                            "low_value_1": "No Shedding",
+                            "middle_value_3": "Moderate",
+                            "high_value_5": "Hair Everywhere"
+                        },
+                        "trainability_level": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 4,
+                            "traits_url": "trainability_level",
+                            "traits": "Trainability Level",
+                            "description": "How easy it will be to train your dog, and how willing your dog will be to learn new things. Some breeds just want to make their owner proud, while others prefer to do what they want, when they want to, wherever they want!",
+                            "breed_group": "Character",
+                            "type": "radio",
+                            "low_value_1": "Self-Willed",
+                            "middle_value_3": "Agreeable",
+                            "high_value_5": "Eager to Please"
+                        },
+                        "watchdogprotective_nature": {
+                            "selected": [],
+                            "choices": false,
+                            "score": 3,
+                            "traits_url": "watchdogprotective_nature",
+                            "traits": "Watchdog/Protective Nature",
+                            "description": "A breed's tendency to alert you that strangers are around. These breeds are more likely to react to any potential threat, whether it's the mailman or a squirrel outside the window. These breeds are likely to warm to strangers who enter the house and are accepted by their family.",
+                            "breed_group": "Social",
+                            "type": "radio",
+                            "low_value_1": "What's Mine Is Yours",
+                            "middle_value_3": "Occasional",
+                            "high_value_5": "Vigilant"
+                        },
+                        "other_petsanimals_this_breed_may_not_interact_well_with": {
+                            "traits_url": "other_petsanimals_this_breed_may_not_interact_well_with",
+                            "traits": "Other Pets/Animals This Breed May Not Interact Well With",
+                            "description": "Some breeds are better suited than others to interact with animals other than dogs, whether it's around the house or around the yard. Always supervise interactions between species to help keep your dog and other animals safe.",
+                            "breed_group": "Social",
+                            "low_value_1": "Checkbox (can have multiple values)",
+                            "middle_value_3": "",
+                            "high_value_5": "",
+                            "choices": false,
+                            "selected": []
+                        }
+                    }
+                }
+            },
+            "description": {
+                "otterhound": {
+                    "breed_name_url": "otterhound",
+                    "breed_name": "Otterhound",
+                    "akc_org_blurb": "Big, boisterous, and affectionate, the Otterhound was bred in medieval England for the now-outlawed activity of otter hunting. This scarce breed is known for his dense shaggy coat, webbed feet, acute sense of smell, and affinity for swimming.",
+                    "akc_org_about": "These big, bouncy hounds were ideally suited for otter hunting. OHs are built to be expert swimmers, from the top of their rough, waterproof coat to the bottom of their big webbed feet. A broad chest and powerful shoulders allow them to swim all day without tiring. Their large black nose is amazingly sensitive and could follow an otter's underwater scent trail over great distances. And the OH's size and strength enabled them to take on a sharp-toothed, razor-clawed otter that might weigh 20 pounds.",
+                    "mp_description": "If you have a chance to own an Otterhound, take it. One of the most endangered breeds in the world and more rare than the Giant Panda, he'll be your big, shaggy, boisterous best friend. They're fun-loving, cheerful dogs, up for anything with you, the kids and household pets. Otterhound puppies grow slowly and benefit from early socialization and training. As a scent hound, he'll excel at tracking and many are trained as search and rescue dogs. Clownish and affectionate, he loves being part of family life."
+                }
+            },
+            "standards": {
+                "otterhound": {
+                    "breed_name_url": "otterhound",
+                    "breed_name": "Otterhound",
+                    "title_1": "General Appearance",
+                    "description_1": "The Otterhound is a large, rough-coated hound with an imposing head showing great strength and dignity, and the strong body and long striding action fit for a long day's work. It has an extremely sensitive nose, and is inquisitive and perseverant in investigating scents. The Otterhound hunts its quarry on land and water and requires a combination of characteristics unique among hounds-most notably a rough, double coat; and substantial webbed feet. Otterhounds should not be penalized for being shown in working condition (lean, well muscled, with a naturally stripped coat). Any departure from the following points should be considered a fault; its seriousness should be regarded in exact proportion to its degree.",
+                    "title_2": "Head",
+                    "description_2": "The head is large, fairly narrow, and well covered with hair. The head should measure 11 to 12 inches from tip of nose to occiput in a hound 26 inches at the withers, with the muzzle and skull approximately equal in length. This proportion should be maintained in larger and smaller hounds. The expression is open and amiable. The eyes are deeply set. The haw shows only slightly. The eyes are dark, but eye color and eye rim pigment will complement the color of the hound. Dogs with black pigmented noses and eye rims should have darker eyes, while those with liver or slate pigment may have hazel eyes. The ears, an essential feature of this breed, are long, pendulous, and folded (the leading edge folds or rolls to give a draped appearance). They are set low, at or below eye level, and hang close to the head, with the leather reaching at least to the tip of the nose. They are well covered with hair.",
+                    "title_3": "Body",
+                    "description_3": "The neck is powerful and blends smoothly into well laid back, clean shoulders, and should be of sufficient length to allow the dog to follow a trail. It has an abundance of hair; a slight dewlap is permissible. The topline is level from the withers to the base of tail. The chest is deep reaching at least to the elbows on a mature hound. Forechest is evident, there is sufficient width to impart strength and endurance. There should be no indication of narrowness or weakness. The well sprung, oval rib cage extends well towards the rear of the body. The loin is short, broad and strong.",
+                    "title_4": "Forequarters",
+                    "description_4": "Shoulders are clean, powerful, and well sloped with moderate angulation at shoulders and elbows. Legs are strongly boned and straight, with strong, slightly sprung pasterns. Dewclaws on the forelegs may be removed. Feet - Both front and rear feet are large, broad, compact when standing, but capable of spreading. They have thick, deep pads, with arched toes; they are web-footed (membranes connecting the toes allow the foot to spread).",
+                    "title_5": "Coat",
+                    "description_5": "The coat is an essential feature of the Otterhound. Coat texture and quality are more important than the length. The outer coat is dense, rough, coarse and crisp, of broken appearance. Softer hair on the head and lower legs is natural. The outer coat is two to four inches long on the back and shorter on the extremities. A water-resistant undercoat of short wooly, slightly oily hair is essential, but in the summer months may be hard to find except on the thighs and shoulders. The ears are well covered with hair, and the tail is feathered (covered and fringed with hair). A naturally stripped coat lacking length and fringes is correct for an Otterhound that is being worked. A proper hunting coat will show a hard outer coat and wooly undercoat. The Otterhound is shown in a natural coat, with no sculpturing or shaping of the coat.",
+                    "title_6": "Hindquarters",
+                    "description_6": "Thighs and second thighs are large, broad, and well muscled. Legs have moderately bent stifles with well-defined hocks. Hocks are well let down, turning neither in nor out. Legs on a standing hound are parallel when viewed from the rear. Angulation front and rear must be balanced and adequate to give forward reach and rear drive. Dewclaws, if any, on the hind legs are generally removed. Feet are as previously described.",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "24",
+                    "height_max": "27",
+                    "weight_min": "80",
+                    "weight_max": "115",
+                    "size": "Large",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/Otterhound.pdf",
+                    "height_min_f": "24",
+                    "height_max_f": "27",
+                    "height_min_m": "24",
+                    "height_max_m": "27",
+                    "height_display": "27 inches (male), 24 inches (female)",
+                    "weight_min_f": "80",
+                    "weight_max_f": "115",
+                    "weight_min_m": "80",
+                    "weight_max_m": "115",
+                    "weight_display": "115 pounds (male), 80 pounds (female)"
+                }
+            },
+            "markings": {
+                "otterhound": {
+                    "markings": [
+                        {
+                            "marking_index": 247,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "S",
+                            "cde_markings": "001",
+                            "markings_long": "Badger Markings",
+                            "markings_short": "BDGR MKGS"
+                        },
+                        {
+                            "marking_index": 248,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "S",
+                            "cde_markings": "002",
+                            "markings_long": "Black Markings",
+                            "markings_short": "BLK MKGS"
+                        },
+                        {
+                            "marking_index": 249,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "S",
+                            "cde_markings": "039",
+                            "markings_long": "Black & Tan Markings",
+                            "markings_short": "BLK&TN MKGS"
+                        },
+                        {
+                            "marking_index": 250,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "S",
+                            "cde_markings": "064",
+                            "markings_long": "Grizzle Markings",
+                            "markings_short": "GRZL MKGS"
+                        },
+                        {
+                            "marking_index": 251,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "S",
+                            "cde_markings": "010",
+                            "markings_long": "Liver Markings",
+                            "markings_short": "LVR MKGS"
+                        },
+                        {
+                            "marking_index": 252,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "S",
+                            "cde_markings": "014",
+                            "markings_long": "White Markings",
+                            "markings_short": "WH MKGS"
+                        },
+                        {
+                            "marking_index": 253,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "A",
+                            "cde_markings": "063",
+                            "markings_long": "Lemon Markings",
+                            "markings_short": "LMN MKGS"
+                        },
+                        {
+                            "marking_index": 254,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "A",
+                            "cde_markings": "034",
+                            "markings_long": "Silver Markings",
+                            "markings_short": "SLVR MKGS"
+                        },
+                        {
+                            "marking_index": 255,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "A",
+                            "cde_markings": "012",
+                            "markings_long": "Tan Markings",
+                            "markings_short": "TN MKGS"
+                        },
+                        {
+                            "marking_index": 256,
+                            "breed_name_url": "otterhound",
+                            "breed_name": "Otterhound",
+                            "akc_code": "415",
+                            "standard_alternate": "A",
+                            "cde_markings": "062",
+                            "markings_long": "White & Tan Markings",
+                            "markings_short": "WH&TN MKGS"
+                        }
+                    ]
+                }
+            },
             "colors": {
                 "otterhound": {
                     "colors": [
                         {
-                            "color_index": 880,
+                            "color_index": 888,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -23,7 +613,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 881,
+                            "color_index": 889,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -34,7 +624,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 882,
+                            "color_index": 890,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -45,7 +635,7 @@
                             "color_short": "BL & CR"
                         },
                         {
-                            "color_index": 883,
+                            "color_index": 891,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -56,7 +646,7 @@
                             "color_short": "GR"
                         },
                         {
-                            "color_index": 884,
+                            "color_index": 892,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -67,7 +657,7 @@
                             "color_short": "LVR & TN"
                         },
                         {
-                            "color_index": 885,
+                            "color_index": 893,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -78,7 +668,7 @@
                             "color_short": "TN"
                         },
                         {
-                            "color_index": 886,
+                            "color_index": 894,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -89,7 +679,7 @@
                             "color_short": "WHTN"
                         },
                         {
-                            "color_index": 887,
+                            "color_index": 895,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -100,7 +690,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 888,
+                            "color_index": 896,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -111,7 +701,7 @@
                             "color_short": "LMN"
                         },
                         {
-                            "color_index": 889,
+                            "color_index": 897,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -122,7 +712,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 890,
+                            "color_index": 898,
                             "breed_name_url": "otterhound",
                             "breed_name": "Otterhound",
                             "akc_code": "415",
@@ -234,8 +824,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775226263",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25195%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -283,8 +873,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -335,8 +925,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -361,8 +951,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -387,8 +977,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -491,8 +1081,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -502,7 +1092,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -855,45 +1447,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>In medieval England a huge otter population preyed on fish in rivers and stocked ponds. To protect this valuable food source, packs of Otterhounds were kept by country squires and even kings. As a sport, otter hunting was never as popular as the British gentry\u2019s cherished foxhunts, but it did help fill the spring and summer months for sportsmen waiting for the fall hunting season. Otterhound packs were so good at their work that river otters nearly went extinct and hunting them was outlawed.</p>\n",
-            "excerpt": "In medieval England a huge otter population preyed on fish in rivers and stocked ponds. To protect this valuable food source, packs of Otterhounds were kept by country squires and even kings. As a sport, otter hunting was never as&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Otterhound standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Otterhound.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Otterhound.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Otterhound-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Otterhound-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Otterhound-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Otterhound-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of an Otterhound.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Otterhound-history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Otterhound-history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Otterhound-history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Otterhound-history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Otterhound-history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Otterhound-history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"A vintage photograph of a group of people each with an Otterhound in 1961.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Otterhounds-1961.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Otterhounds-1961.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Otterhounds-1961-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Otterhounds-1961-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Otterhounds-1961-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Otterhounds-1961-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -902,6 +1463,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Otterhound"
+        "breed_name_formatted": "Otterhound",
+        "shopCta": false
     }
 }

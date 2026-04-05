@@ -19,7 +19,7 @@
                     "akc_org_grooming": "<p>Grooming can be a wonderful bonding experience for you and your dog. The proper grooming of a Barbet starts with a full brush-out, a comb through to the skin, and a good bath. An after-bath blow drying will straighten the hair and make a fluff ball ready for a scissor trim. An all-over trim to approximately 3 to 5 inches in length to show the shape of the body is preferred, while the head, ears and tail remain longer. For the purpose of showing, the hair on the head must reach the muzzle. After the trim, the Barbet must be wet down and left to air-dry to regain his natural curls. &nbsp;&nbsp;&nbsp;&nbsp;A Barbet's strong, fast-growing nails should be trimmed regularly with a nail clipper or grinder to avoid overgrowth, splitting and cracking. Ears should be checked regularly to avoid a buildup of wax and debris, which can result in infection. Teeth should be brushed regularly.</p>",
                     "akc_org_exercise": "<p>Bred as a marsh/swamp game retriever, the Barbet is an agile athlete and loyal partner in any activity, especially if it involves water. He actually has webbed paws specifically for swimming. Besides swimming, other options for exercise include play time in the backyard, preferably fenced, or taken for walks several times a day. Exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or teaching them new tricks. The Barbet enjoys plenty of playtime with dogs and people, but is then content to lounge nearby indoors. He is happiest when well socialized and prefers not to spend too many hours alone.</p>",
                     "akc_org_training": "<p>Positive interactions and and upbeat training environment are needed for a Barbet, as the breed has a sensitive, but even, temperament. Training should be a relatively easy task, as Barbets are friendly, responsive, and agreeable. Agility, rally, dock diving, and lure coursing are all dog sports that Barbets have participated in, and make for great exercise and mental stimulation.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Portuguese Water Dog, Irish Water Spaniel, Spanish Water Dog, Otterhound",
                     "links": [],
+                    "popularity_2025": 129,
                     "popularity_2024": 142,
                     "popularity_2023": 136,
                     "popularity_2022": 147,
@@ -75,6 +76,7 @@
                             "life_expectancy": "11-13 years",
                             "related_breeds": "Irish Water Spaniel, Barbet, Spanish Water Dog, American Water Spaniel",
                             "links": [],
+                            "popularity_2025": 43,
                             "popularity_2024": 45,
                             "popularity_2023": 49,
                             "popularity_2022": 46,
@@ -102,6 +104,7 @@
                             "life_expectancy": "12-13 years",
                             "related_breeds": "American Water Spaniel, Barbet, Portuguese Water Dog, Spanish Water Dog",
                             "links": [],
+                            "popularity_2025": 169,
                             "popularity_2024": 177,
                             "popularity_2023": 177,
                             "popularity_2022": 183,
@@ -129,6 +132,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Portuguese Water Dog, American Water Spaniel, Irish Water Spaniel, Barbet",
                             "links": [],
+                            "popularity_2025": 167,
                             "popularity_2024": 147,
                             "popularity_2023": 144,
                             "popularity_2022": 163,
@@ -156,6 +160,7 @@
                             "life_expectancy": "10-13 years",
                             "related_breeds": "Grand Basset Griffon Vend\u00e9en, Wirehaired Pointing Griffon, German Wirehaired Pointer, Wirehaired Vizsla, Slovakian Wirehaired Pointer",
                             "links": [],
+                            "popularity_2025": 189,
                             "popularity_2024": 196,
                             "popularity_2023": 189,
                             "popularity_2022": 176,
@@ -171,7 +176,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -596,10 +601,10 @@
                     "breed_rescue_url": null,
                     "national_breed_club": "Barbet Club of America",
                     "national_breed_club_url": "http://www.barbetclubofamerica.com/",
-                    "breed_referral_contact_name": "Paula Coats",
-                    "breed_referral_contact_phone_number": "(225) 315-1064",
-                    "breed_referral_contact_email": "pmcoats7@gmail.com",
-                    "breed_referral_contact_address": "18021 JEFFERSON RIDGE DR\nBATON ROUGE, LA 70817-9545",
+                    "breed_referral_contact_name": "Stacy Able",
+                    "breed_referral_contact_phone_number": "(812) 552-1007",
+                    "breed_referral_contact_email": "stacybrogan@gmail.com",
+                    "breed_referral_contact_address": "1077 Fox Hill Dr\nIndianapolis, IN 46228",
                     "breed_referral_directory_title": "",
                     "breed_referral_directory_url": "",
                     "breed_referral_regional_club_title": "",
@@ -685,8 +690,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1747010319",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775351598",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23417%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -734,8 +739,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -786,8 +791,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -812,8 +817,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -838,8 +843,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -942,8 +947,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -953,7 +958,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1306,45 +1313,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country. The Barbet Club of America has served as the AKC Parent Club to represent the Barbet since December 2015."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Barbet is more than a versatile gun dog. It is a joyful, smart, loving, and devoted breed. The Barbet was originally a water dog and was primarily used in France for hunting water game, as mentioned in 16th century scripts. Other references to the breed are throughout history, doing various jobs with historical lineage, always referenced with respect and admiration.</p>\n<p>After the World Wars, the Barbet was nearly extinct, but through the efforts of a very devoted few, this old breed is slowly being reborn as a dog for the future. These loving canines, although rare and in small numbers, continue to delight and amaze people around the world. Keen intellect, propensity for water and versatile abilities make it an \u201call round\u201d dog. With such an extensive historical lineage, the Barbet is a timeless and classic breed of canine.</p>\n",
-            "excerpt": "The Barbet is more than a versatile gun dog. It is a joyful, smart, loving, and devoted breed. The Barbet was originally a water dog and was primarily used in France for hunting water game, as mentioned in 16th century&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Barbet illustration leaping into water next to water fowl.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.2.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.2.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.2-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.2-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.2-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.2-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Barbet illustration.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.1-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.1-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Illustration of a standing Barbet in profile.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Barbet.history.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2017/11/Barbet.history-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1353,6 +1329,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Barbet"
+        "breed_name_formatted": "Barbet",
+        "shopCta": false
     }
 }

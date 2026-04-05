@@ -12,14 +12,14 @@
                 "carolina-dog": {
                     "breed_name_url": "carolina-dog",
                     "breed_name": "Carolina Dog",
-                    "parent_club_health_statement_link": "",
-                    "mp_health": "",
+                    "parent_club_health_statement_link": null,
+                    "mp_health": null,
                     "akc_org_health": "In general, Carolina Dogs enjoy good health. Recent studies have shown that some are ivermectin sensitive, so discuss this with your veterinarian before administering any antiparasitic medications. Working with a responsible breeder, prospective owners can gain the education they need to learn about specific health concerns within the breed. Good breeders utilize health screenings and genetic testing to reduce the likelihood of disease in their puppies.",
                     "akc_org_nutrition": "The Carolina Dog should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.",
                     "akc_org_grooming": "Minimal grooming is needed for Carolina Dogs. They tend to keep themselves clean much like a cat; however, occasional bathing may be necessary. These dogs do not require any special grooming techniques other than brushing and nail trimming. Coat length is short to medium, though, some dogs in the northern regions have developed a longer hair length. Coat density is effected seasonally, generally heavier in the cooler months and lighter in the warmer months. In cooler months, there should be a very pronounced undercoat. Short and smooth hair is found on the head, ears and front legs. Coarse, long guard hairs are on the neck, withers and back. When aroused, these hairs stand erect.",
                     "akc_org_exercise": "Like any other dog, the Carolina Dog requires exercise. These are not high-energy dogs, but should have some form of daily exercise. Options for exercise include play time in the backyard, preferably fenced, or being taken for walks several times a day. Exercise can also come in the form of indoor activities, like hide-and-seek, chasing a ball rolled along the floor, or learning new tricks. Certain outdoor activities like swimming, hiking, retrieving balls or flying discs can provide a good outlet for expending energy. Training for dog sports like agility, obedience and rally can also be a great way to give your dog exercise.",
                     "akc_org_training": "Carolina Dogs are very easily trained, eager to please, and may or may not respond to treat training. They excel in competitive activities and hunting small game.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -70,6 +70,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Basenji, Carolina Dog, Working Kelpie, Taiwan Dog, Portuguese Podengo",
                             "links": [],
+                            "popularity_2025": 193,
                             "popularity_2024": 195,
                             "popularity_2023": 191,
                             "popularity_2022": 187,
@@ -129,7 +130,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Australian Kelpie, Border Collie, Australian Cattle Dog, Collie, Beauceron",
+                            "related_breeds": "Border Collie, Australian Cattle Dog, Collie, Beauceron, Australian Kelpie",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "alert / intelligent / eager"
@@ -148,6 +149,7 @@
                             "life_expectancy": "13-14 years",
                             "related_breeds": "Ibizan Hound, Pharaoh Hound, Boerboel, Rhodesian Ridgeback, Azawakh",
                             "links": [],
+                            "popularity_2025": 92,
                             "popularity_2024": 80,
                             "popularity_2023": 81,
                             "popularity_2022": 91,
@@ -163,7 +165,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -463,7 +465,7 @@
                 "carolina-dog": {
                     "markings": [
                         {
-                            "marking_index": 339,
+                            "marking_index": 340,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -473,7 +475,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 340,
+                            "marking_index": 341,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -483,7 +485,7 @@
                             "markings_short": "IRSH MRKD"
                         },
                         {
-                            "marking_index": 341,
+                            "marking_index": 342,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -499,7 +501,7 @@
                 "carolina-dog": {
                     "colors": [
                         {
-                            "color_index": 1091,
+                            "color_index": 1102,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -510,7 +512,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1092,
+                            "color_index": 1103,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -521,7 +523,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1093,
+                            "color_index": 1104,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -532,7 +534,7 @@
                             "color_short": "BF"
                         },
                         {
-                            "color_index": 1094,
+                            "color_index": 1105,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -543,7 +545,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 1095,
+                            "color_index": 1106,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -554,7 +556,7 @@
                             "color_short": "TWNY"
                         },
                         {
-                            "color_index": 1096,
+                            "color_index": 1107,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -565,7 +567,7 @@
                             "color_short": "WH"
                         },
                         {
-                            "color_index": 1097,
+                            "color_index": 1108,
                             "breed_name_url": "carolina-dog",
                             "breed_name": "Carolina Dog",
                             "akc_code": "454",
@@ -677,8 +679,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721661",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775215604",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23944%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -726,8 +728,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -778,8 +780,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -804,8 +806,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -830,8 +832,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -934,8 +936,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -945,7 +947,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1230,13 +1234,13 @@
                     "credit": "\u00a9Kathy Greenwood"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/26170802/Carolina-Dog-sitting-in-profile-in-a-meadow.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-sitting-in-profile-in-a-meadow.jpg",
                     "alt": "Carolina Dog sitting in profile in a meadow.",
                     "caption": "",
                     "credit": "\u00a9Ashley Nunnelly"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/14142407/Carolina-Dog-running-in-FastCAT.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-running-in-FastCAT.jpg",
                     "alt": "Carolina Dog running in FastCAT.",
                     "caption": "",
                     "credit": "Mark L. Baer/MLBaer Photography"
@@ -1248,7 +1252,7 @@
                     "credit": "Photo by HOTdog"
                 },
                 {
-                    "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/26170748/Carolina-Dog-sitting-in-a-grassy-field.jpg",
+                    "src": "https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-sitting-in-a-grassy-field.jpg",
                     "alt": "Carolina Dog sitting in a grassy field.",
                     "caption": "",
                     "credit": "\u00a9Ashley Nunnelly"
@@ -1264,7 +1268,7 @@
         },
         "puppies": {
             "image": {
-                "src": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2017/11/26170734/Carolina-Dog-puppies-faces-close-up.jpg",
+                "src": "https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-puppies-faces-close-up.jpg",
                 "alt": "Carolina Dog puppies faces close up."
             },
             "title": "Find Puppies",
@@ -1280,49 +1284,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>When humans migrated across the Bering land bridge from Asia into North America, they brought with them a primitive form of dog that were domesticated from Asian wolves thousands of years earlier. Skeletal and mummified remains of these dogs have been discovered alongside other artifacts belonging to the Native Americans of the Southwest and from there, they moved further into Central and South America and over to what&#8217;s currently the eastern United States. Archaeologists discovered similar canine remains in ceremonial burials in the southeastern forests, denoting their companionship with Native Americans long before Europeans arrived.</p>\n<p>Recent studies of free-ranging dogs of the Southeast and Southwest suggest a close ancestry and possible descent from these primitive companions based on appearance, behavior, and ecology. These free-ranging dogs were named Carolina Dogs by\u00a0Dr. I. Lehr Brisbin, who initially made contact with the breed in the Southeast.</p>\n",
-            "excerpt": "When humans migrated across the Bering land bridge from Asia into North America, they brought with them a primitive form of dog that were domesticated from Asian wolves thousands of years earlier. Skeletal and mummified remains of these dogs have&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Carolina Dogs outdoors in the yard.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-01-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-01-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-01-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-01-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-01-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Carolina Dog standing portrait.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-03.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-03.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-03-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-03-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-03-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Carolina Dog head portrait outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-02-e1520021577475.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-02-e1520021577475.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-02-e1520021577475-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-02-e1520021577475-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-02-e1520021577475-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Carolina Dog head portrait outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Carolina-Dog-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1331,6 +1300,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Carolina Dog"
+        "breed_name_formatted": "Carolina Dog",
+        "shopCta": false
     }
 }

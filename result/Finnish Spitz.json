@@ -14,12 +14,12 @@
                     "breed_name": "Finnish Spitz",
                     "parent_club_health_statement_link": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2022/02/22144625/Finnish-Spitz-health-statement.pdf",
                     "mp_health": "<p>Finnish Spitz are generally a healthy breed. Like all breeds there may be some health issues, like hip dysplasia and eye disease. Some dogs may be faced with these health challenges in their lives, but the majority of Finnish Spitz are healthy dogs.</p>",
-                    "akc_org_health": "<p>Fortunately, thanks to thoughtful breeding, Finnish Spitz in the U.S. and Canada are a generally healthy breed and don't present many health issues. Responsible breeders screen potential breeding stock for patella, elbows, hips, and eyes, with the numbers of affected dogs very low. New owners are urged to have a conversation with their breeders about care for growing puppies, including the need to limit vigorous exercise, and avoiding early spay and neuter until maturity (3'5 years) is reached.</p>",
-                    "akc_org_nutrition": "<p>The Finnish Spitz's metabolism is extremely efficient for a primitive breed,' notes one breed expert. This means that overfeeding the breed will result in obesity fairly quickly. High-quality dry dog food works well to maintain good condition and weight. Treats can be useful in training but should be given sparingly. Give table scraps sparingly as well, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
+                    "akc_org_health": "<p>Fortunately, thanks to thoughtful breeding, Finnish Spitz in the U.S. and Canada are a generally healthy breed and don't present many health issues. Responsible breeders screen potential breeding stock for patella, elbows, hips, and eyes, with the numbers of affected dogs very low. New owners are urged to have a conversation with their breeders about care for growing puppies, including the need to limit vigorous exercise, and avoiding early spay and neuter until maturity (3'\u00bf5 years) is reached.</p>",
+                    "akc_org_nutrition": "<p>The Finnish Spitz's metabolism is extremely efficient for a primitive breed,'\u009d notes one breed expert. This means that overfeeding the breed will result in obesity fairly quickly. High-quality dry dog food works well to maintain good condition and weight. Treats can be useful in training but should be given sparingly. Give table scraps sparingly as well, if at all, especially avoiding cooked bones and foods with high fat content. Learn about which human foods are safe for dogs, and which are not. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>",
                     "akc_org_grooming": "<p>The Finnish Spitz is a \"natural\" breed that some owners refer to as \"wash and wear.\" The breed standard is very specific: \"No trimming of the coat except for feet is allowed. Whiskers shall not be trimmed. Any alteration of the coat by coloring, dying, trimming, scissoring or other means must be severely faulted.\" Lightly spraying the coat with water and brushing the coat using a pin brush every two to three days is adequate. Hot blow-drying will dry the outer coat. During their twice-yearly shedding season, daily brushing or a bath followed by a cool-temperature blow-dry and brushing will speed up this process, and a good quality comb and a slicker brush are very useful in getting out the undercoat. The shedding is more severe in an intact female. The coat of a spayed female can become softer and denser and can take more grooming.</p>",
                     "akc_org_exercise": "<p>Finnish Spitz were bred to hunt all day in dense woods, giving them the stamina to range far, making a solidly fenced yard a must. A Finnish Spitz must never be kept away from his people, as he becomes deeply bonded with his family. They require a moderately high degree of exercise. A daily walk, long or short, on a leash is always a reward in and of itself.</p>",
                     "akc_org_training": "<p>This is a very intelligent breed, and as such they can present a challenge to train. Keep sessions short and fun, being generous with praise and reward. Food seems to be the universal motivator. They'll let you know when they've had enough. Early socialization and puppy training classes are recommended for the new puppy.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "No recommended health tests",
                     "test_2": "",
                     "test_3": "",
@@ -47,6 +47,7 @@
                     "life_expectancy": "13-15 years",
                     "related_breeds": "Norwegian Buhund, Icelandic Sheepdog, Swedish Lapphund, Finnish Lapphund, Norwegian Elkhound",
                     "links": [],
+                    "popularity_2025": 194,
                     "popularity_2024": 194,
                     "popularity_2023": 194,
                     "popularity_2022": 188,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Norwegian Elkhound, Swedish Lapphund, Hokkaido, Eurasier, Finnish Spitz",
                             "links": [],
+                            "popularity_2025": 173,
                             "popularity_2024": 184,
                             "popularity_2023": 175,
                             "popularity_2022": 178,
@@ -105,6 +107,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Finnish Lapphund, Norwegian Buhund, Eurasier, Keeshond, Swedish Lapphund",
                             "links": [],
+                            "popularity_2025": 138,
                             "popularity_2024": 143,
                             "popularity_2023": 146,
                             "popularity_2022": 132,
@@ -149,6 +152,7 @@
                             "life_expectancy": "12-15 years",
                             "related_breeds": "Icelandic Sheepdog, Norwegian Elkhound, Finnish Spitz, Yakutian Laika, Swedish Vallhund",
                             "links": [],
+                            "popularity_2025": 127,
                             "popularity_2024": 129,
                             "popularity_2023": 135,
                             "popularity_2022": 167,
@@ -174,8 +178,9 @@
                             "breed_group": "Hound Group",
                             "year_recognized": "1913",
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku, Karelian Bear Dog, Finnish Spitz",
+                            "related_breeds": "Norwegian Buhund, Swedish Lapphund, Shikoku Ken, Karelian Bear Dog, Finnish Spitz",
                             "links": [],
+                            "popularity_2025": 128,
                             "popularity_2024": 124,
                             "popularity_2023": 115,
                             "popularity_2022": 100,
@@ -191,7 +196,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -444,8 +449,8 @@
                 "finnish-spitz": {
                     "breed_name_url": "finnish-spitz",
                     "breed_name": "Finnish Spitz",
-                    "akc_org_blurb": "The lively Finnish Spitz, the flame-colored, foxy-faced breed from the 'Land of 60,000 Lakes,' is a small but fearless hunting dog whose unique style of tracking and indicating quarry has earned him the nickname the 'Barking Bird Dog.'",
-                    "akc_org_about": "The balanced, squarely symmetrical Finnish Spitz will stand not more than 20 inches at the shoulder and are easily recognized by their  foxy face and prick ears projecting a lively expression, and a curving plumed tail. Their dense coat of glorious golden-red which is never monochromatic gives them the Finnish Spitz 'Glow.' Finkies or Finns, as they are nicknamed, move with a bold and brisk gait.\n\n\n\n Finkies make excellent alertdogs, wary but not shy with strangers. This is a vocal breed ' in Finland, owners hold contests to crown a 'King Barker' ' and true Finn lovers are more delighted than annoyed by their breed's yodeling and range of vocalization. Finkies are eager canine athletes and eye-catching show dogs known to be smart, sensitive, and captivating companions.",
+                    "akc_org_blurb": "The lively Finnish Spitz, the flame-colored, foxy-faced breed from the 'Land of 60,000 Lakes,'\u009d is a small but fearless hunting dog whose unique style of tracking and indicating quarry has earned him the nickname the 'Barking Bird Dog.'\u009d",
+                    "akc_org_about": "The balanced, squarely symmetrical Finnish Spitz will stand not more than 20 inches at the shoulder and are easily recognized by their  foxy face and prick ears projecting a lively expression, and a curving plumed tail. Their dense coat of glorious golden-red which is never monochromatic gives them the Finnish Spitz 'Glow.'\u009d Finkies or Finns, as they are nicknamed, move with a bold and brisk gait.\n\n\n\n Finkies make excellent alertdogs, wary but not shy with strangers. This is a vocal breed '\u00bf in Finland, owners hold contests to crown a 'King Barker'\u009d '\u00bf and true Finn lovers are more delighted than annoyed by their breed's yodeling and range of vocalization. Finkies are eager canine athletes and eye-catching show dogs known to be smart, sensitive, and captivating companions.",
                     "mp_description": "It's hard to find a more beautiful dog than the Finnish Spitz, with his dense golden red coat and lively fox-like expression. This athletic, sociable dog is a playful companion and enjoys active time with his family. Still used as a hunting dog in his native Finland, he may have a tendency to wander, so a fenced yard is important. Your Finnish Spitz puppy will grow up to be a devoted family dog, upbeat, playful and protective of his family."
                 }
             },
@@ -491,7 +496,7 @@
                 "finnish-spitz": {
                     "markings": [
                         {
-                            "marking_index": 170,
+                            "marking_index": 171,
                             "breed_name_url": "finnish-spitz",
                             "breed_name": "Finnish Spitz",
                             "akc_code": "313",
@@ -507,7 +512,7 @@
                 "finnish-spitz": {
                     "colors": [
                         {
-                            "color_index": 585,
+                            "color_index": 596,
                             "breed_name_url": "finnish-spitz",
                             "breed_name": "Finnish Spitz",
                             "akc_code": "313",
@@ -518,7 +523,7 @@
                             "color_short": "RD GLD"
                         },
                         {
-                            "color_index": 586,
+                            "color_index": 597,
                             "breed_name_url": "finnish-spitz",
                             "breed_name": "Finnish Spitz",
                             "akc_code": "313",
@@ -529,7 +534,7 @@
                             "color_short": "RD"
                         },
                         {
-                            "color_index": 587,
+                            "color_index": 598,
                             "breed_name_url": "finnish-spitz",
                             "breed_name": "Finnish Spitz",
                             "akc_code": "313",
@@ -641,8 +646,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775235710",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B24380%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -690,8 +695,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -742,8 +747,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -768,8 +773,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -794,8 +799,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -898,8 +903,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -909,7 +914,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1250,45 +1257,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>In his native land, Finland\u2019s most popular dog breed is called the Suomenpystykorva. Mercifully, in English-speaking countries it is known simply as the Finnish Spitz.</p>\n<p>It is assumed that when migrants from central Russia arrived in what is now Finland some 3,000 years ago, they brought their spitz-type dogs with them. For centuries these forerunners of modern Finns were employed as all-purpose hunters. In time, they began to specialize on gamebirds.</p>\n<p>Finkies or Finns have a unique bird-dogging style. Their acute nose leads them to treed birds. They then mesmerize the bird with their slow tail-wagging and distinctive \u201cyodeling,\u201d or rapid-fire barking (they can achieve 160 barks a minute). The swishing tail also serves another purpose &#8212; to allow the hunter to see the dog through the dense forest. This freezes the game in place until a rifle-toting human arrives to finish the job. Finkies also flush and trail birds to the trees.</p>\n<p>By the late 1800s, these hardy Norsemen faced extinction. Thanks to a promotional blitz mounted by two ardent Finnish admirers of the breed, Hugo Roos and Hugo Sandberg, the Finkie was brought back from near oblivion. By century\u2019s end, the Finnish Spitz was recognized by the Finnish Kennel Club.</p>\n<p>England received its first exports in the 1920s. An early British devotee, Lady Kitty Ritson, coined the nickname \u201cFinkie,\u201d as some English-speaking fanciers still refer to the breed. They arrived in America around 1960 and began competing in the AKC Non-Sporting Group in 1988.</p>\n",
-            "excerpt": "In his native land, Finland\u2019s most popular dog breed is called the Suomenpystykorva. Mercifully, in English-speaking countries it is known simply as the Finnish Spitz. It is assumed that when migrants from central Russia arrived in what is now Finland&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Finnish Spitz\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-07.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-07.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-07-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-07-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-07-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Finnish Spitz\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Finnish Spitz\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-1.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Finnish-Spitz-History-06-1-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1297,6 +1273,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Finnish Spitz"
+        "breed_name_formatted": "Finnish Spitz",
+        "shopCta": false
     }
 }

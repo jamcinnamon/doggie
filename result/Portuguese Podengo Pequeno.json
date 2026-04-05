@@ -17,9 +17,9 @@
                     "akc_org_health": "<p>The Portuguese Podengo Pequeno is a healthy breed overall. With a small gene pool in the States, breeders screen breeding stock to be able to identify and breed away from possible genetic issues .Responsible breeders screen their stock for health conditions such as eye disorders and joint diseases such as hip dysplasia or patellar luxation (slipped stifles). Overall, the majority of PPPs are healthy dogs with few genetic problems.</p>",
                     "akc_org_nutrition": "<p>The Portuguese Podengo Pequeno should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Portuguese Podengo Pequeno is a no-frills, wash-and-wear kind of dog who comes in two coat types: smooth and wire. Routine brushing followed by running a comb through the hair to eliminate any tangles in the wire coat, and an occasional wipe-down with a damp cloth on the smooth coat, will be sufficient to keep him in great shape between monthly baths. No clipping or scissoring is required. Starting a good dental-care program with regular brushing will alleviate the possibility of issues occurring later. Nails should be trimmed regularly using a nail clipper or grinder.</p>",
-                    "akc_org_exercise": "<p>Bred originally for rabbit hunting, the energetic Portuguese Podengo Pequeno requires brisk daily exercise. They have a rightful reputation for being tough and tireless. Playing in a large fenced yard, a vigorous walk daily, participation in agility or obedience trials, or hunting can provide the needed activity. They should only be allowed loose within safely fenced areas'as hunters, their instinct to follow their nose can get them into trouble quite quickly.</p>",
+                    "akc_org_exercise": "<p>Bred originally for rabbit hunting, the energetic Portuguese Podengo Pequeno requires brisk daily exercise. They have a rightful reputation for being tough and tireless. Playing in a large fenced yard, a vigorous walk daily, participation in agility or obedience trials, or hunting can provide the needed activity. They should only be allowed loose within safely fenced areas'\u00bfas hunters, their instinct to follow their nose can get them into trouble quite quickly.</p>",
                     "akc_org_training": "<p>The PPP is a very lively and intelligent little dog. They are quick learners, but training must be fun and given in short sessions. They relish any sort of training, and excel at almost anything you ask them to do. They are easily trained as hunters, in performance sports, and, despite their small stature, as watchdogs. So long as you keep your training sessions positive, you will end up with a dog who will be welcome in any situation.</p>",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "Patella Evaluation",
                     "test_2": "Hip Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-15 years",
                     "related_breeds": "Portuguese Podengo, Petit Basset Griffon Vend\u00e9en, Australian Terrier, Jagdterrier, Dachshund",
                     "links": [],
+                    "popularity_2025": 164,
                     "popularity_2024": 157,
                     "popularity_2023": 163,
                     "popularity_2022": 171,
@@ -97,6 +98,7 @@
                             "life_expectancy": "14-16 years",
                             "related_breeds": "Grand Basset Griffon Vend\u00e9en, Basset Fauve de Bretagne, Dachshund, Basset Hound, Otterhound",
                             "links": [],
+                            "popularity_2025": 161,
                             "popularity_2024": 155,
                             "popularity_2023": 158,
                             "popularity_2022": 154,
@@ -124,6 +126,7 @@
                             "life_expectancy": "11-15 years",
                             "related_breeds": "Norwich Terrier, Dandie Dinmont Terrier, Yorkshire Terrier, Cairn Terrier, Silky Terrier",
                             "links": [],
+                            "popularity_2025": 150,
                             "popularity_2024": 158,
                             "popularity_2023": 156,
                             "popularity_2022": 136,
@@ -168,6 +171,7 @@
                             "life_expectancy": "12-16 years",
                             "related_breeds": "Basset Hound, Drever, Swedish Vallhund, Teddy Roosevelt Terrier, Pembroke Welsh Corgi",
                             "links": [],
+                            "popularity_2025": 5,
                             "popularity_2024": 6,
                             "popularity_2023": 6,
                             "popularity_2022": 9,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -432,12 +436,353 @@
                         }
                     }
                 }
+            },
+            "description": {
+                "portuguese-podengo-pequeno": {
+                    "breed_name_url": "portuguese-podengo-pequeno",
+                    "breed_name": "Portuguese Podengo Pequeno",
+                    "akc_org_blurb": "Classified as a hound, the alert and playful little Portuguese Podengo Pequeno is a quick, athletic rabbit hunter of ancient lineage. Pequenos love to run, romp, and chase when outdoors but make charming and well-mannered housemates.",
+                    "akc_org_about": "The Pequeno is the smallest of Portugal's three Podengo breeds, standing 8 to 12 inches at the shoulder and weighing no more than 13 pounds. A distinctive feature is the wedge-shaped head, with expressive almond-shaped eyes and erect, pointed ears. The long-backed body is muscular, the tail tapered and sickle-shaped, and the coat either short and dense or long and wiry. The overall look is that of a rustic, no-nonsense rabbit dog unspoiled by passing fashions.",
+                    "mp_description": "This ancient hunting breed, prized for their agility and stamina has evolved into a popular family pet. Quick and lively when at work, the Portuguese Podengo Pequeno is a well-mannered and charming housemate. Your Portuguese Podengo Pequeno puppy is smart and trainable and excels at dog sports. Although small in size, he's also a natural watchdog. Give him plenty of physical and mental exercise and this playful little athlete will thrive."
+                }
+            },
+            "standards": {
+                "portuguese-podengo-pequeno": {
+                    "breed_name_url": "portuguese-podengo-pequeno",
+                    "breed_name": "Portuguese Podengo Pequeno",
+                    "title_1": "General Appearance",
+                    "description_1": "A wedge shaped head (a four sided pyramid) with erect ears, a sickle shaped tail, a sound skeleton, well muscled: very lively and intelligent, sober and rustic. This is a breed of moderation.",
+                    "title_2": "Head",
+                    "description_2": "Lean broad based wedge shaped as a four-sided pyramid when viewed from the top or in profile. A large base and a definite pointed muzzle. Skull - Flat, almost straight in profile. Prominent brow bone. Barely perceptible frontal furrow. Relatively flat between the ears. Prominent occiput. Planes: The plane of the muzzle very slightly diverges downward from the plane of the skull. Stop - Barely defined. Eyes -Very lively expression with small almond shape set slightly oblique. Not rounded or prominent. Eye color ranges from honey to dark brown in accordance with the coat",
+                    "title_3": "Neck Topline Body",
+                    "description_3": "Neck - A harmonious transition from head to body. Straight with a slight arch at the nape. Medium in length, well proportioned, strong and muscled. Very dry without dewlaps. Topline -Level. Withers - Only slightly visible. Back - Straight and long. Loin - Level, broad and well muscled. Croup - Straight or very slightly sloping and medium size. Well muscled. Chest - The chest reaches to the elbow. It is long and of medium width. The ribcage is slightly sprung. Moderate fore chest. Underline - The belly is lean and slightly tucked up.",
+                    "title_4": "Forequarters",
+                    "description_4": "Shoulder - Blade moderately laid back. Shoulder and upper arm angle is moderate. Elbow -Well tucked in. Forearm - Straight, long, muscled. Pastern - Short, lean, strong and slightly sloping. Feet - Oval, strong, tight, slightly arched. Strong nails and tough firm pads.",
+                    "title_5": "Hindquarters",
+                    "description_5": "Upright when seen from the back and side. Well muscled and lean. Upper thigh - Long and of medium width, muscled. Stifle joint - Moderate angulation. Second thigh - Long, lean, strong, and well muscled. Hock joint - Medium height, lean, strong, moderately angled. Rear pastern - Strong, short, straight. Without dewclaws. Hind feet - As in front.",
+                    "title_6": "",
+                    "description_6": "",
+                    "title_7": "",
+                    "description_7": "",
+                    "title_8": "",
+                    "description_8": "",
+                    "height_min": "8",
+                    "height_max": "12",
+                    "weight_min": "9",
+                    "weight_max": "13",
+                    "size": "Small",
+                    "breed_standard_PDF": "http://images.akc.org/pdf/breeds/standards/PortuguesePodengoPequeno.pdf",
+                    "height_min_f": "8",
+                    "height_max_f": "12",
+                    "height_min_m": "8",
+                    "height_max_m": "12",
+                    "height_display": "8-12 inches",
+                    "weight_min_f": "9",
+                    "weight_max_f": "13",
+                    "weight_min_m": "9",
+                    "weight_max_m": "13",
+                    "weight_display": "9-13 pounds"
+                }
+            },
+            "markings": {
+                "portuguese-podengo-pequeno": {
+                    "markings": [
+                        {
+                            "marking_index": 325,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "cde_markings": "014",
+                            "markings_long": "White Markings",
+                            "markings_short": "WH MKGS"
+                        }
+                    ]
+                }
+            },
+            "colors": {
+                "portuguese-podengo-pequeno": {
+                    "colors": [
+                        {
+                            "color_index": 1056,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "007",
+                            "color_long": "Black",
+                            "color_short": "BLK"
+                        },
+                        {
+                            "color_index": 1057,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "070",
+                            "color_long": "Chestnut",
+                            "color_short": "CHSNT"
+                        },
+                        {
+                            "color_index": 1058,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "082",
+                            "color_long": "Fawn",
+                            "color_short": "FN"
+                        },
+                        {
+                            "color_index": 1059,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "091",
+                            "color_long": "Gold",
+                            "color_short": "GLD"
+                        },
+                        {
+                            "color_index": 1060,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "100",
+                            "color_long": "Gray",
+                            "color_short": "GR"
+                        },
+                        {
+                            "color_index": 1061,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "133",
+                            "color_long": "Orange",
+                            "color_short": "ORG"
+                        },
+                        {
+                            "color_index": 1062,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "140",
+                            "color_long": "Red",
+                            "color_short": "RD"
+                        },
+                        {
+                            "color_index": 1063,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "202",
+                            "color_long": "White & Black",
+                            "color_short": "WH & BLK"
+                        },
+                        {
+                            "color_index": 1064,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "207",
+                            "color_long": "White & Fawn",
+                            "color_short": "WH & FN"
+                        },
+                        {
+                            "color_index": 1065,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "208",
+                            "color_long": "White & Gold",
+                            "color_short": "WH & GLD"
+                        },
+                        {
+                            "color_index": 1066,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "210",
+                            "color_long": "White & Gray",
+                            "color_short": "WH & GR"
+                        },
+                        {
+                            "color_index": 1067,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "213",
+                            "color_long": "White & Orange",
+                            "color_short": "WH & ORG"
+                        },
+                        {
+                            "color_index": 1068,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "214",
+                            "color_long": "White & Red",
+                            "color_short": "WH & RD"
+                        },
+                        {
+                            "color_index": 1069,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "232",
+                            "color_long": "Yellow",
+                            "color_short": "YLW"
+                        },
+                        {
+                            "color_index": 1070,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "499",
+                            "color_long": "White & Chestnut",
+                            "color_short": "WH & CHSNT"
+                        },
+                        {
+                            "color_index": 1071,
+                            "breed_name_url": "portuguese-podengo-pequeno",
+                            "breed_name": "Portuguese Podengo Pequeno",
+                            "akc_code": "443",
+                            "standard_alternate": "S",
+                            "conformation_eligible": null,
+                            "cde_color": "501",
+                            "color_long": "White & Yellow",
+                            "color_short": "WH & YLW"
+                        }
+                    ]
+                }
+            },
+            "clubs": {
+                "portuguese-podengo-pequeno": {
+                    "breed_name_url": "portuguese-podengo-pequeno",
+                    "breed_name": "Portuguese Podengo Pequeno",
+                    "breed_club_name": "Portuguese Podengo Pequenos of America",
+                    "breed_club_url": "http://www.portuguesepodengopequeno.org",
+                    "breed_club_pdf_url": "",
+                    "breed_rescue_url": null,
+                    "national_breed_club": "Portuguese Podengo Pequenos of America",
+                    "national_breed_club_url": "http://www.portuguesepodengopequeno.org",
+                    "breed_referral_contact_name": "Diane Conyers",
+                    "breed_referral_contact_phone_number": "(718) 683-7473",
+                    "breed_referral_contact_email": "dmconyers@gmail.com",
+                    "breed_referral_contact_address": "190 CLARKE RD-UNIT 204\nNARRAGANSETT, RI 02882-4554",
+                    "breed_referral_directory_title": "",
+                    "breed_referral_directory_url": "",
+                    "breed_referral_regional_club_title": "",
+                    "breed_referral_regional_club_url": "",
+                    "breed_referral_breed_steward_title": "",
+                    "breed_referral_breed_steward_url": "",
+                    "breed_referral_breed_mentor_title": "",
+                    "breed_referral_breed_mentor_url": "",
+                    "breed_rescue_link": "",
+                    "breed_club_metadata": [
+                        {
+                            "id": 1605,
+                            "breed_id": "195",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: National Breed Club Content",
+                            "text_metafield_key": "national_breed_club_mp_freetext",
+                            "date_create": "2022-04-21 15:41:23",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 191,
+                            "breed_id": "195",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "National Breed Club & Rescue Paragraph",
+                            "text_metafield_key": "national_breed_club_rescue",
+                            "date_create": "2021-12-13 15:50:11",
+                            "date_updated": null,
+                            "clob_metafield_value": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+                        },
+                        {
+                            "id": 1044,
+                            "breed_id": "195",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Email",
+                            "text_metafield_key": "national_breed_club_rescue_email",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1046,
+                            "breed_id": "195",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue (freetext field)",
+                            "text_metafield_key": "national_breed_club_rescue_freetext",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1043,
+                            "breed_id": "195",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Name",
+                            "text_metafield_key": "national_breed_club_rescue_name",
+                            "date_create": "2022-04-13 18:35:18",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        },
+                        {
+                            "id": 1045,
+                            "breed_id": "195",
+                            "text_model_name": "ParentClub",
+                            "text_metafield_label": "MP: Breed Rescue Phone",
+                            "text_metafield_key": "national_breed_club_rescue_phone",
+                            "date_create": "2022-04-13 18:35:19",
+                            "date_updated": null,
+                            "clob_metafield_value": null
+                        }
+                    ]
+                }
+            },
+            "history": {
+                "portuguese-podengo-pequeno": {
+                    "breed_name_url": "portuguese-podengo-pequeno",
+                    "breed_name": "Portuguese Podengo Pequeno",
+                    "akc_org_history": "<p>Though new to the AKC Hound Group, Pequenos are an ancient breed. It's thought that their ancestors were brought to Portugal in antiquity by successive waves of Phoenician, Roman, and Moorish traders and invaders. This breeding stock was adapted by the Portuguese to hunt rabbits in the craggy Iberian countryside. Pequenos have been called 'probably the world's smallest hunting dog.' Working alone or in small packs, they assist hunters by routing rabbits from their hiding places and into open country.</p>",
+                    "mp_history_job": "<p>Though new to the AKC Hound Group, Pequenos are an ancient breed. It's thought that their ancestors were brought to Portugal in antiquity by successive waves of Phoenician, Roman, and Moorish traders and invaders. This breeding stock was adapted by the Portuguese to hunt rabbits in the craggy Iberian countryside. Pequenos have been called 'probably the world's smallest hunting dog.' Working alone or in small packs, they assist hunters by routing rabbits from their hiding places and into open country.</p>",
+                    "did_you_know": "At the November 2010 Board Meeting the Portuguese Podengo Pequeno of America will serve as the AKC Parent Club to represent the Portuguese Podengo Pequeno. | The Portuguese Podengo Pequeno is a rustic, hardy dog that lives well into its teens. It is a very healthy breed with few genetic problems. | The Portuguese Podengo Pequeno is a single coated breed that comes in two coat types: smooth and wire."
+                }
             }
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721660",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775323665",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B25367%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -485,8 +830,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -537,8 +882,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -563,8 +908,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -589,8 +934,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -693,8 +1038,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -704,7 +1049,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1051,53 +1398,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>\u200bThough new to the AKC Hound Group, Pequenos are an ancient breed. It\u2019s thought that their ancestors were brought to Portugal in antiquity by successive waves of Phoenician, Roman, and Moorish traders and invaders. This breeding stock was adapted by the Portuguese to hunt rabbits in the craggy Iberian countryside. Pequenos have been called \u201cprobably the world\u2019s smallest hunting dog.\u201d Working alone or in small packs, they assist hunters by routing rabbits from their hiding places and into open country.</p>\n",
-            "excerpt": "\u200bThough new to the AKC Hound Group, Pequenos are an ancient breed. It\u2019s thought that their ancestors were brought to Portugal in antiquity by successive waves of Phoenician, Roman, and Moorish traders and invaders. This breeding stock was adapted by&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Portuguese Podengo Pequeno\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-06.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Portuguese Podengo Pequeno\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-09.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-09.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-09-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Portuguese Podengo Pequeno\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-01.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Portuguese Podengo Pequeno\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-02.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Portuguese Podengo Pequeno\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-04.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-04.jpg 500w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-04-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-04-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2017/11/Portuguese-Podengo-Pequeno-History-04-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1106,6 +1414,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Portuguese Podengo Pequeno"
+        "breed_name_formatted": "Portuguese Podengo Pequeno",
+        "shopCta": false
     }
 }

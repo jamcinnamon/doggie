@@ -12,14 +12,14 @@
                 "segugio-italiano": {
                     "breed_name_url": "segugio-italiano",
                     "breed_name": "Segugio Italiano",
-                    "parent_club_health_statement_link": "",
-                    "mp_health": "",
+                    "parent_club_health_statement_link": null,
+                    "mp_health": null,
                     "akc_org_health": "At this time the Segugio Italiano has no known health defects.",
                     "akc_org_nutrition": "For optimum performance the Segugio Italiano should be fed a high protein low fat diet specifically made for performance dogs.  For less active dogs, consult your veterinarian for the right diet for your dog's activity level. Fresh clean water should be available at all times.",
                     "akc_org_grooming": "Given the Segugio Italiano's two coat types, a brushing once or twice a week will suffice.  Due to its long ears, the ears should be cleaned regularly, kept dry and flipped over regularly to allow air into the canals to prevent ear infection. Nails should be trimmed as needed. Teeth should be checked regularly for plague build up. Specific toys and treats will help prevent dental issues along with regular brushing.",
                     "akc_org_exercise": "A brisk 30-45 min walk and 1-2 hours of free roaming time per day will keep your Segugio Italiano healthy, happy and fit. For apartment dwellers the dog will need regular trips to the dog park. For active homes, two or three major outings a week will suffice with lesser activities throughout the rest of the week. Playing games and training for dog sports like agility, obedience and rally can also be a great way to give your dog exercise.",
                     "akc_org_training": "The Segugio Italiano needs a consistent and firm handler. He is eager to please and learns quickly. As with many hounds they are best kept on lead outside of a fenced area. Early socialization with help prevent you from having a shy or timid hound.",
-                    "text_yumove_link": "",
+                    "text_yumove_link": null,
                     "test_1": "",
                     "test_2": "",
                     "test_3": "",
@@ -70,6 +70,7 @@
                             "life_expectancy": "10-14 years",
                             "related_breeds": "Spinone Italiano, Pointer, Segugio Italiano, Bloodhound, Braque du Bourbonnais",
                             "links": [],
+                            "popularity_2025": 136,
                             "popularity_2024": 132,
                             "popularity_2023": 152,
                             "related_groups_characteristics": "Best Dog Breeds for Kids, Largest Dog Breeds",
@@ -121,7 +122,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "10-14 years",
-                            "related_breeds": "Transylvanian Hound, Rhodesian Ridgeback, Hamiltonstovare, Bavarian Mountain Scent Hound, Bloodhound",
+                            "related_breeds": "Bloodhound, Transylvanian Hound, Rhodesian Ridgeback, Hamiltonstovare, Bavarian Mountain Scent Hound",
                             "links": [],
                             "related_groups_characteristics": "Largest Dog Breeds",
                             "temperament": "independent / loyal / calm"
@@ -140,6 +141,7 @@
                             "life_expectancy": "10-12 years",
                             "related_breeds": "Bluetick Coonhound, Redbone Coonhound, American Foxhound, English Foxhound, Treeing Walker Coonhound",
                             "links": [],
+                            "popularity_2025": 137,
                             "popularity_2024": 151,
                             "popularity_2023": 131,
                             "popularity_2022": 149,
@@ -155,7 +157,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -455,7 +457,7 @@
                 "segugio-italiano": {
                     "colors": [
                         {
-                            "color_index": 1100,
+                            "color_index": 1111,
                             "breed_name_url": "segugio-italiano",
                             "breed_name": "Segugio Italiano",
                             "akc_code": "456",
@@ -466,7 +468,7 @@
                             "color_short": "TWNY"
                         },
                         {
-                            "color_index": 1101,
+                            "color_index": 1112,
                             "breed_name_url": "segugio-italiano",
                             "breed_name": "Segugio Italiano",
                             "akc_code": "456",
@@ -477,7 +479,7 @@
                             "color_short": "BLK & TN"
                         },
                         {
-                            "color_index": 1102,
+                            "color_index": 1113,
                             "breed_name_url": "segugio-italiano",
                             "breed_name": "Segugio Italiano",
                             "akc_code": "456",
@@ -488,7 +490,7 @@
                             "color_short": "GRZL"
                         },
                         {
-                            "color_index": 1103,
+                            "color_index": 1114,
                             "breed_name_url": "segugio-italiano",
                             "breed_name": "Segugio Italiano",
                             "akc_code": "456",
@@ -506,11 +508,11 @@
                     "breed_name_url": "segugio-italiano",
                     "breed_name": "Segugio Italiano",
                     "breed_club_name": "Segugio Italiano",
-                    "breed_club_url": "www.segugioitalianoclubofamerica.com",
+                    "breed_club_url": null,
                     "breed_club_pdf_url": "",
                     "breed_rescue_url": null,
                     "national_breed_club": "Segugio Italiano",
-                    "national_breed_club_url": "www.segugioitalianoclubofamerica.com",
+                    "national_breed_club_url": "",
                     "breed_referral_contact_name": "",
                     "breed_referral_contact_phone_number": "",
                     "breed_referral_contact_email": "",
@@ -600,8 +602,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721658",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775344304",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B59390%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -649,8 +651,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -701,8 +703,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -727,8 +729,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -753,8 +755,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -857,8 +859,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -868,7 +870,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1221,53 +1225,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": ""
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>The Segugio Italiano is also known as the Segit (pronounced: see get). It is an ancient breed thought to have descended from Egyptian hounds who found their way to the many city states that make up today\u2019s Italy. A scenthound originally used for wild boar dating back to Italy\u2019s pre-Roman era, similar dogs have been depicted in statues of \u201cDiana Cacciatrice\u201d and \u201cDiana Scoccante L\u2019arco\u201d located in the Museum of Naples and the Vatican Museum respectively. Remains of dogs identical to these hounds were discovered in the province of Verona, and a painting dating back to 1600 in the Borso d\u2019Este castle shows a hound identical to the Italian hound. Though their exact origins remain shrouded in mystery, these artifacts serve as evidence to the hound\u2019s long and pervasive history in the region.</p>\n<p>After the decline of wild boar in the Italian countryside, the Segit, like many similar hunting dogs, saw a drop in popularity; many dog breeds faced extinction. Thanks to the efforts of dedicated houndsmen and the resilience of the breed, this native son of Italy is now one of the most popular dogs in its homeland. Today, Segits are most often seen hunting rabbits and other small game. Rarely tracking unintended game, this robust, medium-sized hound can be run both solo or in packs. It has been used not only to track, but to track and kill, its quarry. Known for its powerful nose and \u201csteel legs\u201d this dog can work in any terrain with speed and accuracy for hours on end.</p>\n",
-            "excerpt": "The Segugio Italiano is also known as the Segit (pronounced: see get). It is an ancient breed thought to have descended from Egyptian hounds who found their way to the many city states that make up today\u2019s Italy. A scenthound&hellip;",
-            "origins": "",
-            "slides": [
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Segugio Italiano\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-06.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-06.jpg 500w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-06-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-06-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-06-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Segugio Italiano\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-02.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-02.jpg 500w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-02-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-02-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-02-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Segugio Italiano\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-History-09-500x500.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-History-09-500x500.jpg 500w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-History-09-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-History-09-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-History-09-512x512.jpg 512w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-History-09-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-History-09.jpg 729w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Segugio Italiano\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-01.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-01.jpg 500w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-01-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-01-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano-history-01-400x400.jpg 400w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                },
-                {
-                    "img_html": "<img width=\"500\" height=\"500\" src=\"https://www.akc.org/wp-content/themes/akc/component-library/assets/img/1x1.trans.gif\" class=\"attachment-large_square size-large_square lozad\" alt=\"Segugio Italiano standing outdoors.\" decoding=\"async\" loading=\"lazy\" data-src=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano.1.jpg\" data-srcset=\"https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano.1.jpg 500w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano.1-150x150.jpg 150w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano.1-300x300.jpg 300w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano.1-400x400.jpg 400w, https://www.akc.org/wp-content/uploads/2018/08/Segugio-Italiano.1-50x50.jpg 50w\" data-sizes=\"(max-width: 500px) 100vw, 500px\" />",
-                    "credit": ""
-                }
-            ],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1276,6 +1241,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Segugio Italiano"
+        "breed_name_formatted": "Segugio Italiano",
+        "shopCta": false
     }
 }

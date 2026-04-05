@@ -18,8 +18,8 @@
                     "akc_org_nutrition": "<p>The Bearded Collie should do well on a high-quality dog food, whether commercially manufactured or home-prepared with your veterinarian's supervision and approval. Any diet should be appropriate to the dog's age (puppy, adult, or senior). Some dogs are prone to getting overweight, so watch your dog's calorie consumption and weight level. Treats can be an important aid in training, but giving too many can cause obesity. Learn about which human foods are safe for dogs, and which are not. Check with your vet if you have any concerns about your dog's weight or diet. Clean, fresh water should be available at all times.</p>",
                     "akc_org_grooming": "<p>The Beardie grooming regimen consists of two parts. The first is a daily brushing to remove tangles and foreign matter, which shouldn't take more than five or ten minutes, assuming the dog hasn't gotten into something messy. The second part is a weekly session with a pin rake, brush, comb, and possibly anti-tangle spray to remove dead hair and return the coat to pristine condition. This generally takes a half-hour to an hour. As with all breeds, the Beardie's nails should be trimmed regularly, because overly long nails can cause the dog pain as well as problems walking and running.</p>",
                     "akc_org_exercise": "<p>The Bearded Collie is an energetic, boisterous breed that requires a fair amount of outdoor exercise. Unlike many of their owners, Beardies are happy to run and play outside no matter what the weather. They need some sort of activity every day, whether playing ball; a long walk, run, or hike; or just playing in a large, fenced-in yard or other area with a companion, human or canine. And, of course, being bred to herd sheep, Beardies love to participate in athletic events such as herding, rally, agility, and obedience competitions. A busy Beardie is a happy Beardie.</p>",
-                    "akc_org_training": "<p>As with all dogs, early socialization and puppy training classes are recommended. Gently exposing the puppy to a wide variety of people, places, and situations between the ages of seven weeks and four months will help him develop into a well-adjusted, well-mannered adult. Puppy training classes serve as part of the socialization process and help the owner learn to recognize and avert certain undesired behaviors that may be developing. Like many other Herding breeds, the Beardie was bred to work out in the field on his own without any direction from people. This independent (some would say stubborn) streak can make training a challenge, but patient owners will eventually succeed in winning over their Beardies using positive reinforcement ' and lots of treats.</p>",
-                    "text_yumove_link": "",
+                    "akc_org_training": "<p>As with all dogs, early socialization and puppy training classes are recommended. Gently exposing the puppy to a wide variety of people, places, and situations between the ages of seven weeks and four months will help him develop into a well-adjusted, well-mannered adult. Puppy training classes serve as part of the socialization process and help the owner learn to recognize and avert certain undesired behaviors that may be developing. Like many other Herding breeds, the Beardie was bred to work out in the field on his own without any direction from people. This independent (some would say stubborn) streak can make training a challenge, but patient owners will eventually succeed in winning over their Beardies using positive reinforcement '\u00bf and lots of treats.</p>",
+                    "text_yumove_link": null,
                     "test_1": "Hip Evaluation",
                     "test_2": "Elbow Evaluation",
                     "test_3": "Ophthalmologist Evaluation",
@@ -47,6 +47,7 @@
                     "life_expectancy": "12-14 years",
                     "related_breeds": "Collie, Portuguese Sheepdog, Pyrenean Shepherd, Schapendoes, Bergamasco Sheepdog",
                     "links": [],
+                    "popularity_2025": 140,
                     "popularity_2024": 140,
                     "popularity_2023": 154,
                     "popularity_2022": 124,
@@ -80,6 +81,7 @@
                             "life_expectancy": "12-14 years",
                             "related_breeds": "Shetland Sheepdog, Border Collie, Belgian Sheepdog, Dutch Shepherd, Bearded Collie",
                             "links": [],
+                            "popularity_2025": 39,
                             "popularity_2024": 39,
                             "popularity_2023": 40,
                             "popularity_2022": 39,
@@ -124,6 +126,7 @@
                             "life_expectancy": "17-19 years",
                             "related_breeds": "Berger Picard, Dutch Shepherd, Croatian Sheepdog, Romanian Mioritic Shepherd Dog, Mudi",
                             "links": [],
+                            "popularity_2025": 191,
                             "popularity_2024": 188,
                             "popularity_2023": 187,
                             "popularity_2022": 190,
@@ -149,7 +152,7 @@
                             "breed_group": "Foundation Stock Service",
                             "year_recognized": 0,
                             "life_expectancy": "12-15 years",
-                            "related_breeds": "Polish Lowland Sheepdog, Bearded Collie, Portuguese Sheepdog, Romanian Mioritic Shepherd Dog, Bergamasco Sheepdog",
+                            "related_breeds": "Romanian Mioritic Shepherd Dog, Bergamasco Sheepdog, Polish Lowland Sheepdog, Bearded Collie, Portuguese Sheepdog",
                             "links": [],
                             "related_groups_characteristics": "Medium Dog Breeds",
                             "temperament": "friendly / watchful / lively"
@@ -168,6 +171,7 @@
                             "life_expectancy": "13-15 years",
                             "related_breeds": "Komondor, Polish Lowland Sheepdog, Schapendoes, Old English Sheepdog, Portuguese Sheepdog",
                             "links": [],
+                            "popularity_2025": 183,
                             "popularity_2024": 200,
                             "popularity_2023": 188,
                             "popularity_2022": 179,
@@ -183,7 +187,7 @@
                         }
                     },
                     "total_breed_count": 293,
-                    "breed_count_display": 202
+                    "breed_count_display": 205
                 }
             },
             "traits": {
@@ -436,8 +440,8 @@
                 "bearded-collie": {
                     "breed_name_url": "bearded-collie",
                     "breed_name": "Bearded Collie",
-                    "akc_org_blurb": "A boisterous and charismatic droving dog from Scotland, the shaggy-coated Bearded Collie ('Beardie' to his friends) enjoys outdoor exercise in all weather. Bred to be independent decision-makers, they can be willful but are always friendly.",
-                    "akc_org_about": "Standing 20 to 22 inches at the shoulder and covered head to tail in a shaggy double coat, Beardies bear a passing resemblance to another British favorite, the Old English Sheepdog. Beneath the coats, Beardies are the more lean and angular of the two. The lavish facial hair shouldn't obscure the characteristic expression: a dreamy, faraway gaze.\n\n These rambunctious comics can be a handful'but mostly, Beardies are approximately 50 pounds of heart, energy, and laughter. Well-socialized Beardies will get on nicely with other animals and kids. They bore easily, and training must be kept interesting. Outdoorsy families looking for a sturdy dog to share an uptempo lifestyle will never find a more affectionate and amusing sidekick.",
+                    "akc_org_blurb": "A boisterous and charismatic droving dog from Scotland, the shaggy-coated Bearded Collie ('Beardie'\u009d to his friends) enjoys outdoor exercise in all weather. Bred to be independent decision-makers, they can be willful but are always friendly.",
+                    "akc_org_about": "Standing 20 to 22 inches at the shoulder and covered head to tail in a shaggy double coat, Beardies bear a passing resemblance to another British favorite, the Old English Sheepdog. Beneath the coats, Beardies are the more lean and angular of the two. The lavish facial hair shouldn't obscure the characteristic expression: a dreamy, faraway gaze.\n\n These rambunctious comics can be a handful'\u00bfbut mostly, Beardies are approximately 50 pounds of heart, energy, and laughter. Well-socialized Beardies will get on nicely with other animals and kids. They bore easily, and training must be kept interesting. Outdoorsy families looking for a sturdy dog to share an uptempo lifestyle will never find a more affectionate and amusing sidekick.",
                     "mp_description": "Beneath the shaggy coat of the Bearded Collie is a lean, agile herding dog. Like most herders, he's full of energy and high-spirits. also like other herders, he can have a mind of his own. With his dreamy, gentle expression and eagerness to get in on the action, your bearded collie puppy can be a wonderful family pet. he gets along with other animals and children and excels at dog sports, like agility, obedience and rally. The key to a happy bearded collie is exercise, mental stimulation, training and socialization. With that, he'll be a great partner for an active, outdoorsy family."
                 }
             },
@@ -483,7 +487,7 @@
                 "bearded-collie": {
                     "markings": [
                         {
-                            "marking_index": 553,
+                            "marking_index": 555,
                             "breed_name_url": "bearded-collie",
                             "breed_name": "Bearded Collie",
                             "akc_code": "831",
@@ -493,7 +497,7 @@
                             "markings_short": "WH MKGS"
                         },
                         {
-                            "marking_index": 554,
+                            "marking_index": 556,
                             "breed_name_url": "bearded-collie",
                             "breed_name": "Bearded Collie",
                             "akc_code": "831",
@@ -509,7 +513,7 @@
                 "bearded-collie": {
                     "colors": [
                         {
-                            "color_index": 1781,
+                            "color_index": 1797,
                             "breed_name_url": "bearded-collie",
                             "breed_name": "Bearded Collie",
                             "akc_code": "831",
@@ -520,7 +524,7 @@
                             "color_short": "BLK"
                         },
                         {
-                            "color_index": 1782,
+                            "color_index": 1798,
                             "breed_name_url": "bearded-collie",
                             "breed_name": "Bearded Collie",
                             "akc_code": "831",
@@ -531,7 +535,7 @@
                             "color_short": "BL"
                         },
                         {
-                            "color_index": 1783,
+                            "color_index": 1799,
                             "breed_name_url": "bearded-collie",
                             "breed_name": "Bearded Collie",
                             "akc_code": "831",
@@ -542,7 +546,7 @@
                             "color_short": "BR"
                         },
                         {
-                            "color_index": 1784,
+                            "color_index": 1800,
                             "breed_name_url": "bearded-collie",
                             "breed_name": "Bearded Collie",
                             "akc_code": "831",
@@ -654,8 +658,8 @@
         },
         "wp_breed_api_url": "https://www.akc.org/wp-json/json/v2/breedlist.json",
         "breed_standard_text": "<p><b>Breed Standard:</b> A description of the ideal dog of each recognized breed, to serve as an ideal against which dogs are judged at shows, originally laid down by a parent breed club and accepted officially by national or international bodies.</p>\n",
-        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1746721657",
-        "updated_at": "2024-03-20T14:35:41+00:00",
+        "icons_path": "https://www.akc.org/wp-content/themes/akc/component-library/assets/img/symbols.svg?ver=1775351598",
+        "updated_at": "2026-02-04T20:41:03+00:00",
         "admin_ajax_url": "https://www.akc.org/wp-admin/admin-ajax.php",
         "compare_breeds_url": "https://www.akc.org/compare-breeds/?selected=%5B23474%5D",
         "bounce_sponsor_link": "https://www.bouncefresh.com/en-us/pethair-lint-mega-sheet/pssocial?ps-utid=pet_referral_0723_akc&ps-utparam=akc_referral&utm_source=akc&utm_medium=referral&utm_campaign=pet_referral_0723_akc",
@@ -703,8 +707,8 @@
                 "post_name": "australian-shepherd",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 16:20:46",
-                "post_modified_gmt": "2021-10-07 20:20:46",
+                "post_modified": "2026-03-16 15:08:00",
+                "post_modified_gmt": "2026-03-16 19:08:00",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/australian-shepherd/",
@@ -755,8 +759,8 @@
                 "post_name": "cavalier-king-charles-spaniel",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-10-07 17:42:08",
-                "post_modified_gmt": "2021-10-07 21:42:08",
+                "post_modified": "2026-03-11 08:30:19",
+                "post_modified_gmt": "2026-03-11 12:30:19",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cavalier-king-charles-spaniel/",
@@ -781,8 +785,8 @@
                 "post_name": "doberman-pinscher",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-09-14 01:11:38",
-                "post_modified_gmt": "2021-09-14 05:11:38",
+                "post_modified": "2026-03-11 10:26:35",
+                "post_modified_gmt": "2026-03-11 14:26:35",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/doberman-pinscher/",
@@ -807,8 +811,8 @@
                 "post_name": "cane-corso",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2021-02-23 14:39:48",
-                "post_modified_gmt": "2021-02-23 19:39:48",
+                "post_modified": "2026-03-10 15:35:05",
+                "post_modified_gmt": "2026-03-10 19:35:05",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/cane-corso/",
@@ -911,8 +915,8 @@
                 "post_name": "shih-tzu",
                 "to_ping": "",
                 "pinged": "",
-                "post_modified": "2020-09-29 17:50:39",
-                "post_modified_gmt": "2020-09-29 21:50:39",
+                "post_modified": "2026-03-11 14:36:09",
+                "post_modified_gmt": "2026-03-11 18:36:09",
                 "post_content_filtered": "",
                 "post_parent": 0,
                 "guid": "https://devetr.akc.org/dog-breeds/shih-tzu/",
@@ -922,7 +926,9 @@
                 "comment_count": "0",
                 "filter": "raw"
             }
-        ]
+        ],
+        "shop_cta_block": false,
+        "show_shop_cta_on_breeds": null
     },
     "ads": {
         "mid1": {
@@ -1275,32 +1281,14 @@
                 "src": false,
                 "alt": null
             },
-            "title": "National Breed Club & Rescue",
-            "text": "Want to connect with other people who love the same breed as much as you do? We have plenty of opportunities to get involved in your local community, thanks to AKC Breed Clubs located in every state, and more than 450 AKC Rescue Network groups across the country."
+            "title": null,
+            "text": null
         },
         "popularity": {
             "title": "AKC Breed Popularity Ranking",
             "text": "<p>Every year the American Kennel Club releases the list of \"most popular breeds\", based on registration statistics for that year.</p>\n"
         },
-        "history": {
-            "anchor_nav": {
-                "id": "timeline",
-                "url": "#timeline",
-                "value": "#timeline",
-                "text": "History",
-                "is_active": null,
-                "menu_order": 5
-            },
-            "has_dots": true,
-            "section_title": {
-                "text": "History"
-            },
-            "content": "<p>Originally known by such names as the Highland Collie and Mountain Collie, Bearded Collies for centuries earned their feed on the Scottish Highlands as rugged herding and droving dogs prized by shepherds for the ability to do a hard day\u2019s work amid Scotland\u2019s raw climate and hilly terrain. Beardies were expected to help control cattle at pasture and drive the herd to market.</p>\n<p>Origin stories vary. It was once believed that the Beardie is an ancient breed, predating the Roman conquest of Britain in the first century b.c. These days, the prevailing theory is that Beardies are descended from Central European stock, notably <a href=\"https://www.akc.org/dog-breeds/polish-lowland-sheepdog/\">Polish Lowland Sheepdogs</a> and <a href=\"https://www.akc.org/dog-breeds/komondor/\">Komondorok</a>, brought to Scotland in the 1500s. As with most breeds utilized mostly by peasants and shepherds of the distant past, no definitive records of the Beardie\u2019s creation have come down to us.</p>\n<p>We do catch glimpses of the breed in paintings of the 1700s, a golden age of British portraiture. Such masters as Reynolds and Gainsborough included dogs recognizable as Beardies in portraits of well-heeled Scottish clients. This indicates that somewhere along the way the humble shepherd\u2019s dog became a fashionable ornament of high society.</p>\n<p>By the early 1800s the look and demeanor of the breed as we know it was set. In Victorian times they were popular on the Scottish show circuit, but the disruptions of World War I decimated the population of Beardies and other popular breeds. But you can\u2019t keep a good breed down. Britain&#8217;s devoted breeders rebuilt the Beardie population in the years between the two world wars. The first litter of U.S. Beardies was born in 1967, the breed entered the AKC Stud Book 10 years later, and it was a charter member of the AKC Herding Group, formed in 1983.</p>\n",
-            "excerpt": "Originally known by such names as the Highland Collie and Mountain Collie, Bearded Collies for centuries earned their feed on the Scottish Highlands as rugged herding and droving dogs prized by shepherds for the ability to do a hard day\u2019s&hellip;",
-            "origins": "",
-            "slides": [],
-            "tall_credits": false
-        },
+        "history": [],
         "health": {
             "description": "<p>Owning a dog <strong><i>is not just a privilege; it\u2019s a responsibility.</i></strong> They depend on us for, at minimum, food and shelter, and deserve much more. When you take a dog into your life, you need to understand the commitment that dog ownership entails.</p>\n",
             "yumove_ad_text": "",
@@ -1309,6 +1297,7 @@
         "color": {
             "footer_text": "."
         },
-        "breed_name_formatted": "Bearded Collie"
+        "breed_name_formatted": "Bearded Collie",
+        "shopCta": false
     }
 }
